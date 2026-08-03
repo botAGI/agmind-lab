@@ -1,0 +1,29 @@
+{
+  "claim_id": "strix.qwen36.endurance.c4.itl-median",
+  "statement": "Median inter-token latency sustained over the full 3-hour pass at closed-loop concurrency 4, both units pooled.",
+  "run_ids": [
+    "run-20260803-end-c4-a",
+    "run-20260803-end-c4-b"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/itl-median.sql"
+  },
+  "display": {
+    "unit": "ms/token",
+    "aggregation": "median over valid requests",
+    "precision": 1
+  },
+  "scope": {
+    "workload": "endurance-30m-v1",
+    "workload_revision": "2026-08-03",
+    "comparison_class": "controlled"
+  },
+  "limitations": [
+    "One 3-hour pass per unit — the pattern reproduced on both commercially identical units, but repeats within a unit are pending.",
+    "Closed-loop concurrency 4, reasoning disabled, this corpus — not a general thermals verdict.",
+    "Ambient not instrumented; die temperatures documented in the run notes."
+  ],
+  "evidence_level": "lab_single_run",
+  "status": "active"
+}

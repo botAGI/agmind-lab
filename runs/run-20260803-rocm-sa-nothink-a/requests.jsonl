@@ -1,0 +1,16 @@
+{"band": "extract", "chars": 65, "chunks": 35, "e2e_ms": 980.67, "error": null, "item_id": "en-extract-01", "itl_ms": 18.714, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 325.6, "ttft_ms": 325.6}
+{"band": "extract", "chars": 79, "chunks": 34, "e2e_ms": 932.14, "error": null, "item_id": "en-extract-02", "itl_ms": 18.727, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 295.46, "ttft_ms": 295.46}
+{"band": "extract", "chars": 62, "chunks": 33, "e2e_ms": 902.69, "error": null, "item_id": "en-extract-03", "itl_ms": 18.734, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 284.6, "ttft_ms": 284.6}
+{"band": "classify", "chars": 25, "chunks": 7, "e2e_ms": 390.31, "error": null, "item_id": "en-classify-01", "itl_ms": 19.682, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 253.57, "ttft_ms": 253.57}
+{"band": "classify", "chars": 20, "chunks": 6, "e2e_ms": 370.24, "error": null, "item_id": "en-classify-02", "itl_ms": 19.869, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 252.11, "ttft_ms": 252.11}
+{"band": "plan", "chars": 489, "chunks": 195, "e2e_ms": 3882.39, "error": null, "item_id": "en-plan-01", "itl_ms": 18.612, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 253.0, "ttft_ms": 253.0}
+{"band": "plan", "chars": 202, "chunks": 60, "e2e_ms": 1366.24, "error": null, "item_id": "en-plan-02", "itl_ms": 18.651, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 247.0, "ttft_ms": 247.0}
+{"band": "plan", "chars": 665, "chunks": 173, "e2e_ms": 3458.12, "error": null, "item_id": "en-plan-03", "itl_ms": 18.564, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 246.49, "ttft_ms": 246.49}
+{"band": "extract", "chars": 73, "chunks": 43, "e2e_ms": 1126.16, "error": null, "item_id": "ru-extract-01", "itl_ms": 18.679, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 323.0, "ttft_ms": 323.0}
+{"band": "extract", "chars": 80, "chunks": 36, "e2e_ms": 974.74, "error": null, "item_id": "ru-extract-02", "itl_ms": 18.705, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 301.49, "ttft_ms": 301.49}
+{"band": "extract", "chars": 74, "chunks": 38, "e2e_ms": 987.71, "error": null, "item_id": "ru-extract-03", "itl_ms": 18.716, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 276.59, "ttft_ms": 276.59}
+{"band": "classify", "chars": 25, "chunks": 7, "e2e_ms": 383.92, "error": null, "item_id": "ru-classify-01", "itl_ms": 19.643, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 247.36, "ttft_ms": 247.36}
+{"band": "classify", "chars": 20, "chunks": 6, "e2e_ms": 358.45, "error": null, "item_id": "ru-classify-02", "itl_ms": 19.884, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 240.32, "ttft_ms": 240.32}
+{"band": "plan", "chars": 409, "chunks": 186, "e2e_ms": 3730.18, "error": null, "item_id": "ru-plan-01", "itl_ms": 18.618, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 267.16, "ttft_ms": 267.16}
+{"band": "plan", "chars": 269, "chunks": 83, "e2e_ms": 1815.01, "error": null, "item_id": "ru-plan-02", "itl_ms": 18.626, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 269.02, "ttft_ms": 269.02}
+{"band": "plan", "chars": 904, "chunks": 270, "e2e_ms": 5291.48, "error": null, "item_id": "ru-plan-03", "itl_ms": 18.604, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 268.31, "ttft_ms": 268.31}

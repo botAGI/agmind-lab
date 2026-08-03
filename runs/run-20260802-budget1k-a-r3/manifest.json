@@ -1,0 +1,25 @@
+{
+  "run_id": "run-20260802-budget1k-a-r3",
+  "state": "captured",
+  "invalidation_reason": null,
+  "system_id": "gtr9pro-node-a",
+  "runtime_id": "llamacpp-vulkan-b9049",
+  "model_id": "qwen36-35b-a3b-q4km-upstream",
+  "workload_id": "interactive-assistant-v1",
+  "workload_revision": "2026-08-02",
+  "corpus_sha256": "7664391d8321584de1f44c09a55780f710012b2ffb68608dda3b6cd006de60a4",
+  "cell": {
+    "concurrency": 1,
+    "ctx_size": 8192,
+    "max_tokens": 1024,
+    "cache_prompt": false,
+    "temperature": 0,
+    "thinking": true
+  },
+  "image": "ghcr.io/ggml-org/llama.cpp:server-vulkan-b9049",
+  "model_path": "/models/upstream/Qwen3.6-35B-A3B-Q4_K_M.gguf",
+  "started_at": "2026-08-02T20:13:39+00:00",
+  "finished_at": "2026-08-02T20:17:44+00:00",
+  "bench_version": "run_cell.py/0.1.0",
+  "command": "docker run -d --name cell-run-20260802-budget1k-a-r3 --device /dev/dri -v /var/lib/agmind/models:/models:ro -p 18080:8080 ghcr.io/ggml-org/llama.cpp:server-vulkan-b9049 --host 0.0.0.0 --port 8080 --model /models/upstream/Qwen3.6-35B-A3B-Q4_K_M.gguf -ngl 999 --ctx-size 8192 --parallel 1"
+}

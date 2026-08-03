@@ -1,0 +1,28 @@
+{
+  "claim_id": "strix.qwen36.longctx.c1.ttft-2k-en",
+  "statement": "Median client-side time to the first token when the prompt carries a 2k-token English document.",
+  "run_ids": [
+    "run-20260803-lc-nothink-a",
+    "run-20260803-lc-nothink-a-r2",
+    "run-20260803-lc-nothink-a-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/ttft-ctx2k-en.sql"
+  },
+  "display": {
+    "unit": "ms",
+    "aggregation": "median over valid 2k-band requests",
+    "precision": 0
+  },
+  "scope": {
+    "workload": "long-context-v1",
+    "workload_revision": "2026-08-03"
+  },
+  "limitations": [
+    "Three repeated runs on one unit, reasoning disabled.",
+    "Synthetic needle retrieval at a fixed ~50% depth — not comprehension; tested to 32k tokens, no claim beyond."
+  ],
+  "evidence_level": "lab_repeated",
+  "status": "active"
+}

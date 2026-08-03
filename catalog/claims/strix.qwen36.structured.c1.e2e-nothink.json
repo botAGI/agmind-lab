@@ -1,0 +1,29 @@
+{
+  "claim_id": "strix.qwen36.structured.c1.e2e-nothink",
+  "statement": "Median end-to-end time to a complete strict-JSON answer with reasoning disabled.",
+  "run_ids": [
+    "run-20260803-sa-nothink-a",
+    "run-20260803-sa-nothink-a-r2",
+    "run-20260803-sa-nothink-a-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/e2e-thinking-vs-not.sql"
+  },
+  "display": {
+    "unit": "ms",
+    "aggregation": "median over valid requests",
+    "precision": 0
+  },
+  "scope": {
+    "workload": "structured-agent-v1",
+    "workload_revision": "2026-08-03"
+  },
+  "limitations": [
+    "Three repeated runs on one unit.",
+    "Deterministic short tasks with closed label sets — no tool execution, no sandbox.",
+    "Concurrency 1 only."
+  ],
+  "evidence_level": "lab_repeated",
+  "status": "active"
+}

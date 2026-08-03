@@ -1,0 +1,25 @@
+{
+  "id": "interactive-assistant-v1",
+  "revision": "2026-08-02",
+  "status": "released",
+  "question": "Is single-user streaming chat responsive on this system?",
+  "load_model": "closed_loop",
+  "corpus_hashes": [
+    "7664391d8321584de1f44c09a55780f710012b2ffb68608dda3b6cd006de60a4"
+  ],
+  "quality_gates": [
+    "format_gate",
+    "language_gate",
+    "repetition_gate"
+  ],
+  "metrics_contract": [
+    "ttft_ms",
+    "inter_token_latency_ms",
+    "e2e_ms"
+  ],
+  "invalid_claims": [
+    "supports-N-employees",
+    "production capacity"
+  ],
+  "notes": "Corpus frozen 2026-08-02: 16 items, EN+RU, three length bands, per-item gate expectations. Client-side timing only. Material change ⇒ new revision."
+}

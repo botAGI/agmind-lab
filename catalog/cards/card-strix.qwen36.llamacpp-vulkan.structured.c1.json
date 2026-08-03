@@ -1,0 +1,28 @@
+{
+  "id": "card-strix.qwen36.llamacpp-vulkan.structured.c1",
+  "status": "active",
+  "verdict": "PASS WITH LIMITS",
+  "evidence_level": "lab_repeated",
+  "system_id": "gtr9pro-node-a",
+  "runtime_id": "llamacpp-vulkan-b9049",
+  "model_id": "qwen36-35b-a3b-q4km-upstream",
+  "workload_id": "structured-agent-v1",
+  "workload_revision": "2026-08-03",
+  "claim_ids": [
+    "strix.qwen36.structured.c1.task-success-nothink",
+    "strix.qwen36.structured.c1.task-success-think4k",
+    "strix.qwen36.structured.c1.e2e-nothink",
+    "strix.qwen36.structured.c1.e2e-think4k"
+  ],
+  "mode": "internal_research",
+  "funding": "Self-funded internal research",
+  "site_slug": "strix-halo-qwen36-llamacpp-vulkan-structured",
+  "superseded_by": null,
+  "revalidation_triggers": [
+    "runtime image digest change",
+    "model artifact or revision change",
+    "workload revision change (sandboxed agent loop)",
+    "driver or kernel change on the unit"
+  ],
+  "notes": "Strict-JSON reliability on deterministic everyday tasks: 96/96 across both reasoning modes; reasoning bought no measurable correctness on this corpus at ~17x wall-clock cost. No tool execution \u2014 agent-readiness claims remain invalid."
+}

@@ -1,0 +1,28 @@
+{
+  "claim_id": "strix.qwen36.docsession.c1.ttft-q2-32k-cache",
+  "statement": "Median time to first token for the SECOND question over the same 32k-token document with the server prompt cache enabled.",
+  "run_ids": [
+    "run-20260803-ds-cache-a",
+    "run-20260803-ds-cache-a-r2",
+    "run-20260803-ds-cache-a-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/ttft-ds-en-32k-q2.sql"
+  },
+  "display": {
+    "unit": "ms",
+    "aggregation": "median over valid requests for this item",
+    "precision": 0
+  },
+  "scope": {
+    "workload": "doc-session-v1",
+    "workload_revision": "2026-08-03"
+  },
+  "limitations": [
+    "Three repeated runs on one unit, reasoning disabled, single stream.",
+    "Cache benefit requires a byte-identical document prefix in the same server session."
+  ],
+  "evidence_level": "lab_repeated",
+  "status": "active"
+}

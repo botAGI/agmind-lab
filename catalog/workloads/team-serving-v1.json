@@ -1,0 +1,23 @@
+{
+  "id": "team-serving-v1",
+  "revision": "2026-07-28-draft",
+  "status": "draft",
+  "question": "What request rate does the system sustain within a stated SLO?",
+  "load_model": "mixed",
+  "corpus_hashes": [],
+  "quality_gates": [
+    "format_gate",
+    "language_gate"
+  ],
+  "metrics_contract": [
+    "goodput_rps",
+    "throughput_rps",
+    "ttft_p95_ms",
+    "slo_fail_boundary"
+  ],
+  "invalid_claims": [
+    "capacity without an SLO",
+    "closed-loop presented as arrival trace"
+  ],
+  "notes": "Identity not frozen: corpora, hashes and acceptance checks pending. Not usable for public headline claims."
+}

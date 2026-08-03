@@ -1,0 +1,24 @@
+{
+  "id": "rag-pipeline-ru-v0",
+  "revision": "2026-07-28-draft",
+  "status": "internal",
+  "question": "Where does a Russian-language RAG pipeline lose quality, component by component?",
+  "load_model": "mixed",
+  "corpus_hashes": [],
+  "quality_gates": [
+    "six_release_gates_pending"
+  ],
+  "metrics_contract": [
+    "ocr_cer_wer",
+    "splitter_boundary_f1",
+    "recall_at_k",
+    "ndcg",
+    "reranker_delta",
+    "support_abstention_citations"
+  ],
+  "invalid_claims": [
+    "any commercial use before release gates",
+    "end-to-end quality from a single component metric"
+  ],
+  "notes": "Identity not frozen: corpora, hashes and acceptance checks pending. Not usable for public headline claims."
+}

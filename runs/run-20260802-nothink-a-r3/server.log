@@ -1,0 +1,750 @@
+warn: LLAMA_ARG_HOST environment variable is set, but will be overwritten by command line argument --host
+warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+load_backend: loaded Vulkan backend from /app/libggml-vulkan.so
+load_backend: loaded CPU backend from /app/libggml-cpu-zen4.so
+build_info: b9049-2496f9c14
+system_info: n_threads = 16 (n_threads_batch = 16) / 32 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+Running without SSL
+init: using 31 threads for HTTP server
+start: binding port with default address family
+main: loading model
+srv    load_model: loading model '/models/upstream/Qwen3.6-35B-A3B-Q4_K_M.gguf'
+common_init_result: fitting params to device memory, for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on
+common_params_fit_impl: getting device memory data for initial parameters:
+common_memory_breakdown_print: | memory breakdown [MiB]                         |  total     free     self   model   context   compute    unaccounted |
+common_memory_breakdown_print: |   - Vulkan0 (8060S Graphics (RADV STRIX_HALO)) | 120774 = 120488 + (19982 = 19190 +     222 +     569) +      -19696 |
+common_memory_breakdown_print: |   - Host                                       |                      296 =   272 +       0 +      24                |
+common_params_fit_impl: projected to use 19982 MiB of device memory vs. 120488 MiB of free device memory
+common_params_fit_impl: will leave 100506 >= 1024 MiB of free device memory, no changes needed
+common_fit_params: successfully fit params to free device memory
+common_fit_params: fitting params to free memory took 0.32 seconds
+llama_model_loader: loaded meta data with 43 key-value pairs and 733 tensors from /models/upstream/Qwen3.6-35B-A3B-Q4_K_M.gguf (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = qwen35moe
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                     general.sampling.top_k i32              = 20
+llama_model_loader: - kv   3:                     general.sampling.top_p f32              = 0.950000
+llama_model_loader: - kv   4:                      general.sampling.temp f32              = 1.000000
+llama_model_loader: - kv   5:                               general.name str              = Qwen3.6-35B-A3B
+llama_model_loader: - kv   6:                         general.size_label str              = 256x2.6B
+llama_model_loader: - kv   7:                            general.license str              = apache-2.0
+llama_model_loader: - kv   8:                       general.license.link str              = https://huggingface.co/Qwen/Qwen3.6-3...
+llama_model_loader: - kv   9:                               general.tags arr[str,1]       = ["image-text-to-text"]
+llama_model_loader: - kv  10:                      qwen35moe.block_count u32              = 40
+llama_model_loader: - kv  11:                   qwen35moe.context_length u32              = 262144
+llama_model_loader: - kv  12:                 qwen35moe.embedding_length u32              = 2048
+llama_model_loader: - kv  13:             qwen35moe.attention.head_count u32              = 16
+llama_model_loader: - kv  14:          qwen35moe.attention.head_count_kv u32              = 2
+llama_model_loader: - kv  15:          qwen35moe.rope.dimension_sections arr[i32,4]       = [11, 11, 10, 0]
+llama_model_loader: - kv  16:                   qwen35moe.rope.freq_base f32              = 10000000.000000
+llama_model_loader: - kv  17: qwen35moe.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  18:                     qwen35moe.expert_count u32              = 256
+llama_model_loader: - kv  19:                qwen35moe.expert_used_count u32              = 8
+llama_model_loader: - kv  20:             qwen35moe.attention.key_length u32              = 256
+llama_model_loader: - kv  21:           qwen35moe.attention.value_length u32              = 256
+llama_model_loader: - kv  22:       qwen35moe.expert_feed_forward_length u32              = 512
+llama_model_loader: - kv  23: qwen35moe.expert_shared_feed_forward_length u32              = 512
+llama_model_loader: - kv  24:                  qwen35moe.ssm.conv_kernel u32              = 4
+llama_model_loader: - kv  25:                   qwen35moe.ssm.state_size u32              = 128
+llama_model_loader: - kv  26:                  qwen35moe.ssm.group_count u32              = 16
+llama_model_loader: - kv  27:               qwen35moe.ssm.time_step_rank u32              = 32
+llama_model_loader: - kv  28:                   qwen35moe.ssm.inner_size u32              = 4096
+llama_model_loader: - kv  29:          qwen35moe.full_attention_interval u32              = 4
+llama_model_loader: - kv  30:             qwen35moe.rope.dimension_count u32              = 64
+llama_model_loader: - kv  31:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  32:                         tokenizer.ggml.pre str              = qwen35
+llama_model_loader: - kv  33:                      tokenizer.ggml.tokens arr[str,248320]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+llama_model_loader: - kv  34:                  tokenizer.ggml.token_type arr[i32,248320]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  35:                      tokenizer.ggml.merges arr[str,247587]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+llama_model_loader: - kv  36:                tokenizer.ggml.eos_token_id u32              = 248046
+llama_model_loader: - kv  37:            tokenizer.ggml.padding_token_id u32              = 248044
+llama_model_loader: - kv  38:                tokenizer.ggml.bos_token_id u32              = 248044
+llama_model_loader: - kv  39:               tokenizer.ggml.add_bos_token bool             = false
+llama_model_loader: - kv  40:                    tokenizer.chat_template str              = {%- set image_count = namespace(value...
+llama_model_loader: - kv  41:               general.quantization_version u32              = 2
+llama_model_loader: - kv  42:                          general.file_type u32              = 15
+llama_model_loader: - type  f32:  301 tensors
+llama_model_loader: - type q8_0:  310 tensors
+llama_model_loader: - type q4_K:  121 tensors
+llama_model_loader: - type q6_K:    1 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q4_K - Medium
+print_info: file size   = 19.01 GiB (4.71 BPW) 
+llama_prepare_model_devices: using device Vulkan0 (Radeon 8060S Graphics (RADV STRIX_HALO)) (0000:c6:00.0) - 120552 MiB free
+load: 0 unused tokens
+load: printing all EOG tokens:
+load:   - 248044 ('<|endoftext|>')
+load:   - 248046 ('<|im_end|>')
+load:   - 248063 ('<|fim_pad|>')
+load:   - 248064 ('<|repo_name|>')
+load:   - 248065 ('<|file_sep|>')
+load: special tokens cache size = 33
+load: token to piece cache size = 1.7581 MB
+print_info: arch                  = qwen35moe
+print_info: vocab_only            = 0
+print_info: no_alloc              = 0
+print_info: n_ctx_train           = 262144
+print_info: n_embd                = 2048
+print_info: n_embd_inp            = 2048
+print_info: n_layer               = 40
+print_info: n_head                = 16
+print_info: n_head_kv             = 2
+print_info: n_rot                 = 64
+print_info: n_swa                 = 0
+print_info: is_swa_any            = 0
+print_info: n_embd_head_k         = 256
+print_info: n_embd_head_v         = 256
+print_info: n_gqa                 = 8
+print_info: n_embd_k_gqa          = 512
+print_info: n_embd_v_gqa          = 512
+print_info: f_norm_eps            = 0.0e+00
+print_info: f_norm_rms_eps        = 1.0e-06
+print_info: f_clamp_kqv           = 0.0e+00
+print_info: f_max_alibi_bias      = 0.0e+00
+print_info: f_logit_scale         = 0.0e+00
+print_info: f_attn_scale          = 0.0e+00
+print_info: n_ff                  = 0
+print_info: n_expert              = 256
+print_info: n_expert_used         = 8
+print_info: n_expert_groups       = 0
+print_info: n_group_used          = 0
+print_info: causal attn           = 1
+print_info: pooling type          = -1
+print_info: rope type             = 40
+print_info: rope scaling          = linear
+print_info: freq_base_train       = 10000000.0
+print_info: freq_scale_train      = 1
+print_info: n_ctx_orig_yarn       = 262144
+print_info: rope_yarn_log_mul     = 0.0000
+print_info: rope_finetuned        = unknown
+print_info: mrope sections        = [11, 11, 10, 0]
+print_info: ssm_d_conv            = 4
+print_info: ssm_d_inner           = 4096
+print_info: ssm_d_state           = 128
+print_info: ssm_dt_rank           = 32
+print_info: ssm_n_group           = 16
+print_info: ssm_dt_b_c_rms        = 0
+print_info: model type            = 35B.A3B
+print_info: model params          = 34.66 B
+print_info: general.name          = Qwen3.6-35B-A3B
+print_info: vocab type            = BPE
+print_info: n_vocab               = 248320
+print_info: n_merges              = 247587
+print_info: BOS token             = 248044 '<|endoftext|>'
+print_info: EOS token             = 248046 '<|im_end|>'
+print_info: EOT token             = 248046 '<|im_end|>'
+print_info: PAD token             = 248044 '<|endoftext|>'
+print_info: LF token              = 198 'Ċ'
+print_info: FIM PRE token         = 248060 '<|fim_prefix|>'
+print_info: FIM SUF token         = 248062 '<|fim_suffix|>'
+print_info: FIM MID token         = 248061 '<|fim_middle|>'
+print_info: FIM PAD token         = 248063 '<|fim_pad|>'
+print_info: FIM REP token         = 248064 '<|repo_name|>'
+print_info: FIM SEP token         = 248065 '<|file_sep|>'
+print_info: EOG token             = 248044 '<|endoftext|>'
+print_info: EOG token             = 248046 '<|im_end|>'
+print_info: EOG token             = 248063 '<|fim_pad|>'
+print_info: EOG token             = 248064 '<|repo_name|>'
+print_info: EOG token             = 248065 '<|file_sep|>'
+print_info: max token length      = 256
+load_tensors: loading model tensors, this can take a while... (mmap = true, direct_io = false)
+load_tensors: offloading output layer to GPU
+load_tensors: offloading 39 repeating layers to GPU
+load_tensors: offloaded 41/41 layers to GPU
+load_tensors:   CPU_Mapped model buffer size =   272.81 MiB
+load_tensors:      Vulkan0 model buffer size = 19190.32 MiB
+...................................................................................................
+common_init_result: added <|endoftext|> logit bias = -inf
+common_init_result: added <|im_end|> logit bias = -inf
+common_init_result: added <|fim_pad|> logit bias = -inf
+common_init_result: added <|repo_name|> logit bias = -inf
+common_init_result: added <|file_sep|> logit bias = -inf
+llama_context: constructing llama_context
+llama_context: n_seq_max     = 1
+llama_context: n_ctx         = 8192
+llama_context: n_ctx_seq     = 8192
+llama_context: n_batch       = 2048
+llama_context: n_ubatch      = 512
+llama_context: causal_attn   = 1
+llama_context: flash_attn    = auto
+llama_context: kv_unified    = false
+llama_context: freq_base     = 10000000.0
+llama_context: freq_scale    = 1
+llama_context: n_ctx_seq (8192) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+llama_context: Vulkan_Host  output buffer size =     0.95 MiB
+llama_kv_cache:    Vulkan0 KV buffer size =   160.00 MiB
+llama_kv_cache: size =  160.00 MiB (  8192 cells,  10 layers,  1/1 seqs), K (f16):   80.00 MiB, V (f16):   80.00 MiB
+llama_kv_cache: attn_rot_k = 0, n_embd_head_k_all = 256
+llama_kv_cache: attn_rot_v = 0, n_embd_head_k_all = 256
+llama_memory_recurrent:    Vulkan0 RS buffer size =    62.81 MiB
+llama_memory_recurrent: size =   62.81 MiB (     1 cells,  40 layers,  1 seqs), R (f32):    2.81 MiB, S (f32):   60.00 MiB
+sched_reserve: reserving ...
+sched_reserve: Flash Attention was auto, set to enabled
+sched_reserve: resolving fused Gated Delta Net support:
+sched_reserve: fused Gated Delta Net (autoregressive) enabled
+sched_reserve: fused Gated Delta Net (chunked) enabled
+sched_reserve:    Vulkan0 compute buffer size =   569.03 MiB
+sched_reserve: Vulkan_Host compute buffer size =    24.03 MiB
+sched_reserve: graph nodes  = 3729
+sched_reserve: graph splits = 2
+sched_reserve: reserve took 35.10 ms, sched copies = 1
+common_init_from_params: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+srv    load_model: initializing slots, n_slots = 1
+common_context_can_seq_rm: the target context does not support partial sequence removal
+srv    load_model: speculative decoding will use checkpoints
+no implementations specified for speculative decoding
+slot   load_model: id  0 | task -1 | new slot, n_ctx = 8192
+srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+srv    load_model: use `--cache-ram 0` to disable the prompt cache
+srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+srv          init: init: --cache-idle-slots requires --kv-unified, disabling
+init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+<think>
+'
+srv          init: init: chat template, thinking = 1
+main: model loaded
+main: server is listening on http://0.0.0.0:8080
+main: starting the main loop...
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+srv  get_availabl: updating prompt cache
+srv          load:  - looking for better prompt, base f_keep = -1.000, sim = 0.000
+srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 8192 tokens, 8589934592 est)
+srv  get_availabl: prompt cache update took 0.01 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+slot update_slots: id  0 | task 0 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 33
+slot update_slots: id  0 | task 0 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 0 | prompt processing progress, n_tokens = 29, batch.n_tokens = 29, progress = 0.878788
+slot update_slots: id  0 | task 0 | n_tokens = 29, memory_seq_rm [29, end)
+slot init_sampler: id  0 | task 0 | init sampler, took 0.02 ms, tokens: text = 33, total = 33
+slot update_slots: id  0 | task 0 | prompt processing done, n_tokens = 33, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 0 | 
+prompt eval time =     342.54 ms /    33 tokens (   10.38 ms per token,    96.34 tokens per second)
+       eval time =     415.42 ms /    27 tokens (   15.39 ms per token,    64.99 tokens per second)
+      total time =     757.95 ms /    60 tokens
+slot      release: id  0 | task 0 | stop processing: n_tokens = 59, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106489612671
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 59, total state size = 63.967 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.051, sim = 0.081
+srv        update:  - cache state: 1 prompts, 63.967 MiB (limits: 8192.000 MiB, 8192 tokens, 8192 est)
+srv        update:    - prompt 0x59ef7f620b00:      59 tokens, checkpoints:  0,    63.967 MiB
+srv  get_availabl: prompt cache update took 21.86 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 29 | processing task, is_child = 0
+slot update_slots: id  0 | task 29 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 37
+slot update_slots: id  0 | task 29 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 29 | prompt processing progress, n_tokens = 33, batch.n_tokens = 33, progress = 0.891892
+slot update_slots: id  0 | task 29 | n_tokens = 33, memory_seq_rm [33, end)
+slot init_sampler: id  0 | task 29 | init sampler, took 0.01 ms, tokens: text = 37, total = 37
+slot update_slots: id  0 | task 29 | prompt processing done, n_tokens = 37, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 29 | 
+prompt eval time =     222.37 ms /    37 tokens (    6.01 ms per token,   166.39 tokens per second)
+       eval time =     494.33 ms /    32 tokens (   15.45 ms per token,    64.73 tokens per second)
+      total time =     716.70 ms /    69 tokens
+slot      release: id  0 | task 29 | stop processing: n_tokens = 68, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106490362714
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 68, total state size = 64.143 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.044, sim = 0.065
+srv          load:  - found better prompt with f_keep = 0.305, sim = 0.391
+srv        update:  - cache state: 1 prompts, 64.143 MiB (limits: 8192.000 MiB, 8192 tokens, 8684 est)
+srv        update:    - prompt 0x59ef7fb75bd0:      68 tokens, checkpoints:  0,    64.143 MiB
+srv  get_availabl: prompt cache update took 34.14 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 63 | processing task, is_child = 0
+slot update_slots: id  0 | task 63 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 46
+slot update_slots: id  0 | task 63 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 63 | prompt processing progress, n_tokens = 42, batch.n_tokens = 42, progress = 0.913043
+slot update_slots: id  0 | task 63 | n_tokens = 42, memory_seq_rm [42, end)
+slot init_sampler: id  0 | task 63 | init sampler, took 0.01 ms, tokens: text = 46, total = 46
+slot update_slots: id  0 | task 63 | prompt processing done, n_tokens = 46, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 63 | 
+prompt eval time =     155.82 ms /    46 tokens (    3.39 ms per token,   295.22 tokens per second)
+       eval time =     430.11 ms /    28 tokens (   15.36 ms per token,    65.10 tokens per second)
+      total time =     585.93 ms /    74 tokens
+slot      release: id  0 | task 63 | stop processing: n_tokens = 73, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106490994498
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 73, total state size = 64.241 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.041, sim = 0.060
+srv          load:  - found better prompt with f_keep = 0.324, sim = 0.440
+srv        update:  - cache state: 1 prompts, 64.241 MiB (limits: 8192.000 MiB, 8192 tokens, 9309 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv  get_availabl: prompt cache update took 32.06 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 93 | processing task, is_child = 0
+slot update_slots: id  0 | task 93 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 50
+slot update_slots: id  0 | task 93 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 93 | prompt processing progress, n_tokens = 46, batch.n_tokens = 46, progress = 0.920000
+slot update_slots: id  0 | task 93 | n_tokens = 46, memory_seq_rm [46, end)
+slot init_sampler: id  0 | task 93 | init sampler, took 0.01 ms, tokens: text = 50, total = 50
+slot update_slots: id  0 | task 93 | prompt processing done, n_tokens = 50, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 93 | 
+prompt eval time =     167.55 ms /    50 tokens (    3.35 ms per token,   298.42 tokens per second)
+       eval time =    5036.30 ms /   318 tokens (   15.84 ms per token,    63.14 tokens per second)
+      total time =    5203.85 ms /   368 tokens
+slot      release: id  0 | task 93 | stop processing: n_tokens = 367, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106496241980
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 367, total state size = 69.988 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.008, sim = 0.061
+srv        update:  - cache state: 2 prompts, 134.229 MiB (limits: 8192.000 MiB, 8192 tokens, 26853 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv  get_availabl: prompt cache update took 23.69 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 413 | processing task, is_child = 0
+slot update_slots: id  0 | task 413 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 49
+slot update_slots: id  0 | task 413 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 413 | prompt processing progress, n_tokens = 45, batch.n_tokens = 45, progress = 0.918367
+slot update_slots: id  0 | task 413 | n_tokens = 45, memory_seq_rm [45, end)
+slot init_sampler: id  0 | task 413 | init sampler, took 0.01 ms, tokens: text = 49, total = 49
+slot update_slots: id  0 | task 413 | prompt processing done, n_tokens = 49, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 413 | 
+prompt eval time =     165.01 ms /    49 tokens (    3.37 ms per token,   296.95 tokens per second)
+       eval time =     811.10 ms /    52 tokens (   15.60 ms per token,    64.11 tokens per second)
+      total time =     976.11 ms /   101 tokens
+slot      release: id  0 | task 413 | stop processing: n_tokens = 100, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106497253865
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 100, total state size = 64.768 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.030, sim = 0.046
+srv        update:  - cache state: 3 prompts, 198.998 MiB (limits: 8192.000 MiB, 8192 tokens, 22229 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv  get_availabl: prompt cache update took 22.64 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 467 | processing task, is_child = 0
+slot update_slots: id  0 | task 467 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 65
+slot update_slots: id  0 | task 467 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 467 | prompt processing progress, n_tokens = 61, batch.n_tokens = 61, progress = 0.938462
+slot update_slots: id  0 | task 467 | n_tokens = 61, memory_seq_rm [61, end)
+slot init_sampler: id  0 | task 467 | init sampler, took 0.01 ms, tokens: text = 65, total = 65
+slot update_slots: id  0 | task 467 | prompt processing done, n_tokens = 65, batch.n_tokens = 4
+slot create_check: id  0 | task 467 | created context checkpoint 1 of 32 (pos_min = 60, pos_max = 60, n_tokens = 61, size = 62.813 MiB)
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 467 | 
+prompt eval time =     197.49 ms /    65 tokens (    3.04 ms per token,   329.13 tokens per second)
+       eval time =    2920.25 ms /   185 tokens (   15.79 ms per token,    63.35 tokens per second)
+      total time =    3117.74 ms /   250 tokens
+slot      release: id  0 | task 467 | stop processing: n_tokens = 249, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106500405651
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 249, total state size = 67.681 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.012, sim = 0.047
+srv        update:  - cache state: 4 prompts, 329.492 MiB (limits: 8192.000 MiB, 8192 tokens, 19616 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv  get_availabl: prompt cache update took 40.19 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 654 | processing task, is_child = 0
+slot update_slots: id  0 | task 654 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 64
+slot update_slots: id  0 | task 654 | erased invalidated context checkpoint (pos_min = 60, pos_max = 60, n_tokens = 61, n_swa = 0, pos_next = 0, size = 62.813 MiB)
+slot update_slots: id  0 | task 654 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 654 | prompt processing progress, n_tokens = 60, batch.n_tokens = 60, progress = 0.937500
+slot update_slots: id  0 | task 654 | n_tokens = 60, memory_seq_rm [60, end)
+slot init_sampler: id  0 | task 654 | init sampler, took 0.01 ms, tokens: text = 64, total = 64
+slot update_slots: id  0 | task 654 | prompt processing done, n_tokens = 64, batch.n_tokens = 4
+slot create_check: id  0 | task 654 | created context checkpoint 1 of 32 (pos_min = 59, pos_max = 59, n_tokens = 60, size = 62.813 MiB)
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 654 | 
+prompt eval time =     193.09 ms /    64 tokens (    3.02 ms per token,   331.45 tokens per second)
+       eval time =   14257.48 ms /   896 tokens (   15.91 ms per token,    62.84 tokens per second)
+      total time =   14450.57 ms /   960 tokens
+slot      release: id  0 | task 654 | stop processing: n_tokens = 959, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106514908434
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 959, total state size = 81.562 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.003, sim = 0.048
+srv        update:  - cache state: 5 prompts, 473.868 MiB (limits: 8192.000 MiB, 8192 tokens, 30218 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv  get_availabl: prompt cache update took 44.72 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 1552 | processing task, is_child = 0
+slot update_slots: id  0 | task 1552 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 63
+slot update_slots: id  0 | task 1552 | erased invalidated context checkpoint (pos_min = 59, pos_max = 59, n_tokens = 60, n_swa = 0, pos_next = 0, size = 62.813 MiB)
+slot update_slots: id  0 | task 1552 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 1552 | prompt processing progress, n_tokens = 59, batch.n_tokens = 59, progress = 0.936508
+slot update_slots: id  0 | task 1552 | n_tokens = 59, memory_seq_rm [59, end)
+slot init_sampler: id  0 | task 1552 | init sampler, took 0.01 ms, tokens: text = 63, total = 63
+slot update_slots: id  0 | task 1552 | prompt processing done, n_tokens = 63, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 1552 | 
+prompt eval time =     186.09 ms /    63 tokens (    2.95 ms per token,   338.55 tokens per second)
+       eval time =   13368.89 ms /   841 tokens (   15.90 ms per token,    62.91 tokens per second)
+      total time =   13554.98 ms /   904 tokens
+slot      release: id  0 | task 1552 | stop processing: n_tokens = 903, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106528521975
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 903, total state size = 80.467 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.003, sim = 0.048
+srv        update:  - cache state: 6 prompts, 554.335 MiB (limits: 8192.000 MiB, 8192 tokens, 39176 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv  get_availabl: prompt cache update took 26.96 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 2395 | processing task, is_child = 0
+slot update_slots: id  0 | task 2395 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 62
+slot update_slots: id  0 | task 2395 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 2395 | prompt processing progress, n_tokens = 58, batch.n_tokens = 58, progress = 0.935484
+slot update_slots: id  0 | task 2395 | n_tokens = 58, memory_seq_rm [58, end)
+slot init_sampler: id  0 | task 2395 | init sampler, took 0.01 ms, tokens: text = 62, total = 62
+slot update_slots: id  0 | task 2395 | prompt processing done, n_tokens = 62, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 2395 | 
+prompt eval time =     182.43 ms /    62 tokens (    2.94 ms per token,   339.85 tokens per second)
+       eval time =    4400.69 ms /   278 tokens (   15.83 ms per token,    63.17 tokens per second)
+      total time =    4583.12 ms /   340 tokens
+slot      release: id  0 | task 2395 | stop processing: n_tokens = 339, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106533146318
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 339, total state size = 69.441 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.009, sim = 0.052
+srv        update:  - cache state: 7 prompts, 623.776 MiB (limits: 8192.000 MiB, 8192 tokens, 39267 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv        update:    - prompt 0x59ef7fb81250:     339 tokens, checkpoints:  0,    69.441 MiB
+srv  get_availabl: prompt cache update took 23.73 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 2675 | processing task, is_child = 0
+slot update_slots: id  0 | task 2675 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 58
+slot update_slots: id  0 | task 2675 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 2675 | prompt processing progress, n_tokens = 54, batch.n_tokens = 54, progress = 0.931035
+slot update_slots: id  0 | task 2675 | n_tokens = 54, memory_seq_rm [54, end)
+slot init_sampler: id  0 | task 2675 | init sampler, took 0.01 ms, tokens: text = 58, total = 58
+slot update_slots: id  0 | task 2675 | prompt processing done, n_tokens = 58, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 2675 | 
+prompt eval time =     174.31 ms /    58 tokens (    3.01 ms per token,   332.74 tokens per second)
+       eval time =   16298.11 ms /  1024 tokens (   15.92 ms per token,    62.83 tokens per second)
+      total time =   16472.43 ms /  1082 tokens
+slot      release: id  0 | task 2675 | stop processing: n_tokens = 1081, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106549654931
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 1081, total state size = 83.947 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.003, sim = 0.060
+srv        update:  - cache state: 8 prompts, 707.723 MiB (limits: 8192.000 MiB, 8192 tokens, 47122 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv        update:    - prompt 0x59ef7fb81250:     339 tokens, checkpoints:  0,    69.441 MiB
+srv        update:    - prompt 0x59ef82931ba0:    1081 tokens, checkpoints:  0,    83.947 MiB
+srv  get_availabl: prompt cache update took 27.65 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 3701 | processing task, is_child = 0
+slot update_slots: id  0 | task 3701 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 50
+slot update_slots: id  0 | task 3701 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 3701 | prompt processing progress, n_tokens = 46, batch.n_tokens = 46, progress = 0.920000
+slot update_slots: id  0 | task 3701 | n_tokens = 46, memory_seq_rm [46, end)
+slot init_sampler: id  0 | task 3701 | init sampler, took 0.01 ms, tokens: text = 50, total = 50
+slot update_slots: id  0 | task 3701 | prompt processing done, n_tokens = 50, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 3701 | 
+prompt eval time =     156.47 ms /    50 tokens (    3.13 ms per token,   319.54 tokens per second)
+       eval time =     636.71 ms /    41 tokens (   15.53 ms per token,    64.39 tokens per second)
+      total time =     793.19 ms /    91 tokens
+slot      release: id  0 | task 3701 | stop processing: n_tokens = 90, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106550491578
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 90, total state size = 64.573 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.033, sim = 0.057
+srv        update:  - cache state: 9 prompts, 772.296 MiB (limits: 8192.000 MiB, 8192 tokens, 44137 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv        update:    - prompt 0x59ef7fb81250:     339 tokens, checkpoints:  0,    69.441 MiB
+srv        update:    - prompt 0x59ef82931ba0:    1081 tokens, checkpoints:  0,    83.947 MiB
+srv        update:    - prompt 0x59ef8288c1d0:      90 tokens, checkpoints:  0,    64.573 MiB
+srv  get_availabl: prompt cache update took 22.09 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 3744 | processing task, is_child = 0
+slot update_slots: id  0 | task 3744 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 53
+slot update_slots: id  0 | task 3744 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 3744 | prompt processing progress, n_tokens = 49, batch.n_tokens = 49, progress = 0.924528
+slot update_slots: id  0 | task 3744 | n_tokens = 49, memory_seq_rm [49, end)
+slot init_sampler: id  0 | task 3744 | init sampler, took 0.01 ms, tokens: text = 53, total = 53
+slot update_slots: id  0 | task 3744 | prompt processing done, n_tokens = 53, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 3744 | 
+prompt eval time =     166.04 ms /    53 tokens (    3.13 ms per token,   319.21 tokens per second)
+       eval time =    8129.31 ms /   512 tokens (   15.88 ms per token,    62.98 tokens per second)
+      total time =    8295.34 ms /   565 tokens
+slot      release: id  0 | task 3744 | stop processing: n_tokens = 564, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106558820878
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 564, total state size = 73.840 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.005, sim = 0.060
+srv        update:  - cache state: 10 prompts, 846.136 MiB (limits: 8192.000 MiB, 8192 tokens, 45745 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv        update:    - prompt 0x59ef7fb81250:     339 tokens, checkpoints:  0,    69.441 MiB
+srv        update:    - prompt 0x59ef82931ba0:    1081 tokens, checkpoints:  0,    83.947 MiB
+srv        update:    - prompt 0x59ef8288c1d0:      90 tokens, checkpoints:  0,    64.573 MiB
+srv        update:    - prompt 0x59ef7fb6ad30:     564 tokens, checkpoints:  0,    73.840 MiB
+srv  get_availabl: prompt cache update took 23.73 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 4258 | processing task, is_child = 0
+slot update_slots: id  0 | task 4258 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 50
+slot update_slots: id  0 | task 4258 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 4258 | prompt processing progress, n_tokens = 46, batch.n_tokens = 46, progress = 0.920000
+slot update_slots: id  0 | task 4258 | n_tokens = 46, memory_seq_rm [46, end)
+slot init_sampler: id  0 | task 4258 | init sampler, took 0.01 ms, tokens: text = 50, total = 50
+slot update_slots: id  0 | task 4258 | prompt processing done, n_tokens = 50, batch.n_tokens = 4
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 4258 | 
+prompt eval time =     158.93 ms /    50 tokens (    3.18 ms per token,   314.60 tokens per second)
+       eval time =     938.73 ms /    60 tokens (   15.65 ms per token,    63.92 tokens per second)
+      total time =    1097.66 ms /   110 tokens
+slot      release: id  0 | task 4258 | stop processing: n_tokens = 109, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106559954936
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 109, total state size = 64.944 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.028, sim = 0.042
+srv        update:  - cache state: 11 prompts, 911.081 MiB (limits: 8192.000 MiB, 8192 tokens, 43465 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv        update:    - prompt 0x59ef7fb81250:     339 tokens, checkpoints:  0,    69.441 MiB
+srv        update:    - prompt 0x59ef82931ba0:    1081 tokens, checkpoints:  0,    83.947 MiB
+srv        update:    - prompt 0x59ef8288c1d0:      90 tokens, checkpoints:  0,    64.573 MiB
+srv        update:    - prompt 0x59ef7fb6ad30:     564 tokens, checkpoints:  0,    73.840 MiB
+srv        update:    - prompt 0x59ef7fb7d0f0:     109 tokens, checkpoints:  0,    64.944 MiB
+srv  get_availabl: prompt cache update took 20.91 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 4320 | processing task, is_child = 0
+slot update_slots: id  0 | task 4320 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 71
+slot update_slots: id  0 | task 4320 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 4320 | prompt processing progress, n_tokens = 67, batch.n_tokens = 67, progress = 0.943662
+slot update_slots: id  0 | task 4320 | n_tokens = 67, memory_seq_rm [67, end)
+slot init_sampler: id  0 | task 4320 | init sampler, took 0.01 ms, tokens: text = 71, total = 71
+slot update_slots: id  0 | task 4320 | prompt processing done, n_tokens = 71, batch.n_tokens = 4
+slot create_check: id  0 | task 4320 | created context checkpoint 1 of 32 (pos_min = 66, pos_max = 66, n_tokens = 67, size = 62.813 MiB)
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 4320 | 
+prompt eval time =     280.37 ms /    71 tokens (    3.95 ms per token,   253.23 tokens per second)
+       eval time =    4369.91 ms /   276 tokens (   15.83 ms per token,    63.16 tokens per second)
+      total time =    4650.28 ms /   347 tokens
+slot      release: id  0 | task 4320 | stop processing: n_tokens = 346, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106564637796
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 346, total state size = 69.578 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.009, sim = 0.035
+srv        update:  - cache state: 12 prompts, 1043.472 MiB (limits: 8192.000 MiB, 8192 tokens, 40666 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv        update:    - prompt 0x59ef7fb81250:     339 tokens, checkpoints:  0,    69.441 MiB
+srv        update:    - prompt 0x59ef82931ba0:    1081 tokens, checkpoints:  0,    83.947 MiB
+srv        update:    - prompt 0x59ef8288c1d0:      90 tokens, checkpoints:  0,    64.573 MiB
+srv        update:    - prompt 0x59ef7fb6ad30:     564 tokens, checkpoints:  0,    73.840 MiB
+srv        update:    - prompt 0x59ef7fb7d0f0:     109 tokens, checkpoints:  0,    64.944 MiB
+srv        update:    - prompt 0x59ef7fb706f0:     346 tokens, checkpoints:  1,   132.391 MiB
+srv  get_availabl: prompt cache update took 38.15 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 4598 | processing task, is_child = 0
+slot update_slots: id  0 | task 4598 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 86
+slot update_slots: id  0 | task 4598 | erased invalidated context checkpoint (pos_min = 66, pos_max = 66, n_tokens = 67, n_swa = 0, pos_next = 0, size = 62.813 MiB)
+slot update_slots: id  0 | task 4598 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 4598 | prompt processing progress, n_tokens = 82, batch.n_tokens = 82, progress = 0.953488
+slot update_slots: id  0 | task 4598 | n_tokens = 82, memory_seq_rm [82, end)
+slot init_sampler: id  0 | task 4598 | init sampler, took 0.01 ms, tokens: text = 86, total = 86
+slot update_slots: id  0 | task 4598 | prompt processing done, n_tokens = 86, batch.n_tokens = 4
+slot create_check: id  0 | task 4598 | created context checkpoint 1 of 32 (pos_min = 81, pos_max = 81, n_tokens = 82, size = 62.813 MiB)
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 4598 | 
+prompt eval time =     220.89 ms /    86 tokens (    2.57 ms per token,   389.33 tokens per second)
+       eval time =   15476.45 ms /   972 tokens (   15.92 ms per token,    62.81 tokens per second)
+      total time =   15697.34 ms /  1058 tokens
+slot      release: id  0 | task 4598 | stop processing: n_tokens = 1057, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106580385441
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 1057, total state size = 83.478 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.003, sim = 0.040
+srv        update:  - cache state: 13 prompts, 1189.763 MiB (limits: 8192.000 MiB, 8192 tokens, 42944 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv        update:    - prompt 0x59ef7fb81250:     339 tokens, checkpoints:  0,    69.441 MiB
+srv        update:    - prompt 0x59ef82931ba0:    1081 tokens, checkpoints:  0,    83.947 MiB
+srv        update:    - prompt 0x59ef8288c1d0:      90 tokens, checkpoints:  0,    64.573 MiB
+srv        update:    - prompt 0x59ef7fb6ad30:     564 tokens, checkpoints:  0,    73.840 MiB
+srv        update:    - prompt 0x59ef7fb7d0f0:     109 tokens, checkpoints:  0,    64.944 MiB
+srv        update:    - prompt 0x59ef7fb706f0:     346 tokens, checkpoints:  1,   132.391 MiB
+srv        update:    - prompt 0x59ef8293ac30:    1057 tokens, checkpoints:  1,   146.291 MiB
+srv  get_availabl: prompt cache update took 42.41 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 5572 | processing task, is_child = 0
+slot update_slots: id  0 | task 5572 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 75
+slot update_slots: id  0 | task 5572 | erased invalidated context checkpoint (pos_min = 81, pos_max = 81, n_tokens = 82, n_swa = 0, pos_next = 0, size = 62.813 MiB)
+slot update_slots: id  0 | task 5572 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 5572 | prompt processing progress, n_tokens = 71, batch.n_tokens = 71, progress = 0.946667
+slot update_slots: id  0 | task 5572 | n_tokens = 71, memory_seq_rm [71, end)
+slot init_sampler: id  0 | task 5572 | init sampler, took 0.01 ms, tokens: text = 75, total = 75
+slot update_slots: id  0 | task 5572 | prompt processing done, n_tokens = 75, batch.n_tokens = 4
+slot create_check: id  0 | task 5572 | created context checkpoint 1 of 32 (pos_min = 70, pos_max = 70, n_tokens = 71, size = 62.813 MiB)
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 5572 | 
+prompt eval time =     214.68 ms /    75 tokens (    2.86 ms per token,   349.36 tokens per second)
+       eval time =   16297.35 ms /  1024 tokens (   15.92 ms per token,    62.83 tokens per second)
+      total time =   16512.03 ms /  1099 tokens
+slot      release: id  0 | task 5572 | stop processing: n_tokens = 1098, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106596953376
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 1098, total state size = 84.280 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.003, sim = 0.036
+srv        update:  - cache state: 14 prompts, 1336.856 MiB (limits: 8192.000 MiB, 8192 tokens, 44947 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv        update:    - prompt 0x59ef7fb81250:     339 tokens, checkpoints:  0,    69.441 MiB
+srv        update:    - prompt 0x59ef82931ba0:    1081 tokens, checkpoints:  0,    83.947 MiB
+srv        update:    - prompt 0x59ef8288c1d0:      90 tokens, checkpoints:  0,    64.573 MiB
+srv        update:    - prompt 0x59ef7fb6ad30:     564 tokens, checkpoints:  0,    73.840 MiB
+srv        update:    - prompt 0x59ef7fb7d0f0:     109 tokens, checkpoints:  0,    64.944 MiB
+srv        update:    - prompt 0x59ef7fb706f0:     346 tokens, checkpoints:  1,   132.391 MiB
+srv        update:    - prompt 0x59ef8293ac30:    1057 tokens, checkpoints:  1,   146.291 MiB
+srv        update:    - prompt 0x59ef828f2190:    1098 tokens, checkpoints:  1,   147.093 MiB
+srv  get_availabl: prompt cache update took 42.70 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 6598 | processing task, is_child = 0
+slot update_slots: id  0 | task 6598 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 83
+slot update_slots: id  0 | task 6598 | erased invalidated context checkpoint (pos_min = 70, pos_max = 70, n_tokens = 71, n_swa = 0, pos_next = 0, size = 62.813 MiB)
+slot update_slots: id  0 | task 6598 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 6598 | prompt processing progress, n_tokens = 79, batch.n_tokens = 79, progress = 0.951807
+slot update_slots: id  0 | task 6598 | n_tokens = 79, memory_seq_rm [79, end)
+slot init_sampler: id  0 | task 6598 | init sampler, took 0.01 ms, tokens: text = 83, total = 83
+slot update_slots: id  0 | task 6598 | prompt processing done, n_tokens = 83, batch.n_tokens = 4
+slot create_check: id  0 | task 6598 | created context checkpoint 1 of 32 (pos_min = 78, pos_max = 78, n_tokens = 79, size = 62.813 MiB)
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 6598 | 
+prompt eval time =     222.51 ms /    83 tokens (    2.68 ms per token,   373.01 tokens per second)
+       eval time =    5246.49 ms /   331 tokens (   15.85 ms per token,    63.09 tokens per second)
+      total time =    5469.01 ms /   414 tokens
+slot      release: id  0 | task 6598 | stop processing: n_tokens = 413, truncated = 0
+srv  update_slots: all slots are idle
+srv  params_from_: Chat format: peg-native
+slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 106602480108
+srv  get_availabl: updating prompt cache
+srv   prompt_save:  - saving prompt with length 413, total state size = 70.888 MiB
+srv          load:  - looking for better prompt, base f_keep = 0.007, sim = 0.045
+srv        update:  - cache state: 15 prompts, 1470.557 MiB (limits: 8192.000 MiB, 8192 tokens, 43161 est)
+srv        update:    - prompt 0x59ef7fb6b900:      73 tokens, checkpoints:  0,    64.241 MiB
+srv        update:    - prompt 0x59ef7fb68150:     367 tokens, checkpoints:  0,    69.988 MiB
+srv        update:    - prompt 0x59ef7fb6f8e0:     100 tokens, checkpoints:  0,    64.768 MiB
+srv        update:    - prompt 0x59ef7fb72710:     249 tokens, checkpoints:  1,   130.495 MiB
+srv        update:    - prompt 0x59ef8289f680:     959 tokens, checkpoints:  1,   144.375 MiB
+srv        update:    - prompt 0x59ef7fb700c0:     903 tokens, checkpoints:  0,    80.467 MiB
+srv        update:    - prompt 0x59ef7fb81250:     339 tokens, checkpoints:  0,    69.441 MiB
+srv        update:    - prompt 0x59ef82931ba0:    1081 tokens, checkpoints:  0,    83.947 MiB
+srv        update:    - prompt 0x59ef8288c1d0:      90 tokens, checkpoints:  0,    64.573 MiB
+srv        update:    - prompt 0x59ef7fb6ad30:     564 tokens, checkpoints:  0,    73.840 MiB
+srv        update:    - prompt 0x59ef7fb7d0f0:     109 tokens, checkpoints:  0,    64.944 MiB
+srv        update:    - prompt 0x59ef7fb706f0:     346 tokens, checkpoints:  1,   132.391 MiB
+srv        update:    - prompt 0x59ef8293ac30:    1057 tokens, checkpoints:  1,   146.291 MiB
+srv        update:    - prompt 0x59ef828f2190:    1098 tokens, checkpoints:  1,   147.093 MiB
+srv        update:    - prompt 0x59ef8291eb80:     413 tokens, checkpoints:  1,   133.701 MiB
+srv  get_availabl: prompt cache update took 38.53 ms
+slot launch_slot_: id  0 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+slot launch_slot_: id  0 | task 6931 | processing task, is_child = 0
+slot update_slots: id  0 | task 6931 | new prompt, n_ctx_slot = 8192, n_keep = 0, task.n_tokens = 66
+slot update_slots: id  0 | task 6931 | erased invalidated context checkpoint (pos_min = 78, pos_max = 78, n_tokens = 79, n_swa = 0, pos_next = 0, size = 62.813 MiB)
+slot update_slots: id  0 | task 6931 | n_tokens = 0, memory_seq_rm [0, end)
+slot update_slots: id  0 | task 6931 | prompt processing progress, n_tokens = 62, batch.n_tokens = 62, progress = 0.939394
+slot update_slots: id  0 | task 6931 | n_tokens = 62, memory_seq_rm [62, end)
+slot init_sampler: id  0 | task 6931 | init sampler, took 0.01 ms, tokens: text = 66, total = 66
+slot update_slots: id  0 | task 6931 | prompt processing done, n_tokens = 66, batch.n_tokens = 4
+slot create_check: id  0 | task 6931 | created context checkpoint 1 of 32 (pos_min = 61, pos_max = 61, n_tokens = 62, size = 62.813 MiB)
+srv  log_server_r: done request: POST /v1/chat/completions 172.17.0.1 200
+slot print_timing: id  0 | task 6931 | 
+prompt eval time =     186.30 ms /    66 tokens (    2.82 ms per token,   354.26 tokens per second)
+       eval time =   16305.39 ms /  1024 tokens (   15.92 ms per token,    62.80 tokens per second)
+      total time =   16491.69 ms /  1090 tokens
+slot      release: id  0 | task 6931 | stop processing: n_tokens = 1089, truncated = 0
+srv  update_slots: all slots are idle

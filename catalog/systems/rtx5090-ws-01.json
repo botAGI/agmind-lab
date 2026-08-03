@@ -1,0 +1,22 @@
+{
+  "id": "rtx5090-ws-01",
+  "status": "draft",
+  "vendor": "custom build",
+  "sku": "RTX 5090 workstation",
+  "unit_alias": "ws-01",
+  "cpu": "x86 host",
+  "gpu": "NVIDIA RTX 5090 32 GB GDDR7",
+  "memory": null,
+  "network": null,
+  "fingerprint": {
+    "bios": null,
+    "ec": null,
+    "os": null,
+    "kernel": null,
+    "gpu_driver": null
+  },
+  "evidence_gaps": [
+    "fingerprint_not_captured"
+  ],
+  "notes": "Draft until the environment fingerprint is captured at flagship preregistration freeze."
+}

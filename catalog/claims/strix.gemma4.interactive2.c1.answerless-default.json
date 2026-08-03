@@ -1,0 +1,28 @@
+{
+  "claim_id": "strix.gemma4.interactive2.c1.answerless-default",
+  "statement": "In its default operating mode at a 1024-token budget, this share of everyday requests returned HTTP 200 with an empty answer: the reasoning pass consumed the entire budget. A second model family reproduces the failure mode.",
+  "run_ids": [
+    "run-20260803-gm-v2-a",
+    "run-20260803-gm-v2-a-r2",
+    "run-20260803-gm-v2-a-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/answerless-rate-1k.sql"
+  },
+  "display": {
+    "unit": "% of requests",
+    "aggregation": "share of all issued requests",
+    "precision": 1
+  },
+  "scope": {
+    "workload": "interactive-assistant-v2",
+    "workload_revision": "2026-08-02"
+  },
+  "limitations": [
+    "Three repeated runs on one unit.",
+    "Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family."
+  ],
+  "evidence_level": "lab_repeated",
+  "status": "active"
+}

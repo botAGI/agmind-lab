@@ -1,0 +1,29 @@
+{
+  "claim_id": "strix.gemma4.longctx.c1.needle-success",
+  "statement": "Share of requests where the model retrieved the embedded fact across a 2k-32k-token ladder, EN and RU, default operating mode.",
+  "run_ids": [
+    "run-20260803-gm-lc-a",
+    "run-20260803-gm-lc-a-r2",
+    "run-20260803-gm-lc-a-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/needle-success.sql",
+    "source": "quality"
+  },
+  "display": {
+    "unit": "% of requests",
+    "aggregation": "share of all needle requests",
+    "precision": 1
+  },
+  "scope": {
+    "workload": "long-context-v1",
+    "workload_revision": "2026-08-03"
+  },
+  "limitations": [
+    "Three repeated runs on one unit.",
+    "Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family."
+  ],
+  "evidence_level": "lab_repeated",
+  "status": "active"
+}

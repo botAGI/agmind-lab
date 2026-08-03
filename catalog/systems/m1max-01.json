@@ -1,0 +1,22 @@
+{
+  "id": "m1max-01",
+  "status": "draft",
+  "vendor": "Apple",
+  "sku": "MacBook Pro M1 Max",
+  "unit_alias": "unit-01",
+  "cpu": "Apple M1 Max",
+  "gpu": "M1 Max integrated 32-core",
+  "memory": "64 GB unified",
+  "network": null,
+  "fingerprint": {
+    "bios": null,
+    "ec": null,
+    "os": null,
+    "kernel": null,
+    "gpu_driver": null
+  },
+  "evidence_gaps": [
+    "fingerprint_not_captured"
+  ],
+  "notes": "Draft until the environment fingerprint is captured at flagship preregistration freeze."
+}

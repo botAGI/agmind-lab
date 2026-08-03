@@ -1,0 +1,22 @@
+{
+  "id": "gtr9pro-node-b",
+  "status": "draft",
+  "vendor": "Beelink",
+  "sku": "GTR9 Pro",
+  "unit_alias": "node-b",
+  "cpu": "AMD Ryzen AI Max+ 395",
+  "gpu": "Radeon 8060S (gfx1151)",
+  "memory": "128 GB LPDDR5X-8000 unified",
+  "network": "2x 10GbE",
+  "fingerprint": {
+    "bios": "GTRPR05 (2025-12-25)",
+    "ec": null,
+    "os": "Ubuntu 24.04.4 LTS",
+    "kernel": "7.0.0-28-generic",
+    "gpu_driver": "Mesa 25.2.8-0ubuntu0.24.04.2 (RADV), ROCm 7.2.3"
+  },
+  "evidence_gaps": [
+    "ec_version_not_captured"
+  ],
+  "notes": "Fingerprint captured 2026-07-30 (data/manifests/). Units software-aligned 2026-07-30: identical kernel, Mesa, ROCm and GPU package set (1:1 dpkg diff). Status stays draft until versions are frozen at flagship preregistration."
+}

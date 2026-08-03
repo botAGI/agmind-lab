@@ -1,0 +1,12 @@
+{
+  "id": "qwen36-35b-a3b-q80-upstream",
+  "status": "active",
+  "repository": "ggml-org/Qwen3.6-35B-A3B-GGUF",
+  "revision": "baec3ebee244",
+  "artifact_sha256": "d8d7842cc657d720f39546878e431937c84473aa130c36371669ac17c80c7361",
+  "quantization": "Q8_0",
+  "tokenizer_revision": "bundled in GGUF (gguf tokenizer + chat template)",
+  "chat_template": "bundled in GGUF; reasoning block emitted as reasoning_content unless disabled",
+  "license": "apache-2.0",
+  "notes": "Downloaded from the named repository at the named revision and verified against the published LFS hash (tools/fetch-artifacts.sh). Any operator can obtain a byte-identical file."
+}

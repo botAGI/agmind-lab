@@ -1,0 +1,16 @@
+{"gates": {"format_gate": {"pass": true, "reason": ""}, "language_gate": {"pass": true, "reason": ""}, "repetition_gate": {"pass": true, "reason": ""}}, "item_id": "en-short-01", "text_sha256": "7804ff85642ca93ca0b7ffdb29d344632df5e15e8088bd80942c22eb403d0413"}
+{"gates": {"format_gate": {"pass": true, "reason": ""}, "language_gate": {"pass": true, "reason": ""}, "repetition_gate": {"pass": true, "reason": ""}}, "item_id": "en-short-02", "text_sha256": "8b065657f13e1b49a017694ea8aa05cc57877c0cdb9dbe280d2fcb2e7f354417"}
+{"gates": {"format_gate": {"pass": true, "reason": ""}, "language_gate": {"pass": true, "reason": ""}, "repetition_gate": {"pass": true, "reason": ""}}, "item_id": "en-short-03", "text_sha256": "c95a67e0063ca42541b46b8929130920768485ec84d053ec33c5fb94fbaf4c92"}
+{"gates": {}, "item_id": "en-mid-01", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"gates": {"format_gate": {"pass": true, "reason": ""}, "language_gate": {"pass": true, "reason": ""}, "repetition_gate": {"pass": true, "reason": ""}}, "item_id": "en-mid-02", "text_sha256": "43b39c7ca191a3d46e2800e7556efdae48c29c3113f005041365b0997865d526"}
+{"gates": {}, "item_id": "en-mid-03", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"gates": {}, "item_id": "en-long-01", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"gates": {}, "item_id": "en-long-02", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"gates": {"format_gate": {"pass": true, "reason": ""}, "language_gate": {"pass": true, "reason": ""}, "repetition_gate": {"pass": true, "reason": ""}}, "item_id": "ru-short-01", "text_sha256": "557c0802dfae8e5400d3d5989a4ba7f9b37ef2a8d279083f45dfd883b9b59859"}
+{"gates": {"format_gate": {"pass": true, "reason": ""}, "language_gate": {"pass": true, "reason": ""}, "repetition_gate": {"pass": true, "reason": ""}}, "item_id": "ru-short-02", "text_sha256": "39efc9818084af8b18af7658301ce994161f8c935340e973ebf0e758c517b3e5"}
+{"gates": {}, "item_id": "ru-short-03", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"gates": {}, "item_id": "ru-mid-01", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"gates": {}, "item_id": "ru-mid-02", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"gates": {}, "item_id": "ru-mid-03", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"gates": {}, "item_id": "ru-long-01", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}
+{"gates": {}, "item_id": "ru-long-02", "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}

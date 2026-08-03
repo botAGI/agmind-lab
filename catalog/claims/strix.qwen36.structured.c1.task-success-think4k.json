@@ -1,0 +1,30 @@
+{
+  "claim_id": "strix.qwen36.structured.c1.task-success-think4k",
+  "statement": "Share of strict-JSON automation requests whose output parsed and matched the ground truth per key, reasoning enabled at a 4096-token budget.",
+  "run_ids": [
+    "run-20260803-sa-think4k-a",
+    "run-20260803-sa-think4k-a-r2",
+    "run-20260803-sa-think4k-a-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/json-task-success.sql",
+    "source": "quality"
+  },
+  "display": {
+    "unit": "% of requests",
+    "aggregation": "share of all issued requests",
+    "precision": 1
+  },
+  "scope": {
+    "workload": "structured-agent-v1",
+    "workload_revision": "2026-08-03"
+  },
+  "limitations": [
+    "Three repeated runs on one unit.",
+    "Deterministic short tasks with closed label sets — no tool execution, no sandbox.",
+    "Concurrency 1 only."
+  ],
+  "evidence_level": "lab_repeated",
+  "status": "active"
+}

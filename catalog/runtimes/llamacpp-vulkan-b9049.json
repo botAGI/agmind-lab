@@ -1,0 +1,10 @@
+{
+  "id": "llamacpp-vulkan-b9049",
+  "status": "active",
+  "project": "llama.cpp (server, Vulkan backend)",
+  "version_or_commit": "b9049 (server_fingerprint b9049-2496f9c14)",
+  "backend": "vulkan",
+  "build_digest": "sha256:e359c01203861cf1d802795b8d443ed44660b6ff3f61ba04d7de6ead781c580a",
+  "source_url": "https://github.com/ggml-org/llama.cpp",
+  "notes": "Published container image, pinned by digest. The fleet runs this build in production, which is why it is the operational identity for these cells."
+}

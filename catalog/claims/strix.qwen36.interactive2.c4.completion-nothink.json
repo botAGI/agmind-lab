@@ -1,0 +1,28 @@
+{
+  "claim_id": "strix.qwen36.interactive2.c4.completion-nothink",
+  "statement": "Share of requests that completed with a non-empty answer at closed-loop concurrency 4, reasoning disabled.",
+  "run_ids": [
+    "run-20260803-v2-c4-nothink-a",
+    "run-20260803-v2-c4-nothink-a-r2",
+    "run-20260803-v2-c4-nothink-a-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/completion-share.sql"
+  },
+  "display": {
+    "unit": "% of requests",
+    "aggregation": "share of all issued requests",
+    "precision": 1
+  },
+  "scope": {
+    "workload": "interactive-assistant-v2",
+    "workload_revision": "2026-08-02"
+  },
+  "limitations": [
+    "Three repeated runs on one unit.",
+    "Closed-loop concurrency 4 — not an arrival-rate/SLO capacity claim."
+  ],
+  "evidence_level": "lab_repeated",
+  "status": "active"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "long-context-v1",
+  "revision": "2026-08-03",
+  "status": "released",
+  "question": "How deep is the useful context on this system, not the configurable one?",
+  "load_model": "single_stream",
+  "corpus_hashes": [
+    "2184f558eb79ff444bd83045f35f3c71f8cdb60645f27b915e6c067bbe64ff0f"
+  ],
+  "quality_gates": [
+    "format_gate",
+    "language_gate",
+    "repetition_gate",
+    "needle_gate",
+    "control_gate"
+  ],
+  "metrics_contract": [
+    "quality_at_depth",
+    "ttft_ms_at_depth",
+    "e2e_ms_at_depth"
+  ],
+  "invalid_claims": [
+    "handles-128K from memory allocation alone"
+  ],
+  "notes": "Frozen 2026-08-03: 12 items, EN (Dickens, PG#98) + RU (Dostoevsky, Wikisource PD), context ladder 2k/8k/16k/32k tokens. needle_gate implements the draft's ruler_derived_gate (synthetic fact at ~50% depth, unique 4-digit code per item, retrieval verified by exact containment); control_gate implements answerable_unanswerable_controls (question whose answer is absent; a western-gate distractor code IS present, the eastern-gate answer is not \u2014 marker-based decline check, declared brittle). Depth ladder varies context LENGTH at fixed 50% needle position; position sweep is a future revision. Bands recorded per request give the *_at_depth contract."
+}

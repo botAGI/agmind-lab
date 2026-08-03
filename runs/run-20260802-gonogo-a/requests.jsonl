@@ -1,0 +1,16 @@
+{"band": "short", "chars": 0, "chunks": 0, "e2e_ms": 4326.07, "error": null, "item_id": "en-short-01", "itl_ms": null, "lang": "en", "ok": false, "ttft_ms": null}
+{"band": "short", "chars": 0, "chunks": 0, "e2e_ms": 4269.86, "error": null, "item_id": "en-short-02", "itl_ms": null, "lang": "en", "ok": false, "ttft_ms": null}
+{"band": "short", "chars": 0, "chunks": 0, "e2e_ms": 4257.82, "error": null, "item_id": "en-short-03", "itl_ms": null, "lang": "en", "ok": false, "ttft_ms": null}
+{"band": "mid", "chars": 0, "chunks": 0, "e2e_ms": 4283.37, "error": null, "item_id": "en-mid-01", "itl_ms": null, "lang": "en", "ok": false, "ttft_ms": null}
+{"band": "mid", "chars": 0, "chunks": 0, "e2e_ms": 4270.97, "error": null, "item_id": "en-mid-02", "itl_ms": null, "lang": "en", "ok": false, "ttft_ms": null}
+{"band": "mid", "chars": 0, "chunks": 0, "e2e_ms": 4276.3, "error": null, "item_id": "en-mid-03", "itl_ms": null, "lang": "en", "ok": false, "ttft_ms": null}
+{"band": "long", "chars": 0, "chunks": 0, "e2e_ms": 4277.57, "error": null, "item_id": "en-long-01", "itl_ms": null, "lang": "en", "ok": false, "ttft_ms": null}
+{"band": "long", "chars": 0, "chunks": 0, "e2e_ms": 4269.87, "error": null, "item_id": "en-long-02", "itl_ms": null, "lang": "en", "ok": false, "ttft_ms": null}
+{"band": "short", "chars": 0, "chunks": 0, "e2e_ms": 4251.56, "error": null, "item_id": "ru-short-01", "itl_ms": null, "lang": "ru", "ok": false, "ttft_ms": null}
+{"band": "short", "chars": 0, "chunks": 0, "e2e_ms": 4257.75, "error": null, "item_id": "ru-short-02", "itl_ms": null, "lang": "ru", "ok": false, "ttft_ms": null}
+{"band": "short", "chars": 0, "chunks": 0, "e2e_ms": 4252.04, "error": null, "item_id": "ru-short-03", "itl_ms": null, "lang": "ru", "ok": false, "ttft_ms": null}
+{"band": "mid", "chars": 0, "chunks": 0, "e2e_ms": 4281.95, "error": null, "item_id": "ru-mid-01", "itl_ms": null, "lang": "ru", "ok": false, "ttft_ms": null}
+{"band": "mid", "chars": 0, "chunks": 0, "e2e_ms": 4402.45, "error": null, "item_id": "ru-mid-02", "itl_ms": null, "lang": "ru", "ok": false, "ttft_ms": null}
+{"band": "mid", "chars": 0, "chunks": 0, "e2e_ms": 4325.85, "error": null, "item_id": "ru-mid-03", "itl_ms": null, "lang": "ru", "ok": false, "ttft_ms": null}
+{"band": "long", "chars": 0, "chunks": 0, "e2e_ms": 4334.19, "error": null, "item_id": "ru-long-01", "itl_ms": null, "lang": "ru", "ok": false, "ttft_ms": null}
+{"band": "long", "chars": 0, "chunks": 0, "e2e_ms": 4283.94, "error": null, "item_id": "ru-long-02", "itl_ms": null, "lang": "ru", "ok": false, "ttft_ms": null}

@@ -1,0 +1,30 @@
+{
+  "claim_id": "strix.gemma4.structured.c1.task-success",
+  "statement": "Share of strict-JSON automation requests whose output parsed and matched the ground truth per key, default operating mode.",
+  "run_ids": [
+    "run-20260803-gm-sa-a",
+    "run-20260803-gm-sa-a-r2",
+    "run-20260803-gm-sa-a-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/json-task-success.sql",
+    "source": "quality"
+  },
+  "display": {
+    "unit": "% of requests",
+    "aggregation": "share of all issued requests",
+    "precision": 1
+  },
+  "scope": {
+    "workload": "structured-agent-v1",
+    "workload_revision": "2026-08-03"
+  },
+  "limitations": [
+    "Three repeated runs on one unit.",
+    "Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family.",
+    "Failures were unparseable outputs on RU generation tasks, not wrong values."
+  ],
+  "evidence_level": "lab_repeated",
+  "status": "active"
+}

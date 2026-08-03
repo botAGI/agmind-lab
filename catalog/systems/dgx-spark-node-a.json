@@ -1,0 +1,22 @@
+{
+  "id": "dgx-spark-node-a",
+  "status": "draft",
+  "vendor": "NVIDIA",
+  "sku": "DGX Spark",
+  "unit_alias": "node-a",
+  "cpu": "GB10 Grace (20-core Arm)",
+  "gpu": "GB10 Blackwell (sm_121)",
+  "memory": "128 GB unified",
+  "network": "ConnectX-7 (200G RoCE to node-b)",
+  "fingerprint": {
+    "bios": null,
+    "ec": null,
+    "os": null,
+    "kernel": null,
+    "gpu_driver": null
+  },
+  "evidence_gaps": [
+    "fingerprint_not_captured"
+  ],
+  "notes": "Draft until the environment fingerprint is captured at flagship preregistration freeze."
+}

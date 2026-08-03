@@ -1,0 +1,16 @@
+{"band": "short", "chars": 138, "chunks": 34, "e2e_ms": 855.04, "error": null, "item_id": "en-short-01", "itl_ms": 18.594, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 222.72, "ttft_ms": 222.72}
+{"band": "short", "chars": 323, "chunks": 60, "e2e_ms": 1332.35, "error": null, "item_id": "en-short-02", "itl_ms": 18.572, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 217.88, "ttft_ms": 217.88}
+{"band": "short", "chars": 297, "chunks": 63, "e2e_ms": 1378.28, "error": null, "item_id": "en-short-03", "itl_ms": 18.57, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 208.25, "ttft_ms": 208.25}
+{"band": "mid", "chars": 944, "chunks": 212, "e2e_ms": 4154.09, "error": null, "item_id": "en-mid-01", "itl_ms": 18.565, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 218.07, "ttft_ms": 218.07}
+{"band": "mid", "chars": 707, "chunks": 183, "e2e_ms": 3627.76, "error": null, "item_id": "en-mid-02", "itl_ms": 18.56, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 231.25, "ttft_ms": 231.25}
+{"band": "mid", "chars": 2615, "chunks": 747, "e2e_ms": 14124.69, "error": null, "item_id": "en-mid-03", "itl_ms": 18.592, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 236.43, "ttft_ms": 236.43}
+{"band": "long", "chars": 4621, "chunks": 1024, "e2e_ms": 19370.55, "error": null, "item_id": "en-long-01", "itl_ms": 18.618, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 324.14, "ttft_ms": 324.14}
+{"band": "long", "chars": 3550, "chunks": 1020, "e2e_ms": 19277.28, "error": null, "item_id": "en-long-02", "itl_ms": 18.683, "lang": "en", "ok": true, "reasoning_chars": 0, "ttfa_ms": 238.99, "ttft_ms": 238.99}
+{"band": "short", "chars": 104, "chunks": 27, "e2e_ms": 726.66, "error": null, "item_id": "ru-short-01", "itl_ms": 18.651, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 222.95, "ttft_ms": 222.95}
+{"band": "short", "chars": 245, "chunks": 53, "e2e_ms": 1203.06, "error": null, "item_id": "ru-short-02", "itl_ms": 18.58, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 218.15, "ttft_ms": 218.15}
+{"band": "short", "chars": 217, "chunks": 57, "e2e_ms": 1266.71, "error": null, "item_id": "ru-short-03", "itl_ms": 18.566, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 208.24, "ttft_ms": 208.24}
+{"band": "mid", "chars": 980, "chunks": 285, "e2e_ms": 5510.43, "error": null, "item_id": "ru-mid-01", "itl_ms": 18.565, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 219.36, "ttft_ms": 219.36}
+{"band": "mid", "chars": 619, "chunks": 154, "e2e_ms": 3119.92, "error": null, "item_id": "ru-mid-02", "itl_ms": 18.564, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 260.89, "ttft_ms": 260.89}
+{"band": "mid", "chars": 2138, "chunks": 625, "e2e_ms": 11871.93, "error": null, "item_id": "ru-mid-03", "itl_ms": 18.585, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 256.1, "ttft_ms": 256.1}
+{"band": "long", "chars": 3644, "chunks": 1024, "e2e_ms": 19313.5, "error": null, "item_id": "ru-long-01", "itl_ms": 18.613, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 272.05, "ttft_ms": 272.05}
+{"band": "long", "chars": 3370, "chunks": 1020, "e2e_ms": 19286.33, "error": null, "item_id": "ru-long-02", "itl_ms": 18.69, "lang": "ru", "ok": true, "reasoning_chars": 0, "ttfa_ms": 241.1, "ttft_ms": 241.1}

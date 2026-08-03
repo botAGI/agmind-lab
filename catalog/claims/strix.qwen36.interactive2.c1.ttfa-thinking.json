@@ -1,0 +1,31 @@
+{
+  "claim_id": "strix.qwen36.interactive2.c1.ttfa-thinking",
+  "statement": "Median client-side time to the first token of the actual answer with reasoning enabled at a 4096-token budget, human-task corpus.",
+  "run_ids": [
+    "run-20260802-v2-budget4k-a",
+    "run-20260802-v2-budget4k-a-r2",
+    "run-20260802-v2-budget4k-a-r3",
+    "run-20260803-v2-budget4k-b",
+    "run-20260803-v2-budget4k-b-r2",
+    "run-20260803-v2-budget4k-b-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/ttfa-thinking-1k.sql"
+  },
+  "display": {
+    "unit": "ms",
+    "aggregation": "median over valid requests",
+    "precision": 0
+  },
+  "scope": {
+    "workload": "interactive-assistant-v2",
+    "workload_revision": "2026-08-02",
+    "comparison_class": "controlled"
+  },
+  "limitations": [
+    "Three repeated runs across two commercially identical units — diagnostic depth, not a cross-unit qualification."
+  ],
+  "evidence_level": "lab_unit_replicated",
+  "status": "active"
+}

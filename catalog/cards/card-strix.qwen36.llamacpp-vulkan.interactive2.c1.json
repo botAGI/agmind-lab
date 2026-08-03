@@ -1,0 +1,31 @@
+{
+  "id": "card-strix.qwen36.llamacpp-vulkan.interactive2.c1",
+  "status": "active",
+  "verdict": "PARTIAL",
+  "evidence_level": "lab_repeated",
+  "system_id": "gtr9pro-node-a",
+  "runtime_id": "llamacpp-vulkan-b9049",
+  "model_id": "qwen36-35b-a3b-q4km-upstream",
+  "workload_id": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02",
+  "claim_ids": [
+    "strix.qwen36.interactive2.c1.ttfa-nothink",
+    "strix.qwen36.interactive2.c1.ttfa-thinking",
+    "strix.qwen36.interactive2.c1.answerless-1k",
+    "strix.qwen36.interactive2.c1.ttft-any-token",
+    "strix.qwen36.interactive2.c4.ttfa-nothink",
+    "strix.qwen36.interactive2.c8.ttfa-nothink"
+  ],
+  "mode": "internal_research",
+  "funding": "Self-funded internal research",
+  "site_slug": "strix-halo-qwen36-llamacpp-vulkan-interactive",
+  "superseded_by": null,
+  "revalidation_triggers": [
+    "runtime image digest change",
+    "model artifact or revision change",
+    "workload revision change",
+    "driver or kernel change on the unit",
+    "answer-quality evaluation of the no-reasoning mode"
+  ],
+  "notes": "First card after the truth reset. Verdict PARTIAL: no-think passes cleanly, thinking@1024 structurally fails (answerless majority), thinking@4096 answers with tens-of-seconds TTFA; format gate (verbosity) never fully clears. Extended 2026-08-03 with closed-loop concurrency cells (c4/c8, no-think)."
+}

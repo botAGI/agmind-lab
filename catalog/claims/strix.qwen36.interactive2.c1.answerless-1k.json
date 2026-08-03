@@ -1,0 +1,33 @@
+{
+  "claim_id": "strix.qwen36.interactive2.c1.answerless-1k",
+  "statement": "At a 1024-token budget with reasoning enabled, this share of everyday-task requests returned HTTP 200 with an empty answer: the reasoning pass consumed the entire budget.",
+  "run_ids": [
+    "run-20260802-v2-budget1k-a",
+    "run-20260802-v2-budget1k-a-r2",
+    "run-20260802-v2-budget1k-a-r3",
+    "run-20260803-v2-budget1k-b",
+    "run-20260803-v2-budget1k-b-r2",
+    "run-20260803-v2-budget1k-b-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/answerless-rate-1k.sql"
+  },
+  "display": {
+    "unit": "% of requests",
+    "aggregation": "share of all issued requests",
+    "precision": 1
+  },
+  "scope": {
+    "workload": "interactive-assistant-v2",
+    "workload_revision": "2026-08-02",
+    "comparison_class": "controlled"
+  },
+  "limitations": [
+    "Three runs of 16 requests each (48 total) across two commercially identical units — repeated, not unit-replicated.",
+    "Specific to a 1024-token budget and this corpus.",
+    "Failed requests are counted in the denominator, as required."
+  ],
+  "evidence_level": "lab_unit_replicated",
+  "status": "active"
+}

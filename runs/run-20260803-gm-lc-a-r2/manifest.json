@@ -1,0 +1,25 @@
+{
+  "run_id": "run-20260803-gm-lc-a-r2",
+  "state": "captured",
+  "invalidation_reason": null,
+  "system_id": "gtr9pro-node-a",
+  "runtime_id": "llamacpp-vulkan-b9049",
+  "model_id": "gemma4-26b-a4b-q40-upstream",
+  "workload_id": "long-context-v1",
+  "workload_revision": "2026-08-03",
+  "corpus_sha256": "2184f558eb79ff444bd83045f35f3c71f8cdb60645f27b915e6c067bbe64ff0f",
+  "cell": {
+    "concurrency": 1,
+    "ctx_size": 40960,
+    "max_tokens": 512,
+    "cache_prompt": false,
+    "temperature": 0,
+    "thinking": true
+  },
+  "image": "ghcr.io/ggml-org/llama.cpp:server-vulkan-b9049",
+  "model_path": "/models/upstream/gemma-4-26B-A4B-it-Q4_0.gguf",
+  "started_at": "2026-08-02T23:13:13+00:00",
+  "finished_at": "2026-08-02T23:17:07+00:00",
+  "bench_version": "run_cell.py/0.2.1",
+  "command": "docker run -d --name cell-run-20260803-gm-lc-a-r2 --device /dev/dri -v /var/lib/agmind/models:/models:ro -p 18080:8080 ghcr.io/ggml-org/llama.cpp:server-vulkan-b9049 --host 0.0.0.0 --port 8080 --model /models/upstream/gemma-4-26B-A4B-it-Q4_0.gguf -ngl 999 --ctx-size 40960 --parallel 1"
+}

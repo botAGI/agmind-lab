@@ -1,0 +1,28 @@
+{
+  "id": "run-20260803-gm-v2-a-r3",
+  "state": "valid",
+  "system_id": "gtr9pro-node-a",
+  "runtime_id": "llamacpp-vulkan-b9049",
+  "model_id": "gemma4-26b-a4b-q40-upstream",
+  "workload_id": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02",
+  "cell": {
+    "concurrency": 1,
+    "ctx_size": 8192,
+    "max_tokens": 1024,
+    "thinking": true,
+    "temperature": 0,
+    "cache_prompt": false
+  },
+  "timestamp": "2026-08-02T22:59:31+00:00",
+  "bench_version": "run_cell.py/0.2.1",
+  "artifacts": {
+    "bundle_path": "data/runs/run-20260803-gm-v2-a-r3",
+    "sha256sums": "data/runs/run-20260803-gm-v2-a-r3/sha256sums.txt"
+  },
+  "evidence_gaps": [
+    "telemetry_not_captured",
+    "power_not_measured"
+  ],
+  "notes": "Node-a quiesced: agmind-stack stopped, GPU metrics timer stopped, zero other containers. Desktop session present (documented, not eliminated)."
+}

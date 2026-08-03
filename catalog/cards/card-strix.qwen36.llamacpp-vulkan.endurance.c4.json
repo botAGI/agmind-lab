@@ -1,0 +1,28 @@
+{
+  "id": "card-strix.qwen36.llamacpp-vulkan.endurance.c4",
+  "status": "active",
+  "verdict": "PASS WITH LIMITS",
+  "evidence_level": "lab_single_run",
+  "system_id": "gtr9pro-node-a",
+  "runtime_id": "llamacpp-vulkan-b9049",
+  "model_id": "qwen36-35b-a3b-q4km-upstream",
+  "workload_id": "endurance-30m-v1",
+  "workload_revision": "2026-08-03",
+  "claim_ids": [
+    "strix.qwen36.endurance.c4.completion-180m",
+    "strix.qwen36.endurance.c4.itl-median",
+    "strix.qwen36.endurance.c4.itl-drift-180m"
+  ],
+  "mode": "internal_research",
+  "funding": "Self-funded internal research",
+  "site_slug": "strix-halo-qwen36-llamacpp-vulkan-endurance",
+  "superseded_by": null,
+  "revalidation_triggers": [
+    "runtime image digest change",
+    "model artifact or revision change",
+    "workload revision change",
+    "driver or kernel change",
+    "chassis or cooling change on either unit"
+  ],
+  "notes": "3-hour sustained pass on both units (one pass each, claims pooled with comparison_class=controlled): 4734/4734 answered, decode drift +1.6% first-to-last window, no thermal collapse; unit B ran ~6 C hotter at identical pace. First failed attempt (harness 0.3.0 OOM) produced no bundle; cause documented in the harness changelog."
+}

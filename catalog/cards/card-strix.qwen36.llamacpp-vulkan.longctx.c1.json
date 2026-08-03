@@ -1,0 +1,28 @@
+{
+  "id": "card-strix.qwen36.llamacpp-vulkan.longctx.c1",
+  "status": "active",
+  "verdict": "PASS WITH LIMITS",
+  "evidence_level": "lab_repeated",
+  "system_id": "gtr9pro-node-a",
+  "runtime_id": "llamacpp-vulkan-b9049",
+  "model_id": "qwen36-35b-a3b-q4km-upstream",
+  "workload_id": "long-context-v1",
+  "workload_revision": "2026-08-03",
+  "claim_ids": [
+    "strix.qwen36.longctx.c1.needle-success",
+    "strix.qwen36.longctx.c1.control-success",
+    "strix.qwen36.longctx.c1.ttft-2k-en",
+    "strix.qwen36.longctx.c1.ttft-32k-en"
+  ],
+  "mode": "internal_research",
+  "funding": "Self-funded internal research",
+  "site_slug": "strix-halo-qwen36-llamacpp-vulkan-longcontext",
+  "superseded_by": null,
+  "revalidation_triggers": [
+    "runtime image digest change (prefill speed)",
+    "model artifact or revision change",
+    "workload revision change (position sweep, comprehension probes)",
+    "driver or kernel change on the unit"
+  ],
+  "notes": "Needle ladder 2k-32k tokens: retrieval 24/24, controls 12/12 (no fabrication with a distractor present); TTFT grows roughly linearly with document length. Retrieval-only probe at fixed ~50% depth; no claim beyond 32k."
+}

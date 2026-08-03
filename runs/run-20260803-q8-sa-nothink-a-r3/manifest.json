@@ -1,0 +1,25 @@
+{
+  "run_id": "run-20260803-q8-sa-nothink-a-r3",
+  "state": "captured",
+  "invalidation_reason": null,
+  "system_id": "gtr9pro-node-a",
+  "runtime_id": "llamacpp-vulkan-b9049",
+  "model_id": "qwen36-35b-a3b-q80-upstream",
+  "workload_id": "structured-agent-v1",
+  "workload_revision": "2026-08-03",
+  "corpus_sha256": "9687fb0512b48dd5cdce61dfa9305490da41ecb5010ce892eefc72a26771cf1a",
+  "cell": {
+    "concurrency": 1,
+    "ctx_size": 8192,
+    "max_tokens": 1024,
+    "cache_prompt": false,
+    "temperature": 0,
+    "thinking": false
+  },
+  "image": "ghcr.io/ggml-org/llama.cpp:server-vulkan-b9049",
+  "model_path": "/models/upstream/Qwen3.6-35B-A3B-Q8_0.gguf",
+  "started_at": "2026-08-02T23:29:27+00:00",
+  "finished_at": "2026-08-02T23:30:07+00:00",
+  "bench_version": "run_cell.py/0.2.1",
+  "command": "docker run -d --name cell-run-20260803-q8-sa-nothink-a-r3 --device /dev/dri -v /var/lib/agmind/models:/models:ro -p 18080:8080 ghcr.io/ggml-org/llama.cpp:server-vulkan-b9049 --host 0.0.0.0 --port 8080 --model /models/upstream/Qwen3.6-35B-A3B-Q8_0.gguf -ngl 999 --ctx-size 8192 --parallel 1"
+}

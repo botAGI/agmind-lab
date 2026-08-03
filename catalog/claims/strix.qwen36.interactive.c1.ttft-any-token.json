@@ -1,0 +1,35 @@
+{
+  "claim_id": "strix.qwen36.interactive.c1.ttft-any-token",
+  "statement": "On the tested Strix Halo configuration, the first streamed token of any kind arrives in a median of this many milliseconds — but on this model that first token is reasoning, not the answer.",
+  "run_ids": [
+    "run-20260802-nothink-a",
+    "run-20260802-nothink-a-r2",
+    "run-20260802-nothink-a-r3",
+    "run-20260802-budget4k-a",
+    "run-20260802-budget4k-a-r2",
+    "run-20260802-budget4k-a-r3",
+    "run-20260802-gonogo-a2",
+    "run-20260802-budget1k-a-r2",
+    "run-20260802-budget1k-a-r3"
+  ],
+  "query": {
+    "engine": "duckdb",
+    "sql_file": "catalog/claims/sql/ttft-any-token.sql"
+  },
+  "display": {
+    "unit": "ms",
+    "aggregation": "median over all valid requests of three cells",
+    "precision": 0
+  },
+  "scope": {
+    "workload": "interactive-assistant-v1",
+    "workload_revision": "2026-08-02"
+  },
+  "limitations": [
+    "Nine runs across three cells on one unit — repeated, not unit-replicated.",
+    "Measured at concurrency 1 on a quiesced node with a desktop session present.",
+    "Says nothing about when a usable answer starts; see the answer-token claim."
+  ],
+  "evidence_level": "lab_repeated",
+  "status": "active"
+}

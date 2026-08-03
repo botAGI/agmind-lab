@@ -1,0 +1,12 @@
+{
+  "id": "gemma4-26b-a4b-q40-upstream",
+  "status": "active",
+  "repository": "ggml-org/gemma-4-26B-A4B-it-GGUF",
+  "revision": "bb4531cda34d",
+  "artifact_sha256": "d208665ab1cd3a69f7a9a4bc59430e8448c8093d9b06334f566ac59d6d504a03",
+  "quantization": "Q4_0",
+  "tokenizer_revision": "bundled in GGUF (gguf tokenizer + chat template)",
+  "chat_template": "bundled in GGUF; instruction-tuned, no separate reasoning block",
+  "license": "apache-2.0",
+  "notes": "Downloaded from the named repository at the named revision and verified against the published LFS hash (tools/fetch-artifacts.sh). Any operator can obtain a byte-identical file."
+}

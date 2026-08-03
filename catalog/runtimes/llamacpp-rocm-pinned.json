@@ -1,0 +1,10 @@
+{
+  "id": "llamacpp-rocm-pinned",
+  "status": "active",
+  "project": "llama.cpp (server, ROCm backend)",
+  "version_or_commit": "b9049 (server_fingerprint b9049-2496f9c14)",
+  "backend": "rocm",
+  "build_digest": "sha256:d53ef8cc0057ae5be831a55361bdb22a15d2526e2e42a18f77a1dd9c05f6b7ba",
+  "source_url": "https://github.com/ggml-org/llama.cpp",
+  "notes": "ROCm build of llama.cpp server, pinned by the local image RepoDigest (tag server-rocm is floating; the digest is not)."
+}

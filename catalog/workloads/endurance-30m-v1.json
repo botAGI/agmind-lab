@@ -1,0 +1,25 @@
+{
+  "id": "endurance-30m-v1",
+  "revision": "2026-08-03",
+  "status": "released",
+  "question": "Does this system degrade under sustained load \u2014 and when?",
+  "load_model": "closed_loop",
+  "corpus_hashes": [
+    "660eaad10d3faf8768a7dda87a123dd20c087c56a88de3471b9e298e312942b0"
+  ],
+  "quality_gates": [
+    "format_gate",
+    "language_gate",
+    "repetition_gate"
+  ],
+  "metrics_contract": [
+    "itl_ms_by_window",
+    "ttft_ms_by_window",
+    "requests_ok_by_window"
+  ],
+  "invalid_claims": [
+    "lifetime reliability",
+    "thermal claims without ambient documented"
+  ],
+  "notes": "Frozen 2026-08-03: cycles the interactive-assistant-v2 human corpus closed-loop at concurrency 4, reasoning off, for 180 minutes; per-request t_start_s offsets allow 5-minute windowing with checkpoints at 30/60/180 min. The id's '30m' is historical \u2014 the first checkpoint. Ambient conditions documented per run in notes."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "interactive-assistant-v2",
+  "revision": "2026-08-02",
+  "status": "released",
+  "question": "Is single-user streaming chat responsive on this system for everyday human tasks?",
+  "load_model": "closed_loop",
+  "corpus_hashes": [
+    "660eaad10d3faf8768a7dda87a123dd20c087c56a88de3471b9e298e312942b0"
+  ],
+  "quality_gates": [
+    "format_gate",
+    "language_gate",
+    "repetition_gate"
+  ],
+  "metrics_contract": [
+    "ttft_ms",
+    "inter_token_latency_ms",
+    "e2e_ms"
+  ],
+  "invalid_claims": [
+    "supports-N-employees",
+    "production capacity"
+  ],
+  "notes": "Successor to interactive-assistant-v1 with a human-task corpus: everyday requests (messages, emails, explanations for a child, plans, household advice) instead of self-referential benchmarking questions. Same shape: 16 items, EN+RU, three length bands, per-item gate expectations. Client-side timing only. Material change => new workload id."
+}

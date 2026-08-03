@@ -1,0 +1,52 @@
+{
+  "requests_total": 16,
+  "requests_ok": 15,
+  "requests_failed": 1,
+  "ttft_ms": {
+    "median": 291.35,
+    "mean": 280.86,
+    "min": 212.85,
+    "max": 382.55,
+    "n": 15
+  },
+  "time_to_first_answer_token_ms": {
+    "median": 10740.82,
+    "mean": 10029.66,
+    "min": 5517.27,
+    "max": 14276.3,
+    "n": 15
+  },
+  "requests_answerless": 1,
+  "inter_token_latency_ms": {
+    "median": 15.79,
+    "mean": 15.72,
+    "min": 15.36,
+    "max": 15.94,
+    "n": 15
+  },
+  "e2e_ms": {
+    "median": 13960.43,
+    "mean": 12794.67,
+    "min": 6162.8,
+    "max": 16546.09,
+    "n": 15
+  },
+  "quality_gates": {
+    "format_gate": {
+      "passed": 15,
+      "of": 16,
+      "all_passed": false
+    },
+    "language_gate": {
+      "passed": 15,
+      "of": 16,
+      "all_passed": false
+    },
+    "repetition_gate": {
+      "passed": 15,
+      "of": 16,
+      "all_passed": false
+    }
+  },
+  "aggregation_note": "median over all valid requests in this run; failed requests counted in requests_total"
+}

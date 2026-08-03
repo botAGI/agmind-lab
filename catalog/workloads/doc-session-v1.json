@@ -1,0 +1,24 @@
+{
+  "id": "doc-session-v1",
+  "revision": "2026-08-03",
+  "status": "released",
+  "question": "Does the second question over the same pasted document pay the full prefill again on this system?",
+  "load_model": "single_stream",
+  "corpus_hashes": [
+    "dce620c4d6eb737c5e1dd8eade6a515ca1007f0f704e2f0469090879f037512f"
+  ],
+  "quality_gates": [
+    "format_gate",
+    "language_gate",
+    "repetition_gate"
+  ],
+  "metrics_contract": [
+    "ttft_ms_q1_vs_q2",
+    "e2e_ms"
+  ],
+  "invalid_claims": [
+    "cache benefit for non-identical documents",
+    "multi-user cache isolation"
+  ],
+  "notes": "Frozen 2026-08-03: 1 sacrificial warmup item + 4 documents (8k/32k tokens, EN+RU, reused from long-context-v1 with needles stripped) x 2 questions each, corpus ordered q1-then-q2 so a prompt-cache-enabled run measures the session effect naturally. Two cells: cache_prompt off (baseline) and on. Warmup must be 1 (the sacrificial item only)."
+}

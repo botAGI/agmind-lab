@@ -1,0 +1,30 @@
+{
+  "id": "run-20260803-end-c4-b",
+  "state": "valid",
+  "system_id": "gtr9pro-node-b",
+  "runtime_id": "llamacpp-vulkan-b9049",
+  "model_id": "qwen36-35b-a3b-q4km-upstream",
+  "workload_id": "endurance-30m-v1",
+  "workload_revision": "2026-08-03",
+  "cell": {
+    "concurrency": 4,
+    "ctx_size": 32768,
+    "max_tokens": 1024,
+    "thinking": false,
+    "temperature": 0,
+    "cache_prompt": false,
+    "duration_min": 180
+  },
+  "timestamp": "2026-08-03T05:10:04+00:00",
+  "bench_version": "run_cell.py/0.3.1",
+  "artifacts": {
+    "bundle_path": "data/runs/run-20260803-end-c4-b",
+    "sha256sums": "data/runs/run-20260803-end-c4-b/sha256sums.txt"
+  },
+  "evidence_gaps": [
+    "telemetry_not_captured_in_bundle",
+    "power_not_measured",
+    "ambient_not_instrumented"
+  ],
+  "notes": "Node-b quiesced. Die steady ~78.0 C (median, last 30 min), max 82.0 C over the 3-hour pass; runs ~6 C hotter than node-a at identical pace; ambient not instrumented."
+}
