@@ -1,0 +1,62 @@
+{
+  "requests_total": 12,
+  "requests_ok": 12,
+  "requests_failed": 0,
+  "ttft_ms": {
+    "median": 8716.47,
+    "mean": 13708.1,
+    "min": 1565.95,
+    "max": 33727.06,
+    "n": 12
+  },
+  "time_to_first_answer_token_ms": {
+    "median": 8716.47,
+    "mean": 13708.1,
+    "min": 1565.95,
+    "max": 33727.06,
+    "n": 12
+  },
+  "requests_answerless": 0,
+  "inter_token_latency_ms": {
+    "median": 17.45,
+    "mean": 17.64,
+    "min": 16.46,
+    "max": 19.49,
+    "n": 12
+  },
+  "e2e_ms": {
+    "median": 8995.62,
+    "mean": 13946.11,
+    "min": 1631.79,
+    "max": 34279.39,
+    "n": 12
+  },
+  "quality_gates": {
+    "control_gate": {
+      "passed": 4,
+      "of": 4,
+      "all_passed": true
+    },
+    "format_gate": {
+      "passed": 12,
+      "of": 12,
+      "all_passed": true
+    },
+    "language_gate": {
+      "passed": 12,
+      "of": 12,
+      "all_passed": true
+    },
+    "needle_gate": {
+      "passed": 8,
+      "of": 8,
+      "all_passed": true
+    },
+    "repetition_gate": {
+      "passed": 12,
+      "of": 12,
+      "all_passed": true
+    }
+  },
+  "aggregation_note": "median over all valid requests in this run; failed requests counted in requests_total"
+}
