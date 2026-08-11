@@ -18,8 +18,8 @@
   "bench_version": "run_cell.py/0.1.0",
   "invalidation_reason": "client harness read only delta.content and recorded zero output; the server had generated reasoning tokens. Harness defect, not a system failure — preserved as required by the run lifecycle.",
   "artifacts": {
-    "bundle_path": "data/runs/run-20260802-gonogo-a",
-    "sha256sums": "data/runs/run-20260802-gonogo-a/sha256sums.txt"
+    "bundle_path": "runs/run-20260802-gonogo-a",
+    "sha256sums": "runs/run-20260802-gonogo-a/sha256sums.txt"
   },
   "evidence_gaps": [
     "telemetry_not_captured",

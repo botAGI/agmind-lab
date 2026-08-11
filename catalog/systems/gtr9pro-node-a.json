@@ -18,5 +18,5 @@
   "evidence_gaps": [
     "ec_version_not_captured"
   ],
-  "notes": "Fingerprint captured 2026-07-30 (data/manifests/). Units software-aligned 2026-07-30: identical kernel, Mesa, ROCm and GPU package set (1:1 dpkg diff). Status stays draft until versions are frozen at flagship preregistration."
+  "notes": "Fingerprint captured 2026-07-30; the raw capture files are held privately and are published with the flagship preregistration. Units software-aligned 2026-07-30: identical kernel, Mesa, ROCm and GPU package set (1:1 dpkg diff). Status stays draft until versions are frozen at flagship preregistration."
 }

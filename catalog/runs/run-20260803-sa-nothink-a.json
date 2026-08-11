@@ -17,8 +17,8 @@
   "timestamp": "2026-08-02T21:37:13+00:00",
   "bench_version": "run_cell.py/0.2.0",
   "artifacts": {
-    "bundle_path": "data/runs/run-20260803-sa-nothink-a",
-    "sha256sums": "data/runs/run-20260803-sa-nothink-a/sha256sums.txt"
+    "bundle_path": "runs/run-20260803-sa-nothink-a",
+    "sha256sums": "runs/run-20260803-sa-nothink-a/sha256sums.txt"
   },
   "evidence_gaps": [
     "telemetry_not_captured",

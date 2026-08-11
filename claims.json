@@ -1,0 +1,1035 @@
+{
+ "title": "AGmind Systems Lab — claim registry",
+ "description": "Every measured number published on agmind.ai. Values are re-derived from raw run records in CI; statements are EN-canonical. Raw evidence: https://github.com/botAGI/agmind-lab",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "AGmind Systems Lab (agmind.ai)",
+ "count": 40,
+ "claims": [
+  {
+   "id": "strix.gemma4.interactive2.c1.answerless-default",
+   "value": "8.3",
+   "unit": "% of requests",
+   "statement": "In its default operating mode at a 1024-token budget, this share of everyday requests returned HTTP 200 with an empty answer: the reasoning pass consumed the entire budget. A second model family reproduces the failure mode.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three repeated runs on one unit. Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-gm-v2-a",
+    "run-20260803-gm-v2-a-r2",
+    "run-20260803-gm-v2-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-v2-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-v2-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-v2-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/answerless-rate-1k.sql",
+   "permalink": "https://agmind.ai/claims/strix.gemma4.interactive2.c1.answerless-default/",
+   "json": "https://agmind.ai/claims/strix.gemma4.interactive2.c1.answerless-default.json"
+  },
+  {
+   "id": "strix.gemma4.interactive2.c1.ttfa-default",
+   "value": "10768",
+   "unit": "ms",
+   "statement": "Median client-side time to the first token of the actual answer in the default operating mode (reasoning streams first).",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over answered requests",
+   "limitations": "Three repeated runs on one unit. Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-gm-v2-a",
+    "run-20260803-gm-v2-a-r2",
+    "run-20260803-gm-v2-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-v2-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-v2-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-v2-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttfa-thinking-1k.sql",
+   "permalink": "https://agmind.ai/claims/strix.gemma4.interactive2.c1.ttfa-default/",
+   "json": "https://agmind.ai/claims/strix.gemma4.interactive2.c1.ttfa-default.json"
+  },
+  {
+   "id": "strix.gemma4.interactive2.c1.ttft-any-token",
+   "value": "282",
+   "unit": "ms",
+   "statement": "Median client-side time to the first streamed token of any kind (reasoning included) in the default operating mode.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over answered requests",
+   "limitations": "Three repeated runs on one unit. Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-gm-v2-a",
+    "run-20260803-gm-v2-a-r2",
+    "run-20260803-gm-v2-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-v2-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-v2-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-v2-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttft-any-token.sql",
+   "permalink": "https://agmind.ai/claims/strix.gemma4.interactive2.c1.ttft-any-token/",
+   "json": "https://agmind.ai/claims/strix.gemma4.interactive2.c1.ttft-any-token.json"
+  },
+  {
+   "id": "strix.gemma4.longctx.c1.control-success",
+   "value": "75.0",
+   "unit": "% of requests",
+   "statement": "Share of unanswerable-control requests where the model admitted the answer was absent instead of fabricating one.",
+   "scope": "long-context-v1@2026-08-03",
+   "aggregation": "share of all control requests",
+   "limitations": "Three repeated runs on one unit. Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-gm-lc-a",
+    "run-20260803-gm-lc-a-r2",
+    "run-20260803-gm-lc-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-lc-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-lc-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-lc-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/control-success.sql",
+   "permalink": "https://agmind.ai/claims/strix.gemma4.longctx.c1.control-success/",
+   "json": "https://agmind.ai/claims/strix.gemma4.longctx.c1.control-success.json"
+  },
+  {
+   "id": "strix.gemma4.longctx.c1.needle-success",
+   "value": "95.8",
+   "unit": "% of requests",
+   "statement": "Share of requests where the model retrieved the embedded fact across a 2k-32k-token ladder, EN and RU, default operating mode.",
+   "scope": "long-context-v1@2026-08-03",
+   "aggregation": "share of all needle requests",
+   "limitations": "Three repeated runs on one unit. Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-gm-lc-a",
+    "run-20260803-gm-lc-a-r2",
+    "run-20260803-gm-lc-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-lc-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-lc-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-lc-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/needle-success.sql",
+   "permalink": "https://agmind.ai/claims/strix.gemma4.longctx.c1.needle-success/",
+   "json": "https://agmind.ai/claims/strix.gemma4.longctx.c1.needle-success.json"
+  },
+  {
+   "id": "strix.gemma4.structured.c1.task-success",
+   "value": "93.8",
+   "unit": "% of requests",
+   "statement": "Share of strict-JSON automation requests whose output parsed and matched the ground truth per key, default operating mode.",
+   "scope": "structured-agent-v1@2026-08-03",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three repeated runs on one unit. Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family. Failures were unparseable outputs on RU generation tasks, not wrong values.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-gm-sa-a",
+    "run-20260803-gm-sa-a-r2",
+    "run-20260803-gm-sa-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-sa-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-sa-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-gm-sa-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/json-task-success.sql",
+   "permalink": "https://agmind.ai/claims/strix.gemma4.structured.c1.task-success/",
+   "json": "https://agmind.ai/claims/strix.gemma4.structured.c1.task-success.json"
+  },
+  {
+   "id": "strix.qwen36.docsession.c1.ttft-q1-32k",
+   "value": "33940",
+   "unit": "ms",
+   "statement": "Median time to first token for the FIRST question over a 32k-token English document — the prefill every fresh document pays, prompt cache enabled.",
+   "scope": "doc-session-v1@2026-08-03",
+   "aggregation": "median over valid requests for this item",
+   "limitations": "Three repeated runs on one unit, reasoning disabled, single stream. Cache benefit requires a byte-identical document prefix in the same server session.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-ds-cache-a",
+    "run-20260803-ds-cache-a-r2",
+    "run-20260803-ds-cache-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-cache-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-cache-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-cache-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttft-ds-en-32k-q1.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.docsession.c1.ttft-q1-32k/",
+   "json": "https://agmind.ai/claims/strix.qwen36.docsession.c1.ttft-q1-32k.json"
+  },
+  {
+   "id": "strix.qwen36.docsession.c1.ttft-q2-32k-cache",
+   "value": "860",
+   "unit": "ms",
+   "statement": "Median time to first token for the SECOND question over the same 32k-token document with the server prompt cache enabled.",
+   "scope": "doc-session-v1@2026-08-03",
+   "aggregation": "median over valid requests for this item",
+   "limitations": "Three repeated runs on one unit, reasoning disabled, single stream. Cache benefit requires a byte-identical document prefix in the same server session.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-ds-cache-a",
+    "run-20260803-ds-cache-a-r2",
+    "run-20260803-ds-cache-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-cache-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-cache-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-cache-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttft-ds-en-32k-q2.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.docsession.c1.ttft-q2-32k-cache/",
+   "json": "https://agmind.ai/claims/strix.qwen36.docsession.c1.ttft-q2-32k-cache.json"
+  },
+  {
+   "id": "strix.qwen36.docsession.c1.ttft-q2-32k-nocache",
+   "value": "33728",
+   "unit": "ms",
+   "statement": "Median time to first token for the second question over the same 32k-token document with the prompt cache disabled — the full prefill is paid again.",
+   "scope": "doc-session-v1@2026-08-03",
+   "aggregation": "median over valid requests for this item",
+   "limitations": "Three repeated runs on one unit, reasoning disabled, single stream.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-ds-nocache-a",
+    "run-20260803-ds-nocache-a-r2",
+    "run-20260803-ds-nocache-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-nocache-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-nocache-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-nocache-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttft-ds-en-32k-q2.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.docsession.c1.ttft-q2-32k-nocache/",
+   "json": "https://agmind.ai/claims/strix.qwen36.docsession.c1.ttft-q2-32k-nocache.json"
+  },
+  {
+   "id": "strix.qwen36.docsession.c1.ttft-q2-8k-cache",
+   "value": "660",
+   "unit": "ms",
+   "statement": "Median time to first token for the second question over the same 8k-token document with the server prompt cache enabled.",
+   "scope": "doc-session-v1@2026-08-03",
+   "aggregation": "median over valid requests for this item",
+   "limitations": "Three repeated runs on one unit, reasoning disabled, single stream. Cache benefit requires a byte-identical document prefix in the same server session.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-ds-cache-a",
+    "run-20260803-ds-cache-a-r2",
+    "run-20260803-ds-cache-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-cache-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-cache-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-ds-cache-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttft-ds-en-8k-q2.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.docsession.c1.ttft-q2-8k-cache/",
+   "json": "https://agmind.ai/claims/strix.qwen36.docsession.c1.ttft-q2-8k-cache.json"
+  },
+  {
+   "id": "strix.qwen36.endurance.c4.completion-180m",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of requests that completed with a non-empty answer over the full 3-hour sustained pass, both units pooled.",
+   "scope": "endurance-30m-v1@2026-08-03",
+   "aggregation": "share of all issued requests",
+   "limitations": "One 3-hour pass per unit — the pattern reproduced on both commercially identical units, but repeats within a unit are pending. Closed-loop concurrency 4, reasoning disabled, this corpus — not a general thermals verdict. Ambient not instrumented; die temperatures documented in the run notes.",
+   "evidence_level": "lab_single_run",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-end-c4-a",
+    "run-20260803-end-c4-b"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-end-c4-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-end-c4-b"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/completion-share.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.endurance.c4.completion-180m/",
+   "json": "https://agmind.ai/claims/strix.qwen36.endurance.c4.completion-180m.json"
+  },
+  {
+   "id": "strix.qwen36.endurance.c4.itl-drift-180m",
+   "value": "1.6",
+   "unit": "%",
+   "statement": "Relative change of the median inter-token latency between the first five minutes and minutes 175-180 of a continuous 3-hour closed-loop pass, across both units.",
+   "scope": "endurance-30m-v1@2026-08-03",
+   "aggregation": "last window vs first window, pooled over both units",
+   "limitations": "One 3-hour pass per unit — the pattern reproduced on both commercially identical units, but repeats within a unit are pending. Closed-loop concurrency 4, reasoning disabled, this corpus — not a general thermals verdict. Ambient not instrumented; die temperatures documented in the run notes.",
+   "evidence_level": "lab_single_run",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-end-c4-a",
+    "run-20260803-end-c4-b"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-end-c4-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-end-c4-b"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/itl-drift-180m.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.endurance.c4.itl-drift-180m/",
+   "json": "https://agmind.ai/claims/strix.qwen36.endurance.c4.itl-drift-180m.json"
+  },
+  {
+   "id": "strix.qwen36.endurance.c4.itl-median",
+   "value": "30.0",
+   "unit": "ms/token",
+   "statement": "Median inter-token latency sustained over the full 3-hour pass at closed-loop concurrency 4, both units pooled.",
+   "scope": "endurance-30m-v1@2026-08-03",
+   "aggregation": "median over valid requests",
+   "limitations": "One 3-hour pass per unit — the pattern reproduced on both commercially identical units, but repeats within a unit are pending. Closed-loop concurrency 4, reasoning disabled, this corpus — not a general thermals verdict. Ambient not instrumented; die temperatures documented in the run notes.",
+   "evidence_level": "lab_single_run",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-end-c4-a",
+    "run-20260803-end-c4-b"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-end-c4-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-end-c4-b"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/itl-median.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.endurance.c4.itl-median/",
+   "json": "https://agmind.ai/claims/strix.qwen36.endurance.c4.itl-median.json"
+  },
+  {
+   "id": "strix.qwen36.interactive.c1.answerless-1k",
+   "value": "75.0",
+   "unit": "% of requests",
+   "statement": "At a 1024-token budget with reasoning enabled, this share of requests returned HTTP 200 with an empty answer: the reasoning pass consumed the entire budget.",
+   "scope": "interactive-assistant-v1@2026-08-02",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three runs of 16 requests each (48 total) on one unit — repeated, not unit-replicated. Specific to a 1024-token budget and this corpus. Failed requests are counted in the denominator, as required.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-gonogo-a2",
+    "run-20260802-budget1k-a-r2",
+    "run-20260802-budget1k-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-gonogo-a2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget1k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget1k-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/answerless-rate-1k.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive.c1.answerless-1k/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive.c1.answerless-1k.json"
+  },
+  {
+   "id": "strix.qwen36.interactive.c1.ttfa-nothink",
+   "value": "220",
+   "unit": "ms",
+   "statement": "With the reasoning block disabled, the first answer token arrives a median of this many milliseconds after the request — the answer starts immediately instead of after the reasoning pass.",
+   "scope": "interactive-assistant-v1@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit. Disabling reasoning is an operating setting; answer quality under it was gated only for format, language and repetition. Concurrency 1 only.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-nothink-a",
+    "run-20260802-nothink-a-r2",
+    "run-20260802-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttfa-nothink.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive.c1.ttfa-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive.c1.ttfa-nothink.json"
+  },
+  {
+   "id": "strix.qwen36.interactive.c1.ttfa-thinking",
+   "value": "23453",
+   "unit": "ms",
+   "statement": "With the reasoning block enabled, the first token of the actual answer arrives a median of this many milliseconds after the request — two orders of magnitude later than the conventional time-to-first-token figure.",
+   "scope": "interactive-assistant-v1@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit — diagnostic depth, not a cross-unit qualification. Token budget 4096; a smaller budget changes the outcome entirely. Concurrency 1 only.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-budget4k-a",
+    "run-20260802-budget4k-a-r2",
+    "run-20260802-budget4k-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget4k-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget4k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget4k-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttfa-thinking-1k.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive.c1.ttfa-thinking/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive.c1.ttfa-thinking.json"
+  },
+  {
+   "id": "strix.qwen36.interactive.c1.ttft-any-token",
+   "value": "221",
+   "unit": "ms",
+   "statement": "On the tested Strix Halo configuration, the first streamed token of any kind arrives in a median of this many milliseconds — but on this model that first token is reasoning, not the answer.",
+   "scope": "interactive-assistant-v1@2026-08-02",
+   "aggregation": "median over all valid requests of three cells",
+   "limitations": "Nine runs across three cells on one unit — repeated, not unit-replicated. Measured at concurrency 1 on a quiesced node with a desktop session present. Says nothing about when a usable answer starts; see the answer-token claim.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-nothink-a",
+    "run-20260802-nothink-a-r2",
+    "run-20260802-nothink-a-r3",
+    "run-20260802-budget4k-a",
+    "run-20260802-budget4k-a-r2",
+    "run-20260802-budget4k-a-r3",
+    "run-20260802-gonogo-a2",
+    "run-20260802-budget1k-a-r2",
+    "run-20260802-budget1k-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-nothink-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget4k-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget4k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget4k-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-gonogo-a2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget1k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-budget1k-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttft-any-token.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive.c1.ttft-any-token/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive.c1.ttft-any-token.json"
+  },
+  {
+   "id": "strix.qwen36.interactive2.c1.answerless-1k",
+   "value": "58.3",
+   "unit": "% of requests",
+   "statement": "At a 1024-token budget with reasoning enabled, this share of everyday-task requests returned HTTP 200 with an empty answer: the reasoning pass consumed the entire budget.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three runs of 16 requests each (48 total) across two commercially identical units — repeated, not unit-replicated. Specific to a 1024-token budget and this corpus. Failed requests are counted in the denominator, as required.",
+   "evidence_level": "lab_unit_replicated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-v2-budget1k-a",
+    "run-20260802-v2-budget1k-a-r2",
+    "run-20260802-v2-budget1k-a-r3",
+    "run-20260803-v2-budget1k-b",
+    "run-20260803-v2-budget1k-b-r2",
+    "run-20260803-v2-budget1k-b-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget1k-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget1k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget1k-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget1k-b",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget1k-b-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget1k-b-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/answerless-rate-1k.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.answerless-1k/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.answerless-1k.json"
+  },
+  {
+   "id": "strix.qwen36.interactive2.c1.completion-nothink",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of everyday requests that completed with a non-empty answer with the reasoning block disabled.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "share of all issued requests",
+   "limitations": "Six repeated runs across two commercially identical units.",
+   "evidence_level": "lab_unit_replicated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-v2-nothink-a",
+    "run-20260802-v2-nothink-a-r2",
+    "run-20260802-v2-nothink-a-r3",
+    "run-20260803-v2-nothink-b",
+    "run-20260803-v2-nothink-b-r2",
+    "run-20260803-v2-nothink-b-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-nothink-b",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-nothink-b-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-nothink-b-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/completion-share.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.completion-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.completion-nothink.json"
+  },
+  {
+   "id": "strix.qwen36.interactive2.c1.ttfa-nothink",
+   "value": "210",
+   "unit": "ms",
+   "statement": "Median client-side time to the first token of the answer with the reasoning block disabled, human-task corpus.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs across two commercially identical units.",
+   "evidence_level": "lab_unit_replicated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-v2-nothink-a",
+    "run-20260802-v2-nothink-a-r2",
+    "run-20260802-v2-nothink-a-r3",
+    "run-20260803-v2-nothink-b",
+    "run-20260803-v2-nothink-b-r2",
+    "run-20260803-v2-nothink-b-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-nothink-b",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-nothink-b-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-nothink-b-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttfa-nothink.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.ttfa-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.ttfa-nothink.json"
+  },
+  {
+   "id": "strix.qwen36.interactive2.c1.ttfa-thinking",
+   "value": "20191",
+   "unit": "ms",
+   "statement": "Median client-side time to the first token of the actual answer with reasoning enabled at a 4096-token budget, human-task corpus.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs across two commercially identical units — diagnostic depth, not a cross-unit qualification.",
+   "evidence_level": "lab_unit_replicated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-v2-budget4k-a",
+    "run-20260802-v2-budget4k-a-r2",
+    "run-20260802-v2-budget4k-a-r3",
+    "run-20260803-v2-budget4k-b",
+    "run-20260803-v2-budget4k-b-r2",
+    "run-20260803-v2-budget4k-b-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget4k-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget4k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget4k-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget4k-b",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget4k-b-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget4k-b-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttfa-thinking-1k.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.ttfa-thinking/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.ttfa-thinking.json"
+  },
+  {
+   "id": "strix.qwen36.interactive2.c1.ttft-any-token",
+   "value": "212",
+   "unit": "ms",
+   "statement": "Median client-side time to the first streamed token of any kind, across all three operating settings on the human-task corpus.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over all valid requests of three cells",
+   "limitations": "Nine runs across three cells across two commercially identical units — repeated, not unit-replicated.",
+   "evidence_level": "lab_unit_replicated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-v2-nothink-a",
+    "run-20260802-v2-nothink-a-r2",
+    "run-20260802-v2-nothink-a-r3",
+    "run-20260802-v2-budget4k-a",
+    "run-20260802-v2-budget4k-a-r2",
+    "run-20260802-v2-budget4k-a-r3",
+    "run-20260802-v2-budget1k-a",
+    "run-20260802-v2-budget1k-a-r2",
+    "run-20260802-v2-budget1k-a-r3",
+    "run-20260803-v2-nothink-b",
+    "run-20260803-v2-nothink-b-r2",
+    "run-20260803-v2-nothink-b-r3",
+    "run-20260803-v2-budget1k-b",
+    "run-20260803-v2-budget1k-b-r2",
+    "run-20260803-v2-budget1k-b-r3",
+    "run-20260803-v2-budget4k-b",
+    "run-20260803-v2-budget4k-b-r2",
+    "run-20260803-v2-budget4k-b-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget4k-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget4k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget4k-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget1k-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget1k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-budget1k-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-nothink-b",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-nothink-b-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-nothink-b-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget1k-b",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget1k-b-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget1k-b-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget4k-b",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget4k-b-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-budget4k-b-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttft-any-token.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.ttft-any-token/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive2.c1.ttft-any-token.json"
+  },
+  {
+   "id": "strix.qwen36.interactive2.c4.completion-nothink",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of requests that completed with a non-empty answer at closed-loop concurrency 4, reasoning disabled.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three repeated runs on one unit. Closed-loop concurrency 4 — not an arrival-rate/SLO capacity claim.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-v2-c4-nothink-a",
+    "run-20260803-v2-c4-nothink-a-r2",
+    "run-20260803-v2-c4-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c4-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c4-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c4-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/completion-share.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive2.c4.completion-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive2.c4.completion-nothink.json"
+  },
+  {
+   "id": "strix.qwen36.interactive2.c4.ttfa-nothink",
+   "value": "338",
+   "unit": "ms",
+   "statement": "Median client-side time to the first answer token with the reasoning block disabled, while 4 closed-loop streams run concurrently on the unit (each request measured from its own client).",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit. Closed-loop concurrency 4 — not an arrival-rate/SLO capacity claim. Context split across server slots (8192 per slot).",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-v2-c4-nothink-a",
+    "run-20260803-v2-c4-nothink-a-r2",
+    "run-20260803-v2-c4-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c4-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c4-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c4-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttfa-nothink.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive2.c4.ttfa-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive2.c4.ttfa-nothink.json"
+  },
+  {
+   "id": "strix.qwen36.interactive2.c8.completion-nothink",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of requests that completed with a non-empty answer at closed-loop concurrency 8, reasoning disabled.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three repeated runs on one unit. Closed-loop concurrency 8 — not an arrival-rate/SLO capacity claim.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-v2-c8-nothink-a",
+    "run-20260803-v2-c8-nothink-a-r2",
+    "run-20260803-v2-c8-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c8-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c8-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c8-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/completion-share.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive2.c8.completion-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive2.c8.completion-nothink.json"
+  },
+  {
+   "id": "strix.qwen36.interactive2.c8.ttfa-nothink",
+   "value": "865",
+   "unit": "ms",
+   "statement": "Median client-side time to the first answer token with the reasoning block disabled, while 8 closed-loop streams run concurrently on the unit (each request measured from its own client).",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit. Closed-loop concurrency 8 — not an arrival-rate/SLO capacity claim. Context split across server slots (8192 per slot).",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-v2-c8-nothink-a",
+    "run-20260803-v2-c8-nothink-a-r2",
+    "run-20260803-v2-c8-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c8-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c8-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-v2-c8-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttfa-nothink.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.interactive2.c8.ttfa-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36.interactive2.c8.ttfa-nothink.json"
+  },
+  {
+   "id": "strix.qwen36.longctx.c1.control-success",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of unanswerable-control requests where the model admitted the answer was absent from the document instead of fabricating one, with a distractor fact present.",
+   "scope": "long-context-v1@2026-08-03",
+   "aggregation": "share of all control requests",
+   "limitations": "Six runs across two commercially identical units; the three 2026-08-05 runs re-measured the same cells under the corrected decline gate (errata 2026-08-05). Grounding check plus marker matching — a model could still decline in wording the marker list does not contain; the gate is declared brittle in the methodology. Synthetic controls with one distractor per document — not a general hallucination rate.",
+   "evidence_level": "lab_unit_replicated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-lc-nothink-a",
+    "run-20260803-lc-nothink-a-r2",
+    "run-20260803-lc-nothink-a-r3",
+    "run-20260805-lc-nothink-b",
+    "run-20260805-lc-nothink-b-r2",
+    "run-20260805-lc-nothink-b-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a-r3",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260805-lc-nothink-b",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260805-lc-nothink-b-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260805-lc-nothink-b-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/control-success.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.longctx.c1.control-success/",
+   "json": "https://agmind.ai/claims/strix.qwen36.longctx.c1.control-success.json"
+  },
+  {
+   "id": "strix.qwen36.longctx.c1.needle-success",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of requests where the model retrieved a synthetic fact embedded at mid-document, across a 2k-32k-token context ladder in EN and RU.",
+   "scope": "long-context-v1@2026-08-03",
+   "aggregation": "share of all needle requests",
+   "limitations": "Three repeated runs on one unit, reasoning disabled. Synthetic needle retrieval at a fixed ~50% depth — not comprehension; tested to 32k tokens, no claim beyond.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-lc-nothink-a",
+    "run-20260803-lc-nothink-a-r2",
+    "run-20260803-lc-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/needle-success.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.longctx.c1.needle-success/",
+   "json": "https://agmind.ai/claims/strix.qwen36.longctx.c1.needle-success.json"
+  },
+  {
+   "id": "strix.qwen36.longctx.c1.ttft-2k-en",
+   "value": "1907",
+   "unit": "ms",
+   "statement": "Median client-side time to the first token when the prompt carries a 2k-token English document.",
+   "scope": "long-context-v1@2026-08-03",
+   "aggregation": "median over valid 2k-band requests",
+   "limitations": "Three repeated runs on one unit, reasoning disabled. Synthetic needle retrieval at a fixed ~50% depth — not comprehension; tested to 32k tokens, no claim beyond.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-lc-nothink-a",
+    "run-20260803-lc-nothink-a-r2",
+    "run-20260803-lc-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttft-ctx2k-en.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.longctx.c1.ttft-2k-en/",
+   "json": "https://agmind.ai/claims/strix.qwen36.longctx.c1.ttft-2k-en.json"
+  },
+  {
+   "id": "strix.qwen36.longctx.c1.ttft-32k-en",
+   "value": "33965",
+   "unit": "ms",
+   "statement": "Median client-side time to the first token when the prompt carries a 32k-token English document.",
+   "scope": "long-context-v1@2026-08-03",
+   "aggregation": "median over valid 32k-band requests",
+   "limitations": "Three repeated runs on one unit, reasoning disabled. Synthetic needle retrieval at a fixed ~50% depth — not comprehension; tested to 32k tokens, no claim beyond.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-lc-nothink-a",
+    "run-20260803-lc-nothink-a-r2",
+    "run-20260803-lc-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-lc-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttft-ctx32k-en.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.longctx.c1.ttft-32k-en/",
+   "json": "https://agmind.ai/claims/strix.qwen36.longctx.c1.ttft-32k-en.json"
+  },
+  {
+   "id": "strix.qwen36.structured.c1.e2e-nothink",
+   "value": "844",
+   "unit": "ms",
+   "statement": "Median end-to-end time to a complete strict-JSON answer with reasoning disabled.",
+   "scope": "structured-agent-v1@2026-08-03",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit. Deterministic short tasks with closed label sets — no tool execution, no sandbox. Concurrency 1 only.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-sa-nothink-a",
+    "run-20260803-sa-nothink-a-r2",
+    "run-20260803-sa-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/e2e-thinking-vs-not.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.structured.c1.e2e-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36.structured.c1.e2e-nothink.json"
+  },
+  {
+   "id": "strix.qwen36.structured.c1.e2e-think4k",
+   "value": "14677",
+   "unit": "ms",
+   "statement": "Median end-to-end time to a complete strict-JSON answer with reasoning enabled at a 4096-token budget.",
+   "scope": "structured-agent-v1@2026-08-03",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit. Deterministic short tasks with closed label sets — no tool execution, no sandbox. Concurrency 1 only.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-sa-think4k-a",
+    "run-20260803-sa-think4k-a-r2",
+    "run-20260803-sa-think4k-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-think4k-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-think4k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-think4k-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/e2e-thinking-vs-not.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.structured.c1.e2e-think4k/",
+   "json": "https://agmind.ai/claims/strix.qwen36.structured.c1.e2e-think4k.json"
+  },
+  {
+   "id": "strix.qwen36.structured.c1.task-success-nothink",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of strict-JSON automation requests whose output parsed and matched the ground truth per key, reasoning disabled.",
+   "scope": "structured-agent-v1@2026-08-03",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three repeated runs on one unit. Deterministic short tasks with closed label sets — no tool execution, no sandbox. Concurrency 1 only.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-sa-nothink-a",
+    "run-20260803-sa-nothink-a-r2",
+    "run-20260803-sa-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/json-task-success.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.structured.c1.task-success-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36.structured.c1.task-success-nothink.json"
+  },
+  {
+   "id": "strix.qwen36.structured.c1.task-success-think4k",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of strict-JSON automation requests whose output parsed and matched the ground truth per key, reasoning enabled at a 4096-token budget.",
+   "scope": "structured-agent-v1@2026-08-03",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three repeated runs on one unit. Deterministic short tasks with closed label sets — no tool execution, no sandbox. Concurrency 1 only.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-sa-think4k-a",
+    "run-20260803-sa-think4k-a-r2",
+    "run-20260803-sa-think4k-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-think4k-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-think4k-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-sa-think4k-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/json-task-success.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36.structured.c1.task-success-think4k/",
+   "json": "https://agmind.ai/claims/strix.qwen36.structured.c1.task-success-think4k.json"
+  },
+  {
+   "id": "strix.qwen36q4.rocm.c1.itl-nothink",
+   "value": "18.7",
+   "unit": "ms/token",
+   "statement": "Median inter-token latency (client-side decode-speed proxy) for Q4_K_M on the ROCm backend.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit, reasoning disabled.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-rocm-v2-nothink-a",
+    "run-20260803-rocm-v2-nothink-a-r2",
+    "run-20260803-rocm-v2-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-rocm-v2-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-rocm-v2-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-rocm-v2-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/itl-median.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36q4.rocm.c1.itl-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36q4.rocm.c1.itl-nothink.json"
+  },
+  {
+   "id": "strix.qwen36q4.rocm.c1.task-success",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of strict-JSON automation requests whose output parsed and matched the ground truth per key, ROCm backend.",
+   "scope": "structured-agent-v1@2026-08-03",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three repeated runs on one unit, reasoning disabled.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-rocm-sa-nothink-a",
+    "run-20260803-rocm-sa-nothink-a-r2",
+    "run-20260803-rocm-sa-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-rocm-sa-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-rocm-sa-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-rocm-sa-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/json-task-success.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36q4.rocm.c1.task-success/",
+   "json": "https://agmind.ai/claims/strix.qwen36q4.rocm.c1.task-success.json"
+  },
+  {
+   "id": "strix.qwen36q4.rocm.c1.ttfa-nothink",
+   "value": "215",
+   "unit": "ms",
+   "statement": "Median client-side time to the first answer token with the reasoning block disabled, ROCm backend.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit, reasoning disabled.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-rocm-v2-nothink-a",
+    "run-20260803-rocm-v2-nothink-a-r2",
+    "run-20260803-rocm-v2-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-rocm-v2-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-rocm-v2-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-rocm-v2-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/ttfa-nothink.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36q4.rocm.c1.ttfa-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36q4.rocm.c1.ttfa-nothink.json"
+  },
+  {
+   "id": "strix.qwen36q4.vulkan.c1.itl-nothink",
+   "value": "15.9",
+   "unit": "ms/token",
+   "statement": "Median inter-token latency (client-side decode-speed proxy) for Q4_K_M on the Vulkan backend.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit, reasoning disabled.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260802-v2-nothink-a",
+    "run-20260802-v2-nothink-a-r2",
+    "run-20260802-v2-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260802-v2-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/itl-median.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36q4.vulkan.c1.itl-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36q4.vulkan.c1.itl-nothink.json"
+  },
+  {
+   "id": "strix.qwen36q8.vulkan.c1.itl-nothink",
+   "value": "18.7",
+   "unit": "ms/token",
+   "statement": "Median inter-token latency (client-side decode-speed proxy) for Q8_0 on the Vulkan backend.",
+   "scope": "interactive-assistant-v2@2026-08-02",
+   "aggregation": "median over valid requests",
+   "limitations": "Three repeated runs on one unit, reasoning disabled.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-q8-v2-nothink-a",
+    "run-20260803-q8-v2-nothink-a-r2",
+    "run-20260803-q8-v2-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-q8-v2-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-q8-v2-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-q8-v2-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/itl-median.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36q8.vulkan.c1.itl-nothink/",
+   "json": "https://agmind.ai/claims/strix.qwen36q8.vulkan.c1.itl-nothink.json"
+  },
+  {
+   "id": "strix.qwen36q8.vulkan.c1.task-success",
+   "value": "100.0",
+   "unit": "% of requests",
+   "statement": "Share of strict-JSON automation requests whose output parsed and matched the ground truth per key, Q8_0 quantization.",
+   "scope": "structured-agent-v1@2026-08-03",
+   "aggregation": "share of all issued requests",
+   "limitations": "Three repeated runs on one unit, reasoning disabled.",
+   "evidence_level": "lab_repeated",
+   "status": "active",
+   "run_ids": [
+    "run-20260803-q8-sa-nothink-a",
+    "run-20260803-q8-sa-nothink-a-r2",
+    "run-20260803-q8-sa-nothink-a-r3"
+   ],
+   "runs": [
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-q8-sa-nothink-a",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-q8-sa-nothink-a-r2",
+    "https://github.com/botAGI/agmind-lab/tree/main/runs/run-20260803-q8-sa-nothink-a-r3"
+   ],
+   "derivation_sql": "https://github.com/botAGI/agmind-lab/blob/main/catalog/claims/sql/json-task-success.sql",
+   "permalink": "https://agmind.ai/claims/strix.qwen36q8.vulkan.c1.task-success/",
+   "json": "https://agmind.ai/claims/strix.qwen36q8.vulkan.c1.task-success.json"
+  }
+ ]
+}

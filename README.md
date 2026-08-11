@@ -7,8 +7,11 @@ exactly as the harness sealed it:
 
 ```text
 runs/<run-id>/
-  manifest.json     full cell identity: system, runtime digest, model hash,
-                    workload@revision, operating settings, launch command
+  manifest.json     cell identity: system, runtime image tag, model path,
+                    workload@revision, operating settings, launch command.
+                    Runtime image DIGESTS and model artifact SHA-256 are
+                    pinned in catalog/runtimes/ and catalog/models/ — the
+                    bundle names them by catalog id.
   requests.jsonl    one record per request, including failures
   quality.jsonl     per-request quality-gate outcomes
   metrics.json      aggregates computed by the harness
@@ -25,6 +28,13 @@ fails when it does not.
 
 ## Verify a number yourself
 
+The published values themselves are snapshotted in [`claims.json`](claims.json)
+(same content as https://agmind.ai/claims.json), so verification closes offline:
+derive, then compare against the snapshot. In the SQL files, the `$runs`
+placeholder stands for the DuckDB `read_json_auto([...])` list of the claim's
+run records — `requests.jsonl` per run, or `quality.jsonl` when the claim's
+query declares `"source": "quality"`.
+
 ```sh
 # pick a claim, e.g. catalog/claims/strix.qwen36.docsession.c1.ttft-q2-32k-cache.json
 # it names run_ids and a sql file; run the SQL over those runs' records:
@@ -40,7 +50,10 @@ duckdb -c "SELECT median(ttft_ms) FROM read_json_auto(['runs/run-20260803-ds-cac
   harness and external reproduction are for:
   [agmind-bench](https://github.com/botAGI/agmind-bench).
 - Manifests record the exact launch commands, including local filesystem
-  paths on the lab machines. That is provenance, not configuration advice.
+  paths on the lab machines (node-b bundles embed its historical
+  `/home/REDACTED/agmind-models` mount; later runs use the neutral
+  `/var/lib/agmind/models`). That is provenance, not configuration advice —
+  sealed bundles are never edited retroactively, checksums included.
 
 ## License
 

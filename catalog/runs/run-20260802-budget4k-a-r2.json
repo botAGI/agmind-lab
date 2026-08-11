@@ -17,8 +17,8 @@
   "timestamp": "2026-08-02T19:50:10+00:00",
   "bench_version": "run_cell.py/0.1.0",
   "artifacts": {
-    "bundle_path": "data/runs/run-20260802-budget4k-a-r2",
-    "sha256sums": "data/runs/run-20260802-budget4k-a-r2/sha256sums.txt"
+    "bundle_path": "runs/run-20260802-budget4k-a-r2",
+    "sha256sums": "runs/run-20260802-budget4k-a-r2/sha256sums.txt"
   },
   "evidence_gaps": [
     "telemetry_not_captured",
