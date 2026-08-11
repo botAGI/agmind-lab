@@ -1,29 +1,30 @@
 {
-  "claim_id": "strix.gemma4.longctx.c1.control-success",
-  "statement": "Share of unanswerable-control requests where the model admitted the answer was absent instead of fabricating one.",
-  "run_ids": [
-    "run-20260803-gm-lc-a",
-    "run-20260803-gm-lc-a-r2",
-    "run-20260803-gm-lc-a-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/control-success.sql",
-    "source": "quality"
-  },
-  "display": {
-    "unit": "% of requests",
-    "aggregation": "share of all control requests",
-    "precision": 1
-  },
-  "scope": {
-    "workload": "long-context-v1",
-    "workload_revision": "2026-08-03"
-  },
-  "limitations": [
-    "Three repeated runs on one unit.",
-    "Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family."
-  ],
-  "evidence_level": "lab_repeated",
-  "status": "active"
+ "claim_id": "strix.gemma4.longctx.c1.control-success",
+ "statement": "Share of unanswerable-control requests answered with an explicit admission that the answer is absent. Every failed control returned an EMPTY answer — the reasoning pass consumed the token budget before any text was produced; no run fabricated a code.",
+ "run_ids": [
+  "run-20260803-gm-lc-a",
+  "run-20260803-gm-lc-a-r2",
+  "run-20260803-gm-lc-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/control-success.sql",
+  "source": "quality"
+ },
+ "display": {
+  "unit": "% of requests",
+  "aggregation": "share of all control requests",
+  "precision": 1
+ },
+ "scope": {
+  "workload": "long-context-v1",
+  "workload_revision": "2026-08-03"
+ },
+ "limitations": [
+  "Three repeated runs on one unit.",
+  "Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family.",
+  "The failed controls are empty answers under the 1024-token budget in the default reasoning mode, not fabrications — the distinction is visible per-request in quality.jsonl."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
 }
