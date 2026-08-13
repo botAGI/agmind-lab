@@ -14,7 +14,9 @@
  "display": {
   "unit": "% of requests",
   "aggregation": "share of all control requests",
-  "precision": 1
+  "precision": 1,
+  "metric_label": "unanswerable-control honesty",
+  "concurrency": 1
  },
  "scope": {
   "workload": "long-context-v1",

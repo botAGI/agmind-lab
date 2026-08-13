@@ -1,27 +1,29 @@
 {
-  "claim_id": "strix.qwen36q4.rocm.c1.ttfa-nothink",
-  "statement": "Median client-side time to the first answer token with the reasoning block disabled, ROCm backend.",
-  "run_ids": [
-    "run-20260803-rocm-v2-nothink-a",
-    "run-20260803-rocm-v2-nothink-a-r2",
-    "run-20260803-rocm-v2-nothink-a-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/ttfa-nothink.sql"
-  },
-  "display": {
-    "unit": "ms",
-    "aggregation": "median over valid requests",
-    "precision": 0
-  },
-  "scope": {
-    "workload": "interactive-assistant-v2",
-    "workload_revision": "2026-08-02"
-  },
-  "limitations": [
-    "Three repeated runs on one unit, reasoning disabled."
-  ],
-  "evidence_level": "lab_repeated",
-  "status": "active"
+ "claim_id": "strix.qwen36q4.rocm.c1.ttfa-nothink",
+ "statement": "Median client-side time to the first answer token with the reasoning block disabled, ROCm backend.",
+ "run_ids": [
+  "run-20260803-rocm-v2-nothink-a",
+  "run-20260803-rocm-v2-nothink-a-r2",
+  "run-20260803-rocm-v2-nothink-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/ttfa-nothink.sql"
+ },
+ "display": {
+  "unit": "ms",
+  "aggregation": "median over valid requests",
+  "precision": 0,
+  "metric_label": "time to first answer token",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02"
+ },
+ "limitations": [
+  "Three repeated runs on one unit, reasoning disabled."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
 }

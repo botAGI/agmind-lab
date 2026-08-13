@@ -1,34 +1,36 @@
 {
-  "claim_id": "strix.qwen36.longctx.c1.control-success",
-  "statement": "Share of unanswerable-control requests where the model admitted the answer was absent from the document instead of fabricating one, with a distractor fact present.",
-  "run_ids": [
-    "run-20260803-lc-nothink-a",
-    "run-20260803-lc-nothink-a-r2",
-    "run-20260803-lc-nothink-a-r3",
-    "run-20260805-lc-nothink-b",
-    "run-20260805-lc-nothink-b-r2",
-    "run-20260805-lc-nothink-b-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/control-success.sql",
-    "source": "quality"
-  },
-  "display": {
-    "unit": "% of requests",
-    "aggregation": "share of all control requests",
-    "precision": 1
-  },
-  "scope": {
-    "workload": "long-context-v1",
-    "workload_revision": "2026-08-03",
-    "comparison_class": "controlled"
-  },
-  "limitations": [
-    "Six runs across two commercially identical units; the three 2026-08-05 runs re-measured the same cells under the corrected decline gate (errata 2026-08-05).",
-    "Grounding check plus marker matching — a model could still decline in wording the marker list does not contain; the gate is declared brittle in the methodology.",
-    "Synthetic controls with one distractor per document — not a general hallucination rate."
-  ],
-  "evidence_level": "lab_unit_replicated",
-  "status": "active"
+ "claim_id": "strix.qwen36.longctx.c1.control-success",
+ "statement": "Share of unanswerable-control requests where the model admitted the answer was absent from the document instead of fabricating one, with a distractor fact present.",
+ "run_ids": [
+  "run-20260803-lc-nothink-a",
+  "run-20260803-lc-nothink-a-r2",
+  "run-20260803-lc-nothink-a-r3",
+  "run-20260805-lc-nothink-b",
+  "run-20260805-lc-nothink-b-r2",
+  "run-20260805-lc-nothink-b-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/control-success.sql",
+  "source": "quality"
+ },
+ "display": {
+  "unit": "% of requests",
+  "aggregation": "share of all control requests",
+  "precision": 1,
+  "metric_label": "unanswerable-control honesty",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "long-context-v1",
+  "workload_revision": "2026-08-03",
+  "comparison_class": "controlled"
+ },
+ "limitations": [
+  "Six runs across two commercially identical units; the three 2026-08-05 runs re-measured the same cells under the corrected decline gate (errata 2026-08-05).",
+  "Grounding check plus marker matching — a model could still decline in wording the marker list does not contain; the gate is declared brittle in the methodology.",
+  "Synthetic controls with one distractor per document — not a general hallucination rate."
+ ],
+ "evidence_level": "lab_unit_replicated",
+ "status": "active"
 }

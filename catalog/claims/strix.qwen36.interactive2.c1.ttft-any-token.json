@@ -1,43 +1,45 @@
 {
-  "claim_id": "strix.qwen36.interactive2.c1.ttft-any-token",
-  "statement": "Median client-side time to the first streamed token of any kind, across all three operating settings on the human-task corpus.",
-  "run_ids": [
-    "run-20260802-v2-nothink-a",
-    "run-20260802-v2-nothink-a-r2",
-    "run-20260802-v2-nothink-a-r3",
-    "run-20260802-v2-budget4k-a",
-    "run-20260802-v2-budget4k-a-r2",
-    "run-20260802-v2-budget4k-a-r3",
-    "run-20260802-v2-budget1k-a",
-    "run-20260802-v2-budget1k-a-r2",
-    "run-20260802-v2-budget1k-a-r3",
-    "run-20260803-v2-nothink-b",
-    "run-20260803-v2-nothink-b-r2",
-    "run-20260803-v2-nothink-b-r3",
-    "run-20260803-v2-budget1k-b",
-    "run-20260803-v2-budget1k-b-r2",
-    "run-20260803-v2-budget1k-b-r3",
-    "run-20260803-v2-budget4k-b",
-    "run-20260803-v2-budget4k-b-r2",
-    "run-20260803-v2-budget4k-b-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/ttft-any-token.sql"
-  },
-  "display": {
-    "unit": "ms",
-    "aggregation": "median over all valid requests of three cells",
-    "precision": 0
-  },
-  "scope": {
-    "workload": "interactive-assistant-v2",
-    "workload_revision": "2026-08-02",
-    "comparison_class": "controlled"
-  },
-  "limitations": [
-    "Nine runs across three cells across two commercially identical units — repeated, not unit-replicated."
-  ],
-  "evidence_level": "lab_unit_replicated",
-  "status": "active"
+ "claim_id": "strix.qwen36.interactive2.c1.ttft-any-token",
+ "statement": "Median client-side time to the first streamed token of any kind, across all three operating settings on the human-task corpus.",
+ "run_ids": [
+  "run-20260802-v2-nothink-a",
+  "run-20260802-v2-nothink-a-r2",
+  "run-20260802-v2-nothink-a-r3",
+  "run-20260802-v2-budget4k-a",
+  "run-20260802-v2-budget4k-a-r2",
+  "run-20260802-v2-budget4k-a-r3",
+  "run-20260802-v2-budget1k-a",
+  "run-20260802-v2-budget1k-a-r2",
+  "run-20260802-v2-budget1k-a-r3",
+  "run-20260803-v2-nothink-b",
+  "run-20260803-v2-nothink-b-r2",
+  "run-20260803-v2-nothink-b-r3",
+  "run-20260803-v2-budget1k-b",
+  "run-20260803-v2-budget1k-b-r2",
+  "run-20260803-v2-budget1k-b-r3",
+  "run-20260803-v2-budget4k-b",
+  "run-20260803-v2-budget4k-b-r2",
+  "run-20260803-v2-budget4k-b-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/ttft-any-token.sql"
+ },
+ "display": {
+  "unit": "ms",
+  "aggregation": "median over all valid requests of three cells",
+  "precision": 0,
+  "metric_label": "time to the first token of any output",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02",
+  "comparison_class": "controlled"
+ },
+ "limitations": [
+  "Nine runs across three cells across two commercially identical units — repeated, not unit-replicated."
+ ],
+ "evidence_level": "lab_unit_replicated",
+ "status": "active"
 }

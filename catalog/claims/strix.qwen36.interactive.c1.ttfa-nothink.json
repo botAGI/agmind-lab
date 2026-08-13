@@ -1,29 +1,31 @@
 {
-  "claim_id": "strix.qwen36.interactive.c1.ttfa-nothink",
-  "statement": "With the reasoning block disabled, the first answer token arrives a median of this many milliseconds after the request — the answer starts immediately instead of after the reasoning pass.",
-  "run_ids": [
-    "run-20260802-nothink-a",
-    "run-20260802-nothink-a-r2",
-    "run-20260802-nothink-a-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/ttfa-nothink.sql"
-  },
-  "display": {
-    "unit": "ms",
-    "aggregation": "median over valid requests",
-    "precision": 0
-  },
-  "scope": {
-    "workload": "interactive-assistant-v1",
-    "workload_revision": "2026-08-02"
-  },
-  "limitations": [
-    "Three repeated runs on one unit.",
-    "Disabling reasoning is an operating setting; answer quality under it was gated only for format, language and repetition.",
-    "Concurrency 1 only."
-  ],
-  "evidence_level": "lab_repeated",
-  "status": "active"
+ "claim_id": "strix.qwen36.interactive.c1.ttfa-nothink",
+ "statement": "With the reasoning block disabled, the first answer token arrives a median of this many milliseconds after the request — the answer starts immediately instead of after the reasoning pass.",
+ "run_ids": [
+  "run-20260802-nothink-a",
+  "run-20260802-nothink-a-r2",
+  "run-20260802-nothink-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/ttfa-nothink.sql"
+ },
+ "display": {
+  "unit": "ms",
+  "aggregation": "median over valid requests",
+  "precision": 0,
+  "metric_label": "time to first answer token",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v1",
+  "workload_revision": "2026-08-02"
+ },
+ "limitations": [
+  "Three repeated runs on one unit.",
+  "Disabling reasoning is an operating setting; answer quality under it was gated only for format, language and repetition.",
+  "Concurrency 1 only."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
 }

@@ -1,31 +1,33 @@
 {
-  "claim_id": "strix.qwen36.interactive2.c1.completion-nothink",
-  "statement": "Share of everyday requests that completed with a non-empty answer with the reasoning block disabled.",
-  "run_ids": [
-    "run-20260802-v2-nothink-a",
-    "run-20260802-v2-nothink-a-r2",
-    "run-20260802-v2-nothink-a-r3",
-    "run-20260803-v2-nothink-b",
-    "run-20260803-v2-nothink-b-r2",
-    "run-20260803-v2-nothink-b-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/completion-share.sql"
-  },
-  "display": {
-    "unit": "% of requests",
-    "aggregation": "share of all issued requests",
-    "precision": 1
-  },
-  "scope": {
-    "workload": "interactive-assistant-v2",
-    "workload_revision": "2026-08-02",
-    "comparison_class": "controlled"
-  },
-  "limitations": [
-    "Six repeated runs across two commercially identical units."
-  ],
-  "evidence_level": "lab_unit_replicated",
-  "status": "active"
+ "claim_id": "strix.qwen36.interactive2.c1.completion-nothink",
+ "statement": "Share of everyday requests that completed with a non-empty answer with the reasoning block disabled.",
+ "run_ids": [
+  "run-20260802-v2-nothink-a",
+  "run-20260802-v2-nothink-a-r2",
+  "run-20260802-v2-nothink-a-r3",
+  "run-20260803-v2-nothink-b",
+  "run-20260803-v2-nothink-b-r2",
+  "run-20260803-v2-nothink-b-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/completion-share.sql"
+ },
+ "display": {
+  "unit": "% of requests",
+  "aggregation": "share of all issued requests",
+  "precision": 1,
+  "metric_label": "request completion",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02",
+  "comparison_class": "controlled"
+ },
+ "limitations": [
+  "Six repeated runs across two commercially identical units."
+ ],
+ "evidence_level": "lab_unit_replicated",
+ "status": "active"
 }

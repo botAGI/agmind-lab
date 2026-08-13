@@ -1,29 +1,31 @@
 {
-  "claim_id": "strix.qwen36.endurance.c4.itl-drift-180m",
-  "statement": "Relative change of the median inter-token latency between the first five minutes and minutes 175-180 of a continuous 3-hour closed-loop pass, across both units.",
-  "run_ids": [
-    "run-20260803-end-c4-a",
-    "run-20260803-end-c4-b"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/itl-drift-180m.sql"
-  },
-  "display": {
-    "unit": "%",
-    "aggregation": "last window vs first window, pooled over both units",
-    "precision": 1
-  },
-  "scope": {
-    "workload": "endurance-30m-v1",
-    "workload_revision": "2026-08-03",
-    "comparison_class": "controlled"
-  },
-  "limitations": [
-    "One 3-hour pass per unit — the pattern reproduced on both commercially identical units, but repeats within a unit are pending.",
-    "Closed-loop concurrency 4, reasoning disabled, this corpus — not a general thermals verdict.",
-    "Ambient not instrumented; die temperatures documented in the run notes."
-  ],
-  "evidence_level": "lab_single_run",
-  "status": "active"
+ "claim_id": "strix.qwen36.endurance.c4.itl-drift-180m",
+ "statement": "Relative change of the median inter-token latency between the first five minutes and minutes 175-180 of a continuous 3-hour closed-loop pass, across both units.",
+ "run_ids": [
+  "run-20260803-end-c4-a",
+  "run-20260803-end-c4-b"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/itl-drift-180m.sql"
+ },
+ "display": {
+  "unit": "%",
+  "aggregation": "last window vs first window, pooled over both units",
+  "precision": 1,
+  "metric_label": "decode-pace drift over three hours",
+  "concurrency": 4
+ },
+ "scope": {
+  "workload": "endurance-30m-v1",
+  "workload_revision": "2026-08-03",
+  "comparison_class": "controlled"
+ },
+ "limitations": [
+  "One 3-hour pass per unit — the pattern reproduced on both commercially identical units, but repeats within a unit are pending.",
+  "Closed-loop concurrency 4, reasoning disabled, this corpus — not a general thermals verdict.",
+  "Ambient not instrumented; die temperatures documented in the run notes."
+ ],
+ "evidence_level": "lab_single_run",
+ "status": "active"
 }

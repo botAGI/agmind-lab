@@ -1,27 +1,29 @@
 {
-  "claim_id": "strix.qwen36.docsession.c1.ttft-q2-32k-nocache",
-  "statement": "Median time to first token for the second question over the same 32k-token document with the prompt cache disabled — the full prefill is paid again.",
-  "run_ids": [
-    "run-20260803-ds-nocache-a",
-    "run-20260803-ds-nocache-a-r2",
-    "run-20260803-ds-nocache-a-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/ttft-ds-en-32k-q2.sql"
-  },
-  "display": {
-    "unit": "ms",
-    "aggregation": "median over valid requests for this item",
-    "precision": 0
-  },
-  "scope": {
-    "workload": "doc-session-v1",
-    "workload_revision": "2026-08-03"
-  },
-  "limitations": [
-    "Three repeated runs on one unit, reasoning disabled, single stream."
-  ],
-  "evidence_level": "lab_repeated",
-  "status": "active"
+ "claim_id": "strix.qwen36.docsession.c1.ttft-q2-32k-nocache",
+ "statement": "Median time to first token for the second question over the same 32k-token document with the prompt cache disabled — the full prefill is paid again.",
+ "run_ids": [
+  "run-20260803-ds-nocache-a",
+  "run-20260803-ds-nocache-a-r2",
+  "run-20260803-ds-nocache-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/ttft-ds-en-32k-q2.sql"
+ },
+ "display": {
+  "unit": "ms",
+  "aggregation": "median over valid requests for this item",
+  "precision": 0,
+  "metric_label": "time to first token, second question with prompt cache off",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "doc-session-v1",
+  "workload_revision": "2026-08-03"
+ },
+ "limitations": [
+  "Three repeated runs on one unit, reasoning disabled, single stream."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
 }

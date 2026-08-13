@@ -1,28 +1,30 @@
 {
-  "claim_id": "strix.gemma4.interactive2.c1.ttfa-default",
-  "statement": "Median client-side time to the first token of the actual answer in the default operating mode (reasoning streams first).",
-  "run_ids": [
-    "run-20260803-gm-v2-a",
-    "run-20260803-gm-v2-a-r2",
-    "run-20260803-gm-v2-a-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/ttfa-thinking-1k.sql"
-  },
-  "display": {
-    "unit": "ms",
-    "aggregation": "median over answered requests",
-    "precision": 0
-  },
-  "scope": {
-    "workload": "interactive-assistant-v2",
-    "workload_revision": "2026-08-02"
-  },
-  "limitations": [
-    "Three repeated runs on one unit.",
-    "Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family."
-  ],
-  "evidence_level": "lab_repeated",
-  "status": "active"
+ "claim_id": "strix.gemma4.interactive2.c1.ttfa-default",
+ "statement": "Median client-side time to the first token of the actual answer in the default operating mode (reasoning streams first).",
+ "run_ids": [
+  "run-20260803-gm-v2-a",
+  "run-20260803-gm-v2-a-r2",
+  "run-20260803-gm-v2-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/ttfa-thinking-1k.sql"
+ },
+ "display": {
+  "unit": "ms",
+  "aggregation": "median over answered requests",
+  "precision": 0,
+  "metric_label": "time to first answer token in default mode",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02"
+ },
+ "limitations": [
+  "Three repeated runs on one unit.",
+  "Default operating mode of the model (reasoning emitted); disabling reasoning via the chat template was not tested for this model family."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
 }

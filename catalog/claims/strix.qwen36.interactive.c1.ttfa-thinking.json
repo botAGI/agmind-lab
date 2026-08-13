@@ -1,29 +1,31 @@
 {
-  "claim_id": "strix.qwen36.interactive.c1.ttfa-thinking",
-  "statement": "With the reasoning block enabled, the first token of the actual answer arrives a median of this many milliseconds after the request — two orders of magnitude later than the conventional time-to-first-token figure.",
-  "run_ids": [
-    "run-20260802-budget4k-a",
-    "run-20260802-budget4k-a-r2",
-    "run-20260802-budget4k-a-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/ttfa-thinking-1k.sql"
-  },
-  "display": {
-    "unit": "ms",
-    "aggregation": "median over valid requests",
-    "precision": 0
-  },
-  "scope": {
-    "workload": "interactive-assistant-v1",
-    "workload_revision": "2026-08-02"
-  },
-  "limitations": [
-    "Three repeated runs on one unit — diagnostic depth, not a cross-unit qualification.",
-    "Token budget 4096; a smaller budget changes the outcome entirely.",
-    "Concurrency 1 only."
-  ],
-  "evidence_level": "lab_repeated",
-  "status": "active"
+ "claim_id": "strix.qwen36.interactive.c1.ttfa-thinking",
+ "statement": "With the reasoning block enabled, the first token of the actual answer arrives a median of this many milliseconds after the request — two orders of magnitude later than the conventional time-to-first-token figure.",
+ "run_ids": [
+  "run-20260802-budget4k-a",
+  "run-20260802-budget4k-a-r2",
+  "run-20260802-budget4k-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/ttfa-thinking-1k.sql"
+ },
+ "display": {
+  "unit": "ms",
+  "aggregation": "median over valid requests",
+  "precision": 0,
+  "metric_label": "time to first answer token with reasoning on",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v1",
+  "workload_revision": "2026-08-02"
+ },
+ "limitations": [
+  "Three repeated runs on one unit — diagnostic depth, not a cross-unit qualification.",
+  "Token budget 4096; a smaller budget changes the outcome entirely.",
+  "Concurrency 1 only."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
 }

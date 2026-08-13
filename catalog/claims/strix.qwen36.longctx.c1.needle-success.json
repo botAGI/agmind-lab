@@ -1,29 +1,31 @@
 {
-  "claim_id": "strix.qwen36.longctx.c1.needle-success",
-  "statement": "Share of requests where the model retrieved a synthetic fact embedded at mid-document, across a 2k-32k-token context ladder in EN and RU.",
-  "run_ids": [
-    "run-20260803-lc-nothink-a",
-    "run-20260803-lc-nothink-a-r2",
-    "run-20260803-lc-nothink-a-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/needle-success.sql",
-    "source": "quality"
-  },
-  "display": {
-    "unit": "% of requests",
-    "aggregation": "share of all needle requests",
-    "precision": 1
-  },
-  "scope": {
-    "workload": "long-context-v1",
-    "workload_revision": "2026-08-03"
-  },
-  "limitations": [
-    "Three repeated runs on one unit, reasoning disabled.",
-    "Synthetic needle retrieval at a fixed ~50% depth — not comprehension; tested to 32k tokens, no claim beyond."
-  ],
-  "evidence_level": "lab_repeated",
-  "status": "active"
+ "claim_id": "strix.qwen36.longctx.c1.needle-success",
+ "statement": "Share of requests where the model retrieved a synthetic fact embedded at mid-document, across a 2k-32k-token context ladder in EN and RU.",
+ "run_ids": [
+  "run-20260803-lc-nothink-a",
+  "run-20260803-lc-nothink-a-r2",
+  "run-20260803-lc-nothink-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/needle-success.sql",
+  "source": "quality"
+ },
+ "display": {
+  "unit": "% of requests",
+  "aggregation": "share of all needle requests",
+  "precision": 1,
+  "metric_label": "needle retrieval success",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "long-context-v1",
+  "workload_revision": "2026-08-03"
+ },
+ "limitations": [
+  "Three repeated runs on one unit, reasoning disabled.",
+  "Synthetic needle retrieval at a fixed ~50% depth — not comprehension; tested to 32k tokens, no claim beyond."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
 }

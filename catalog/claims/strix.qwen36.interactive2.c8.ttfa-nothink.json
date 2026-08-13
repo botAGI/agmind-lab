@@ -1,29 +1,31 @@
 {
-  "claim_id": "strix.qwen36.interactive2.c8.ttfa-nothink",
-  "statement": "Median client-side time to the first answer token with the reasoning block disabled, while 8 closed-loop streams run concurrently on the unit (each request measured from its own client).",
-  "run_ids": [
-    "run-20260803-v2-c8-nothink-a",
-    "run-20260803-v2-c8-nothink-a-r2",
-    "run-20260803-v2-c8-nothink-a-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/ttfa-nothink.sql"
-  },
-  "display": {
-    "unit": "ms",
-    "aggregation": "median over valid requests",
-    "precision": 0
-  },
-  "scope": {
-    "workload": "interactive-assistant-v2",
-    "workload_revision": "2026-08-02"
-  },
-  "limitations": [
-    "Three repeated runs on one unit.",
-    "Closed-loop concurrency 8 — not an arrival-rate/SLO capacity claim.",
-    "Context split across server slots (8192 per slot)."
-  ],
-  "evidence_level": "lab_repeated",
-  "status": "active"
+ "claim_id": "strix.qwen36.interactive2.c8.ttfa-nothink",
+ "statement": "Median client-side time to the first answer token with the reasoning block disabled, while 8 closed-loop streams run concurrently on the unit (each request measured from its own client).",
+ "run_ids": [
+  "run-20260803-v2-c8-nothink-a",
+  "run-20260803-v2-c8-nothink-a-r2",
+  "run-20260803-v2-c8-nothink-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/ttfa-nothink.sql"
+ },
+ "display": {
+  "unit": "ms",
+  "aggregation": "median over valid requests",
+  "precision": 0,
+  "metric_label": "time to first answer token",
+  "concurrency": 8
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02"
+ },
+ "limitations": [
+  "Three repeated runs on one unit.",
+  "Closed-loop concurrency 8 — not an arrival-rate/SLO capacity claim.",
+  "Context split across server slots (8192 per slot)."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
 }

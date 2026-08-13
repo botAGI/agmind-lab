@@ -1,27 +1,29 @@
 {
-  "claim_id": "strix.qwen36q4.vulkan.c1.itl-nothink",
-  "statement": "Median inter-token latency (client-side decode-speed proxy) for Q4_K_M on the Vulkan backend.",
-  "run_ids": [
-    "run-20260802-v2-nothink-a",
-    "run-20260802-v2-nothink-a-r2",
-    "run-20260802-v2-nothink-a-r3"
-  ],
-  "query": {
-    "engine": "duckdb",
-    "sql_file": "catalog/claims/sql/itl-median.sql"
-  },
-  "display": {
-    "unit": "ms/token",
-    "aggregation": "median over valid requests",
-    "precision": 1
-  },
-  "scope": {
-    "workload": "interactive-assistant-v2",
-    "workload_revision": "2026-08-02"
-  },
-  "limitations": [
-    "Three repeated runs on one unit, reasoning disabled."
-  ],
-  "evidence_level": "lab_repeated",
-  "status": "active"
+ "claim_id": "strix.qwen36q4.vulkan.c1.itl-nothink",
+ "statement": "Median inter-token latency (client-side decode-speed proxy) for Q4_K_M on the Vulkan backend.",
+ "run_ids": [
+  "run-20260802-v2-nothink-a",
+  "run-20260802-v2-nothink-a-r2",
+  "run-20260802-v2-nothink-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/itl-median.sql"
+ },
+ "display": {
+  "unit": "ms/token",
+  "aggregation": "median over valid requests",
+  "precision": 1,
+  "metric_label": "inter-token latency",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02"
+ },
+ "limitations": [
+  "Three repeated runs on one unit, reasoning disabled."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
 }
