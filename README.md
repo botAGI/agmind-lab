@@ -26,6 +26,20 @@ query; re-running the query against the named runs' `requests.jsonl` or
 `quality.jsonl` must reproduce the published value exactly. The site's CI
 fails when it does not.
 
+
+## Headline results (from the sealed evidence)
+
+Measured on **AMD Ryzen AI Max+ 395 / Radeon 8060S (gfx1151, Strix Halo)**, llama.cpp pinned by image digest, Qwen3.6-35B-A3B pinned by artifact hash — every number re-derived from raw run records in CI:
+
+| Question | Measured answer |
+| --- | --- |
+| llama.cpp **Vulkan vs ROCm** decode | 15.9 vs 18.7 ms/token ([claim](https://agmind.ai/compare/llamacpp-vulkan-vs-rocm-strix-halo/)) |
+| **Prompt cache**: 2nd question over a 32k doc | 860 ms vs 33,728 ms cache off ([claim](https://agmind.ai/compare/prompt-cache-on-vs-off-doc-session/)) |
+| **Reasoning on vs off**, time to first answer token | 20,191 ms vs 210 ms at equal task success ([claim](https://agmind.ai/compare/thinking-vs-no-thinking-qwen36/)) |
+| **Concurrency ladder** c1/c4/c8, first answer token | 210 / 338 / 865 ms, 100% completion ([report](https://agmind.ai/reports/concurrency-capacity-strix-halo/)) |
+
+Full table of all 40 claims: [RESULTS.md](RESULTS.md) · machine-readable: [claims.json](https://agmind.ai/claims.json)
+
 ## Verify a number yourself
 
 The published values themselves are snapshotted in [`claims.json`](claims.json)
