@@ -1,0 +1,35 @@
+{
+ "claim_id": "strix.qwen36.interactive2.c1.ttfa-nothink-spread",
+ "statement": "Spread between the per-run medians of client-side time to the first answer token, reasoning block disabled, across the listed runs and units: the highest run median minus the lowest. A repeatability indicator for this cell, not a variance model.",
+ "run_ids": [
+  "run-20260802-v2-nothink-a",
+  "run-20260802-v2-nothink-a-r2",
+  "run-20260802-v2-nothink-a-r3",
+  "run-20260803-v2-nothink-b",
+  "run-20260803-v2-nothink-b-r2",
+  "run-20260803-v2-nothink-b-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/ttfa-run-spread.sql"
+ },
+ "display": {
+  "unit": "ms",
+  "aggregation": "highest minus lowest per-run median over valid requests, across the listed runs",
+  "precision": 0,
+  "metric_label": "run-to-run spread of the median time to first answer token",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02",
+  "comparison_class": "controlled"
+ },
+ "limitations": [
+  "Three repeated runs across two commercially identical units — six per-run medians in total, so the spread is a range over a small sample, not a confidence interval.",
+  "Pools unit-to-unit and repeat-to-repeat differences into one number; it does not separate the two.",
+  "Each run has 16 corpus items, so a single per-run median moves with one or two requests."
+ ],
+ "evidence_level": "lab_unit_replicated",
+ "status": "active"
+}

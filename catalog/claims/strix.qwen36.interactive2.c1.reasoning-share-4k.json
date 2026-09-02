@@ -1,0 +1,35 @@
+{
+ "claim_id": "strix.qwen36.interactive2.c1.reasoning-share-4k",
+ "statement": "Median share of the generated output that the model spent on the reasoning block rather than on the visible answer, counted in characters, with reasoning enabled at a 4096-token budget, human-task corpus.",
+ "run_ids": [
+  "run-20260802-v2-budget4k-a",
+  "run-20260802-v2-budget4k-a-r2",
+  "run-20260802-v2-budget4k-a-r3",
+  "run-20260803-v2-budget4k-b",
+  "run-20260803-v2-budget4k-b-r2",
+  "run-20260803-v2-budget4k-b-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/reasoning-share-4k.sql"
+ },
+ "display": {
+  "unit": "%",
+  "aggregation": "median over valid requests of reasoning characters as a share of all output characters",
+  "precision": 1,
+  "metric_label": "share of output characters spent on reasoning",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02",
+  "comparison_class": "controlled"
+ },
+ "limitations": [
+  "Three repeated runs across two commercially identical units — diagnostic depth, not a cross-unit qualification.",
+  "Counted in characters, not tokens: reasoning and answer text tokenize differently, so this is a proxy for how the token budget was spent, not the spend itself.",
+  "Requests whose reasoning consumed the whole budget and left no answer are excluded here and counted by the answerless claim at the same 4096-token budget, which reads the same six runs — read the two together."
+ ],
+ "evidence_level": "lab_unit_replicated",
+ "status": "active"
+}

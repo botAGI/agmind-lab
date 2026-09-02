@@ -1,0 +1,33 @@
+{
+ "claim_id": "strix.qwen36.interactive2.c4.ttfa-p95-nothink",
+ "statement": "95th-percentile client-side time to the first answer token with the reasoning block disabled, while 4 closed-loop streams run concurrently on the unit (each request measured from its own client) — the slow tail of the same requests behind the median claim.",
+ "run_ids": [
+  "run-20260803-v2-c4-nothink-a",
+  "run-20260803-v2-c4-nothink-a-r2",
+  "run-20260803-v2-c4-nothink-a-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/ttfa-p95-nothink.sql"
+ },
+ "display": {
+  "unit": "ms",
+  "aggregation": "95th percentile over valid requests, interpolated",
+  "precision": 0,
+  "metric_label": "time to first answer token, 95th percentile",
+  "concurrency": 4
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02"
+ },
+ "limitations": [
+  "Three repeated runs on one unit.",
+  "Closed-loop concurrency 4 — not an arrival-rate/SLO capacity claim.",
+  "Context split across server slots (8192 per slot).",
+  "Each run has 16 corpus items, so even pooled across the listed runs the 95th percentile rests on a handful of the slowest requests — a coarse tail statistic, not a tail-latency model.",
+  "Failed requests carry no answer-token time and are outside this statistic; the completion-share claim on the same runs accounts for them."
+ ],
+ "evidence_level": "lab_repeated",
+ "status": "active"
+}

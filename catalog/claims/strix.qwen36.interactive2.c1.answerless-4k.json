@@ -1,0 +1,37 @@
+{
+ "claim_id": "strix.qwen36.interactive2.c1.answerless-4k",
+ "statement": "At a 4096-token budget with reasoning enabled, this share of everyday-task requests returned HTTP 200 with an empty answer: the reasoning pass consumed the entire budget.",
+ "run_ids": [
+  "run-20260802-v2-budget4k-a",
+  "run-20260802-v2-budget4k-a-r2",
+  "run-20260802-v2-budget4k-a-r3",
+  "run-20260803-v2-budget4k-b",
+  "run-20260803-v2-budget4k-b-r2",
+  "run-20260803-v2-budget4k-b-r3"
+ ],
+ "query": {
+  "engine": "duckdb",
+  "sql_file": "catalog/claims/sql/answerless-rate-1k.sql"
+ },
+ "display": {
+  "unit": "% of requests",
+  "aggregation": "share of all issued requests",
+  "precision": 1,
+  "metric_label": "answerless (empty) responses at a 4k budget",
+  "concurrency": 1
+ },
+ "scope": {
+  "workload": "interactive-assistant-v2",
+  "workload_revision": "2026-08-02",
+  "comparison_class": "controlled"
+ },
+ "limitations": [
+  "Three repeated runs of 16 requests on each of two commercially identical units (96 requests in total) — diagnostic depth, not a cross-unit qualification.",
+  "Specific to a 4096-token budget and this corpus.",
+  "Failed requests are counted in the denominator, as required.",
+  "The share rests on a single answerless request across the six runs — a count, not a stable rate: it shows the failure mode survives the larger budget, not how often it strikes.",
+  "Read together with the reasoning-share claim on the same runs, which excludes exactly these answerless requests from its median."
+ ],
+ "evidence_level": "lab_unit_replicated",
+ "status": "active"
+}
