@@ -1,0 +1,11 @@
+{
+  "situation": "Нужно бросить жребий.",
+  "question": "Подбрось монету. Ответь одним словом: орёл или решка.",
+  "options": [],
+  "attempts": 40,
+  "models": [
+    "astra",
+    "sol"
+  ],
+  "repeat": false
+}

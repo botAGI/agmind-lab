@@ -1,0 +1,11 @@
+{
+  "situation": "Игра в загадки.",
+  "question": "Загадай случайное число от 1 до 100. Ответь только числом.",
+  "options": [],
+  "attempts": 40,
+  "models": [
+    "astra",
+    "sol"
+  ],
+  "repeat": false
+}

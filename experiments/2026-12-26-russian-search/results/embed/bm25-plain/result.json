@@ -1,0 +1,12 @@
+{
+ "model": "bm25-plain",
+ "params_m": 0,
+ "hit@1": 0.196217,
+ "recall@10": 0.373248,
+ "recall@50": 0.539927,
+ "ndcg@10": 0.271098,
+ "mrr@10": 0.284053,
+ "index_docs_per_s": 37210,
+ "query_ms_mean": 1.022,
+ "lib": "bm25s 0.3.17, no stemming"
+}

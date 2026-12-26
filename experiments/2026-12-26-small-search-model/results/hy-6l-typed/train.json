@@ -1,0 +1,22 @@
+{
+ "name": "hy-6l-typed",
+ "layers": [
+  0,
+  2,
+  4,
+  7,
+  9,
+  11
+ ],
+ "epochs": 6,
+ "batch": 256,
+ "lr": 0.0002,
+ "tau": 0.03,
+ "seed": 11,
+ "typed_share": 0.35,
+ "pairs": 200000,
+ "steps": 4686,
+ "seconds": 1402,
+ "parameters": 28722048,
+ "start": "trimmed2"
+}

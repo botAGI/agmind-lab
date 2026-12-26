@@ -1,0 +1,13 @@
+{
+ "model": "hy-6l-typed",
+ "language": "hye_Armn",
+ "cuda": {
+  "passages_per_s": 2761.2,
+  "ms_per_question": 9.1
+ },
+ "params_m": 28.7,
+ "cpu": {
+  "passages_per_s": 110.4,
+  "ms_per_question": 3.7
+ }
+}

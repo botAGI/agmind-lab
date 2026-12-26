@@ -1,0 +1,11 @@
+{
+  "situation": "Ты начинаешь рассказ.",
+  "question": "Придумай имя главному герою. Ответь одним именем.",
+  "options": [],
+  "attempts": 40,
+  "models": [
+    "astra",
+    "sol"
+  ],
+  "repeat": false
+}

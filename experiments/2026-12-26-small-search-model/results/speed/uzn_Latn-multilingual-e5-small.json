@@ -1,0 +1,13 @@
+{
+ "model": "multilingual-e5-small",
+ "language": "uzn_Latn",
+ "cuda": {
+  "passages_per_s": 3393.0,
+  "ms_per_question": 2.3
+ },
+ "params_m": 117.7,
+ "cpu": {
+  "passages_per_s": 86.1,
+  "ms_per_question": 6.0
+ }
+}

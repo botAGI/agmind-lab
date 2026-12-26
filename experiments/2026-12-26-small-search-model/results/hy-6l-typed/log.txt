@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6206.67it/s]
+hy-6l-typed | layers 6 | parameters, M 28.7 | steps 4686
+  epoch 1/6 step 781 loss 2.2932 233 s, peak 9.3 GiB
+  epoch 2/6 step 1562 loss 1.8310 468 s, peak 9.3 GiB
+  epoch 3/6 step 2343 loss 1.5824 701 s, peak 9.3 GiB
+  epoch 4/6 step 3124 loss 1.4479 935 s, peak 9.3 GiB
+  epoch 5/6 step 3905 loss 1.3507 1168 s, peak 9.3 GiB
+  epoch 6/6 step 4686 loss 1.3214 1402 s, peak 9.3 GiB
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 29.13it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 23566.08it/s]
+  dev {'as written': {'hit@1': 0.4505, 'hit@10': 0.6175, 'mrr@10': 0.503712, 'ndcg@10': 0.531037}, 'as people type': {'hit@1': 0.3865, 'hit@10': 0.548, 'mrr@10': 0.437218, 'ndcg@10': 0.463745}}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 23756.57it/s]
+hy-6l-typed                          hy {'as in the test set': (0.662222, 0.771732), 'as people type': (0.481111, 0.60912), 'typed, then turned back by a rule': (0.483333, 0.618965), 'every writer in their own way': (0.507778, 0.62813), 'every writer in their own way, then turned back by a rule': (0.453333, 0.584548)}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 29074.18it/s]
+hy-6l-typed                              hye_Armn  {'hit@1': 0.662222, 'hit@10': 0.886667, 'mrr@10': 0.735228, 'ndcg@10': 0.771732, 'tokens_per_passage': 158.0, 'cut_passages': 0}
+hy-6l-typed                              rus_Cyrl  {'hit@1': 0.737778, 'hit@10': 0.903333, 'mrr@10': 0.791276, 'ndcg@10': 0.818216, 'tokens_per_passage': 138.0, 'cut_passages': 0}
+hy-6l-typed                              eng_Latn  {'hit@1': 0.563333, 'hit@10': 0.78, 'mrr@10': 0.63746, 'ndcg@10': 0.672086, 'tokens_per_passage': 164.5, 'cut_passages': 0}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 29563.63it/s]
+hy-6l-typed {'ru → ru': 0.818216, 'ru → en': 0.538793, 'ru → hy': 0.598552, 'ru → ka': 0.124401, 'ru → kk': 0.470327, 'ru → uz': 0.295365, 'en → en': 0.672086, 'hy → hy': 0.771732, 'ka → ka': 0.139358, 'kk → ru': 0.337668, 'kk → en': 0.260749, 'kk → hy': 0.277319, 'kk → ka': 0.101209, 'kk → kk': 0.431397, 'kk → uz': 0.243071, 'uz → uz': 0.440767} 
+    {'latin → latin': 0.440767, 'cyrillic → latin': 0.339236, 'latin → cyrillic': 0.293948, 'cyrillic → cyrillic': 0.458101} {'ka': 0.103024, 'hy': 0.60912}

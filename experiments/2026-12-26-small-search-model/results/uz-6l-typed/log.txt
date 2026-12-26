@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 6353.68it/s]
+teacher read 400000 texts in 634 s, dim 1024 | mean similarity of a pair 0.534
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5368.94it/s]
+uz-6l-typed | layers 6 | parameters, M 32.0 | steps 4686
+  epoch 1/6 step 781 loss 2.1393 243 s, peak 9.4 GiB
+  epoch 2/6 step 1562 loss 1.7596 483 s, peak 9.4 GiB
+  epoch 3/6 step 2343 loss 1.5519 726 s, peak 9.4 GiB
+  epoch 4/6 step 3124 loss 1.4108 961 s, peak 9.4 GiB
+  epoch 5/6 step 3905 loss 1.3337 1195 s, peak 9.4 GiB
+  epoch 6/6 step 4686 loss 1.3000 1429 s, peak 9.4 GiB
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 24.70it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 24795.58it/s]
+  dev {'as written': {'hit@1': 0.502, 'hit@10': 0.6635, 'mrr@10': 0.553271, 'ndcg@10': 0.579775}, 'as people type': {'hit@1': 0.448, 'hit@10': 0.637, 'mrr@10': 0.507202, 'ndcg@10': 0.538224}}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 27146.75it/s]
+uz-6l-typed                          uz {'as in the test set': (0.762222, 0.83537), 'as people type': (0.67, 0.76705), 'typed, then turned back by a rule': (0.758889, 0.834535), 'latin question, cyrillic passages': (0.676667, 0.781591), 'cyrillic question, cyrillic passages': (0.686667, 0.785027), 'latin question without apostrophes': (0.755556, 0.831031)}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 26031.17it/s]
+uz-6l-typed                              uzn_Latn  {'hit@1': 0.762222, 'hit@10': 0.904444, 'mrr@10': 0.812927, 'ndcg@10': 0.83537, 'tokens_per_passage': 152.7, 'cut_passages': 0}
+uz-6l-typed                              rus_Cyrl  {'hit@1': 0.667778, 'hit@10': 0.862222, 'mrr@10': 0.729442, 'ndcg@10': 0.761256, 'tokens_per_passage': 136.7, 'cut_passages': 0}
+uz-6l-typed                              eng_Latn  {'hit@1': 0.634444, 'hit@10': 0.838889, 'mrr@10': 0.704868, 'ndcg@10': 0.737395, 'tokens_per_passage': 152.7, 'cut_passages': 0}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 26326.22it/s]
+uz-6l-typed {'ru → ru': 0.761256, 'ru → en': 0.519611, 'ru → hy': 0.142698, 'ru → ka': 0.138332, 'ru → kk': 0.492244, 'ru → uz': 0.580806, 'en → en': 0.737395, 'hy → hy': 0.158216, 'ka → ka': 0.105278, 'kk → ru': 0.451976, 'kk → en': 0.396212, 'kk → hy': 0.133787, 'kk → ka': 0.123218, 'kk → kk': 0.561075, 'kk → uz': 0.45522, 'uz → uz': 0.83537} 
+    {'latin → latin': 0.83537, 'cyrillic → latin': 0.76705, 'latin → cyrillic': 0.781591, 'cyrillic → cyrillic': 0.785027} {'ka': 0.106423, 'hy': 0.102685}

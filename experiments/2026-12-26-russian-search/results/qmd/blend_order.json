@@ -1,0 +1,258 @@
+{
+ "formula at equal scores": {
+  "both scored 1.0": {
+   "1": 1.0,
+   "2": 0.625,
+   "3": 0.5,
+   "4": 0.55,
+   "10": 0.46,
+   "11": 0.6364,
+   "12": 0.6333,
+   "15": 0.6267,
+   "16": 0.625,
+   "40": 0.61
+  },
+  "both scored 0.99": {
+   "1": 0.9975,
+   "2": 0.6225,
+   "3": 0.4975,
+   "4": 0.546,
+   "10": 0.456,
+   "11": 0.6304,
+   "12": 0.6273,
+   "15": 0.6207,
+   "16": 0.619,
+   "40": 0.604
+  },
+  "both scored 0.9": {
+   "1": 0.975,
+   "2": 0.6,
+   "3": 0.475,
+   "4": 0.51,
+   "10": 0.42,
+   "11": 0.5764,
+   "12": 0.5733,
+   "15": 0.5667,
+   "16": 0.565,
+   "40": 0.55
+  },
+  "both scored 0.7": {
+   "1": 0.925,
+   "2": 0.55,
+   "3": 0.425,
+   "4": 0.43,
+   "10": 0.34,
+   "11": 0.4564,
+   "12": 0.4533,
+   "15": 0.4467,
+   "16": 0.445,
+   "40": 0.43
+  },
+  "both scored 0.5": {
+   "1": 0.875,
+   "2": 0.5,
+   "3": 0.375,
+   "4": 0.35,
+   "10": 0.26,
+   "11": 0.3364,
+   "12": 0.3333,
+   "15": 0.3267,
+   "16": 0.325,
+   "40": 0.31
+  }
+ },
+ "Qwen3-Reranker-0.6B": {
+  "questions": 1692,
+  "a result worse in both numbers stands higher, first three": 1062,
+  "the same, first ten": 1225,
+  "right paragraph pushed out of the first three": 118,
+  "candidates of 40 scored above 0.9, mean": 6.61,
+  "questions with three or more such candidates": 1399
+ },
+ "bge-reranker-v2-m3": {
+  "questions": 1692,
+  "a result worse in both numbers stands higher, first three": 484,
+  "the same, first ten": 698,
+  "right paragraph pushed out of the first three": 63,
+  "candidates of 40 scored above 0.9, mean": 2.92,
+  "questions with three or more such candidates": 755
+ },
+ "multilingual-reranker-small": {
+  "questions": 1692,
+  "a result worse in both numbers stands higher, first three": 470,
+  "the same, first ten": 711,
+  "right paragraph pushed out of the first three": 76,
+  "candidates of 40 scored above 0.9, mean": 2.7,
+  "questions with three or more such candidates": 693
+ },
+ "one weight for every place": {
+  "Qwen3-Reranker-0.6B": {
+   "as in qmd": {
+    "hit@1": 0.553191,
+    "hit@3": 0.763593,
+    "recall@10": 0.824837,
+    "ndcg@10": 0.668266
+   },
+   "one weight 0.0": {
+    "hit@1": 0.621749,
+    "hit@3": 0.820331,
+    "recall@10": 0.853412,
+    "ndcg@10": 0.719497
+   },
+   "one weight 0.1": {
+    "hit@1": 0.572695,
+    "hit@3": 0.825059,
+    "recall@10": 0.862228,
+    "ndcg@10": 0.711469
+   },
+   "one weight 0.2": {
+    "hit@1": 0.568558,
+    "hit@3": 0.826832,
+    "recall@10": 0.862819,
+    "ndcg@10": 0.709968
+   },
+   "one weight 0.3": {
+    "hit@1": 0.567376,
+    "hit@3": 0.82565,
+    "recall@10": 0.863903,
+    "ndcg@10": 0.709417
+   },
+   "one weight 0.4": {
+    "hit@1": 0.568558,
+    "hit@3": 0.822104,
+    "recall@10": 0.864543,
+    "ndcg@10": 0.709484
+   },
+   "one weight 0.5": {
+    "hit@1": 0.564421,
+    "hit@3": 0.822104,
+    "recall@10": 0.867597,
+    "ndcg@10": 0.709507
+   },
+   "one weight 0.6": {
+    "hit@1": 0.560284,
+    "hit@3": 0.819149,
+    "recall@10": 0.869567,
+    "ndcg@10": 0.708111
+   },
+   "one weight 0.75": {
+    "hit@1": 0.553191,
+    "hit@3": 0.809102,
+    "recall@10": 0.874246,
+    "ndcg@10": 0.706693
+   }
+  },
+  "bge-reranker-v2-m3": {
+   "as in qmd": {
+    "hit@1": 0.553191,
+    "hit@3": 0.819149,
+    "recall@10": 0.885987,
+    "ndcg@10": 0.714601
+   },
+   "one weight 0.0": {
+    "hit@1": 0.691489,
+    "hit@3": 0.853428,
+    "recall@10": 0.892685,
+    "ndcg@10": 0.772586
+   },
+   "one weight 0.1": {
+    "hit@1": 0.632388,
+    "hit@3": 0.856383,
+    "recall@10": 0.895148,
+    "ndcg@10": 0.755549
+   },
+   "one weight 0.2": {
+    "hit@1": 0.61643,
+    "hit@3": 0.850473,
+    "recall@10": 0.894902,
+    "ndcg@10": 0.74961
+   },
+   "one weight 0.3": {
+    "hit@1": 0.607565,
+    "hit@3": 0.846927,
+    "recall@10": 0.89569,
+    "ndcg@10": 0.745947
+   },
+   "one weight 0.4": {
+    "hit@1": 0.596336,
+    "hit@3": 0.845154,
+    "recall@10": 0.895394,
+    "ndcg@10": 0.741867
+   },
+   "one weight 0.5": {
+    "hit@1": 0.58156,
+    "hit@3": 0.843972,
+    "recall@10": 0.896429,
+    "ndcg@10": 0.735688
+   },
+   "one weight 0.6": {
+    "hit@1": 0.567967,
+    "hit@3": 0.838061,
+    "recall@10": 0.895247,
+    "ndcg@10": 0.72896
+   },
+   "one weight 0.75": {
+    "hit@1": 0.553191,
+    "hit@3": 0.821513,
+    "recall@10": 0.888844,
+    "ndcg@10": 0.71788
+   }
+  },
+  "multilingual-reranker-small": {
+   "as in qmd": {
+    "hit@1": 0.553191,
+    "hit@3": 0.800827,
+    "recall@10": 0.868872,
+    "ndcg@10": 0.700016
+   },
+   "one weight 0.0": {
+    "hit@1": 0.62234,
+    "hit@3": 0.808511,
+    "recall@10": 0.857583,
+    "ndcg@10": 0.719102
+   },
+   "one weight 0.1": {
+    "hit@1": 0.603428,
+    "hit@3": 0.814421,
+    "recall@10": 0.868616,
+    "ndcg@10": 0.721261
+   },
+   "one weight 0.2": {
+    "hit@1": 0.592199,
+    "hit@3": 0.815603,
+    "recall@10": 0.875215,
+    "ndcg@10": 0.720352
+   },
+   "one weight 0.3": {
+    "hit@1": 0.583924,
+    "hit@3": 0.820922,
+    "recall@10": 0.876693,
+    "ndcg@10": 0.71998
+   },
+   "one weight 0.4": {
+    "hit@1": 0.577423,
+    "hit@3": 0.818558,
+    "recall@10": 0.881076,
+    "ndcg@10": 0.720264
+   },
+   "one weight 0.5": {
+    "hit@1": 0.566785,
+    "hit@3": 0.821513,
+    "recall@10": 0.879796,
+    "ndcg@10": 0.716996
+   },
+   "one weight 0.6": {
+    "hit@1": 0.55792,
+    "hit@3": 0.81974,
+    "recall@10": 0.881766,
+    "ndcg@10": 0.713784
+   },
+   "one weight 0.75": {
+    "hit@1": 0.553191,
+    "hit@3": 0.814421,
+    "recall@10": 0.882997,
+    "ndcg@10": 0.711139
+   }
+  }
+ }
+}

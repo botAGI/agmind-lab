@@ -1,0 +1,12 @@
+{
+ "read": "2026-12-26, huggingface.co/api/models, field downloads: the last 30 days",
+ "downloads": {
+  "BAAI/bge-reranker-v2-m3": 12770948,
+  "hindsight-ai/hs-rerank-1": 2555310,
+  "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1": 2100862,
+  "Horizon-Labs/multilingual-reranker-small": 87123,
+  "tomaarsen/Qwen3-Reranker-0.6B-seq-cls": 52709,
+  "DiTy/cross-encoder-russian-msmarco": 3754,
+  "Horizon-Labs/multilingual-reranker-base": 1373
+ }
+}

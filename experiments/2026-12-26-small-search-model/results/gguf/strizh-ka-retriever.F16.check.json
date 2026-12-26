@@ -1,0 +1,1 @@
+{"file": "strizh-ka-retriever.F16.gguf", "questions": 900, "passages": 488, "cosine mean": 1.0, "cosine min": 1.0, "hit@1 original": 0.6844, "hit@1 gguf": 0.6844}

@@ -1,0 +1,13 @@
+{
+ "model": "kk-6l-typed",
+ "language": "kaz_Cyrl",
+ "cuda": {
+  "passages_per_s": 7641.4,
+  "ms_per_question": 1.5
+ },
+ "params_m": 25.5,
+ "cpu": {
+  "passages_per_s": 189.7,
+  "ms_per_question": 3.3
+ }
+}

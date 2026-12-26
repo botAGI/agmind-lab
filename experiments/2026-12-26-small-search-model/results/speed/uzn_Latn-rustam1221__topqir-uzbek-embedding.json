@@ -1,0 +1,13 @@
+{
+ "model": "rustam1221__topqir-uzbek-embedding",
+ "language": "uzn_Latn",
+ "cuda": {
+  "passages_per_s": 1583.2,
+  "ms_per_question": 2.9
+ },
+ "params_m": 70.7,
+ "cpu": {
+  "passages_per_s": 51.8,
+  "ms_per_question": 6.8
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "method": "Cyrillic runs of letters, lower-cased; unknown = not morph.word_is_known(); words from tasks.json are skipped",
+ "pymorphy3": "2.0.6",
+ "models": {
+  "qwen38-27b-q8-think": {
+   "answers": 20,
+   "russian_words": 223,
+   "unknown_words": 1,
+   "unknown_share_pct": 0.45,
+   "answers_with_unknown": 1,
+   "unknown_list": [
+    [
+     "термокружка",
+     1
+    ]
+   ],
+   "per_answer": [
+    {
+     "task": "t11_gifts",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "термокружка"
+     ]
+    }
+   ]
+  },
+  "loyal-6gb-think": {
+   "answers": 20,
+   "russian_words": 202,
+   "unknown_words": 6,
+   "unknown_share_pct": 2.97,
+   "answers_with_unknown": 4,
+   "unknown_list": [
+    [
+     "домопокольца",
+     1
+    ],
+    [
+     "сковню",
+     1
+    ],
+    [
+     "взвентьте",
+     1
+    ],
+    [
+     "чаепива",
+     1
+    ],
+    [
+     "термоподогревом",
+     1
+    ],
+    [
+     "молочо",
+     1
+    ]
+   ],
+   "per_answer": [
+    {
+     "task": "t03_courier",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "домопокольца"
+     ]
+    },
+    {
+     "task": "t09_recipe",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "сковню",
+      "взвентьте"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "чаепива",
+      "термоподогревом"
+     ]
+    },
+    {
+     "task": "t20_shopping_list",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "молочо"
+     ]
+    }
+   ]
+  }
+ }
+}

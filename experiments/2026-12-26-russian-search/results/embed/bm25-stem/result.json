@@ -1,0 +1,12 @@
+{
+ "model": "bm25-stem",
+ "params_m": 0,
+ "hit@1": 0.242908,
+ "recall@10": 0.517106,
+ "recall@50": 0.710234,
+ "ndcg@10": 0.363733,
+ "mrr@10": 0.362269,
+ "index_docs_per_s": 30811,
+ "query_ms_mean": 0.893,
+ "lib": "bm25s 0.3.17, Snowball russian"
+}

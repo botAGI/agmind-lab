@@ -1,0 +1,938 @@
+[
+ {
+  "repo": "dinab/multilingual-e5-base-Q4_K_M-GGUF",
+  "downloads": 1445,
+  "sha": "bef187287ba4f8cd4b6acfa8e501e45c89aca753",
+  "created": "2025-01-28",
+  "file": "multilingual-e5-base-q4_k_m.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   768,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "groonga/multilingual-e5-base-Q4_K_M-GGUF",
+  "downloads": 1131,
+  "sha": "cfec4654309748932c4867d6f289f2a53d883168",
+  "created": "2025-11-02",
+  "file": "multilingual-e5-base-q4_k_m.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   768,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "tatsuyaaaaaaa/multilingual-e5-base-gguf",
+  "downloads": 937,
+  "sha": "e63266fd1c3c107c8830c09e65a49c7dd7a54e19",
+  "created": "2025-10-10",
+  "file": "multilingual-e5-base_Q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   768,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "cstr/multilingual-e5-large-GGUF",
+  "downloads": 916,
+  "sha": "6bd812f299b6182add68d192a22506b9def88850",
+  "created": "2026-04-17",
+  "file": "multilingual-e5-large-q8_0.gguf",
+  "architecture": "xlmr",
+  "tokenizer": "llama",
+  "context": 514,
+  "pooling": 1,
+  "position table": [
+   1024,
+   514
+  ],
+  "add_space_prefix": null,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": null,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "token_embd.weight",
+   "position_embd.weight",
+   "token_types.weight"
+  ]
+ },
+ {
+  "repo": "tatsuyaaaaaaa/multilingual-e5-large-gguf",
+  "downloads": 860,
+  "sha": "54e86fc3e7932e62f2cf95b91df220c4f2638cc1",
+  "created": "2025-10-10",
+  "file": "multilingual-e5-large_Q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "cstr/multilingual-e5-base-GGUF",
+  "downloads": 765,
+  "sha": "da4250447f282af221d862c22984cfdcab15c637",
+  "created": "2026-04-17",
+  "file": "multilingual-e5-base-q8_0.gguf",
+  "architecture": "xlmr",
+  "tokenizer": "llama",
+  "context": 514,
+  "pooling": 1,
+  "position table": [
+   768,
+   514
+  ],
+  "add_space_prefix": null,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": null,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "token_embd.weight",
+   "position_embd.weight",
+   "token_types.weight"
+  ]
+ },
+ {
+  "repo": "phate334/multilingual-e5-large-gguf",
+  "downloads": 616,
+  "sha": "080da2e028f5efe9f584b62bfd4f98e3b34ec916",
+  "created": "2024-08-15",
+  "file": "multilingual-e5-large-f16.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "token_embd_norm.bias",
+   "token_embd_norm.weight",
+   "position_embd.weight"
+  ]
+ },
+ {
+  "repo": "soichisumi/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 440,
+  "sha": "aefacc2937c5710d215b9d20e1a02f0df0f79555",
+  "created": "2024-08-25",
+  "file": "multilingual-e5-large-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "token_embd_norm.bias",
+   "token_embd_norm.weight",
+   "position_embd.weight"
+  ]
+ },
+ {
+  "repo": "dinab/multilingual-e5-base-Q8_0-GGUF",
+  "downloads": 388,
+  "sha": "b96477725c04afcdc7c8bba980c18e682a80f462",
+  "created": "2025-02-08",
+  "file": "multilingual-e5-base-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   768,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "nnch/multilingual-e5-large-Q4_K_M-GGUF",
+  "downloads": 334,
+  "sha": "cc6865513e4844a0c3d7c6826e72bfa088d55dba",
+  "created": "2024-10-24",
+  "file": "multilingual-e5-large-q4_k_m.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "token_embd_norm.bias",
+   "token_embd_norm.weight",
+   "position_embd.weight"
+  ]
+ },
+ {
+  "repo": "CyberOptic/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 226,
+  "sha": "2bac3dff030e950817590d511710300cf3e6bf2b",
+  "created": "2025-03-11",
+  "file": "multilingual-e5-large-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "apto-as/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 216,
+  "sha": "01d79c259205413fbd44093964456435cf67968a",
+  "created": "2024-11-06",
+  "file": "multilingual-e5-large-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "chris-code/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 213,
+  "sha": "272a0975bd1a67886c0719767af84dfd2cbd9aa4",
+  "created": "2024-08-29",
+  "file": "multilingual-e5-large-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "token_embd_norm.bias",
+   "token_embd_norm.weight",
+   "position_embd.weight"
+  ]
+ },
+ {
+  "repo": "groonga/multilingual-e5-large-Q4_K_M-GGUF",
+  "downloads": 205,
+  "sha": "15a17ae1f854015e6cf0cce5e1d5aea5172d8fa4",
+  "created": "2025-10-19",
+  "file": "multilingual-e5-large-q4_k_m.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "sehiro/multilingual-e5-large-Q4_K_M-GGUF",
+  "downloads": 196,
+  "sha": "7d3108bbc5fce715e79d87b203c34fca22e715d4",
+  "created": "2025-03-21",
+  "file": "multilingual-e5-large-q4_k_m.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "Urucum/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 196,
+  "sha": "663b8ddb0944a0d3a13a8885af5cb5e504c69bae",
+  "created": "2026-04-12",
+  "file": "multilingual-e5-large-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "Zenabius/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 190,
+  "sha": "ea19ec98f1162e95c6b6d7be9d983931dd52692d",
+  "created": "2025-02-10",
+  "file": "multilingual-e5-large-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "falan42/multilingual-e5-large-pooled-Q8_0-GGUF",
+  "downloads": 183,
+  "sha": "6ca8d2e1de24bffe49691cf9922d5c62a7b9b310",
+  "created": "2025-05-13",
+  "file": "multilingual-e5-large-pooled-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "keisuke-miyako/multilingual-e5-large-gguf-q8_0",
+  "downloads": 181,
+  "sha": "bd316bbbdab76130fe25edce7e2b9c9c636d57f8",
+  "created": "2026-03-03",
+  "file": "multilingual-e5-large-Q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "yixuan-chia/multilingual-e5-base-gguf",
+  "downloads": 174,
+  "sha": "8a6f6cb284d54c798cc364ba497c976fbb8fe6bc",
+  "created": "2024-10-23",
+  "file": "multilingual-e5-base-Q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   768,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "token_embd_norm.bias",
+   "token_embd_norm.weight",
+   "position_embd.weight"
+  ]
+ },
+ {
+  "repo": "Chiwei/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 169,
+  "sha": "bbbfded84d517414aee2dcec54dd6a7a123fe63b",
+  "created": "2026-01-20",
+  "file": "multilingual-e5-large-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "pruizpar/multilingual-e5-large-Q4_K_M-GGUF",
+  "downloads": 166,
+  "sha": "93f354d83b95d41361731e9dfdfc7518f7064445",
+  "created": "2024-09-04",
+  "file": "multilingual-e5-large-q4_k_m.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "token_embd_norm.bias",
+   "token_embd_norm.weight",
+   "position_embd.weight"
+  ]
+ },
+ {
+  "repo": "keisuke-miyako/multilingual-e5-large-gguf-q4_k_m",
+  "downloads": 163,
+  "sha": "6d38167d0b4bca4c84bfbf873f90be3ce30eb5bd",
+  "created": "2026-02-02",
+  "file": "multilingual-e5-large-Q4_k_m.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "keisuke-miyako/multilingual-e5-large-gguf-f16",
+  "downloads": 158,
+  "sha": "ad9a72ef8096965d2f407c70409da62778a75dc9",
+  "created": "2026-03-03",
+  "file": "multilingual-e5-large-F16.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   1024,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250002,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 389,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "scores": 250002,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ }
+]

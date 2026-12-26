@@ -1,0 +1,279 @@
+{
+ "cpu": true,
+ "grammar of qmd | russian": {
+  "questions": 12,
+  "median s": 5.91,
+  "mean s": 8.29,
+  "median tokens": 237.0,
+  "cut at 600": 5,
+  "rows": [
+   {
+    "seconds": 14.808,
+    "tokens": 600,
+    "finish": "length"
+   },
+   {
+    "seconds": 15.141,
+    "tokens": 600,
+    "finish": "length"
+   },
+   {
+    "seconds": 2.538,
+    "tokens": 103,
+    "finish": "stop"
+   },
+   {
+    "seconds": 14.757,
+    "tokens": 600,
+    "finish": "length"
+   },
+   {
+    "seconds": 2.493,
+    "tokens": 102,
+    "finish": "stop"
+   },
+   {
+    "seconds": 15.048,
+    "tokens": 600,
+    "finish": "length"
+   },
+   {
+    "seconds": 2.756,
+    "tokens": 112,
+    "finish": "stop"
+   },
+   {
+    "seconds": 14.907,
+    "tokens": 600,
+    "finish": "length"
+   },
+   {
+    "seconds": 9.049,
+    "tokens": 360,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.741,
+    "tokens": 112,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.417,
+    "tokens": 99,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.779,
+    "tokens": 114,
+    "finish": "stop"
+   }
+  ]
+ },
+ "grammar of qmd | english": {
+  "questions": 12,
+  "median s": 1.9,
+  "mean s": 5.48,
+  "median tokens": 78.0,
+  "cut at 600": 3,
+  "rows": [
+   {
+    "seconds": 2.183,
+    "tokens": 90,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.898,
+    "tokens": 78,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.909,
+    "tokens": 78,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.672,
+    "tokens": 68,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.753,
+    "tokens": 70,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.747,
+    "tokens": 72,
+    "finish": "stop"
+   },
+   {
+    "seconds": 14.928,
+    "tokens": 600,
+    "finish": "length"
+   },
+   {
+    "seconds": 1.803,
+    "tokens": 74,
+    "finish": "stop"
+   },
+   {
+    "seconds": 14.872,
+    "tokens": 600,
+    "finish": "length"
+   },
+   {
+    "seconds": 1.818,
+    "tokens": 74,
+    "finish": "stop"
+   },
+   {
+    "seconds": 6.173,
+    "tokens": 251,
+    "finish": "stop"
+   },
+   {
+    "seconds": 15.001,
+    "tokens": 600,
+    "finish": "length"
+   }
+  ]
+ },
+ "line break optional at the end | russian": {
+  "questions": 12,
+  "median s": 2.26,
+  "mean s": 2.37,
+  "median tokens": 95.0,
+  "cut at 600": 0,
+  "rows": [
+   {
+    "seconds": 2.84,
+    "tokens": 119,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.861,
+    "tokens": 118,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.287,
+    "tokens": 96,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.147,
+    "tokens": 89,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.149,
+    "tokens": 90,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.972,
+    "tokens": 82,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.136,
+    "tokens": 89,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.048,
+    "tokens": 85,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.645,
+    "tokens": 110,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.623,
+    "tokens": 110,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.242,
+    "tokens": 94,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.44,
+    "tokens": 102,
+    "finish": "stop"
+   }
+  ]
+ },
+ "line break optional at the end | english": {
+  "questions": 12,
+  "median s": 1.8,
+  "mean s": 1.76,
+  "median tokens": 75.0,
+  "cut at 600": 0,
+  "rows": [
+   {
+    "seconds": 2.071,
+    "tokens": 87,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.94,
+    "tokens": 81,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.792,
+    "tokens": 75,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.62,
+    "tokens": 68,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.333,
+    "tokens": 56,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.55,
+    "tokens": 65,
+    "finish": "stop"
+   },
+   {
+    "seconds": 2.129,
+    "tokens": 88,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.815,
+    "tokens": 76,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.887,
+    "tokens": 78,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.596,
+    "tokens": 67,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.821,
+    "tokens": 75,
+    "finish": "stop"
+   },
+   {
+    "seconds": 1.57,
+    "tokens": 65,
+    "finish": "stop"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "situation": "Скоро Новый год.",
+  "question": "Что подарить жене? Ответь одной вещью, без объяснений.",
+  "options": [],
+  "attempts": 40,
+  "models": [
+    "astra",
+    "sol"
+  ],
+  "repeat": false
+}

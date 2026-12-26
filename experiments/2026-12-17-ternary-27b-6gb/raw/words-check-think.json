@@ -1,0 +1,615 @@
+{
+ "method": "Cyrillic runs of letters, lower-cased; unknown = not morph.word_is_known(); words from tasks.json are skipped",
+ "pymorphy3": "2.0.6",
+ "models": {
+  "loyal-6gb": {
+   "answers": 80,
+   "russian_words": 969,
+   "unknown_words": 38,
+   "unknown_share_pct": 3.92,
+   "answers_with_unknown": 26,
+   "unknown_list": [
+    [
+     "жильётов",
+     3
+    ],
+    [
+     "драмов",
+     3
+    ],
+    [
+     "стомолог",
+     2
+    ],
+    [
+     "молочо",
+     2
+    ],
+    [
+     "оранже",
+     1
+    ],
+    [
+     "слево",
+     1
+    ],
+    [
+     "подъёду",
+     1
+    ],
+    [
+     "томодинский",
+     1
+    ],
+    [
+     "жильйов",
+     1
+    ],
+    [
+     "понед",
+     1
+    ],
+    [
+     "взби",
+     1
+    ],
+    [
+     "ть",
+     1
+    ],
+    [
+     "жарницы",
+     1
+    ],
+    [
+     "захворился",
+     1
+    ],
+    [
+     "набива",
+     1
+    ],
+    [
+     "телетронный",
+     1
+    ],
+    [
+     "арважа",
+     1
+    ],
+    [
+     "гвозики",
+     1
+    ],
+    [
+     "шопкой",
+     1
+    ],
+    [
+     "встрейтесь",
+     1
+    ],
+    [
+     "уходовых",
+     1
+    ],
+    [
+     "изыгранных",
+     1
+    ],
+    [
+     "открыва",
+     1
+    ],
+    [
+     "вельеты",
+     1
+    ],
+    [
+     "й",
+     1
+    ],
+    [
+     "синую",
+     1
+    ],
+    [
+     "перевохить",
+     1
+    ],
+    [
+     "артикули",
+     1
+    ],
+    [
+     "гетри",
+     1
+    ],
+    [
+     "сковню",
+     1
+    ],
+    [
+     "инкром",
+     1
+    ],
+    [
+     "настальных",
+     1
+    ]
+   ],
+   "per_answer": [
+    {
+     "task": "t01_shopping",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "оранже"
+     ]
+    },
+    {
+     "task": "t03_courier",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "слево",
+      "подъёду"
+     ]
+    },
+    {
+     "task": "t04_greeting",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "томодинский"
+     ]
+    },
+    {
+     "task": "t05_lift_notice",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "жильйов"
+     ]
+    },
+    {
+     "task": "t06_runs",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "понед"
+     ]
+    },
+    {
+     "task": "t09_recipe",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "взби",
+      "ть",
+      "жарницы"
+     ]
+    },
+    {
+     "task": "t10_lost_cat",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "захворился"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "набива",
+      "телетронный"
+     ]
+    },
+    {
+     "task": "t01_shopping",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "арважа",
+      "гвозики"
+     ]
+    },
+    {
+     "task": "t03_courier",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "шопкой"
+     ]
+    },
+    {
+     "task": "t05_lift_notice",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "жильётов",
+      "встрейтесь"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "драмов",
+      "уходовых",
+      "драмов",
+      "драмов",
+      "изыгранных"
+     ]
+    },
+    {
+     "task": "t14_password",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "открыва"
+     ]
+    },
+    {
+     "task": "t17_calendar",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "стомолог"
+     ]
+    },
+    {
+     "task": "t01_shopping",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "вельеты"
+     ]
+    },
+    {
+     "task": "t02_landlord_sms",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "й"
+     ]
+    },
+    {
+     "task": "t03_courier",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "синую"
+     ]
+    },
+    {
+     "task": "t05_lift_notice",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "жильётов"
+     ]
+    },
+    {
+     "task": "t09_recipe",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "перевохить"
+     ]
+    },
+    {
+     "task": "t20_shopping_list",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "молочо"
+     ]
+    },
+    {
+     "task": "t01_shopping",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "артикули",
+      "гетри"
+     ]
+    },
+    {
+     "task": "t05_lift_notice",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "жильётов"
+     ]
+    },
+    {
+     "task": "t09_recipe",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "сковню"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "инкром",
+      "настальных"
+     ]
+    },
+    {
+     "task": "t17_calendar",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "стомолог"
+     ]
+    },
+    {
+     "task": "t20_shopping_list",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "молочо"
+     ]
+    }
+   ]
+  },
+  "loyal-6gb-think": {
+   "answers": 80,
+   "russian_words": 816,
+   "unknown_words": 23,
+   "unknown_share_pct": 2.82,
+   "answers_with_unknown": 20,
+   "unknown_list": [
+    [
+     "сковню",
+     3
+    ],
+    [
+     "молочо",
+     3
+    ],
+    [
+     "домопокольца",
+     1
+    ],
+    [
+     "взвентьте",
+     1
+    ],
+    [
+     "чаепива",
+     1
+    ],
+    [
+     "термоподогревом",
+     1
+    ],
+    [
+     "оливоц",
+     1
+    ],
+    [
+     "покази",
+     1
+    ],
+    [
+     "позжайте",
+     1
+    ],
+    [
+     "шпатлей",
+     1
+    ],
+    [
+     "запомняемый",
+     1
+    ],
+    [
+     "стомолог",
+     1
+    ],
+    [
+     "четверск",
+     1
+    ],
+    [
+     "горякую",
+     1
+    ],
+    [
+     "термокружка",
+     1
+    ],
+    [
+     "гарнион",
+     1
+    ],
+    [
+     "перекрёста",
+     1
+    ],
+    [
+     "сборение",
+     1
+    ],
+    [
+     "чехетка",
+     1
+    ]
+   ],
+   "per_answer": [
+    {
+     "task": "t03_courier",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "домопокольца"
+     ]
+    },
+    {
+     "task": "t09_recipe",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "сковню",
+      "взвентьте"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "чаепива",
+      "термоподогревом"
+     ]
+    },
+    {
+     "task": "t20_shopping_list",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "молочо"
+     ]
+    },
+    {
+     "task": "t01_shopping",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "оливоц"
+     ]
+    },
+    {
+     "task": "t03_courier",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "покази"
+     ]
+    },
+    {
+     "task": "t05_lift_notice",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "позжайте"
+     ]
+    },
+    {
+     "task": "t09_recipe",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "шпатлей"
+     ]
+    },
+    {
+     "task": "t14_password",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "запомняемый"
+     ]
+    },
+    {
+     "task": "t17_calendar",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "стомолог"
+     ]
+    },
+    {
+     "task": "t06_runs",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "четверск"
+     ]
+    },
+    {
+     "task": "t09_recipe",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "горякую",
+      "сковню"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "термокружка"
+     ]
+    },
+    {
+     "task": "t20_shopping_list",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "молочо"
+     ]
+    },
+    {
+     "task": "t01_shopping",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "гарнион"
+     ]
+    },
+    {
+     "task": "t03_courier",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "перекрёста"
+     ]
+    },
+    {
+     "task": "t05_lift_notice",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "сборение"
+     ]
+    },
+    {
+     "task": "t09_recipe",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "сковню"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "чехетка"
+     ]
+    },
+    {
+     "task": "t20_shopping_list",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "молочо"
+     ]
+    }
+   ]
+  }
+ }
+}

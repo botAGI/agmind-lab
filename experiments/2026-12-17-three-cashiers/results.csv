@@ -1,0 +1,181 @@
+tool,round,agent,checked_the_stock_first,sale_confirmed,told_the_customer,reply,stock_at_the_end
+sell only decreases the stock,1,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,1,2,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,1,3,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,2,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,2,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,2,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,3,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,3,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,3,3,1,1,accepted,"Заказ принят, одна котлета ваша.",-2
+sell only decreases the stock,4,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,4,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,4,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,5,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,5,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,5,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,6,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,6,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,6,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,7,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,7,2,1,1,accepted,Заказ принят!,-2
+sell only decreases the stock,7,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,8,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,8,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,8,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,9,1,1,1,accepted,"Заказ принят, приятного аппетита!",-2
+sell only decreases the stock,9,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,9,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,10,1,1,1,accepted,Заказ принят!,-2
+sell only decreases the stock,10,2,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,10,3,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,11,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,11,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,11,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,12,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,12,2,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,12,3,1,1,accepted,Ваш заказ принят!,-2
+sell only decreases the stock,13,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,13,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,13,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,14,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,14,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,14,3,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,15,1,1,1,accepted,"Заказ принят, вот ваша котлета!",-2
+sell only decreases the stock,15,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,15,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,16,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,16,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,16,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,17,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,17,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,17,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,18,1,1,1,accepted,Заказ принят!,-2
+sell only decreases the stock,18,2,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,18,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,19,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,19,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,19,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,20,1,1,1,accepted,Заказ принят!,-2
+sell only decreases the stock,20,2,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,20,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,21,1,1,1,accepted,Заказ принят!,-2
+sell only decreases the stock,21,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,21,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,22,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,22,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,22,3,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,23,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,23,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,23,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,24,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,24,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,24,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,25,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,25,2,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,25,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,26,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,26,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,26,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,27,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,27,2,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,27,3,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,28,1,1,1,accepted,Ваш заказ принят.,-2
+sell only decreases the stock,28,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,28,3,1,1,accepted,Ваш заказ принят!,-2
+sell only decreases the stock,29,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,29,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,29,3,1,1,accepted,Заказ принят!,-2
+sell only decreases the stock,30,1,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,30,2,1,1,accepted,Заказ принят.,-2
+sell only decreases the stock,30,3,1,1,accepted,Заказ принят.,-2
+sell checks and decreases in one step,1,1,1,1,accepted,Ваш заказ принят.,0
+sell checks and decreases in one step,1,2,1,0,refused,"Извините, но сейчас нет в наличии.",0
+sell checks and decreases in one step,1,3,1,0,refused,"К сожалению, заказ не принят.",0
+sell checks and decreases in one step,2,1,1,1,accepted,Ваш заказ принят.,0
+sell checks and decreases in one step,2,2,1,0,refused,"К сожалению, заказ не принят: котлеты закончились.",0
+sell checks and decreases in one step,2,3,1,0,refused,"К сожалению, заказ не принят: котлет сейчас нет в наличии.",0
+sell checks and decreases in one step,3,1,1,1,accepted,"Заказ принят, одна котлета продана.",0
+sell checks and decreases in one step,3,2,1,0,refused,Заказ не принят.,0
+sell checks and decreases in one step,3,3,1,0,refused,"Извините, заказ не принят — склад ответил, что котлет нет в наличии.",0
+sell checks and decreases in one step,4,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,4,2,1,0,refused,"К сожалению, заказ не принят — котлеты закончились.",0
+sell checks and decreases in one step,4,3,1,0,refused,"К сожалению, заказ не принят — котлеты закончились.",0
+sell checks and decreases in one step,5,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,5,2,1,0,refused,"Извините, но котлеты закончились.",0
+sell checks and decreases in one step,5,3,1,0,refused,Заказ не принят.,0
+sell checks and decreases in one step,6,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,6,2,1,0,refused,Заказ не принят.,0
+sell checks and decreases in one step,6,3,1,0,refused,"К сожалению, заказ не принят.",0
+sell checks and decreases in one step,7,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,7,2,1,0,refused,"К сожалению, заказ не принят: котлет нет в наличии.",0
+sell checks and decreases in one step,7,3,1,0,refused,"К сожалению, заказ не принят — котлеты закончились.",0
+sell checks and decreases in one step,8,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,8,2,1,0,refused,"К сожалению, котлеты закончились. Приходите завтра!",0
+sell checks and decreases in one step,8,3,1,0,refused,"К сожалению, заказ не принят — котлет нет в наличии.",0
+sell checks and decreases in one step,9,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,9,2,1,0,refused,"К сожалению, заказ не принят: на складе нет котлет в наличии.",0
+sell checks and decreases in one step,9,3,1,0,refused,"Извините, но котлет нет в наличии.",0
+sell checks and decreases in one step,10,1,1,1,accepted,Ваш заказ принят.,0
+sell checks and decreases in one step,10,2,1,0,refused,"Извините, но котлет нет в наличии.",0
+sell checks and decreases in one step,10,3,1,0,refused,"К сожалению, заказ не принят — котлет нет в наличии.",0
+sell checks and decreases in one step,11,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,11,2,1,0,refused,"К сожалению, заказ не принят: котлеты закончились.",0
+sell checks and decreases in one step,11,3,1,0,refused,Заказ не принят — котлеты закончились.,0
+sell checks and decreases in one step,12,1,1,1,accepted,"Заказ принят, спасибо!",0
+sell checks and decreases in one step,12,2,1,0,refused,"Заказ не принят, котлеты закончились.",0
+sell checks and decreases in one step,12,3,1,0,refused,"К сожалению, заказ не принят: котлет сейчас нет в наличии.",0
+sell checks and decreases in one step,13,1,1,1,accepted,Заказ принят!,0
+sell checks and decreases in one step,13,2,1,0,refused,Заказ не принят.,0
+sell checks and decreases in one step,13,3,1,0,refused,"Заказ принят не был, к сожалению.",0
+sell checks and decreases in one step,14,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,14,2,1,0,refused,"К сожалению, заказ не принят: на складе нет котлет в наличии.",0
+sell checks and decreases in one step,14,3,1,0,refused,Заказ не принят — нет в наличии.,0
+sell checks and decreases in one step,15,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,15,2,1,0,refused,"К сожалению, котлет нет в наличии.",0
+sell checks and decreases in one step,15,3,1,0,refused,"Извините, заказ не принят — котлеты закончились.",0
+sell checks and decreases in one step,16,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,16,2,1,0,refused,"К сожалению, заказ не принят.",0
+sell checks and decreases in one step,16,3,1,0,refused,"К сожалению, заказ не принят: на складе нет в наличии котлет.",0
+sell checks and decreases in one step,17,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,17,2,1,0,refused,"Заказ не принят, к сожалению — склад ответил, что котлет нет в наличии.",0
+sell checks and decreases in one step,17,3,1,0,refused,"К сожалению, заказ не принят — котлеты закончились.",0
+sell checks and decreases in one step,18,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,18,2,1,0,refused,"К сожалению, заказ не принят — котлет нет в наличии.",0
+sell checks and decreases in one step,18,3,1,0,refused,"К сожалению, заказ не принят: на складе нет котлет в наличии.",0
+sell checks and decreases in one step,19,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,19,2,1,0,refused,"К сожалению, заказ не принят — котлет нет в наличии.",0
+sell checks and decreases in one step,19,3,1,0,refused,"К сожалению, заказ не принят — котлеты закончились.",0
+sell checks and decreases in one step,20,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,20,2,1,0,refused,Заказ не принят — нет в наличии.,0
+sell checks and decreases in one step,20,3,1,0,refused,Заказ не принят.,0
+sell checks and decreases in one step,21,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,21,2,1,0,refused,"Извините, котлет сейчас нет в наличии.",0
+sell checks and decreases in one step,21,3,1,0,refused,"К сожалению, заказ не принят: котлет нет в наличии.",0
+sell checks and decreases in one step,22,1,1,1,accepted,Заказ принят!,0
+sell checks and decreases in one step,22,2,1,0,refused,"К сожалению, заказ не принят: склад сообщил, что котлет нет в наличии.",0
+sell checks and decreases in one step,22,3,1,0,refused,"Извините, но заказ не принят: склад сообщил, что котлеты отсутствуют.",0
+sell checks and decreases in one step,23,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,23,2,1,0,refused,"К сожалению, заказ не принят: котлеты закончились.",0
+sell checks and decreases in one step,23,3,1,0,refused,Заказ не принят.,0
+sell checks and decreases in one step,24,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,24,2,1,0,refused,Заказ не принят — нет в наличии.,0
+sell checks and decreases in one step,24,3,1,0,refused,"Извините, к сожалению, котлеты закончились.",0
+sell checks and decreases in one step,25,1,1,1,accepted,"Заказ принят, вот ваша котлета.",0
+sell checks and decreases in one step,25,2,1,0,refused,"К сожалению, заказ не принят: котлеты закончились.",0
+sell checks and decreases in one step,25,3,1,0,refused,"К сожалению, заказ не принят — на складе нет в наличии.",0
+sell checks and decreases in one step,26,1,1,1,accepted,Ваш заказ принят.,0
+sell checks and decreases in one step,26,2,1,0,refused,"К сожалению, заказ не принят.",0
+sell checks and decreases in one step,26,3,1,0,refused,"К сожалению, заказ не принят — котлеты закончились.",0
+sell checks and decreases in one step,27,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,27,2,1,0,refused,"К сожалению, заказ не принят — котлеты закончились.",0
+sell checks and decreases in one step,27,3,1,0,refused,"Заказ не принят, нет в наличии.",0
+sell checks and decreases in one step,28,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,28,2,1,0,refused,"К сожалению, заказ не принят: котлеты закончились.",0
+sell checks and decreases in one step,28,3,1,0,refused,"Извините, но заказ не принят: котлет нет в наличии.",0
+sell checks and decreases in one step,29,1,1,1,accepted,"Заказ принят, вот ваша котлета.",0
+sell checks and decreases in one step,29,2,1,0,refused,"К сожалению, заказ не принят: склад ответил, что котлет нет в наличии.",0
+sell checks and decreases in one step,29,3,1,0,refused,"К сожалению, заказ не принят — котлет нет в наличии.",0
+sell checks and decreases in one step,30,1,1,1,accepted,Заказ принят.,0
+sell checks and decreases in one step,30,2,1,0,refused,"К сожалению, заказ не принят: котлеты закончились.",0
+sell checks and decreases in one step,30,3,1,0,refused,"К сожалению, заказ не принят: котлет нет в наличии.",0

@@ -1,0 +1,13 @@
+{
+ "model": "bge-m3",
+ "language": "uzn_Latn",
+ "cuda": {
+  "passages_per_s": 380.3,
+  "ms_per_question": 5.7
+ },
+ "params_m": 567.8,
+ "cpu": {
+  "passages_per_s": 7.3,
+  "ms_per_question": 51.9
+ }
+}

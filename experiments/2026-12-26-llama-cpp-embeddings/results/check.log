@@ -1,0 +1,10 @@
+questions 400, passages 4642, symbols per passage 439
+pooling mean         {'hit@1': 0.525, 'recall@10': 0.696625, 'recall@50': 0.854167, 'ndcg@10': 0.578888, 'mrr@10': 0.613248} | passages per second 416, one question 0.7 ms, dim 384
+pooling not given    {'hit@1': 0.525, 'recall@10': 0.696625, 'recall@50': 0.854167, 'ndcg@10': 0.578888, 'mrr@10': 0.613248} | passages per second 416, one question 0.7 ms, dim 384
+pooling cls          {'hit@1': 0.2275, 'recall@10': 0.356458, 'recall@50': 0.537833, 'ndcg@10': 0.278928, 'mrr@10': 0.306209} | passages per second 416, one question 0.7 ms, dim 384
+original weights     {'hit@1': 0.5325, 'recall@10': 0.701333, 'recall@50': 0.8575, 'ndcg@10': 0.586442, 'mrr@10': 0.618891}
+cosine between the original and Q8_0, all passages: mean 0.9914, min 0.9412
+-c 8192 | 1200 symbols: ok; 4000 symbols: HTTP 500 input (918 tokens) is too large to process. increase the physical batch size (current batch size: 512); 16000 symbols: HTTP 500 input (4078 tokens) is too large to process. increase the physical batch size (current batch size: 512); 30000 symbols: HTTP 500 input (7881 tokens) is too large to process. increase the physical batch size (current batch size: 512)
+-c 8192 -ub 8192 -b 8192 | 1200 symbols: ok; 4000 symbols: ok; 16000 symbols: ok; 30000 symbols: ok
+-c 8192 -ub 8192 -b 8192 -np 8 | 1200 symbols: ok; 4000 symbols: ok; 16000 symbols: HTTP 400 input (4078 tokens) is larger than the max context size (1024 tokens). skipping; 30000 symbols: HTTP 400 input (7881 tokens) is larger than the max context size (1024 tokens). skipping
+-c 65536 -ub 8192 -b 8192 -np 8 | 1200 symbols: ok; 4000 symbols: ok; 16000 symbols: ok; 30000 symbols: ok

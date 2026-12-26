@@ -1,0 +1,13 @@
+{
+ "model": "multilingual-e5-small",
+ "language": "hye_Armn",
+ "cuda": {
+  "passages_per_s": 3059.6,
+  "ms_per_question": 2.4
+ },
+ "params_m": 117.7,
+ "cpu": {
+  "passages_per_s": 68.7,
+  "ms_per_question": 6.3
+ }
+}

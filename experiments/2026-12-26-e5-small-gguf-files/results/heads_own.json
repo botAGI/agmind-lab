@@ -1,0 +1,44 @@
+[
+ {
+  "file": "multilingual-e5-small.Q8_0.gguf",
+  "sha256": "1d76aaf0627f8385090b4027fcd3827861e7d51f1e27c9f0f479551b6da810d3",
+  "made with": "to_gguf.py",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   384,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250037,
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ]
+ },
+ {
+  "file": "multilingual-e5-small.F16.gguf",
+  "sha256": "e3c6f369ee98421a5091e961496924d2bc22a7651795193bb58af9c49b99d0d6",
+  "made with": "to_gguf.py",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   384,
+   512
+  ],
+  "add_space_prefix": true,
+  "tokens": 250037,
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ]
+ }
+]

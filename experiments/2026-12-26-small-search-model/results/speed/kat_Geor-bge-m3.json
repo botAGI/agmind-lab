@@ -1,0 +1,13 @@
+{
+ "model": "bge-m3",
+ "language": "kat_Geor",
+ "cuda": {
+  "passages_per_s": 373.0,
+  "ms_per_question": 5.8
+ },
+ "params_m": 567.8,
+ "cpu": {
+  "passages_per_s": 7.2,
+  "ms_per_question": 52.3
+ }
+}

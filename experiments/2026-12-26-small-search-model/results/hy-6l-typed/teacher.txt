@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 7777.73it/s]
+teacher read 400000 texts in 536 s, dim 1024 | mean similarity of a pair 0.53

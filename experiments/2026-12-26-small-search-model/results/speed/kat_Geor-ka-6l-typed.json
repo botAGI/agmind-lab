@@ -1,0 +1,13 @@
+{
+ "model": "ka-6l-typed",
+ "language": "kat_Geor",
+ "cuda": {
+  "passages_per_s": 6515.9,
+  "ms_per_question": 1.5
+ },
+ "params_m": 28.9,
+ "cpu": {
+  "passages_per_s": 162.9,
+  "ms_per_question": 3.5
+ }
+}

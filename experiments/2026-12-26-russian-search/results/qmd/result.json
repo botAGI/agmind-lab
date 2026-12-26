@@ -1,0 +1,154 @@
+{
+ "keywords, question only": {
+  "hit@1": 0.002955,
+  "recall@10": 0.002167,
+  "recall@50": 0.002167,
+  "ndcg@10": 0.002328,
+  "mrr@10": 0.002955
+ },
+ "vectors, question only": {
+  "hit@1": 0.553191,
+  "recall@10": 0.860612,
+  "recall@50": 0.913667,
+  "ndcg@10": 0.697711,
+  "mrr@10": 0.689269
+ },
+ "both, question only": {
+  "hit@1": 0.550236,
+  "recall@10": 0.860021,
+  "recall@50": 0.913667,
+  "ndcg@10": 0.696137,
+  "mrr@10": 0.687322
+ },
+ "keywords, + ours": {
+  "hit@1": 0.035461,
+  "recall@10": 0.033442,
+  "recall@50": 0.034821,
+  "ndcg@10": 0.031896,
+  "mrr@10": 0.041135
+ },
+ "vectors, + ours": {
+  "hit@1": 0.553191,
+  "recall@10": 0.858043,
+  "recall@50": 0.934815,
+  "ndcg@10": 0.693395,
+  "mrr@10": 0.68641
+ },
+ "both, + ours": {
+  "hit@1": 0.544917,
+  "recall@10": 0.856763,
+  "recall@50": 0.934224,
+  "ndcg@10": 0.689542,
+  "mrr@10": 0.681146
+ },
+ "form of ours": {
+  "lines per question": 5.6,
+  "lex": 4507,
+  "vec": 4934,
+  "hyde": 37,
+  "answers at least 70 % Cyrillic": 0.9758,
+  "answers with the English template": 0.0,
+  "cut at 600 tokens": 932,
+  "median tokens": 600
+ },
+ "keywords, + ours-fixed": {
+  "hit@1": 0.02896,
+  "recall@10": 0.028172,
+  "recall@50": 0.029058,
+  "ndcg@10": 0.026824,
+  "mrr@10": 0.032985
+ },
+ "vectors, + ours-fixed": {
+  "hit@1": 0.558511,
+  "recall@10": 0.859591,
+  "recall@50": 0.929427,
+  "ndcg@10": 0.695634,
+  "mrr@10": 0.689574
+ },
+ "both, + ours-fixed": {
+  "hit@1": 0.553783,
+  "recall@10": 0.85703,
+  "recall@50": 0.929427,
+  "ndcg@10": 0.692334,
+  "mrr@10": 0.685506
+ },
+ "form of ours-fixed": {
+  "lines per question": 4.95,
+  "lex": 4266,
+  "vec": 4075,
+  "hyde": 30,
+  "answers at least 70 % Cyrillic": 0.9965,
+  "answers with the English template": 0.0,
+  "cut at 600 tokens": 18,
+  "median tokens": 123
+ },
+ "keywords, + stock": {
+  "hit@1": 0.015957,
+  "recall@10": 0.023857,
+  "recall@50": 0.026418,
+  "ndcg@10": 0.018719,
+  "mrr@10": 0.020753
+ },
+ "vectors, + stock": {
+  "hit@1": 0.536643,
+  "recall@10": 0.850446,
+  "recall@50": 0.930432,
+  "ndcg@10": 0.680281,
+  "mrr@10": 0.672442
+ },
+ "both, + stock": {
+  "hit@1": 0.528369,
+  "recall@10": 0.848722,
+  "recall@50": 0.929447,
+  "ndcg@10": 0.675874,
+  "mrr@10": 0.666826
+ },
+ "form of stock": {
+  "lines per question": 7.37,
+  "lex": 3198,
+  "vec": 4307,
+  "hyde": 4972,
+  "answers at least 70 % Cyrillic": 0.3924,
+  "answers with the English template": 0.8688,
+  "cut at 600 tokens": 1045,
+  "median tokens": 600
+ },
+ "keywords, + stock-fixed": {
+  "hit@1": 0.014184,
+  "recall@10": 0.021089,
+  "recall@50": 0.024182,
+  "ndcg@10": 0.016652,
+  "mrr@10": 0.019247
+ },
+ "vectors, + stock-fixed": {
+  "hit@1": 0.547872,
+  "recall@10": 0.85219,
+  "recall@50": 0.929988,
+  "ndcg@10": 0.686181,
+  "mrr@10": 0.679197
+ },
+ "both, + stock-fixed": {
+  "hit@1": 0.534279,
+  "recall@10": 0.844585,
+  "recall@50": 0.928934,
+  "ndcg@10": 0.677828,
+  "mrr@10": 0.670156
+ },
+ "form of stock-fixed": {
+  "lines per question": 4.78,
+  "lex": 3078,
+  "vec": 3311,
+  "hyde": 1699,
+  "answers at least 70 % Cyrillic": 0.9184,
+  "answers with the English template": 0.8522,
+  "cut at 600 tokens": 0,
+  "median tokens": 94
+ },
+ "share of questions with any keyword hit": {
+  "question only": 0.0201,
+  "ours": 0.1407,
+  "ours-fixed": 0.1265,
+  "stock": 0.7323,
+  "stock-fixed": 0.7352
+ }
+}

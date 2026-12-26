@@ -1,0 +1,257 @@
+{
+ "eng_Latn": {
+  "original, first 128 tokens": 0.778889,
+  "original, whole text": 0.77,
+  "passages longer than the limit": 154,
+  "mykor, same tokens": {
+   "hit@1": 0.778889,
+   "cosine": 0.99843,
+   "cosine min": 0.96529
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.78,
+   "cosine": 0.99991,
+   "cosine min": 0.99979
+  }
+ },
+ "rus_Cyrl": {
+  "original, first 128 tokens": 0.692222,
+  "original, whole text": 0.672222,
+  "passages longer than the limit": 240,
+  "mykor, same tokens": {
+   "hit@1": 0.682222,
+   "cosine": 0.99798,
+   "cosine min": 0.97662
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.694444,
+   "cosine": 0.99991,
+   "cosine min": 0.99953
+  }
+ },
+ "deu_Latn": {
+  "original, first 128 tokens": 0.713333,
+  "original, whole text": 0.708889,
+  "passages longer than the limit": 246,
+  "mykor, same tokens": {
+   "hit@1": 0.708889,
+   "cosine": 0.99714,
+   "cosine min": 0.93775
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.716667,
+   "cosine": 0.99991,
+   "cosine min": 0.99946
+  }
+ },
+ "fra_Latn": {
+  "original, first 128 tokens": 0.726667,
+  "original, whole text": 0.715556,
+  "passages longer than the limit": 292,
+  "mykor, same tokens": {
+   "hit@1": 0.714444,
+   "cosine": 0.99722,
+   "cosine min": 0.94533
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.727778,
+   "cosine": 0.99991,
+   "cosine min": 0.99966
+  }
+ },
+ "spa_Latn": {
+  "original, first 128 tokens": 0.706667,
+  "original, whole text": 0.704444,
+  "passages longer than the limit": 246,
+  "mykor, same tokens": {
+   "hit@1": 0.705556,
+   "cosine": 0.99742,
+   "cosine min": 0.93382
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.707778,
+   "cosine": 0.99991,
+   "cosine min": 0.99894
+  }
+ },
+ "tur_Latn": {
+  "original, first 128 tokens": 0.685556,
+  "original, whole text": 0.68,
+  "passages longer than the limit": 173,
+  "mykor, same tokens": {
+   "hit@1": 0.681111,
+   "cosine": 0.99548,
+   "cosine min": 0.8667
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.687778,
+   "cosine": 0.9999,
+   "cosine min": 0.99948
+  }
+ },
+ "vie_Latn": {
+  "original, first 128 tokens": 0.728889,
+  "original, whole text": 0.704444,
+  "passages longer than the limit": 237,
+  "mykor, same tokens": {
+   "hit@1": 0.728889,
+   "cosine": 0.99724,
+   "cosine min": 0.90288
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.727778,
+   "cosine": 0.99991,
+   "cosine min": 0.99946
+  }
+ },
+ "uzn_Latn": {
+  "original, first 128 tokens": 0.197778,
+  "original, whole text": 0.165556,
+  "passages longer than the limit": 307,
+  "mykor, same tokens": {
+   "hit@1": 0.221111,
+   "cosine": 0.96945,
+   "cosine min": 0.73974
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.196667,
+   "cosine": 0.99973,
+   "cosine min": 0.99805
+  }
+ },
+ "kaz_Cyrl": {
+  "original, first 128 tokens": 0.232222,
+  "original, whole text": 0.225556,
+  "passages longer than the limit": 232,
+  "mykor, same tokens": {
+   "hit@1": 0.191111,
+   "cosine": 0.98603,
+   "cosine min": 0.76535
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.233333,
+   "cosine": 0.99985,
+   "cosine min": 0.99812
+  }
+ },
+ "hye_Armn": {
+  "original, first 128 tokens": 0.507778,
+  "original, whole text": 0.498889,
+  "passages longer than the limit": 314,
+  "mykor, same tokens": {
+   "hit@1": 0.511111,
+   "cosine": 0.99452,
+   "cosine min": 0.84174
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.505556,
+   "cosine": 0.99988,
+   "cosine min": 0.99907
+  }
+ },
+ "kat_Geor": {
+  "original, first 128 tokens": 0.377778,
+  "original, whole text": 0.357778,
+  "passages longer than the limit": 306,
+  "mykor, same tokens": {
+   "hit@1": 0.353333,
+   "cosine": 0.99257,
+   "cosine min": 0.80739
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.376667,
+   "cosine": 0.99988,
+   "cosine min": 0.99933
+  }
+ },
+ "arb_Arab": {
+  "original, first 128 tokens": 0.593333,
+  "original, whole text": 0.564444,
+  "passages longer than the limit": 239,
+  "mykor, same tokens": {
+   "hit@1": 0.587778,
+   "cosine": 0.99644,
+   "cosine min": 0.92514
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.596667,
+   "cosine": 0.99989,
+   "cosine min": 0.9991
+  }
+ },
+ "hin_Deva": {
+  "original, first 128 tokens": 0.561111,
+  "original, whole text": 0.535556,
+  "passages longer than the limit": 267,
+  "mykor, same tokens": {
+   "hit@1": 0.562222,
+   "cosine": 0.99505,
+   "cosine min": 0.865
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.563333,
+   "cosine": 0.99989,
+   "cosine min": 0.99943
+  }
+ },
+ "tha_Thai": {
+  "original, first 128 tokens": 0.624444,
+  "original, whole text": 0.622222,
+  "passages longer than the limit": 189,
+  "mykor, same tokens": {
+   "hit@1": 0.622222,
+   "cosine": 0.99739,
+   "cosine min": 0.94573
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.623333,
+   "cosine": 0.99989,
+   "cosine min": 0.99958
+  }
+ },
+ "zho_Hans": {
+  "original, first 128 tokens": 0.714444,
+  "original, whole text": 0.721111,
+  "passages longer than the limit": 123,
+  "mykor, same tokens": {
+   "hit@1": 0.724444,
+   "cosine": 0.99805,
+   "cosine min": 0.94788
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.714444,
+   "cosine": 0.99991,
+   "cosine min": 0.99971
+  }
+ },
+ "jpn_Jpan": {
+  "original, first 128 tokens": 0.658889,
+  "original, whole text": 0.643333,
+  "passages longer than the limit": 209,
+  "mykor, same tokens": {
+   "hit@1": 0.661111,
+   "cosine": 0.99727,
+   "cosine min": 0.94379
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.656667,
+   "cosine": 0.9999,
+   "cosine min": 0.99936
+  }
+ },
+ "kor_Hang": {
+  "original, first 128 tokens": 0.597778,
+  "original, whole text": 0.594444,
+  "passages longer than the limit": 234,
+  "mykor, same tokens": {
+   "hit@1": 0.604444,
+   "cosine": 0.99502,
+   "cosine min": 0.8484
+  },
+  "RecMind, same tokens": {
+   "hit@1": 0.594444,
+   "cosine": 0.99989,
+   "cosine min": 0.99895
+  }
+ }
+}

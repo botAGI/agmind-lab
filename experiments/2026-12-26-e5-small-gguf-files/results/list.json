@@ -1,0 +1,594 @@
+[
+ {
+  "repo": "TwinSunsLLC/multilingual-e5-small-gguf",
+  "downloads": 8008,
+  "sha": "b6cac9615d4ecce28d7f22539b7322d695fc2886",
+  "created": "2026-08-14",
+  "files": [
+   [
+    "multilingual-e5-small-q8_0.gguf",
+    132439008
+   ]
+  ]
+ },
+ {
+  "repo": "cstr/multilingual-e5-small-GGUF",
+  "downloads": 5147,
+  "sha": "178420da727e544c2689e89b6648b205ad176eda",
+  "created": "2026-04-15",
+  "files": [
+   [
+    "multilingual-e5-small-iq4_xs.gguf",
+    120786944
+   ],
+   [
+    "multilingual-e5-small-q4_k-imatrix.gguf",
+    121008128
+   ],
+   [
+    "multilingual-e5-small-q4_k.gguf",
+    121008128
+   ],
+   [
+    "multilingual-e5-small-q8_0.gguf",
+    131624960
+   ],
+   [
+    "multilingual-e5-small.gguf",
+    476618048
+   ]
+  ]
+ },
+ {
+  "repo": "janusz-bit/multilingual-e5-small-gguf",
+  "downloads": 2981,
+  "sha": "57c0a8f1481a66ca991375e4f87311c9e4bd0cc5",
+  "created": "2026-11-22",
+  "files": [
+   [
+    "multilingual-e5-small-q8_0.gguf",
+    132440544
+   ]
+  ]
+ },
+ {
+  "repo": "keisuke-miyako/multilingual-e5-small-gguf-q8_0",
+  "downloads": 2544,
+  "sha": "e1da94460f223e3204e75dfe51350e5491c879d4",
+  "created": "2026-02-03",
+  "files": [
+   [
+    "multilingual-e5-small-Q8_0.gguf",
+    131953504
+   ]
+  ]
+ },
+ {
+  "repo": "dinab/multilingual-e5-base-Q4_K_M-GGUF",
+  "downloads": 1445,
+  "sha": "bef187287ba4f8cd4b6acfa8e501e45c89aca753",
+  "created": "2025-01-28",
+  "files": [
+   [
+    "multilingual-e5-base-q4_k_m.gguf",
+    218732864
+   ]
+  ]
+ },
+ {
+  "repo": "MindDex/multilingual-e5-small-GGUF",
+  "downloads": 1140,
+  "sha": "4b76f3c02e13442e639cd89c2d43d5dd45374d5d",
+  "created": "2026-11-26",
+  "files": [
+   [
+    "multilingual-e5-small-iq4_xs.gguf",
+    120786944
+   ],
+   [
+    "multilingual-e5-small-q4_k-imatrix.gguf",
+    121008128
+   ],
+   [
+    "multilingual-e5-small-q4_k.gguf",
+    121008128
+   ],
+   [
+    "multilingual-e5-small-q8_0.gguf",
+    131624960
+   ],
+   [
+    "multilingual-e5-small.gguf",
+    476618048
+   ]
+  ]
+ },
+ {
+  "repo": "groonga/multilingual-e5-base-Q4_K_M-GGUF",
+  "downloads": 1131,
+  "sha": "cfec4654309748932c4867d6f289f2a53d883168",
+  "created": "2025-11-02",
+  "files": [
+   [
+    "multilingual-e5-base-q4_k_m.gguf",
+    218732896
+   ]
+  ]
+ },
+ {
+  "repo": "MisterPotato92/multilingual-e5-small-GGUF",
+  "downloads": 1083,
+  "sha": "c9cbac540a08ecec661a526bceb95c7405b3bd44",
+  "created": "2026-11-26",
+  "files": [
+   [
+    "multilingual-e5-small-iq4_xs.gguf",
+    120786944
+   ],
+   [
+    "multilingual-e5-small-q4_k-imatrix.gguf",
+    121008128
+   ],
+   [
+    "multilingual-e5-small-q4_k.gguf",
+    121008128
+   ],
+   [
+    "multilingual-e5-small-q8_0.gguf",
+    131624960
+   ],
+   [
+    "multilingual-e5-small.gguf",
+    476618048
+   ]
+  ]
+ },
+ {
+  "repo": "tatsuyaaaaaaa/multilingual-e5-base-gguf",
+  "downloads": 937,
+  "sha": "e63266fd1c3c107c8830c09e65a49c7dd7a54e19",
+  "created": "2025-10-10",
+  "files": [
+   [
+    "multilingual-e5-base_Q4_0.gguf",
+    214170976
+   ],
+   [
+    "multilingual-e5-base_Q4_K_M.gguf",
+    218732896
+   ],
+   [
+    "multilingual-e5-base_Q4_K_S.gguf",
+    214760800
+   ],
+   [
+    "multilingual-e5-base_Q5_0.gguf",
+    224787808
+   ],
+   [
+    "multilingual-e5-base_Q5_1.gguf",
+    230096224
+   ],
+   [
+    "multilingual-e5-base_Q5_K_M.gguf",
+    227137888
+   ],
+   [
+    "multilingual-e5-base_Q5_K_S.gguf",
+    224787808
+   ],
+   [
+    "multilingual-e5-base_Q6_K.gguf",
+    236068192
+   ],
+   [
+    "multilingual-e5-base_Q8_0.gguf",
+    303138656
+   ],
+   [
+    "multilingual-e5-base_bf16.gguf",
+    562766336
+   ]
+  ]
+ },
+ {
+  "repo": "cstr/multilingual-e5-large-GGUF",
+  "downloads": 916,
+  "sha": "6bd812f299b6182add68d192a22506b9def88850",
+  "created": "2026-04-17",
+  "files": [
+   [
+    "multilingual-e5-large-iq4_xs.gguf",
+    440888288
+   ],
+   [
+    "multilingual-e5-large-q4_k-imatrix.gguf",
+    450325472
+   ],
+   [
+    "multilingual-e5-large-q4_k.gguf",
+    450325472
+   ],
+   [
+    "multilingual-e5-large-q8_0.gguf",
+    601320416
+   ],
+   [
+    "multilingual-e5-large.gguf",
+    2241967776
+   ]
+  ]
+ },
+ {
+  "repo": "tatsuyaaaaaaa/multilingual-e5-large-gguf",
+  "downloads": 860,
+  "sha": "54e86fc3e7932e62f2cf95b91df220c4f2638cc1",
+  "created": "2025-10-10",
+  "files": [
+   [
+    "multilingual-e5-large_Q4_0.gguf",
+    390102176
+   ],
+   [
+    "multilingual-e5-large_Q4_K_M.gguf",
+    406322336
+   ],
+   [
+    "multilingual-e5-large_Q4_K_S.gguf",
+    392199328
+   ],
+   [
+    "multilingual-e5-large_Q5_0.gguf",
+    427850912
+   ],
+   [
+    "multilingual-e5-large_Q5_1.gguf",
+    446725280
+   ],
+   [
+    "multilingual-e5-large_Q5_K_M.gguf",
+    436206752
+   ],
+   [
+    "multilingual-e5-large_Q5_K_S.gguf",
+    427850912
+   ],
+   [
+    "multilingual-e5-large_Q6_K.gguf",
+    467958944
+   ],
+   [
+    "multilingual-e5-large_Q8_0.gguf",
+    603097600
+   ],
+   [
+    "multilingual-e5-large_bf16.gguf",
+    1126215040
+   ]
+  ]
+ },
+ {
+  "repo": "cstr/multilingual-e5-base-GGUF",
+  "downloads": 765,
+  "sha": "da4250447f282af221d862c22984cfdcab15c637",
+  "created": "2026-04-17",
+  "files": [
+   [
+    "multilingual-e5-base-iq4_xs.gguf",
+    256624512
+   ],
+   [
+    "multilingual-e5-base-q4_k-imatrix.gguf",
+    259278720
+   ],
+   [
+    "multilingual-e5-base-q4_k.gguf",
+    259278720
+   ],
+   [
+    "multilingual-e5-base-q8_0.gguf",
+    301746048
+   ],
+   [
+    "multilingual-e5-base.gguf",
+    1116405632
+   ]
+  ]
+ },
+ {
+  "repo": "phate334/multilingual-e5-large-gguf",
+  "downloads": 616,
+  "sha": "080da2e028f5efe9f584b62bfd4f98e3b34ec916",
+  "created": "2024-08-15",
+  "files": [
+   [
+    "multilingual-e5-large-f16.gguf",
+    1126215072
+   ],
+   [
+    "multilingual-e5-large-q4_k_m.gguf",
+    406322368
+   ]
+  ]
+ },
+ {
+  "repo": "keisuke-miyako/multilingual-e5-small-gguf-q4_k_m",
+  "downloads": 606,
+  "sha": "3251974431b4ec1b9f6b0335edebedc505ec36d8",
+  "created": "2026-02-02",
+  "files": [
+   [
+    "multilingual-e5-small-Q4_k_m.gguf",
+    124350304
+   ]
+  ]
+ },
+ {
+  "repo": "hdrrayan/multilingual-e5-small-gguf",
+  "downloads": 461,
+  "sha": "7cdbf977cc0d1b5091a9dc41cd62405e6d0ca9f8",
+  "created": "2026-09-17",
+  "files": [
+   [
+    "multilingual-e5-small-f16.gguf",
+    242360000
+   ]
+  ]
+ },
+ {
+  "repo": "soichisumi/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 440,
+  "sha": "aefacc2937c5710d215b9d20e1a02f0df0f79555",
+  "created": "2024-08-25",
+  "files": [
+   [
+    "multilingual-e5-large-q8_0.gguf",
+    603097600
+   ]
+  ]
+ },
+ {
+  "repo": "rodion-m/multilingual-e5-small-gguf",
+  "downloads": 432,
+  "sha": "a4ad957ad6070d20a0474222ca158bfd18bdc196",
+  "created": "2024-10-18",
+  "files": [
+   [
+    "multilingual-e5-small-fp32.gguf",
+    476369248
+   ]
+  ]
+ },
+ {
+  "repo": "dinab/multilingual-e5-base-Q8_0-GGUF",
+  "downloads": 388,
+  "sha": "b96477725c04afcdc7c8bba980c18e682a80f462",
+  "created": "2025-02-08",
+  "files": [
+   [
+    "multilingual-e5-base-q8_0.gguf",
+    303138624
+   ]
+  ]
+ },
+ {
+  "repo": "nnch/multilingual-e5-large-Q4_K_M-GGUF",
+  "downloads": 334,
+  "sha": "cc6865513e4844a0c3d7c6826e72bfa088d55dba",
+  "created": "2024-10-24",
+  "files": [
+   [
+    "multilingual-e5-large-q4_k_m.gguf",
+    406322336
+   ]
+  ]
+ },
+ {
+  "repo": "keisuke-miyako/multilingual-e5-small-gguf-f16",
+  "downloads": 230,
+  "sha": "655518133e111d09cce13213fc381f94a559c8b1",
+  "created": "2026-03-03",
+  "files": [
+   [
+    "multilingual-e5-small-F16.gguf",
+    241873728
+   ]
+  ]
+ },
+ {
+  "repo": "CyberOptic/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 226,
+  "sha": "2bac3dff030e950817590d511710300cf3e6bf2b",
+  "created": "2025-03-11",
+  "files": [
+   [
+    "multilingual-e5-large-q8_0.gguf",
+    603097536
+   ]
+  ]
+ },
+ {
+  "repo": "milimyname/multilingual-e5-small-Q8_0-GGUF",
+  "downloads": 222,
+  "sha": "1695e17549efbfddbe77a6374d151dd57b0ccaad",
+  "created": "2026-03-10",
+  "files": [
+   [
+    "multilingual-e5-small-q8_0.gguf",
+    132196704
+   ]
+  ]
+ },
+ {
+  "repo": "apto-as/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 216,
+  "sha": "01d79c259205413fbd44093964456435cf67968a",
+  "created": "2024-11-06",
+  "files": [
+   [
+    "multilingual-e5-large-q8_0.gguf",
+    603097600
+   ]
+  ]
+ },
+ {
+  "repo": "chris-code/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 213,
+  "sha": "272a0975bd1a67886c0719767af84dfd2cbd9aa4",
+  "created": "2024-08-29",
+  "files": [
+   [
+    "multilingual-e5-large-q8_0.gguf",
+    603097600
+   ]
+  ]
+ },
+ {
+  "repo": "groonga/multilingual-e5-large-Q4_K_M-GGUF",
+  "downloads": 205,
+  "sha": "15a17ae1f854015e6cf0cce5e1d5aea5172d8fa4",
+  "created": "2025-10-19",
+  "files": [
+   [
+    "multilingual-e5-large-q4_k_m.gguf",
+    406322336
+   ]
+  ]
+ },
+ {
+  "repo": "sehiro/multilingual-e5-large-Q4_K_M-GGUF",
+  "downloads": 196,
+  "sha": "7d3108bbc5fce715e79d87b203c34fca22e715d4",
+  "created": "2025-03-21",
+  "files": [
+   [
+    "multilingual-e5-large-q4_k_m.gguf",
+    406322272
+   ]
+  ]
+ },
+ {
+  "repo": "Urucum/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 196,
+  "sha": "663b8ddb0944a0d3a13a8885af5cb5e504c69bae",
+  "created": "2026-04-12",
+  "files": [
+   [
+    "multilingual-e5-large-q8_0.gguf",
+    603097600
+   ]
+  ]
+ },
+ {
+  "repo": "Zenabius/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 190,
+  "sha": "ea19ec98f1162e95c6b6d7be9d983931dd52692d",
+  "created": "2025-02-10",
+  "files": [
+   [
+    "multilingual-e5-large-q8_0.gguf",
+    603097536
+   ]
+  ]
+ },
+ {
+  "repo": "falan42/multilingual-e5-large-pooled-Q8_0-GGUF",
+  "downloads": 183,
+  "sha": "6ca8d2e1de24bffe49691cf9922d5c62a7b9b310",
+  "created": "2025-05-13",
+  "files": [
+   [
+    "multilingual-e5-large-pooled-q8_0.gguf",
+    603097600
+   ]
+  ]
+ },
+ {
+  "repo": "keisuke-miyako/multilingual-e5-large-gguf-q8_0",
+  "downloads": 181,
+  "sha": "bd316bbbdab76130fe25edce7e2b9c9c636d57f8",
+  "created": "2026-03-03",
+  "files": [
+   [
+    "multilingual-e5-large-Q8_0.gguf",
+    603097536
+   ]
+  ]
+ },
+ {
+  "repo": "yixuan-chia/multilingual-e5-base-gguf",
+  "downloads": 174,
+  "sha": "8a6f6cb284d54c798cc364ba497c976fbb8fe6bc",
+  "created": "2024-10-23",
+  "files": [
+   [
+    "multilingual-e5-base-F16.gguf",
+    562766336
+   ],
+   [
+    "multilingual-e5-base-Q8_0.gguf",
+    303138656
+   ]
+  ]
+ },
+ {
+  "repo": "Chiwei/multilingual-e5-large-Q8_0-GGUF",
+  "downloads": 169,
+  "sha": "bbbfded84d517414aee2dcec54dd6a7a123fe63b",
+  "created": "2026-01-20",
+  "files": [
+   [
+    "multilingual-e5-large-q8_0.gguf",
+    603097600
+   ]
+  ]
+ },
+ {
+  "repo": "pruizpar/multilingual-e5-large-Q4_K_M-GGUF",
+  "downloads": 166,
+  "sha": "93f354d83b95d41361731e9dfdfc7518f7064445",
+  "created": "2024-09-04",
+  "files": [
+   [
+    "multilingual-e5-large-q4_k_m.gguf",
+    406322336
+   ]
+  ]
+ },
+ {
+  "repo": "keisuke-miyako/multilingual-e5-large-gguf-q4_k_m",
+  "downloads": 163,
+  "sha": "6d38167d0b4bca4c84bfbf873f90be3ce30eb5bd",
+  "created": "2026-02-02",
+  "files": [
+   [
+    "multilingual-e5-large-Q4_k_m.gguf",
+    406322272
+   ]
+  ]
+ },
+ {
+  "repo": "valentin1982/multilingual-e5-small-gguf-q4_k_m",
+  "downloads": 158,
+  "sha": "557e348a9a14066beb547795129e16ad1f225947",
+  "created": "2026-11-11",
+  "files": [
+   [
+    "multilingual-e5-small-Q4_k_m.gguf",
+    124350304
+   ]
+  ]
+ },
+ {
+  "repo": "keisuke-miyako/multilingual-e5-large-gguf-f16",
+  "downloads": 158,
+  "sha": "ad9a72ef8096965d2f407c70409da62778a75dc9",
+  "created": "2026-03-03",
+  "files": [
+   [
+    "multilingual-e5-large-F16.gguf",
+    1126214976
+   ]
+  ]
+ }
+]

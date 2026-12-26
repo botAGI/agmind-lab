@@ -1,0 +1,19 @@
+26 December 2026. The Python example from every model card, run word for word on a processor, then the same texts through llama.cpp 1f1e6cb (Q8_0 file).
+Rows are the two questions, columns the two passages; the right passage is the first one.
+
+strizh-hy-retriever
+   [[0.7656 0.2996]
+ [0.6313 0.2722]]
+llama.cpp: [[0.76611328125, 0.300048828125], [0.6318359375, 0.27197265625]]
+strizh-ka-retriever
+   [[0.809  0.326 ]
+ [0.7534 0.378 ]]
+llama.cpp: [[0.80908203125, 0.325927734375], [0.75390625, 0.3779296875]]
+strizh-kk-retriever
+   [[0.8516 0.4875]
+ [0.8457 0.4878]]
+llama.cpp: [[0.85205078125, 0.488037109375], [0.84619140625, 0.488037109375]]
+strizh-uz-retriever
+   [[0.813  0.369 ]
+ [0.8125 0.4175]]
+llama.cpp: [[0.81298828125, 0.368896484375], [0.81201171875, 0.41796875]]

@@ -1,0 +1,8 @@
+Second run, 26 December 2026
+
+llama.cpp   source archive of commit 1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c, CUDA build.
+            llama-server --version prints "1.1.0-dev (build 0, commit unknown)": an archive has no git history inside.
+            sha256 of the llama-server file: d3101ae59029a5fd26a652496d91a5dfde5e7cc9320625054304282ede942580
+card        NVIDIA GeForce RTX 5070 Ti Laptop GPU, driver 620.85.02
+command     python3 energy.py --server <llama-server> --model Qwen3-4B-Q4_K_M.gguf --name qwen3-4b
+            python3 energy.py --server <llama-server> --model loyal-6gb.gguf --name loyal-27b

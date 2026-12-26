@@ -1,0 +1,32 @@
+{
+ "embeddinggemma-300m-q8": {
+  "alone": {
+   "hit@1": 0.553191,
+   "recall@10": 0.860612,
+   "recall@50": 0.948487,
+   "ndcg@10": 0.697711,
+   "mrr@10": 0.689269
+  },
+  "+ bge-reranker-v2-m3, first 40": {
+   "hit@1": 0.691489,
+   "recall@10": 0.892685,
+   "recall@50": 0.948487,
+   "ndcg@10": 0.772586,
+   "mrr@10": 0.783458
+  },
+  "+ multilingual-reranker-small, first 40": {
+   "hit@1": 0.62234,
+   "recall@10": 0.857583,
+   "recall@50": 0.948487,
+   "ndcg@10": 0.719102,
+   "mrr@10": 0.72656
+  },
+  "+ Qwen3-Reranker-0.6B, first 40": {
+   "hit@1": 0.621749,
+   "recall@10": 0.853412,
+   "recall@50": 0.948487,
+   "ndcg@10": 0.719497,
+   "mrr@10": 0.72886
+  }
+ }
+}

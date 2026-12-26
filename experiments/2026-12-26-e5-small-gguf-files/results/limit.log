@@ -1,0 +1,6 @@
+TwinSunsLLC__multilingual-e5-small-gguf 510 tokens: ok 384
+TwinSunsLLC__multilingual-e5-small-gguf 511 tokens: ok 384
+TwinSunsLLC__multilingual-e5-small-gguf 512 tokens: 400 input (512 tokens) is larger than the max context size (511 tokens). skipping
+janusz-bit__multilingual-e5-small-gguf 510 tokens: ok 384
+janusz-bit__multilingual-e5-small-gguf 511 tokens: ok 384
+janusz-bit__multilingual-e5-small-gguf 512 tokens: ok 384

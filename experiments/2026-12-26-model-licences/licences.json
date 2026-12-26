@@ -1,0 +1,318 @@
+{
+ "read": "2026-12-26",
+ "models": {
+  "BAAI/bge-m3": {
+   "tag": "mit",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "5617a9f61b028005a4858fdac845db406aefb181",
+   "has_licence_file": false
+  },
+  "deepvk/USER-bge-m3": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "0cc6cfe48e260fb0474c753087a69369e88709ae",
+   "has_licence_file": false
+  },
+  "intfloat/multilingual-e5-small": {
+   "tag": "mit",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+   "has_licence_file": false
+  },
+  "intfloat/multilingual-e5-base": {
+   "tag": "mit",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "d128750597153bb5987e10b1c3493a34e5a4502a",
+   "has_licence_file": false
+  },
+  "intfloat/multilingual-e5-large": {
+   "tag": "mit",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+   "has_licence_file": false
+  },
+  "Qwen/Qwen3-Embedding-0.6B": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": [
+    "Qwen/Qwen3-0.6B-Base"
+   ],
+   "asks_before_download": false,
+   "version": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+   "has_licence_file": false
+  },
+  "google/embeddinggemma-300m": {
+   "tag": "gemma",
+   "name": null,
+   "base": null,
+   "asks_before_download": true,
+   "version": "57c266a740f537b4dc058e1b0cda161fd15afa75",
+   "has_licence_file": false
+  },
+  "sentence-transformers/all-MiniLM-L6-v2": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": [
+    "nreimers/MiniLM-L6-H384-uncased"
+   ],
+   "asks_before_download": false,
+   "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+   "has_licence_file": false
+  },
+  "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+   "has_licence_file": false
+  },
+  "deepvk/USER2-base": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": [
+    "deepvk/RuModernBERT-base"
+   ],
+   "asks_before_download": false,
+   "version": "94bbff0cc696f26dc93b275fc874657727df0c29",
+   "has_licence_file": false
+  },
+  "deepvk/USER2-small": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": [
+    "deepvk/RuModernBERT-small"
+   ],
+   "asks_before_download": false,
+   "version": "23f65b34cf7632032061f5cc66c14714e6d4cee4",
+   "has_licence_file": false
+  },
+  "ibm-granite/granite-embedding-311m-multilingual-r2": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "44399559930365213510b1ee2eb15ded83374f0e",
+   "has_licence_file": false
+  },
+  "ibm-granite/granite-embedding-97m-multilingual-r2": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "d0638e6c9b1f30388df3fd3187951b547c422883",
+   "has_licence_file": true
+  },
+  "cointegrated/rubert-tiny2": {
+   "tag": "mit",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+   "has_licence_file": false
+  },
+  "BAAI/bge-reranker-v2-m3": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+   "has_licence_file": false
+  },
+  "Horizon-Labs/multilingual-reranker-base": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": "jhu-clsp/mmBERT-base",
+   "asks_before_download": false,
+   "version": "c042e782046f935509a3caf6d70867c3d758427c",
+   "has_licence_file": true
+  },
+  "Horizon-Labs/multilingual-reranker-small": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": "jhu-clsp/mmBERT-small",
+   "asks_before_download": false,
+   "version": "71cee4be46041e0d204350b57189e5903fe735e1",
+   "has_licence_file": true
+  },
+  "Qwen/Qwen3-Reranker-0.6B": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": [
+    "Qwen/Qwen3-0.6B-Base"
+   ],
+   "asks_before_download": false,
+   "version": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+   "has_licence_file": false
+  },
+  "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": [
+    "nreimers/mMiniLMv2-L12-H384-distilled-from-XLMR-Large"
+   ],
+   "asks_before_download": false,
+   "version": "1427fd652930e4ba29e8149678df786c240d8825",
+   "has_licence_file": false
+  },
+  "DiTy/cross-encoder-russian-msmarco": {
+   "tag": "mit",
+   "name": null,
+   "base": "DeepPavlov/rubert-base-cased",
+   "asks_before_download": false,
+   "version": "9029bab08103ad171724b510d312befa5b476293",
+   "has_licence_file": false
+  },
+  "hindsight-ai/hs-rerank-1": {
+   "tag": "mit",
+   "name": null,
+   "base": "jhu-clsp/mmBERT-small",
+   "asks_before_download": false,
+   "version": "6bc7caf42bfcd5873ed76309cd0785cb1f550f51",
+   "has_licence_file": false
+  },
+  "Metric-AI/armenian-text-embeddings-1": {
+   "tag": null,
+   "name": null,
+   "base": [
+    "intfloat/multilingual-e5-base"
+   ],
+   "asks_before_download": false,
+   "version": "5ee886ead3062e4b714d7a66597b01478460252e",
+   "has_licence_file": false
+  },
+  "Metric-AI/armenian-text-embeddings-2-base": {
+   "tag": "mit",
+   "name": null,
+   "base": [
+    "intfloat/multilingual-e5-base"
+   ],
+   "asks_before_download": false,
+   "version": "353072cad8fe3400feb2d78891a465763a959e13",
+   "has_licence_file": false
+  },
+  "Metric-AI/armenian-text-embeddings-2-large": {
+   "tag": "mit",
+   "name": null,
+   "base": [
+    "intfloat/multilingual-e5-large"
+   ],
+   "asks_before_download": false,
+   "version": "49cbcc0eca0e8c1b452f8d44c47b9d12ac892ebe",
+   "has_licence_file": false
+  },
+  "nkatsitadze/georgian-e5-small-lite": {
+   "tag": "mit",
+   "name": null,
+   "base": "intfloat/multilingual-e5-small",
+   "asks_before_download": false,
+   "version": "9ba571bf948742370dbe1889ccc9f7d1c70c7839",
+   "has_licence_file": false
+  },
+  "rustam1221/topqir-uzbek-embedding": {
+   "tag": "other",
+   "name": "topqir-evaluation-license",
+   "base": "hotchpotch/bekko-embedding-v1-a25m",
+   "asks_before_download": false,
+   "version": "fa5e847fae3d859a2c1a1b48e184ef9cd9aa9ff8",
+   "has_licence_file": true
+  },
+  "shyngys879/kazakh-e5-rag-embedding": {
+   "tag": "other",
+   "name": null,
+   "base": [
+    "Nurlykhan/kazembed-v5",
+    "intfloat/multilingual-e5-base"
+   ],
+   "asks_before_download": false,
+   "version": "86bcfb6ab7404a14d173a484f578fbb787dec226",
+   "has_licence_file": false
+  },
+  "Qwen/Qwen4-35B-A3B": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+   "has_licence_file": true
+  },
+  "Qwen/Qwen3.8-27B": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+   "has_licence_file": true
+  },
+  "Qwen/Qwen3-4B": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": [
+    "Qwen/Qwen3-4B-Base"
+   ],
+   "asks_before_download": false,
+   "version": "1cfa9a7208912126459214e8b04321603b3df60c",
+   "has_licence_file": true
+  },
+  "Snowflake/snowflake-arctic-embed-l-v2.0": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+   "has_licence_file": false
+  },
+  "LoyalAI/loyal-6gb": {
+   "tag": "apache-2.0",
+   "name": null,
+   "base": "Qwen/Qwen3.8-27B",
+   "asks_before_download": false,
+   "version": "5a1e0aadca6e25468146e0ef18e1f191102de693",
+   "has_licence_file": true
+  },
+  "microsoft/Sico-GUI-9B": {
+   "tag": "mit",
+   "name": null,
+   "base": [
+    "Qwen/Qwen3.5-9B"
+   ],
+   "asks_before_download": false,
+   "version": "8c59be47808e93a8b3eda960c1691d2eb5b00d84",
+   "has_licence_file": false
+  },
+  "tobil/qmd-query-expansion-1.7B": {
+   "tag": null,
+   "name": null,
+   "base": null,
+   "asks_before_download": false,
+   "version": "c8ff0361379652a4b44ea9ed7595ddc6728905db",
+   "has_licence_file": false
+  },
+  "fishaudio/drama-3": {
+   "tag": "other",
+   "name": "fish-audio-community-license",
+   "base": null,
+   "asks_before_download": false,
+   "version": "9718202c34c295af2c12a665b715f2669797a2c3",
+   "has_licence_file": true
+  },
+  "bosonai/higgs-tts-3-4b": {
+   "tag": "other",
+   "name": "boson-higgs-tts-3-research-and-non-commercial-license",
+   "base": null,
+   "asks_before_download": false,
+   "version": "239f63fb7b02b1aa085f98d9efae5e35cc5523e8",
+   "has_licence_file": true
+  }
+ }
+}

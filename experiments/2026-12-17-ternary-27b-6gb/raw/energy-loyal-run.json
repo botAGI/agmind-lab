@@ -1,0 +1,18 @@
+{
+ "idle_w_mean": 5.1,
+ "idle_vram_mib": 7748.0,
+ "run_seconds": 155.5,
+ "answers": 80,
+ "requests_wall_s_sum": 155.4,
+ "gpu_w_mean": 133.8,
+ "gpu_w_max": 150.93,
+ "gpu_temp_max_c": 77.34,
+ "vram_max_mib": 7756.0,
+ "energy_j_total": 20808,
+ "energy_j_above_idle": 20023,
+ "j_per_answer": 260.1,
+ "j_per_answer_above_idle": 250.3,
+ "generated_tokens": 4024,
+ "prompt_tokens_processed": 2259,
+ "j_per_generated_token_above_idle": 4.976
+}

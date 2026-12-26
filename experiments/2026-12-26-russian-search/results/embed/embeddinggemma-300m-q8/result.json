@@ -1,0 +1,19 @@
+{
+ "model": "embeddinggemma-300m-q8",
+ "repo": "ggml-org/embeddinggemma-300M-GGUF",
+ "params_m": 302.9,
+ "dim": 768,
+ "query_prefix": "task: search result | query: ",
+ "document_prefix": "title: none | text: ",
+ "max_tokens": 2048,
+ "hit@1": 0.553191,
+ "recall@10": 0.860612,
+ "recall@50": 0.948487,
+ "ndcg@10": 0.697711,
+ "mrr@10": 0.689269,
+ "stack": "llama.cpp 1f1e6cb, Q8_0",
+ "index_docs_per_s": 498,
+ "query_ms_p50_gpu": 3.09,
+ "index_docs_per_s_cpu8": 27.7,
+ "query_ms_p50_cpu8": 7.1
+}

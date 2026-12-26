@@ -1,0 +1,13 @@
+{
+ "model": "multilingual-e5-small",
+ "language": "kaz_Cyrl",
+ "cuda": {
+  "passages_per_s": 3960.8,
+  "ms_per_question": 2.3
+ },
+ "params_m": 117.7,
+ "cpu": {
+  "passages_per_s": 99.3,
+  "ms_per_question": 5.8
+ }
+}

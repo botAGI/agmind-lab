@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 7539.83it/s]
+teacher read 400000 texts in 505 s, dim 1024 | mean similarity of a pair 0.538
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6485.57it/s]
+ka-6l-typed | layers 6 | parameters, M 28.9 | steps 4686
+  epoch 1/6 step 781 loss 2.2418 232 s, peak 9.3 GiB
+  epoch 2/6 step 1562 loss 1.8131 464 s, peak 9.3 GiB
+  epoch 3/6 step 2343 loss 1.5561 696 s, peak 9.3 GiB
+  epoch 4/6 step 3124 loss 1.3996 928 s, peak 9.3 GiB
+  epoch 5/6 step 3905 loss 1.3132 1159 s, peak 9.3 GiB
+  epoch 6/6 step 4686 loss 1.2730 1391 s, peak 9.3 GiB
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 29.12it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 25808.79it/s]
+  dev {'as written': {'hit@1': 0.473, 'hit@10': 0.633, 'mrr@10': 0.52365, 'ndcg@10': 0.54989}, 'as people type': {'hit@1': 0.4175, 'hit@10': 0.5785, 'mrr@10': 0.465795, 'ndcg@10': 0.492536}}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 27323.59it/s]
+ka-6l-typed                          ka {'as in the test set': (0.684444, 0.784403), 'as people type': (0.545556, 0.665197), 'typed, then turned back by a rule': (0.545556, 0.654712), 'every writer in their own way': (0.547778, 0.669046), 'every writer in their own way, then turned back by a rule': (0.496667, 0.617704)}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 28016.43it/s]
+ka-6l-typed                              kat_Geor  {'hit@1': 0.684444, 'hit@10': 0.888889, 'mrr@10': 0.751179, 'ndcg@10': 0.784403, 'tokens_per_passage': 154.2, 'cut_passages': 0}
+ka-6l-typed                              rus_Cyrl  {'hit@1': 0.727778, 'hit@10': 0.908889, 'mrr@10': 0.785683, 'ndcg@10': 0.815246, 'tokens_per_passage': 138.0, 'cut_passages': 0}
+ka-6l-typed                              eng_Latn  {'hit@1': 0.582222, 'hit@10': 0.788889, 'mrr@10': 0.648512, 'ndcg@10': 0.682197, 'tokens_per_passage': 160.4, 'cut_passages': 0}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 28399.51it/s]
+ka-6l-typed {'ru → ru': 0.815246, 'ru → en': 0.52988, 'ru → hy': 0.139316, 'ru → ka': 0.633054, 'ru → kk': 0.442059, 'ru → uz': 0.343884, 'en → en': 0.682197, 'hy → hy': 0.163664, 'ka → ka': 0.784403, 'kk → ru': 0.287541, 'kk → en': 0.233008, 'kk → hy': 0.091028, 'kk → ka': 0.248882, 'kk → kk': 0.403568, 'kk → uz': 0.239027, 'uz → uz': 0.428831} 
+    {'latin → latin': 0.428831, 'cyrillic → latin': 0.303523, 'latin → cyrillic': 0.300774, 'cyrillic → cyrillic': 0.399056} {'ka': 0.665197, 'hy': 0.096721}

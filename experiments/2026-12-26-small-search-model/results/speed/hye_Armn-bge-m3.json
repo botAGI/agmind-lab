@@ -1,0 +1,13 @@
+{
+ "model": "bge-m3",
+ "language": "hye_Armn",
+ "cuda": {
+  "passages_per_s": 350.5,
+  "ms_per_question": 5.8
+ },
+ "params_m": 567.8,
+ "cpu": {
+  "passages_per_s": 6.5,
+  "ms_per_question": 51.5
+ }
+}

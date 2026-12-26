@@ -1,0 +1,121 @@
+{
+ "multilingual-e5-base": {
+  "board": {
+   "belebele ndcg@10": 0.731,
+   "gold top20": 0.7446,
+   "gold top20, latin letters": 0.087
+  },
+  "prefixes of the card": {
+   "belebele ndcg@10": 0.663026,
+   "gold top20": 0.7488,
+   "gold top20, latin letters": 0.0918
+  },
+  "no prefixes": {
+   "belebele ndcg@10": 0.730717,
+   "gold top20": 0.7874,
+   "gold top20, latin letters": 0.029
+  }
+ },
+ "multilingual-e5-large": {
+  "board": {
+   "belebele ndcg@10": 0.7704,
+   "gold top20": 0.7663,
+   "gold top20, latin letters": 0.125
+  },
+  "prefixes of the card": {
+   "belebele ndcg@10": 0.740456,
+   "gold top20": 0.7874,
+   "gold top20, latin letters": 0.1304
+  },
+  "no prefixes": {
+   "belebele ndcg@10": 0.769188,
+   "gold top20": 0.8164,
+   "gold top20, latin letters": 0.0628
+  }
+ },
+ "armenian-text-embeddings-1": {
+  "board": {
+   "belebele ndcg@10": 0.8447,
+   "gold top20": 0.8261,
+   "gold top20, latin letters": 0.1033
+  },
+  "prefixes of the card": {
+   "belebele ndcg@10": 0.845952,
+   "gold top20": 0.8164,
+   "gold top20, latin letters": 0.1256
+  },
+  "no prefixes": {
+   "belebele ndcg@10": 0.844726,
+   "gold top20": 0.8213,
+   "gold top20, latin letters": 0.1449
+  }
+ },
+ "armenian-text-embeddings-2-base": {
+  "board": {
+   "belebele ndcg@10": 0.8857,
+   "gold top20": 0.8587,
+   "gold top20, latin letters": 0.288
+  },
+  "prefixes of the card": {
+   "belebele ndcg@10": 0.882788,
+   "gold top20": 0.8551,
+   "gold top20, latin letters": 0.3043
+  },
+  "no prefixes": {
+   "belebele ndcg@10": 0.88678,
+   "gold top20": 0.8551,
+   "gold top20, latin letters": 0.3092
+  }
+ },
+ "armenian-text-embeddings-2-large": {
+  "board": {
+   "belebele ndcg@10": 0.9088,
+   "gold top20": 0.8804,
+   "gold top20, latin letters": 0.462
+  },
+  "prefixes of the card": {
+   "belebele ndcg@10": 0.908861,
+   "gold top20": 0.8744,
+   "gold top20, latin letters": 0.4589
+  },
+  "no prefixes": {
+   "belebele ndcg@10": 0.909366,
+   "gold top20": 0.8744,
+   "gold top20, latin letters": 0.4686
+  }
+ },
+ "Qwen3-Embedding-0.6B": {
+  "board": {
+   "belebele ndcg@10": 0.7332,
+   "gold top20": 0.5163,
+   "gold top20, latin letters": 0.1957
+  },
+  "prefixes of the card": {
+   "belebele ndcg@10": 0.739955,
+   "gold top20": 0.7246,
+   "gold top20, latin letters": 0.3768
+  },
+  "no prefixes": {
+   "belebele ndcg@10": 0.715525,
+   "gold top20": 0.715,
+   "gold top20, latin letters": 0.343
+  }
+ },
+ "snowflake-arctic-embed-l-v2.0": {
+  "board": {
+   "belebele ndcg@10": 0.9019,
+   "gold top20": 0.9239,
+   "gold top20, latin letters": 0.2446
+  },
+  "prefixes of the card": {
+   "belebele ndcg@10": 0.90232,
+   "gold top20": 0.9275,
+   "gold top20, latin letters": 0.2512
+  },
+  "no prefixes": {
+   "belebele ndcg@10": 0.845612,
+   "gold top20": 0.8744,
+   "gold top20, latin letters": 0.1353
+  }
+ }
+}

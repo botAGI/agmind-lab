@@ -1,0 +1,13 @@
+{
+ "model": "multilingual-e5-small",
+ "language": "kat_Geor",
+ "cuda": {
+  "passages_per_s": 3298.1,
+  "ms_per_question": 2.3
+ },
+ "params_m": 117.7,
+ "cpu": {
+  "passages_per_s": 84.2,
+  "ms_per_question": 6.0
+ }
+}

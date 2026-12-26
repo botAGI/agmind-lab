@@ -1,0 +1,1798 @@
+{
+ "TwinSunsLLC__multilingual-e5-small-gguf.gguf": {
+  "repo": "TwinSunsLLC/multilingual-e5-small-gguf",
+  "file": "multilingual-e5-small-q8_0.gguf",
+  "downloads": 8008,
+  "sha": "b6cac9615d4ecce28d7f22539b7322d695fc2886",
+  "created": "2026-08-14",
+  "tokenizer": "t5",
+  "context": 511,
+  "position table": [
+   384,
+   511
+  ],
+  "bos/eos": [
+   0,
+   2
+  ],
+  "sha256": "e011debc1208e31bf7b6aebee2d9fc8bd2ca11694a77ed66ac9d0c9d0a877c93",
+  "does not load": "",
+  "languages": {
+   "eng_Latn": {
+    "hit@1": 0.907778,
+    "hit@1 original": 0.907778,
+    "cosine questions": 0.99946,
+    "cosine passages": 0.99966,
+    "cosine min": 0.99854,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "rus_Cyrl": {
+    "hit@1": 0.873333,
+    "hit@1 original": 0.871111,
+    "cosine questions": 0.99949,
+    "cosine passages": 0.99962,
+    "cosine min": 0.99792,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "deu_Latn": {
+    "hit@1": 0.877778,
+    "hit@1 original": 0.881111,
+    "cosine questions": 0.99937,
+    "cosine passages": 0.99967,
+    "cosine min": 0.9923,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "fra_Latn": {
+    "hit@1": 0.853333,
+    "hit@1 original": 0.867778,
+    "cosine questions": 0.99848,
+    "cosine passages": 0.99965,
+    "cosine min": 0.98868,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "spa_Latn": {
+    "hit@1": 0.886667,
+    "hit@1 original": 0.884444,
+    "cosine questions": 0.99947,
+    "cosine passages": 0.9997,
+    "cosine min": 0.99675,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "tur_Latn": {
+    "hit@1": 0.852222,
+    "hit@1 original": 0.853333,
+    "cosine questions": 0.99945,
+    "cosine passages": 0.99962,
+    "cosine min": 0.99769,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "vie_Latn": {
+    "hit@1": 0.854444,
+    "hit@1 original": 0.852222,
+    "cosine questions": 0.9994,
+    "cosine passages": 0.99963,
+    "cosine min": 0.99757,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "uzn_Latn": {
+    "hit@1": 0.571111,
+    "hit@1 original": 0.585556,
+    "cosine questions": 0.99943,
+    "cosine passages": 0.99958,
+    "cosine min": 0.99817,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kaz_Cyrl": {
+    "hit@1": 0.655556,
+    "hit@1 original": 0.654444,
+    "cosine questions": 0.99943,
+    "cosine passages": 0.99957,
+    "cosine min": 0.99711,
+    "texts with the same tokens": 0.9293,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "hye_Armn": {
+    "hit@1": 0.52,
+    "hit@1 original": 0.537778,
+    "cosine questions": 0.99959,
+    "cosine passages": 0.99955,
+    "cosine min": 0.9979,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kat_Geor": {
+    "hit@1": 0.565556,
+    "hit@1 original": 0.565556,
+    "cosine questions": 0.99938,
+    "cosine passages": 0.99956,
+    "cosine min": 0.99736,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "arb_Arab": {
+    "hit@1": 0.826667,
+    "hit@1 original": 0.826667,
+    "cosine questions": 0.99949,
+    "cosine passages": 0.99962,
+    "cosine min": 0.99809,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "hin_Deva": {
+    "hit@1": 0.79,
+    "hit@1 original": 0.788889,
+    "cosine questions": 0.99936,
+    "cosine passages": 0.99963,
+    "cosine min": 0.99766,
+    "texts with the same tokens": 1.0,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "tha_Thai": {
+    "hit@1": 0.805556,
+    "hit@1 original": 0.802222,
+    "cosine questions": 0.99907,
+    "cosine passages": 0.99961,
+    "cosine min": 0.99529,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "zho_Hans": {
+    "hit@1": 0.878889,
+    "hit@1 original": 0.878889,
+    "cosine questions": 0.99944,
+    "cosine passages": 0.99971,
+    "cosine min": 0.9988,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "jpn_Jpan": {
+    "hit@1": 0.855556,
+    "hit@1 original": 0.855556,
+    "cosine questions": 0.9992,
+    "cosine passages": 0.99959,
+    "cosine min": 0.99697,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kor_Hang": {
+    "hit@1": 0.846667,
+    "hit@1 original": 0.848889,
+    "cosine questions": 0.99942,
+    "cosine passages": 0.99962,
+    "cosine min": 0.99808,
+    "texts with the same tokens": 0.9697,
+    "unknown tokens": 0.0006,
+    "refused": 0
+   }
+  }
+ },
+ "cstr__multilingual-e5-small-GGUF.gguf": {
+  "repo": "cstr/multilingual-e5-small-GGUF",
+  "file": "multilingual-e5-small-q8_0.gguf",
+  "downloads": 5147,
+  "sha": "178420da727e544c2689e89b6648b205ad176eda",
+  "created": "2026-04-15",
+  "tokenizer": "llama",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   0,
+   2
+  ],
+  "sha256": "0a34067a40f25d3149b36885faa62bee0e5284d0f9edc102acfc00e115d953e8",
+  "does not load": "bert model needs to define token type count",
+  "languages": {}
+ },
+ "janusz-bit__multilingual-e5-small-gguf.gguf": {
+  "repo": "janusz-bit/multilingual-e5-small-gguf",
+  "file": "multilingual-e5-small-q8_0.gguf",
+  "downloads": 2981,
+  "sha": "57c0a8f1481a66ca991375e4f87311c9e4bd0cc5",
+  "created": "2026-11-22",
+  "tokenizer": "t5",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   0,
+   2
+  ],
+  "sha256": "3a98dd889ee152d923991c60df2fad21e39f7441a5ee302a0a050d5137993b60",
+  "does not load": "",
+  "languages": {
+   "eng_Latn": {
+    "hit@1": 0.907778,
+    "hit@1 original": 0.907778,
+    "cosine questions": 0.99982,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99969,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "rus_Cyrl": {
+    "hit@1": 0.873333,
+    "hit@1 original": 0.871111,
+    "cosine questions": 0.99984,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99976,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "deu_Latn": {
+    "hit@1": 0.88,
+    "hit@1 original": 0.881111,
+    "cosine questions": 0.99983,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99972,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "fra_Latn": {
+    "hit@1": 0.862222,
+    "hit@1 original": 0.867778,
+    "cosine questions": 0.99985,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99976,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "spa_Latn": {
+    "hit@1": 0.883333,
+    "hit@1 original": 0.884444,
+    "cosine questions": 0.99985,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99974,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "tur_Latn": {
+    "hit@1": 0.854444,
+    "hit@1 original": 0.853333,
+    "cosine questions": 0.99984,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99975,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "vie_Latn": {
+    "hit@1": 0.853333,
+    "hit@1 original": 0.852222,
+    "cosine questions": 0.99986,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99976,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "uzn_Latn": {
+    "hit@1": 0.586667,
+    "hit@1 original": 0.585556,
+    "cosine questions": 0.99987,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99977,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kaz_Cyrl": {
+    "hit@1": 0.655556,
+    "hit@1 original": 0.654444,
+    "cosine questions": 0.99988,
+    "cosine passages": 0.99985,
+    "cosine min": 0.99975,
+    "texts with the same tokens": 0.9293,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "hye_Armn": {
+    "hit@1": 0.534444,
+    "hit@1 original": 0.537778,
+    "cosine questions": 0.99988,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99977,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kat_Geor": {
+    "hit@1": 0.561111,
+    "hit@1 original": 0.565556,
+    "cosine questions": 0.99988,
+    "cosine passages": 0.99985,
+    "cosine min": 0.99977,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "arb_Arab": {
+    "hit@1": 0.827778,
+    "hit@1 original": 0.826667,
+    "cosine questions": 0.99982,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99973,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "hin_Deva": {
+    "hit@1": 0.788889,
+    "hit@1 original": 0.788889,
+    "cosine questions": 0.99984,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99974,
+    "texts with the same tokens": 1.0,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "tha_Thai": {
+    "hit@1": 0.803333,
+    "hit@1 original": 0.802222,
+    "cosine questions": 0.99985,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99977,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "zho_Hans": {
+    "hit@1": 0.877778,
+    "hit@1 original": 0.878889,
+    "cosine questions": 0.99987,
+    "cosine passages": 0.99989,
+    "cosine min": 0.99981,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "jpn_Jpan": {
+    "hit@1": 0.857778,
+    "hit@1 original": 0.855556,
+    "cosine questions": 0.99984,
+    "cosine passages": 0.99988,
+    "cosine min": 0.99975,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kor_Hang": {
+    "hit@1": 0.848889,
+    "hit@1 original": 0.848889,
+    "cosine questions": 0.99983,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99973,
+    "texts with the same tokens": 0.9697,
+    "unknown tokens": 0.0006,
+    "refused": 0
+   }
+  }
+ },
+ "keisuke-miyako__multilingual-e5-small-gguf-q8_0.gguf": {
+  "repo": "keisuke-miyako/multilingual-e5-small-gguf-q8_0",
+  "file": "multilingual-e5-small-Q8_0.gguf",
+  "downloads": 2544,
+  "sha": "e1da94460f223e3204e75dfe51350e5491c879d4",
+  "created": "2026-02-03",
+  "tokenizer": "bert",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   null,
+   null
+  ],
+  "sha256": "0d5a5a0b0ad84faad6357a6145e769b0661f0efbf53acf74598afc34dab454f4",
+  "does not load": "",
+  "languages": {
+   "eng_Latn": {
+    "hit@1": 0.088889,
+    "hit@1 original": 0.907778,
+    "cosine questions": 0.78978,
+    "cosine passages": 0.79886,
+    "cosine min": 0.70381,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3778,
+    "refused": 0
+   },
+   "rus_Cyrl": {
+    "hit@1": 0.006667,
+    "hit@1 original": 0.871111,
+    "cosine questions": 0.75771,
+    "cosine passages": 0.77439,
+    "cosine min": 0.6773,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5521,
+    "refused": 0
+   },
+   "deu_Latn": {
+    "hit@1": 0.018889,
+    "hit@1 original": 0.881111,
+    "cosine questions": 0.74835,
+    "cosine passages": 0.775,
+    "cosine min": 0.66294,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4621,
+    "refused": 0
+   },
+   "fra_Latn": {
+    "hit@1": 0.041111,
+    "hit@1 original": 0.867778,
+    "cosine questions": 0.78017,
+    "cosine passages": 0.77533,
+    "cosine min": 0.69503,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3739,
+    "refused": 0
+   },
+   "spa_Latn": {
+    "hit@1": 0.012222,
+    "hit@1 original": 0.884444,
+    "cosine questions": 0.76592,
+    "cosine passages": 0.77528,
+    "cosine min": 0.70214,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4054,
+    "refused": 0
+   },
+   "tur_Latn": {
+    "hit@1": 0.017778,
+    "hit@1 original": 0.853333,
+    "cosine questions": 0.76063,
+    "cosine passages": 0.76496,
+    "cosine min": 0.68389,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6132,
+    "refused": 0
+   },
+   "vie_Latn": {
+    "hit@1": 0.024444,
+    "hit@1 original": 0.852222,
+    "cosine questions": 0.77941,
+    "cosine passages": 0.76529,
+    "cosine min": 0.68283,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4369,
+    "refused": 0
+   },
+   "uzn_Latn": {
+    "hit@1": 0.022222,
+    "hit@1 original": 0.585556,
+    "cosine questions": 0.80224,
+    "cosine passages": 0.76719,
+    "cosine min": 0.695,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.531,
+    "refused": 0
+   },
+   "kaz_Cyrl": {
+    "hit@1": 0.012222,
+    "hit@1 original": 0.654444,
+    "cosine questions": 0.78539,
+    "cosine passages": 0.7562,
+    "cosine min": 0.69574,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7055,
+    "refused": 0
+   },
+   "hye_Armn": {
+    "hit@1": 0.013333,
+    "hit@1 original": 0.537778,
+    "cosine questions": 0.79893,
+    "cosine passages": 0.78366,
+    "cosine min": 0.71872,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.654,
+    "refused": 0
+   },
+   "kat_Geor": {
+    "hit@1": 0.01,
+    "hit@1 original": 0.565556,
+    "cosine questions": 0.79531,
+    "cosine passages": 0.7797,
+    "cosine min": 0.70747,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6497,
+    "refused": 0
+   },
+   "arb_Arab": {
+    "hit@1": 0.015556,
+    "hit@1 original": 0.826667,
+    "cosine questions": 0.77084,
+    "cosine passages": 0.79271,
+    "cosine min": 0.69966,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5796,
+    "refused": 0
+   },
+   "hin_Deva": {
+    "hit@1": 0.007778,
+    "hit@1 original": 0.788889,
+    "cosine questions": 0.7612,
+    "cosine passages": 0.76753,
+    "cosine min": 0.68652,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4823,
+    "refused": 0
+   },
+   "tha_Thai": {
+    "hit@1": 0.006667,
+    "hit@1 original": 0.802222,
+    "cosine questions": 0.75065,
+    "cosine passages": 0.76904,
+    "cosine min": 0.68718,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5744,
+    "refused": 0
+   },
+   "zho_Hans": {
+    "hit@1": 0.6,
+    "hit@1 original": 0.878889,
+    "cosine questions": 0.89671,
+    "cosine passages": 0.92319,
+    "cosine min": 0.81559,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.0653,
+    "refused": 0
+   },
+   "jpn_Jpan": {
+    "hit@1": 0.313333,
+    "hit@1 original": 0.855556,
+    "cosine questions": 0.84194,
+    "cosine passages": 0.87104,
+    "cosine min": 0.72587,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.1512,
+    "refused": 0
+   },
+   "kor_Hang": {
+    "hit@1": 0.015556,
+    "hit@1 original": 0.848889,
+    "cosine questions": 0.75408,
+    "cosine passages": 0.76772,
+    "cosine min": 0.67431,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7156,
+    "refused": 0
+   }
+  }
+ },
+ "MindDex__multilingual-e5-small-GGUF.gguf": {
+  "repo": "MindDex/multilingual-e5-small-GGUF",
+  "file": "multilingual-e5-small-q8_0.gguf",
+  "downloads": 1140,
+  "sha": "4b76f3c02e13442e639cd89c2d43d5dd45374d5d",
+  "created": "2026-11-26",
+  "tokenizer": "llama",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   0,
+   2
+  ],
+  "sha256": "0a34067a40f25d3149b36885faa62bee0e5284d0f9edc102acfc00e115d953e8",
+  "does not load": "bert model needs to define token type count",
+  "languages": {},
+  "the same file as": "cstr/multilingual-e5-small-GGUF"
+ },
+ "MisterPotato92__multilingual-e5-small-GGUF.gguf": {
+  "repo": "MisterPotato92/multilingual-e5-small-GGUF",
+  "file": "multilingual-e5-small-q8_0.gguf",
+  "downloads": 1083,
+  "sha": "c9cbac540a08ecec661a526bceb95c7405b3bd44",
+  "created": "2026-11-26",
+  "tokenizer": "llama",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   0,
+   2
+  ],
+  "sha256": "0a34067a40f25d3149b36885faa62bee0e5284d0f9edc102acfc00e115d953e8",
+  "does not load": "bert model needs to define token type count",
+  "languages": {},
+  "the same file as": "cstr/multilingual-e5-small-GGUF"
+ },
+ "keisuke-miyako__multilingual-e5-small-gguf-q4_k_m.gguf": {
+  "repo": "keisuke-miyako/multilingual-e5-small-gguf-q4_k_m",
+  "file": "multilingual-e5-small-Q4_k_m.gguf",
+  "downloads": 606,
+  "sha": "3251974431b4ec1b9f6b0335edebedc505ec36d8",
+  "created": "2026-02-02",
+  "tokenizer": "bert",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   null,
+   null
+  ],
+  "sha256": "6661b6e1ccb06e3044e2cd7aa25ca0b837ef7224a2cb5aff3a9e6807c60d01f1",
+  "does not load": "",
+  "languages": {
+   "eng_Latn": {
+    "hit@1": 0.081111,
+    "hit@1 original": 0.907778,
+    "cosine questions": 0.78767,
+    "cosine passages": 0.79578,
+    "cosine min": 0.7015,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3778,
+    "refused": 0
+   },
+   "rus_Cyrl": {
+    "hit@1": 0.004444,
+    "hit@1 original": 0.871111,
+    "cosine questions": 0.75835,
+    "cosine passages": 0.77269,
+    "cosine min": 0.67699,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5521,
+    "refused": 0
+   },
+   "deu_Latn": {
+    "hit@1": 0.017778,
+    "hit@1 original": 0.881111,
+    "cosine questions": 0.74735,
+    "cosine passages": 0.77405,
+    "cosine min": 0.66089,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4621,
+    "refused": 0
+   },
+   "fra_Latn": {
+    "hit@1": 0.031111,
+    "hit@1 original": 0.867778,
+    "cosine questions": 0.78031,
+    "cosine passages": 0.7751,
+    "cosine min": 0.69114,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3739,
+    "refused": 0
+   },
+   "spa_Latn": {
+    "hit@1": 0.008889,
+    "hit@1 original": 0.884444,
+    "cosine questions": 0.76566,
+    "cosine passages": 0.77236,
+    "cosine min": 0.70091,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4054,
+    "refused": 0
+   },
+   "tur_Latn": {
+    "hit@1": 0.015556,
+    "hit@1 original": 0.853333,
+    "cosine questions": 0.76024,
+    "cosine passages": 0.76314,
+    "cosine min": 0.68475,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6132,
+    "refused": 0
+   },
+   "vie_Latn": {
+    "hit@1": 0.02,
+    "hit@1 original": 0.852222,
+    "cosine questions": 0.77978,
+    "cosine passages": 0.76646,
+    "cosine min": 0.6832,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4369,
+    "refused": 0
+   },
+   "uzn_Latn": {
+    "hit@1": 0.017778,
+    "hit@1 original": 0.585556,
+    "cosine questions": 0.80106,
+    "cosine passages": 0.7639,
+    "cosine min": 0.69103,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.531,
+    "refused": 0
+   },
+   "kaz_Cyrl": {
+    "hit@1": 0.011111,
+    "hit@1 original": 0.654444,
+    "cosine questions": 0.78336,
+    "cosine passages": 0.7508,
+    "cosine min": 0.69027,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7055,
+    "refused": 0
+   },
+   "hye_Armn": {
+    "hit@1": 0.012222,
+    "hit@1 original": 0.537778,
+    "cosine questions": 0.7972,
+    "cosine passages": 0.77971,
+    "cosine min": 0.71844,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.654,
+    "refused": 0
+   },
+   "kat_Geor": {
+    "hit@1": 0.007778,
+    "hit@1 original": 0.565556,
+    "cosine questions": 0.79344,
+    "cosine passages": 0.77393,
+    "cosine min": 0.7091,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6497,
+    "refused": 0
+   },
+   "arb_Arab": {
+    "hit@1": 0.013333,
+    "hit@1 original": 0.826667,
+    "cosine questions": 0.77154,
+    "cosine passages": 0.78916,
+    "cosine min": 0.70028,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5796,
+    "refused": 0
+   },
+   "hin_Deva": {
+    "hit@1": 0.011111,
+    "hit@1 original": 0.788889,
+    "cosine questions": 0.76014,
+    "cosine passages": 0.76549,
+    "cosine min": 0.68638,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4823,
+    "refused": 0
+   },
+   "tha_Thai": {
+    "hit@1": 0.006667,
+    "hit@1 original": 0.802222,
+    "cosine questions": 0.74946,
+    "cosine passages": 0.76631,
+    "cosine min": 0.68861,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5744,
+    "refused": 0
+   },
+   "zho_Hans": {
+    "hit@1": 0.576667,
+    "hit@1 original": 0.878889,
+    "cosine questions": 0.89676,
+    "cosine passages": 0.92379,
+    "cosine min": 0.81725,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.0653,
+    "refused": 0
+   },
+   "jpn_Jpan": {
+    "hit@1": 0.33,
+    "hit@1 original": 0.855556,
+    "cosine questions": 0.84313,
+    "cosine passages": 0.8715,
+    "cosine min": 0.72493,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.1512,
+    "refused": 0
+   },
+   "kor_Hang": {
+    "hit@1": 0.014444,
+    "hit@1 original": 0.848889,
+    "cosine questions": 0.75161,
+    "cosine passages": 0.76332,
+    "cosine min": 0.67675,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7156,
+    "refused": 0
+   }
+  }
+ },
+ "hdrrayan__multilingual-e5-small-gguf.gguf": {
+  "repo": "hdrrayan/multilingual-e5-small-gguf",
+  "file": "multilingual-e5-small-f16.gguf",
+  "downloads": 461,
+  "sha": "7cdbf977cc0d1b5091a9dc41cd62405e6d0ca9f8",
+  "created": "2026-09-17",
+  "tokenizer": "t5",
+  "context": 511,
+  "position table": [
+   384,
+   511
+  ],
+  "bos/eos": [
+   0,
+   2
+  ],
+  "sha256": "6a5b2dfb958f98c851028f8c08424458249359ea921314be378f8b82088dcac1",
+  "does not load": "",
+  "languages": {
+   "eng_Latn": {
+    "hit@1": 0.908889,
+    "hit@1 original": 0.907778,
+    "cosine questions": 0.99966,
+    "cosine passages": 0.9998,
+    "cosine min": 0.99888,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "rus_Cyrl": {
+    "hit@1": 0.872222,
+    "hit@1 original": 0.871111,
+    "cosine questions": 0.99965,
+    "cosine passages": 0.99976,
+    "cosine min": 0.99818,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "deu_Latn": {
+    "hit@1": 0.881111,
+    "hit@1 original": 0.881111,
+    "cosine questions": 0.99957,
+    "cosine passages": 0.9998,
+    "cosine min": 0.9936,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "fra_Latn": {
+    "hit@1": 0.851111,
+    "hit@1 original": 0.867778,
+    "cosine questions": 0.99874,
+    "cosine passages": 0.99979,
+    "cosine min": 0.99005,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "spa_Latn": {
+    "hit@1": 0.887778,
+    "hit@1 original": 0.884444,
+    "cosine questions": 0.99964,
+    "cosine passages": 0.99984,
+    "cosine min": 0.99726,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "tur_Latn": {
+    "hit@1": 0.85,
+    "hit@1 original": 0.853333,
+    "cosine questions": 0.99959,
+    "cosine passages": 0.99976,
+    "cosine min": 0.99789,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "vie_Latn": {
+    "hit@1": 0.856667,
+    "hit@1 original": 0.852222,
+    "cosine questions": 0.99951,
+    "cosine passages": 0.99978,
+    "cosine min": 0.99773,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "uzn_Latn": {
+    "hit@1": 0.576667,
+    "hit@1 original": 0.585556,
+    "cosine questions": 0.99958,
+    "cosine passages": 0.99974,
+    "cosine min": 0.99848,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kaz_Cyrl": {
+    "hit@1": 0.654444,
+    "hit@1 original": 0.654444,
+    "cosine questions": 0.99956,
+    "cosine passages": 0.99975,
+    "cosine min": 0.99726,
+    "texts with the same tokens": 0.9293,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "hye_Armn": {
+    "hit@1": 0.515556,
+    "hit@1 original": 0.537778,
+    "cosine questions": 0.99971,
+    "cosine passages": 0.9997,
+    "cosine min": 0.99813,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kat_Geor": {
+    "hit@1": 0.568889,
+    "hit@1 original": 0.565556,
+    "cosine questions": 0.9995,
+    "cosine passages": 0.99969,
+    "cosine min": 0.99749,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "arb_Arab": {
+    "hit@1": 0.828889,
+    "hit@1 original": 0.826667,
+    "cosine questions": 0.99966,
+    "cosine passages": 0.99976,
+    "cosine min": 0.99804,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "hin_Deva": {
+    "hit@1": 0.79,
+    "hit@1 original": 0.788889,
+    "cosine questions": 0.99954,
+    "cosine passages": 0.99978,
+    "cosine min": 0.99772,
+    "texts with the same tokens": 1.0,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "tha_Thai": {
+    "hit@1": 0.804444,
+    "hit@1 original": 0.802222,
+    "cosine questions": 0.99922,
+    "cosine passages": 0.99976,
+    "cosine min": 0.99572,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "zho_Hans": {
+    "hit@1": 0.881111,
+    "hit@1 original": 0.878889,
+    "cosine questions": 0.99955,
+    "cosine passages": 0.99982,
+    "cosine min": 0.99885,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "jpn_Jpan": {
+    "hit@1": 0.855556,
+    "hit@1 original": 0.855556,
+    "cosine questions": 0.99935,
+    "cosine passages": 0.99973,
+    "cosine min": 0.997,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kor_Hang": {
+    "hit@1": 0.847778,
+    "hit@1 original": 0.848889,
+    "cosine questions": 0.99956,
+    "cosine passages": 0.99977,
+    "cosine min": 0.99804,
+    "texts with the same tokens": 0.9697,
+    "unknown tokens": 0.0006,
+    "refused": 0
+   }
+  }
+ },
+ "rodion-m__multilingual-e5-small-gguf.gguf": {
+  "repo": "rodion-m/multilingual-e5-small-gguf",
+  "file": "multilingual-e5-small-fp32.gguf",
+  "downloads": 432,
+  "sha": "a4ad957ad6070d20a0474222ca158bfd18bdc196",
+  "created": "2024-10-18",
+  "tokenizer": "bert",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   0,
+   2
+  ],
+  "sha256": "b3bf20a4ba914b630be1941dc3f5136cc99871d8fa2b402564a3b8752cf010c2",
+  "does not load": "",
+  "languages": {
+   "eng_Latn": {
+    "hit@1": 0.151111,
+    "hit@1 original": 0.907778,
+    "cosine questions": 0.79961,
+    "cosine passages": 0.8338,
+    "cosine min": 0.70444,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3778,
+    "refused": 0
+   },
+   "rus_Cyrl": {
+    "hit@1": 0.013333,
+    "hit@1 original": 0.871111,
+    "cosine questions": 0.76121,
+    "cosine passages": 0.79695,
+    "cosine min": 0.66127,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5521,
+    "refused": 0
+   },
+   "deu_Latn": {
+    "hit@1": 0.063333,
+    "hit@1 original": 0.881111,
+    "cosine questions": 0.7658,
+    "cosine passages": 0.8035,
+    "cosine min": 0.68831,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4621,
+    "refused": 0
+   },
+   "fra_Latn": {
+    "hit@1": 0.073333,
+    "hit@1 original": 0.867778,
+    "cosine questions": 0.79624,
+    "cosine passages": 0.8004,
+    "cosine min": 0.69515,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3739,
+    "refused": 0
+   },
+   "spa_Latn": {
+    "hit@1": 0.028889,
+    "hit@1 original": 0.884444,
+    "cosine questions": 0.78111,
+    "cosine passages": 0.7919,
+    "cosine min": 0.70668,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4054,
+    "refused": 0
+   },
+   "tur_Latn": {
+    "hit@1": 0.047778,
+    "hit@1 original": 0.853333,
+    "cosine questions": 0.7555,
+    "cosine passages": 0.77155,
+    "cosine min": 0.66823,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6132,
+    "refused": 0
+   },
+   "vie_Latn": {
+    "hit@1": 0.033333,
+    "hit@1 original": 0.852222,
+    "cosine questions": 0.794,
+    "cosine passages": 0.7899,
+    "cosine min": 0.71537,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4369,
+    "refused": 0
+   },
+   "uzn_Latn": {
+    "hit@1": 0.031111,
+    "hit@1 original": 0.585556,
+    "cosine questions": 0.80676,
+    "cosine passages": 0.79867,
+    "cosine min": 0.73468,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.531,
+    "refused": 0
+   },
+   "kaz_Cyrl": {
+    "hit@1": 0.02,
+    "hit@1 original": 0.654444,
+    "cosine questions": 0.78972,
+    "cosine passages": 0.76578,
+    "cosine min": 0.70242,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7055,
+    "refused": 0
+   },
+   "hye_Armn": {
+    "hit@1": 0.007778,
+    "hit@1 original": 0.537778,
+    "cosine questions": 0.81144,
+    "cosine passages": 0.79608,
+    "cosine min": 0.71724,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.654,
+    "refused": 0
+   },
+   "kat_Geor": {
+    "hit@1": 0.017778,
+    "hit@1 original": 0.565556,
+    "cosine questions": 0.79724,
+    "cosine passages": 0.78686,
+    "cosine min": 0.70898,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6497,
+    "refused": 0
+   },
+   "arb_Arab": {
+    "hit@1": 0.038889,
+    "hit@1 original": 0.826667,
+    "cosine questions": 0.78383,
+    "cosine passages": 0.81104,
+    "cosine min": 0.71441,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5796,
+    "refused": 0
+   },
+   "hin_Deva": {
+    "hit@1": 0.008889,
+    "hit@1 original": 0.788889,
+    "cosine questions": 0.77128,
+    "cosine passages": 0.78263,
+    "cosine min": 0.69469,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4823,
+    "refused": 0
+   },
+   "tha_Thai": {
+    "hit@1": 0.01,
+    "hit@1 original": 0.802222,
+    "cosine questions": 0.75201,
+    "cosine passages": 0.76802,
+    "cosine min": 0.6941,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5744,
+    "refused": 0
+   },
+   "zho_Hans": {
+    "hit@1": 0.634444,
+    "hit@1 original": 0.878889,
+    "cosine questions": 0.90977,
+    "cosine passages": 0.93264,
+    "cosine min": 0.81836,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.0653,
+    "refused": 0
+   },
+   "jpn_Jpan": {
+    "hit@1": 0.461111,
+    "hit@1 original": 0.855556,
+    "cosine questions": 0.85776,
+    "cosine passages": 0.88525,
+    "cosine min": 0.72485,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.1512,
+    "refused": 0
+   },
+   "kor_Hang": {
+    "hit@1": 0.015556,
+    "hit@1 original": 0.848889,
+    "cosine questions": 0.76168,
+    "cosine passages": 0.77923,
+    "cosine min": 0.70126,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7156,
+    "refused": 0
+   }
+  }
+ },
+ "keisuke-miyako__multilingual-e5-small-gguf-f16.gguf": {
+  "repo": "keisuke-miyako/multilingual-e5-small-gguf-f16",
+  "file": "multilingual-e5-small-F16.gguf",
+  "downloads": 230,
+  "sha": "655518133e111d09cce13213fc381f94a559c8b1",
+  "created": "2026-03-03",
+  "tokenizer": "bert",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   0,
+   2
+  ],
+  "sha256": "3c3569e72acd821a30f1c586f4d39862407da7da3f08fc7068798e5982b5f6db",
+  "does not load": "",
+  "languages": {
+   "eng_Latn": {
+    "hit@1": 0.151111,
+    "hit@1 original": 0.907778,
+    "cosine questions": 0.79961,
+    "cosine passages": 0.8338,
+    "cosine min": 0.70444,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3778,
+    "refused": 0
+   },
+   "rus_Cyrl": {
+    "hit@1": 0.013333,
+    "hit@1 original": 0.871111,
+    "cosine questions": 0.76121,
+    "cosine passages": 0.79695,
+    "cosine min": 0.66127,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5521,
+    "refused": 0
+   },
+   "deu_Latn": {
+    "hit@1": 0.063333,
+    "hit@1 original": 0.881111,
+    "cosine questions": 0.7658,
+    "cosine passages": 0.8035,
+    "cosine min": 0.68831,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4621,
+    "refused": 0
+   },
+   "fra_Latn": {
+    "hit@1": 0.073333,
+    "hit@1 original": 0.867778,
+    "cosine questions": 0.79624,
+    "cosine passages": 0.8004,
+    "cosine min": 0.69515,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3739,
+    "refused": 0
+   },
+   "spa_Latn": {
+    "hit@1": 0.028889,
+    "hit@1 original": 0.884444,
+    "cosine questions": 0.78111,
+    "cosine passages": 0.7919,
+    "cosine min": 0.70668,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4054,
+    "refused": 0
+   },
+   "tur_Latn": {
+    "hit@1": 0.047778,
+    "hit@1 original": 0.853333,
+    "cosine questions": 0.7555,
+    "cosine passages": 0.77155,
+    "cosine min": 0.66823,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6132,
+    "refused": 0
+   },
+   "vie_Latn": {
+    "hit@1": 0.033333,
+    "hit@1 original": 0.852222,
+    "cosine questions": 0.794,
+    "cosine passages": 0.7899,
+    "cosine min": 0.71537,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4369,
+    "refused": 0
+   },
+   "uzn_Latn": {
+    "hit@1": 0.031111,
+    "hit@1 original": 0.585556,
+    "cosine questions": 0.80676,
+    "cosine passages": 0.79867,
+    "cosine min": 0.73468,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.531,
+    "refused": 0
+   },
+   "kaz_Cyrl": {
+    "hit@1": 0.02,
+    "hit@1 original": 0.654444,
+    "cosine questions": 0.78972,
+    "cosine passages": 0.76578,
+    "cosine min": 0.70242,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7055,
+    "refused": 0
+   },
+   "hye_Armn": {
+    "hit@1": 0.007778,
+    "hit@1 original": 0.537778,
+    "cosine questions": 0.81144,
+    "cosine passages": 0.79608,
+    "cosine min": 0.71724,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.654,
+    "refused": 0
+   },
+   "kat_Geor": {
+    "hit@1": 0.017778,
+    "hit@1 original": 0.565556,
+    "cosine questions": 0.79724,
+    "cosine passages": 0.78686,
+    "cosine min": 0.70898,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6497,
+    "refused": 0
+   },
+   "arb_Arab": {
+    "hit@1": 0.038889,
+    "hit@1 original": 0.826667,
+    "cosine questions": 0.78383,
+    "cosine passages": 0.81104,
+    "cosine min": 0.71441,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5796,
+    "refused": 0
+   },
+   "hin_Deva": {
+    "hit@1": 0.008889,
+    "hit@1 original": 0.788889,
+    "cosine questions": 0.77128,
+    "cosine passages": 0.78263,
+    "cosine min": 0.69469,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4823,
+    "refused": 0
+   },
+   "tha_Thai": {
+    "hit@1": 0.01,
+    "hit@1 original": 0.802222,
+    "cosine questions": 0.75201,
+    "cosine passages": 0.76802,
+    "cosine min": 0.6941,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5744,
+    "refused": 0
+   },
+   "zho_Hans": {
+    "hit@1": 0.634444,
+    "hit@1 original": 0.878889,
+    "cosine questions": 0.90977,
+    "cosine passages": 0.93264,
+    "cosine min": 0.81836,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.0653,
+    "refused": 0
+   },
+   "jpn_Jpan": {
+    "hit@1": 0.461111,
+    "hit@1 original": 0.855556,
+    "cosine questions": 0.85776,
+    "cosine passages": 0.88525,
+    "cosine min": 0.72485,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.1512,
+    "refused": 0
+   },
+   "kor_Hang": {
+    "hit@1": 0.015556,
+    "hit@1 original": 0.848889,
+    "cosine questions": 0.76168,
+    "cosine passages": 0.77923,
+    "cosine min": 0.70126,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7156,
+    "refused": 0
+   }
+  }
+ },
+ "milimyname__multilingual-e5-small-Q8_0-GGUF.gguf": {
+  "repo": "milimyname/multilingual-e5-small-Q8_0-GGUF",
+  "file": "multilingual-e5-small-q8_0.gguf",
+  "downloads": 222,
+  "sha": "1695e17549efbfddbe77a6374d151dd57b0ccaad",
+  "created": "2026-03-10",
+  "tokenizer": "bert",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   0,
+   2
+  ],
+  "sha256": "dc5a4599f11a6f5f27ecd20f8ebcf218407d51129522e5fccb900ffab8afb96a",
+  "does not load": "binary_op: unsupported types: dst: f32, src0: f32, src1: q8_0",
+  "languages": {}
+ },
+ "valentin1982__multilingual-e5-small-gguf-q4_k_m.gguf": {
+  "repo": "valentin1982/multilingual-e5-small-gguf-q4_k_m",
+  "file": "multilingual-e5-small-Q4_k_m.gguf",
+  "downloads": 158,
+  "sha": "557e348a9a14066beb547795129e16ad1f225947",
+  "created": "2026-11-11",
+  "tokenizer": "bert",
+  "context": 512,
+  "position table": [
+   384,
+   512
+  ],
+  "bos/eos": [
+   null,
+   null
+  ],
+  "sha256": "6661b6e1ccb06e3044e2cd7aa25ca0b837ef7224a2cb5aff3a9e6807c60d01f1",
+  "does not load": "",
+  "languages": {
+   "eng_Latn": {
+    "hit@1": 0.081111,
+    "hit@1 original": 0.907778,
+    "cosine questions": 0.78767,
+    "cosine passages": 0.79578,
+    "cosine min": 0.7015,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3778,
+    "refused": 0
+   },
+   "rus_Cyrl": {
+    "hit@1": 0.004444,
+    "hit@1 original": 0.871111,
+    "cosine questions": 0.75835,
+    "cosine passages": 0.77269,
+    "cosine min": 0.67699,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5521,
+    "refused": 0
+   },
+   "deu_Latn": {
+    "hit@1": 0.017778,
+    "hit@1 original": 0.881111,
+    "cosine questions": 0.74735,
+    "cosine passages": 0.77405,
+    "cosine min": 0.66089,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4621,
+    "refused": 0
+   },
+   "fra_Latn": {
+    "hit@1": 0.031111,
+    "hit@1 original": 0.867778,
+    "cosine questions": 0.78031,
+    "cosine passages": 0.7751,
+    "cosine min": 0.69114,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.3739,
+    "refused": 0
+   },
+   "spa_Latn": {
+    "hit@1": 0.008889,
+    "hit@1 original": 0.884444,
+    "cosine questions": 0.76566,
+    "cosine passages": 0.77236,
+    "cosine min": 0.70091,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4054,
+    "refused": 0
+   },
+   "tur_Latn": {
+    "hit@1": 0.015556,
+    "hit@1 original": 0.853333,
+    "cosine questions": 0.76024,
+    "cosine passages": 0.76314,
+    "cosine min": 0.68475,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6132,
+    "refused": 0
+   },
+   "vie_Latn": {
+    "hit@1": 0.02,
+    "hit@1 original": 0.852222,
+    "cosine questions": 0.77978,
+    "cosine passages": 0.76646,
+    "cosine min": 0.6832,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4369,
+    "refused": 0
+   },
+   "uzn_Latn": {
+    "hit@1": 0.017778,
+    "hit@1 original": 0.585556,
+    "cosine questions": 0.80106,
+    "cosine passages": 0.7639,
+    "cosine min": 0.69103,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.531,
+    "refused": 0
+   },
+   "kaz_Cyrl": {
+    "hit@1": 0.011111,
+    "hit@1 original": 0.654444,
+    "cosine questions": 0.78336,
+    "cosine passages": 0.7508,
+    "cosine min": 0.69027,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7055,
+    "refused": 0
+   },
+   "hye_Armn": {
+    "hit@1": 0.012222,
+    "hit@1 original": 0.537778,
+    "cosine questions": 0.7972,
+    "cosine passages": 0.77971,
+    "cosine min": 0.71844,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.654,
+    "refused": 0
+   },
+   "kat_Geor": {
+    "hit@1": 0.007778,
+    "hit@1 original": 0.565556,
+    "cosine questions": 0.79344,
+    "cosine passages": 0.77393,
+    "cosine min": 0.7091,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.6497,
+    "refused": 0
+   },
+   "arb_Arab": {
+    "hit@1": 0.013333,
+    "hit@1 original": 0.826667,
+    "cosine questions": 0.77154,
+    "cosine passages": 0.78916,
+    "cosine min": 0.70028,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5796,
+    "refused": 0
+   },
+   "hin_Deva": {
+    "hit@1": 0.011111,
+    "hit@1 original": 0.788889,
+    "cosine questions": 0.76014,
+    "cosine passages": 0.76549,
+    "cosine min": 0.68638,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.4823,
+    "refused": 0
+   },
+   "tha_Thai": {
+    "hit@1": 0.006667,
+    "hit@1 original": 0.802222,
+    "cosine questions": 0.74946,
+    "cosine passages": 0.76631,
+    "cosine min": 0.68861,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.5744,
+    "refused": 0
+   },
+   "zho_Hans": {
+    "hit@1": 0.576667,
+    "hit@1 original": 0.878889,
+    "cosine questions": 0.89676,
+    "cosine passages": 0.92379,
+    "cosine min": 0.81725,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.0653,
+    "refused": 0
+   },
+   "jpn_Jpan": {
+    "hit@1": 0.33,
+    "hit@1 original": 0.855556,
+    "cosine questions": 0.84313,
+    "cosine passages": 0.8715,
+    "cosine min": 0.72493,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.1512,
+    "refused": 0
+   },
+   "kor_Hang": {
+    "hit@1": 0.014444,
+    "hit@1 original": 0.848889,
+    "cosine questions": 0.75161,
+    "cosine passages": 0.76332,
+    "cosine min": 0.67675,
+    "texts with the same tokens": 0.0,
+    "unknown tokens": 0.7156,
+    "refused": 0
+   }
+  },
+  "the same file as": "keisuke-miyako/multilingual-e5-small-gguf-q4_k_m"
+ },
+ "multilingual-e5-small.Q8_0.gguf": {
+  "repo": null,
+  "file": null,
+  "downloads": null,
+  "sha": null,
+  "created": null,
+  "tokenizer": null,
+  "context": null,
+  "position table": null,
+  "bos/eos": null,
+  "sha256": "1d76aaf0627f8385090b4027fcd3827861e7d51f1e27c9f0f479551b6da810d3",
+  "does not load": "",
+  "languages": {
+   "eng_Latn": {
+    "hit@1": 0.907778,
+    "hit@1 original": 0.907778,
+    "cosine questions": 0.99982,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99969,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "rus_Cyrl": {
+    "hit@1": 0.873333,
+    "hit@1 original": 0.871111,
+    "cosine questions": 0.99984,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99976,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "deu_Latn": {
+    "hit@1": 0.88,
+    "hit@1 original": 0.881111,
+    "cosine questions": 0.99983,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99972,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "fra_Latn": {
+    "hit@1": 0.862222,
+    "hit@1 original": 0.867778,
+    "cosine questions": 0.99985,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99976,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "spa_Latn": {
+    "hit@1": 0.883333,
+    "hit@1 original": 0.884444,
+    "cosine questions": 0.99985,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99974,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "tur_Latn": {
+    "hit@1": 0.854444,
+    "hit@1 original": 0.853333,
+    "cosine questions": 0.99984,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99975,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "vie_Latn": {
+    "hit@1": 0.853333,
+    "hit@1 original": 0.852222,
+    "cosine questions": 0.99986,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99976,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "uzn_Latn": {
+    "hit@1": 0.586667,
+    "hit@1 original": 0.585556,
+    "cosine questions": 0.99987,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99977,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kaz_Cyrl": {
+    "hit@1": 0.655556,
+    "hit@1 original": 0.654444,
+    "cosine questions": 0.99988,
+    "cosine passages": 0.99985,
+    "cosine min": 0.99975,
+    "texts with the same tokens": 0.9293,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "hye_Armn": {
+    "hit@1": 0.534444,
+    "hit@1 original": 0.537778,
+    "cosine questions": 0.99988,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99977,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kat_Geor": {
+    "hit@1": 0.561111,
+    "hit@1 original": 0.565556,
+    "cosine questions": 0.99988,
+    "cosine passages": 0.99985,
+    "cosine min": 0.99977,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "arb_Arab": {
+    "hit@1": 0.827778,
+    "hit@1 original": 0.826667,
+    "cosine questions": 0.99982,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99973,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "hin_Deva": {
+    "hit@1": 0.788889,
+    "hit@1 original": 0.788889,
+    "cosine questions": 0.99984,
+    "cosine passages": 0.99987,
+    "cosine min": 0.99974,
+    "texts with the same tokens": 1.0,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "tha_Thai": {
+    "hit@1": 0.803333,
+    "hit@1 original": 0.802222,
+    "cosine questions": 0.99985,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99977,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "zho_Hans": {
+    "hit@1": 0.877778,
+    "hit@1 original": 0.878889,
+    "cosine questions": 0.99987,
+    "cosine passages": 0.99989,
+    "cosine min": 0.99981,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "jpn_Jpan": {
+    "hit@1": 0.857778,
+    "hit@1 original": 0.855556,
+    "cosine questions": 0.99984,
+    "cosine passages": 0.99988,
+    "cosine min": 0.99975,
+    "texts with the same tokens": 0.9495,
+    "unknown tokens": 0.0,
+    "refused": 0
+   },
+   "kor_Hang": {
+    "hit@1": 0.848889,
+    "hit@1 original": 0.848889,
+    "cosine questions": 0.99983,
+    "cosine passages": 0.99986,
+    "cosine min": 0.99973,
+    "texts with the same tokens": 0.9697,
+    "unknown tokens": 0.0006,
+    "refused": 0
+   }
+  }
+ }
+}

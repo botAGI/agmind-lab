@@ -27,6 +27,19 @@ query; re-running the query against the named runs' `requests.jsonl` or
 fails when it does not.
 
 
+## Small experiments
+
+[`experiments/`](experiments) holds the small ones: one folder is one question, with the raw records, a script that counts the
+published table again and the limits of the run. They are not sealed runs and not in the claim registry. A few to start with:
+
+- [Five embedding models in 122 languages](https://agmind.ai/reports/embedding-models-122-languages/), the place of the right passage for every question
+- [Seven rerankers on Russian questions](https://agmind.ai/reports/russian-rerankers-test/), every score saved
+- [A small search model for your own language](https://agmind.ai/reports/train-search-model-any-language/): one script, trained on one laptop
+- [Do multilingual-e5 models need their prefixes?](https://agmind.ai/reports/multilingual-e5-query-passage-prefix/)
+- [Which ready GGUF files of multilingual-e5-small work](https://agmind.ai/reports/multilingual-e5-small-gguf-llama-cpp/), and which load without an error and find nothing
+
+[The whole list](experiments/README.md)
+
 ## Headline results (from the sealed evidence)
 
 Measured on **AMD Ryzen AI Max+ 395 / Radeon 8060S (gfx1151, Strix Halo)**, llama.cpp pinned by image digest, Qwen3.6-35B-A3B pinned by artifact hash — every number re-derived from raw run records in CI:

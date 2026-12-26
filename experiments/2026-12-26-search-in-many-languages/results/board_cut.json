@@ -1,0 +1,21 @@
+{
+ "512": {
+  "gold top20": 0.5266,
+  "gold top20, latin letters": 0.2367,
+  "passages cut": 4738
+ },
+ "1024": {
+  "gold top20": 0.6618,
+  "gold top20, latin letters": 0.3333,
+  "passages cut": 3992
+ },
+ "2048": {
+  "gold top20": 0.7246,
+  "gold top20, latin letters": 0.3768,
+  "passages cut": 481
+ },
+ "board": {
+  "gold top20": 0.5163,
+  "gold top20, latin letters": 0.1957
+ }
+}

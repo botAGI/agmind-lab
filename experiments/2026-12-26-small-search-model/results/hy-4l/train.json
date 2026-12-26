@@ -1,0 +1,19 @@
+{
+ "name": "hy-4l",
+ "layers": [
+  0,
+  4,
+  8,
+  11
+ ],
+ "epochs": 6,
+ "batch": 256,
+ "lr": 0.0002,
+ "tau": 0.03,
+ "seed": 11,
+ "pairs": 200000,
+ "steps": 4686,
+ "seconds": 963,
+ "parameters": 22129920,
+ "start": "trimmed"
+}

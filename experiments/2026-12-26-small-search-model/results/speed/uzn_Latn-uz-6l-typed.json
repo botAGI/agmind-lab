@@ -1,0 +1,13 @@
+{
+ "model": "uz-6l-typed",
+ "language": "uzn_Latn",
+ "cuda": {
+  "passages_per_s": 6775.5,
+  "ms_per_question": 1.5
+ },
+ "params_m": 32.0,
+ "cpu": {
+  "passages_per_s": 166.7,
+  "ms_per_question": 3.3
+ }
+}

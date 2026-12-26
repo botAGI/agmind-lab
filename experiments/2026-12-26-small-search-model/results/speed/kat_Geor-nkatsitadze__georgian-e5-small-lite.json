@@ -1,0 +1,13 @@
+{
+ "model": "nkatsitadze__georgian-e5-small-lite",
+ "language": "kat_Geor",
+ "cuda": {
+  "passages_per_s": 3414.8,
+  "ms_per_question": 2.4
+ },
+ "params_m": 57.7,
+ "cpu": {
+  "passages_per_s": 83.9,
+  "ms_per_question": 6.0
+ }
+}

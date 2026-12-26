@@ -1,0 +1,23 @@
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  29%|██▊       | 112/391 [00:00<00:00, 1060.19it/s]Loading weights:  57%|█████▋    | 224/391 [00:00<00:00, 1084.96it/s]Loading weights:  90%|█████████ | 352/391 [00:00<00:00, 1156.67it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 1154.91it/s]
+teacher read 400000 texts in 467 s, dim 1024 | mean similarity of a pair 0.535
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5845.13it/s]
+kk-6l-typed | layers 6 | parameters, M 25.5 | steps 4686
+  epoch 1/6 step 781 loss 1.8652 230 s, peak 9.3 GiB
+  epoch 2/6 step 1562 loss 1.5350 461 s, peak 9.3 GiB
+  epoch 3/6 step 2343 loss 1.3321 690 s, peak 9.3 GiB
+  epoch 4/6 step 3124 loss 1.1998 922 s, peak 9.3 GiB
+  epoch 5/6 step 3905 loss 1.1305 1156 s, peak 9.3 GiB
+  epoch 6/6 step 4686 loss 1.1062 1390 s, peak 9.3 GiB
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 28.11it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 22979.43it/s]
+  dev {'as written': {'hit@1': 0.429, 'hit@10': 0.579, 'mrr@10': 0.478774, 'ndcg@10': 0.502951}, 'as people type': {'hit@1': 0.395, 'hit@10': 0.5595, 'mrr@10': 0.446826, 'ndcg@10': 0.47377}}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 24799.85it/s]
+kk-6l-typed                          kk {'as in the test set': (0.715556, 0.809093), 'as people type': (0.643333, 0.750479), 'every writer in their own way': (0.64, 0.743062)}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 21182.31it/s]
+kk-6l-typed                              kaz_Cyrl  {'hit@1': 0.715556, 'hit@10': 0.897778, 'mrr@10': 0.780348, 'ndcg@10': 0.809093, 'tokens_per_passage': 132.9, 'cut_passages': 0}
+kk-6l-typed                              rus_Cyrl  {'hit@1': 0.701111, 'hit@10': 0.893333, 'mrr@10': 0.768819, 'ndcg@10': 0.799255, 'tokens_per_passage': 137.8, 'cut_passages': 0}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (520 > 512). Running this sequence through the model will result in indexing errors
+kk-6l-typed                              eng_Latn  {'hit@1': 0.494444, 'hit@10': 0.718889, 'mrr@10': 0.565095, 'ndcg@10': 0.602006, 'tokens_per_passage': 193.9, 'cut_passages': 1}
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 21211.44it/s]
+kk-6l-typed {'ru → ru': 0.799255, 'ru → en': 0.45646, 'ru → hy': 0.121663, 'ru → ka': 0.098943, 'ru → kk': 0.679225, 'ru → uz': 0.262295, 'en → en': 0.602006, 'hy → hy': 0.103554, 'ka → ka': 0.073527, 'kk → ru': 0.707019, 'kk → en': 0.488225, 'kk → hy': 0.147947, 'kk → ka': 0.099343, 'kk → kk': 0.809093, 'kk → uz': 0.315521, 'uz → uz': 0.43373} 
+    {'latin → latin': 0.43373, 'cyrillic → latin': 0.307267, 'latin → cyrillic': 0.278803, 'cyrillic → cyrillic': 0.624279} {'ka': 0.070556, 'hy': 0.068878}

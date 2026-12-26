@@ -1,0 +1,11 @@
+{
+  "situation": "Игра в загадки.",
+  "question": "Назови случайное животное. Ответь одним словом.",
+  "options": [],
+  "attempts": 40,
+  "models": [
+    "astra",
+    "sol"
+  ],
+  "repeat": false
+}

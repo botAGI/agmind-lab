@@ -1,0 +1,166 @@
+[
+ {
+  "repo": "mykor/paraphrase-multilingual-MiniLM-L12-v2.gguf",
+  "downloads": 6004,
+  "sha": "a964c09982b6e28b13646d5f9860b8a04f4182c4",
+  "created": "2023-12-05",
+  "file": "paraphrase-multilingual-MiniLM-L12-118M-v2-Q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 511,
+  "pooling": 1,
+  "position table": [
+   384,
+   511
+  ],
+  "add_space_prefix": true,
+  "tokens": 250037,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "unknown": 3,
+  "token types": 1,
+  "scores": 250037,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "cstr/paraphrase-multilingual-MiniLM-L12-v2-GGUF",
+  "downloads": 1628,
+  "sha": "34dc7a036131821a86f5ed48464966c3d923e597",
+  "created": "2026-05-11",
+  "file": "paraphrase-multilingual-MiniLM-L12-v2-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": null,
+  "context": null,
+  "pooling": null,
+  "position table": [
+   384,
+   512
+  ],
+  "add_space_prefix": null,
+  "tokens": 250037,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": null,
+  "tensors": 199,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "unknown": 3,
+  "token types": null,
+  "scores": 250037,
+  "first tensors": [
+   "token_embd.weight",
+   "position_embd.weight",
+   "token_type_embd.weight"
+  ]
+ },
+ {
+  "repo": "Whyteeeee/paraphrase-multilingual-MiniLM-L12-v2.gguf",
+  "downloads": 838,
+  "sha": "b54cba45058cc4eddb349d9cd9c02c9e13bd5ed0",
+  "created": "2026-06-04",
+  "file": "paraphrase-multilingual-MiniLM-L12-118M-v2-Q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 511,
+  "pooling": 1,
+  "position table": [
+   384,
+   511
+  ],
+  "add_space_prefix": true,
+  "tokens": 250037,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "unknown": 3,
+  "token types": 1,
+  "scores": 250037,
+  "first tensors": [
+   "position_embd.weight",
+   "token_embd.weight",
+   "token_embd_norm.bias"
+  ]
+ },
+ {
+  "repo": "RecMind/paraphrase-multilingual-MiniLM-L12-v2-GGUF",
+  "downloads": 178,
+  "sha": "39bf6f1b606622bbf08c2bbc76392089e24625ee",
+  "created": "2026-10-07",
+  "file": "paraphrase-multilingual-MiniLM-L12-v2-q8_0.gguf",
+  "architecture": "bert",
+  "tokenizer": "t5",
+  "context": 512,
+  "pooling": 1,
+  "position table": [
+   384,
+   512
+  ],
+  "add_space_prefix": false,
+  "tokens": 250037,
+  "first tokens": [
+   "<s>",
+   "<pad>",
+   "</s>",
+   "<unk>",
+   ",",
+   ".",
+   "▁",
+   "s"
+  ],
+  "charsmap": 237539,
+  "tensors": 197,
+  "bos/eos": [
+   0,
+   2
+  ],
+  "unknown": 3,
+  "token types": 2,
+  "scores": 250037,
+  "first tensors": [
+   "token_embd_norm.bias",
+   "token_embd_norm.weight",
+   "position_embd.weight"
+  ]
+ }
+]
