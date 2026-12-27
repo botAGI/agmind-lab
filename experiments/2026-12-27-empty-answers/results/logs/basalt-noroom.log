@@ -1,0 +1,479 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8198/v1  openai+anthropic  stats http://127.0.0.1:8198/
+[server] Qwen4-35B-A3B  kv=int8 ctx=16384 drafter=mtp spec=8 temp=1.0 top_p=0.95 top_k=20
+[server] engine log: ~/.cache/basalt/2b6e2668d86e1b56/engine.log
+[server] planning weight allocation
+[server] auto     ram-experts=12.6GB pool-affinity=auto pool=15
+[server] ram      floor 4.4 GiB (0.0 file cache) of 18.8 GiB free, 0.0 GiB experts on SSD, RAM copy target 9.4 GiB
+[server] placed   cuda0 10.0GiB 2.2s
+[server] placed   ram 9.9GiB 4.9s
+[server] loaded   19.9GiB 7.2s  cuda0=10.0GiB ram=9.9GiB
+[server] kv       0.1/0.4GiB cuda0 elastic slots=1 ceiling=16384
+[server] slots    slots 1 × up to 16384 ctx, others queue
+[server] weights  loaded, ctx=16384 images=off
+[server] s1 done  pp=41/0c 0.1s  tg=167 213.9t/s acc=60% dl=2.5  ttft=0.1s  end=stop  hit=92.2%  pcie=0.0%
+[server] live | s1 tg=193/512 210.6t/s | total 211t/s
+[server] s1 done  pp=36/0c 0.1s  tg=217 202.8t/s acc=58% dl=2.0  ttft=0.1s  end=stop  hit=97.0%  pcie=0.0%
+[server] s1 done  pp=37/0c 0.1s  tg=253 190.5t/s acc=59% dl=2.4  ttft=0.1s  end=stop  hit=94.0%  pcie=0.0%
+[server] live | s1 tg=151/512 174.7t/s | total 175t/s
+[server] s1 done  pp=46/0c 0.1s  tg=343 180.0t/s acc=60% dl=2.1  ttft=0.1s  end=stop  hit=95.5%  pcie=0.0%
+[server] live | s1 tg=170/512 199.6t/s | total 200t/s
+[server] s1 done  pp=48/0c 0.2s  tg=314 210.4t/s acc=64% dl=2.8  ttft=0.2s  end=stop  hit=92.0%  pcie=0.0%
+[server] live | s1 tg=302/512 161.4t/s | total 161t/s
+[server] s1 done  pp=47/0c 0.1s  tg=512 161.4t/s acc=55% dl=1.6  ttft=0.1s  end=length  hit=96.8%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=159/512 194.6t/s | total 195t/s
+[server] live | s1 tg=495/512 175.1t/s | total 175t/s
+[server] s1 done  pp=54/0c 0.2s  tg=512 174.1t/s acc=59% dl=1.8  ttft=0.2s  end=length  hit=95.5%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=371/512 200.8t/s | total 201t/s
+[server] s1 done  pp=47/0c 0.2s  tg=512 196.1t/s acc=62% dl=2.3  ttft=0.2s  end=length  hit=95.3%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] s1 done  pp=50/0c 0.2s  tg=242 189.2t/s acc=66% dl=2.3  ttft=0.2s  end=stop  hit=93.5%  pcie=0.0%
+[server] s1 done  pp=41/0c 0.1s  tg=122 144.3t/s acc=48% dl=1.5  ttft=0.1s  end=stop  hit=96.9%  pcie=0.0%
+[server] live | s1 tg=144/512 163.6t/s | total 164t/s
+[server] s1 done  pp=45/0c 0.1s  tg=185 155.9t/s acc=53% dl=1.7  ttft=0.1s  end=stop  hit=94.4%  pcie=0.0%
+[server] live | s1 tg=313/512 166.4t/s | total 166t/s
+[server] s1 done  pp=47/0c 0.1s  tg=341 165.3t/s acc=57% dl=1.7  ttft=0.1s  end=stop  hit=95.4%  pcie=0.0%
+[server] live | s1 tg=338/512 183.3t/s | total 183t/s
+[server] s1 done  pp=54/0c 0.1s  tg=512 186.7t/s acc=59% dl=2.0  ttft=0.2s  end=length  hit=94.1%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=344/512 186.7t/s | total 187t/s
+[server] s1 done  pp=52/0c 0.2s  tg=512 172.1t/s acc=58% dl=1.8  ttft=0.2s  end=length  hit=95.8%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=150/512 183.1t/s | total 183t/s
+[server] live | s1 tg=512/512 180.8t/s | total 181t/s
+[server] s1 done  pp=65/0c 0.2s  tg=512 180.8t/s acc=59% dl=2.0  ttft=0.2s  end=length  hit=95.8%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=327/512 177.2t/s | total 177t/s
+[server] s1 done  pp=51/0c 0.2s  tg=512 172.4t/s acc=59% dl=1.7  ttft=0.2s  end=length  hit=96.4%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] s1 done  pp=41/0c 0.1s  tg=164 199.2t/s acc=61% dl=2.3  ttft=0.2s  end=stop  hit=92.8%  pcie=0.0%
+[server] s1 done  pp=36/0c 0.1s  tg=147 196.9t/s acc=61% dl=2.1  ttft=0.1s  end=stop  hit=96.9%  pcie=0.0%
+[server] s1 done  pp=37/0c 0.1s  tg=157 209.2t/s acc=64% dl=2.5  ttft=0.1s  end=stop  hit=91.0%  pcie=0.0%
+[server] live | s1 tg=183/512 209.5t/s | total 210t/s
+[server] s1 done  pp=46/0c 0.1s  tg=308 208.3t/s acc=64% dl=2.5  ttft=0.1s  end=stop  hit=95.8%  pcie=0.0%
+[server] live | s1 tg=395/512 213.3t/s | total 213t/s
+[server] s1 done  pp=48/0c 0.1s  tg=429 213.6t/s acc=62% dl=2.7  ttft=0.2s  end=stop  hit=94.5%  pcie=0.0%
+[server] live | s1 tg=317/512 172.1t/s | total 172t/s
+[server] s1 done  pp=47/0c 0.2s  tg=512 173.0t/s acc=58% dl=1.8  ttft=0.2s  end=length  hit=96.5%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=158/512 191.1t/s | total 191t/s
+[server] live | s1 tg=506/512 178.5t/s | total 178t/s
+[server] s1 done  pp=54/0c 0.2s  tg=512 178.3t/s acc=56% dl=1.9  ttft=0.2s  end=length  hit=95.7%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=366/512 199.4t/s | total 199t/s
+[server] s1 done  pp=47/0c 0.2s  tg=512 205.6t/s acc=59% dl=2.3  ttft=0.2s  end=length  hit=95.2%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] s1 done  pp=50/0c 0.2s  tg=82 173.9t/s acc=61% dl=2.0  ttft=0.2s  end=stop  hit=86.4%  pcie=0.0%
+[server] live | s1 tg=183/512 203.6t/s | total 204t/s
+[server] s1 done  pp=41/0c 0.1s  tg=351 190.4t/s acc=61% dl=2.0  ttft=0.1s  end=stop  hit=96.8%  pcie=0.0%
+[server] s1 done  pp=45/0c 0.1s  tg=147 165.9t/s acc=54% dl=1.7  ttft=0.1s  end=stop  hit=94.1%  pcie=0.0%
+[server] live | s1 tg=175/512 198.3t/s | total 198t/s
+[server] live | s1 tg=481/512 166.5t/s | total 166t/s
+[server] s1 done  pp=47/0c 0.1s  tg=512 168.1t/s acc=57% dl=1.7  ttft=0.1s  end=length  hit=95.8%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=313/512 170.3t/s | total 170t/s
+[server] s1 done  pp=54/0c 0.2s  tg=512 172.8t/s acc=58% dl=1.9  ttft=0.2s  end=length  hit=94.6%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=159/512 191.2t/s | total 191t/s
+[server] live | s1 tg=481/512 169.4t/s | total 169t/s
+[server] s1 done  pp=52/0c 0.2s  tg=512 169.6t/s acc=55% dl=1.8  ttft=0.2s  end=length  hit=95.4%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=322/512 175.7t/s | total 176t/s
+[server] s1 done  pp=65/0c 0.2s  tg=512 176.8t/s acc=60% dl=1.8  ttft=0.2s  end=length  hit=96.6%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=161/512 190.7t/s | total 191t/s
+[server] live | s1 tg=476/512 167.3t/s | total 167t/s
+[server] s1 done  pp=51/0c 0.2s  tg=512 165.1t/s acc=54% dl=1.6  ttft=0.2s  end=length  hit=96.6%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] s1 done  pp=41/0c 0.1s  tg=204 197.3t/s acc=65% dl=2.1  ttft=0.2s  end=stop  hit=93.5%  pcie=0.0%
+[server] live | s1 tg=177/512 195.6t/s | total 196t/s
+[server] s1 done  pp=36/0c 0.1s  tg=325 201.4t/s acc=61% dl=2.1  ttft=0.1s  end=stop  hit=97.6%  pcie=0.0%
+[server] s1 done  pp=37/0c 0.1s  tg=147 205.9t/s acc=62% dl=2.4  ttft=0.1s  end=stop  hit=92.0%  pcie=0.0%
+[server] live | s1 tg=178/512 203.1t/s | total 203t/s
+[server] s1 done  pp=46/0c 0.1s  tg=336 204.8t/s acc=63% dl=2.4  ttft=0.1s  end=stop  hit=95.2%  pcie=0.0%
+[server] live | s1 tg=371/512 199.4t/s | total 199t/s
+[server] s1 done  pp=48/0c 0.1s  tg=444 197.9t/s acc=63% dl=2.3  ttft=0.2s  end=stop  hit=93.6%  pcie=0.0%
+[server] live | s1 tg=313/512 168.2t/s | total 168t/s
+[server] s1 done  pp=47/0c 0.1s  tg=512 167.5t/s acc=56% dl=1.6  ttft=0.1s  end=length  hit=96.8%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=159/512 195.1t/s | total 195t/s
+[server] live | s1 tg=506/512 179.1t/s | total 179t/s
+[server] s1 done  pp=54/0c 0.2s  tg=512 178.9t/s acc=59% dl=1.8  ttft=0.2s  end=length  hit=95.5%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=351/512 191.6t/s | total 192t/s
+[server] s1 done  pp=47/0c 0.2s  tg=512 203.0t/s acc=61% dl=2.3  ttft=0.2s  end=length  hit=95.3%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] s1 done  pp=50/0c 0.2s  tg=261 180.6t/s acc=58% dl=1.9  ttft=0.2s  end=stop  hit=93.7%  pcie=0.0%
+[server] live | s1 tg=149/512 167.1t/s | total 167t/s
+[server] s1 done  pp=41/0c 0.1s  tg=331 171.8t/s acc=55% dl=1.7  ttft=0.1s  end=stop  hit=97.4%  pcie=0.0%
+[server] s1 done  pp=45/0c 0.1s  tg=151 174.2t/s acc=57% dl=1.8  ttft=0.1s  end=stop  hit=94.3%  pcie=0.0%
+[server] live | s1 tg=166/512 187.2t/s | total 187t/s
+[server] s1 done  pp=47/0c 0.1s  tg=359 165.8t/s acc=52% dl=1.7  ttft=0.1s  end=stop  hit=95.3%  pcie=0.0%
+[server] live | s1 tg=143/512 171.6t/s | total 172t/s
+[server] s1 done  pp=54/0c 0.2s  tg=512 218.8t/s acc=69% dl=2.4  ttft=0.2s  end=length  hit=93.7%  pcie=0.0%
+[server] live | s1 tg=156/512 181.8t/s | total 182t/s
+[server] live | s1 tg=489/512 170.4t/s | total 170t/s
+[server] s1 done  pp=52/0c 0.1s  tg=512 170.7t/s acc=54% dl=1.7  ttft=0.1s  end=length  hit=95.2%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=347/512 189.8t/s | total 190t/s
+[server] s1 done  pp=65/0c 0.2s  tg=512 185.3t/s acc=59% dl=1.9  ttft=0.2s  end=length  hit=96.0%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=344/512 186.1t/s | total 186t/s
+[server] s1 done  pp=51/0c 0.2s  tg=512 179.6t/s acc=56% dl=1.8  ttft=0.2s  end=length  hit=96.4%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] s1 done  pp=41/0c 0.1s  tg=158 192.4t/s acc=61% dl=2.1  ttft=0.2s  end=stop  hit=93.1%  pcie=0.0%
+[server] live | s1 tg=179/2048 197.5t/s | total 198t/s
+[server] s1 done  pp=36/0c 0.1s  tg=209 195.3t/s acc=60% dl=2.1  ttft=0.1s  end=stop  hit=97.2%  pcie=0.0%
+[server] s1 done  pp=37/0c 0.1s  tg=162 198.2t/s acc=60% dl=2.3  ttft=0.1s  end=stop  hit=92.0%  pcie=0.0%
+[server] live | s1 tg=180/2048 204.9t/s | total 205t/s
+[server] s1 done  pp=46/0c 0.1s  tg=310 205.2t/s acc=61% dl=2.3  ttft=0.1s  end=stop  hit=95.3%  pcie=0.0%
+[server] s1 done  pp=48/0c 0.1s  tg=350 217.6t/s acc=64% dl=2.6  ttft=0.2s  end=stop  hit=93.9%  pcie=0.0%
+[server] live | s1 tg=149/2048 171.9t/s | total 172t/s
+[server] live | s1 tg=497/2048 172.8t/s | total 173t/s
+[server] live | s1 tg=938/2048 191.7t/s | total 192t/s
+[server] s1 done  pp=47/0c 0.1s  tg=1324 203.6t/s acc=61% dl=2.2  ttft=0.1s  end=stop  hit=96.8%  pcie=0.0%
+[server] live | s1 tg=142/2048 177.8t/s | total 178t/s
+[server] live | s1 tg=501/2048 178.3t/s | total 178t/s
+[server] live | s1 tg=851/2048 176.9t/s | total 177t/s
+[server] live | s1 tg=1202/2048 176.3t/s | total 176t/s
+[server] live | s1 tg=1591/2048 180.4t/s | total 180t/s
+[server] live | s1 tg=1982/2048 182.9t/s | total 183t/s
+[server] s1 done  pp=54/0c 0.2s  tg=2048 183.0t/s acc=59% dl=1.9  ttft=0.2s  end=length  hit=96.9%  pcie=0.0%
+[server] warning: max tokens reached while thinking, no answer (set reasoning_budget_tokens, or start with --reasoning-budget-tokens)
+[server] live | s1 tg=352/2048 192.1t/s | total 192t/s
+[server] live | s1 tg=794/2048 206.5t/s | total 207t/s
+[server] live | s1 tg=1208/2048 205.9t/s | total 206t/s
+[server] live | s1 tg=1625/2048 206.2t/s | total 206t/s
+[server] live | s1 tg=2033/2048 205.8t/s | total 206t/s
+[server] s1 done  pp=47/0c 0.2s  tg=2048 205.9t/s acc=61% dl=2.3  ttft=0.2s  end=length  hit=96.3%  pcie=0.0%
+[server] s1 done  pp=50/0c 0.2s  tg=193 168.9t/s acc=62% dl=1.8  ttft=0.2s  end=stop  hit=93.4%  pcie=0.0%
+[server] live | s1 tg=157/2048 175.4t/s | total 175t/s
+[server] s1 done  pp=41/0c 0.1s  tg=341 182.2t/s acc=63% dl=1.9  ttft=0.1s  end=stop  hit=97.6%  pcie=0.0%
+[server] s1 done  pp=45/0c 0.1s  tg=132 168.3t/s acc=54% dl=1.7  ttft=0.1s  end=stop  hit=94.0%  pcie=0.0%
+[server] live | s1 tg=175/2048 197.2t/s | total 197t/s
+[server] s1 done  pp=47/0c 0.1s  tg=394 177.6t/s acc=61% dl=1.9  ttft=0.1s  end=stop  hit=94.9%  pcie=0.0%
+[server] live | s1 tg=137/2048 162.8t/s | total 163t/s
+[server] live | s1 tg=503/2048 176.6t/s | total 177t/s
+[server] live | s1 tg=828/2048 170.6t/s | total 171t/s
+[server] live | s1 tg=1290/2048 187.9t/s | total 188t/s
+[server] live | s1 tg=1688/2048 190.1t/s | total 190t/s
+[server] s1 done  pp=54/0c 0.2s  tg=2048 191.7t/s acc=62% dl=2.0  ttft=0.2s  end=length  hit=95.2%  pcie=0.0%
+[server] live | s1 tg=156/2048 187.9t/s | total 188t/s
+[server] live | s1 tg=489/2048 171.9t/s | total 172t/s
+[server] live | s1 tg=831/2048 171.0t/s | total 171t/s
+[server] live | s1 tg=1193/2048 173.6t/s | total 174t/s
+[server] live | s1 tg=1533/2048 172.6t/s | total 173t/s
+[server] s1 done  pp=52/0c 0.2s  tg=1576 172.4t/s acc=56% dl=1.7  ttft=0.2s  end=stop  hit=96.7%  pcie=0.0%
+[server] live | s1 tg=332/2048 182.2t/s | total 182t/s
+[server] live | s1 tg=702/2048 183.2t/s | total 183t/s
+[server] live | s1 tg=1061/2048 181.7t/s | total 182t/s
+[server] live | s1 tg=1505/2048 191.6t/s | total 192t/s
+[server] live | s1 tg=1837/2048 186.2t/s | total 186t/s
+[server] s1 done  pp=65/0c 0.2s  tg=2048 185.5t/s acc=60% dl=1.9  ttft=0.2s  end=length  hit=96.6%  pcie=0.0%
+[server] live | s1 tg=169/2048 206.1t/s | total 206t/s
+[server] live | s1 tg=488/2048 172.6t/s | total 173t/s
+[server] live | s1 tg=814/2048 168.3t/s | total 168t/s
+[server] live | s1 tg=1140/2048 166.4t/s | total 166t/s
+[server] live | s1 tg=1503/2048 169.5t/s | total 170t/s
+[server] live | s1 tg=1895/2048 174.3t/s | total 174t/s
+[server] s1 done  pp=51/0c 0.2s  tg=2048 174.9t/s acc=55% dl=1.7  ttft=0.2s  end=length  hit=97.2%  pcie=0.0%
+[server] s1 done  pp=41/0c 0.2s  tg=206 195.3t/s acc=66% dl=2.2  ttft=0.2s  end=stop  hit=91.4%  pcie=0.0%
+[server] s1 done  pp=36/0c 0.1s  tg=114 222.0t/s acc=60% dl=2.5  ttft=0.1s  end=stop  hit=96.9%  pcie=0.0%
+[server] live | s1 tg=163/2048 181.8t/s | total 182t/s
+[server] s1 done  pp=37/0c 0.1s  tg=323 193.1t/s acc=56% dl=2.2  ttft=0.1s  end=stop  hit=94.0%  pcie=0.0%
+[server] s1 done  pp=46/0c 0.1s  tg=319 218.2t/s acc=67% dl=2.5  ttft=0.2s  end=stop  hit=95.4%  pcie=0.0%
+[server] live | s1 tg=166/2048 193.2t/s | total 193t/s
+[server] s1 done  pp=48/0c 0.1s  tg=322 204.1t/s acc=59% dl=2.4  ttft=0.1s  end=stop  hit=93.4%  pcie=0.0%
+[server] live | s1 tg=332/2048 178.3t/s | total 178t/s
+[server] live | s1 tg=668/2048 172.8t/s | total 173t/s
+[server] live | s1 tg=1047/2048 178.1t/s | total 178t/s
+[server] live | s1 tg=1520/2048 192.6t/s | total 193t/s
+[server] s1 done  pp=47/0c 0.1s  tg=1624 193.0t/s acc=59% dl=2.0  ttft=0.1s  end=stop  hit=97.1%  pcie=0.0%
+[server] live | s1 tg=344/2048 191.2t/s | total 191t/s
+[server] live | s1 tg=712/2048 186.7t/s | total 187t/s
+[server] live | s1 tg=1055/2048 181.3t/s | total 181t/s
+[server] live | s1 tg=1413/2048 180.5t/s | total 180t/s
+[server] live | s1 tg=1785/2048 181.4t/s | total 181t/s
+[server] s1 done  pp=54/0c 0.2s  tg=2048 183.2t/s acc=58% dl=1.8  ttft=0.2s  end=length  hit=97.2%  pcie=0.0%
+[server] live | s1 tg=169/2048 210.4t/s | total 210t/s
+[server] live | s1 tg=596/2048 212.0t/s | total 212t/s
+[server] live | s1 tg=993/2048 206.3t/s | total 206t/s
+[server] live | s1 tg=1454/2048 212.7t/s | total 213t/s
+[server] live | s1 tg=1923/2048 217.1t/s | total 217t/s
+[server] s1 done  pp=47/0c 0.2s  tg=2048 216.5t/s acc=60% dl=2.4  ttft=0.2s  end=length  hit=96.1%  pcie=0.0%
+[server] s1 done  pp=50/0c 0.2s  tg=209 195.7t/s acc=65% dl=2.0  ttft=0.2s  end=stop  hit=93.7%  pcie=0.0%
+[server] s1 done  pp=41/0c 0.1s  tg=130 168.7t/s acc=50% dl=1.6  ttft=0.1s  end=stop  hit=97.1%  pcie=0.0%
+[server] s1 done  pp=45/0c 0.1s  tg=137 178.9t/s acc=58% dl=1.7  ttft=0.1s  end=stop  hit=94.3%  pcie=0.0%
+[server] live | s1 tg=167/2048 189.2t/s | total 189t/s
+[server] s1 done  pp=47/0c 0.1s  tg=499 180.8t/s acc=56% dl=1.8  ttft=0.1s  end=stop  hit=96.2%  pcie=0.0%
+[server] live | s1 tg=134/2048 161.0t/s | total 161t/s
+[server] live | s1 tg=500/2048 175.6t/s | total 176t/s
+[server] live | s1 tg=887/2048 182.8t/s | total 183t/s
+[server] live | s1 tg=1344/2048 196.0t/s | total 196t/s
+[server] live | s1 tg=1736/2048 195.8t/s | total 196t/s
+[server] s1 done  pp=54/0c 0.2s  tg=2048 197.6t/s acc=62% dl=2.0  ttft=0.2s  end=length  hit=95.2%  pcie=0.0%
+[server] live | s1 tg=170/2048 205.8t/s | total 206t/s
+[server] live | s1 tg=487/2048 172.1t/s | total 172t/s
+[server] live | s1 tg=823/2048 169.9t/s | total 170t/s
+[server] s1 done  pp=52/0c 0.2s  tg=959 169.6t/s acc=53% dl=1.6  ttft=0.2s  end=stop  hit=96.1%  pcie=0.0%
+[server] live | s1 tg=342/2048 187.2t/s | total 187t/s
+[server] live | s1 tg=712/2048 185.3t/s | total 185t/s
+[server] live | s1 tg=1099/2048 187.6t/s | total 188t/s
+[server] live | s1 tg=1491/2048 189.4t/s | total 189t/s
+[server] live | s1 tg=1835/2048 185.8t/s | total 186t/s
+[server] s1 done  pp=65/0c 0.2s  tg=2048 183.6t/s acc=57% dl=1.8  ttft=0.2s  end=length  hit=96.7%  pcie=0.0%
+[server] live | s1 tg=158/2048 193.1t/s | total 193t/s
+[server] live | s1 tg=516/2048 182.7t/s | total 183t/s
+[server] live | s1 tg=866/2048 179.5t/s | total 179t/s
+[server] live | s1 tg=1245/2048 182.2t/s | total 182t/s
+[server] live | s1 tg=1581/2048 178.7t/s | total 179t/s
+[server] live | s1 tg=1959/2048 180.4t/s | total 180t/s
+[server] s1 done  pp=51/0c 0.2s  tg=2048 181.0t/s acc=57% dl=1.7  ttft=0.2s  end=length  hit=97.7%  pcie=0.0%
+[server] s1 done  pp=41/0c 0.2s  tg=131 176.1t/s acc=54% dl=1.9  ttft=0.2s  end=stop  hit=89.5%  pcie=0.0%
+[server] live | s1 tg=189/2048 208.9t/s | total 209t/s
+[server] s1 done  pp=36/0c 0.1s  tg=209 210.9t/s acc=62% dl=2.2  ttft=0.1s  end=stop  hit=97.2%  pcie=0.0%
+[server] s1 done  pp=37/0c 0.1s  tg=123 216.2t/s acc=59% dl=2.6  ttft=0.1s  end=stop  hit=91.4%  pcie=0.0%
+[server] s1 done  pp=46/0c 0.1s  tg=297 215.9t/s acc=64% dl=2.3  ttft=0.1s  end=stop  hit=95.6%  pcie=0.0%
+[server] live | s1 tg=191/2048 220.7t/s | total 221t/s
+[server] s1 done  pp=48/0c 0.1s  tg=344 214.2t/s acc=61% dl=2.4  ttft=0.1s  end=stop  hit=94.0%  pcie=0.0%
+[server] live | s1 tg=327/2048 175.2t/s | total 175t/s
+[server] live | s1 tg=677/2048 174.7t/s | total 175t/s
+[server] live | s1 tg=1032/2048 175.4t/s | total 175t/s
+[server] live | s1 tg=1400/2048 177.4t/s | total 177t/s
+[server] live | s1 tg=1814/2048 183.2t/s | total 183t/s
+[server] s1 done  pp=47/0c 0.1s  tg=2048 192.6t/s acc=59% dl=2.0  ttft=0.1s  end=length  hit=97.1%  pcie=0.0%
+[server] live | s1 tg=353/2048 195.5t/s | total 195t/s
+[server] live | s1 tg=728/2048 190.6t/s | total 191t/s
+[server] live | s1 tg=1102/2048 189.0t/s | total 189t/s
+[server] live | s1 tg=1497/2048 191.1t/s | total 191t/s
+[server] live | s1 tg=1909/2048 193.9t/s | total 194t/s
+[server] s1 done  pp=54/0c 0.2s  tg=2048 196.8t/s acc=60% dl=2.0  ttft=0.2s  end=length  hit=96.3%  pcie=0.0%
+[server] live | s1 tg=398/2048 216.9t/s | total 217t/s
+[server] live | s1 tg=835/2048 216.7t/s | total 217t/s
+[server] live | s1 tg=1292/2048 220.3t/s | total 220t/s
+[server] live | s1 tg=1735/2048 220.6t/s | total 221t/s
+[server] s1 done  pp=47/0c 0.2s  tg=2048 225.3t/s acc=63% dl=2.6  ttft=0.2s  end=length  hit=95.6%  pcie=0.0%
+[server] live | s1 tg=144/2048 176.8t/s | total 177t/s
+[server] s1 done  pp=50/0c 0.2s  tg=212 181.2t/s acc=60% dl=1.9  ttft=0.2s  end=stop  hit=92.7%  pcie=0.0%
+[server] live | s1 tg=342/2048 180.0t/s | total 180t/s
+[server] s1 done  pp=41/0c 0.1s  tg=421 199.5t/s acc=62% dl=2.0  ttft=0.1s  end=stop  hit=97.7%  pcie=0.0%
+[server] s1 done  pp=45/0c 0.1s  tg=135 181.1t/s acc=58% dl=1.8  ttft=0.1s  end=stop  hit=93.7%  pcie=0.0%
+[server] live | s1 tg=173/2048 196.3t/s | total 196t/s
+[server] s1 done  pp=47/0c 0.1s  tg=359 170.5t/s acc=51% dl=1.7  ttft=0.1s  end=stop  hit=95.0%  pcie=0.0%
+[server] live | s1 tg=138/2048 163.6t/s | total 164t/s
+[server] live | s1 tg=505/2048 177.1t/s | total 177t/s
+[server] live | s1 tg=840/2048 172.9t/s | total 173t/s
+[server] live | s1 tg=1332/2048 194.0t/s | total 194t/s
+[server] live | s1 tg=1706/2048 192.2t/s | total 192t/s
+[server] s1 done  pp=54/0c 0.2s  tg=2048 196.2t/s acc=61% dl=2.0  ttft=0.2s  end=length  hit=95.0%  pcie=0.0%
+[server] live | s1 tg=160/2048 192.6t/s | total 193t/s
+[server] live | s1 tg=483/2048 170.2t/s | total 170t/s
+[server] live | s1 tg=810/2048 167.2t/s | total 167t/s
+[server] live | s1 tg=1163/2048 169.7t/s | total 170t/s
+[server] live | s1 tg=1529/2048 172.5t/s | total 172t/s
+[server] live | s1 tg=1883/2048 173.2t/s | total 173t/s
+[server] s1 done  pp=52/0c 0.2s  tg=1994 172.6t/s acc=52% dl=1.6  ttft=0.2s  end=stop  hit=97.0%  pcie=0.0%
+[server] live | s1 tg=354/2048 195.6t/s | total 196t/s
+[server] live | s1 tg=735/2048 192.4t/s | total 192t/s
+[server] live | s1 tg=1158/2048 198.5t/s | total 198t/s
+[server] live | s1 tg=1537/2048 195.8t/s | total 196t/s
+[server] live | s1 tg=1874/2048 190.0t/s | total 190t/s
+[server] s1 done  pp=65/0c 0.2s  tg=2048 189.0t/s acc=59% dl=1.9  ttft=0.2s  end=length  hit=96.9%  pcie=0.0%
+[server] live | s1 tg=347/2048 190.0t/s | total 190t/s
+[server] live | s1 tg=686/2048 178.6t/s | total 179t/s
+[server] live | s1 tg=1041/2048 177.9t/s | total 178t/s
+[server] live | s1 tg=1405/2048 178.7t/s | total 179t/s
+[server] live | s1 tg=1766/2048 178.8t/s | total 179t/s
+[server] s1 done  pp=51/0c 0.2s  tg=2048 179.0t/s acc=56% dl=1.7  ttft=0.2s  end=length  hit=97.4%  pcie=0.0%
+[server] s1 done  pp=41/0c 0.2s  tg=156 195.8t/s acc=64% dl=2.1  ttft=0.2s  end=stop  hit=90.7%  pcie=0.0%
+[server] s1 done  pp=36/0c 0.1s  tg=180 202.9t/s acc=63% dl=2.1  ttft=0.1s  end=stop  hit=97.0%  pcie=0.0%
+[server] s1 done  pp=37/0c 0.1s  tg=138 208.0t/s acc=63% dl=2.3  ttft=0.1s  end=stop  hit=91.6%  pcie=0.0%
+[server] live | s1 tg=196/4096 221.7t/s | total 222t/s
+[server] s1 done  pp=46/0c 0.1s  tg=314 215.8t/s acc=64% dl=2.3  ttft=0.1s  end=stop  hit=95.4%  pcie=0.0%
+[server] s1 done  pp=48/0c 0.1s  tg=306 222.7t/s acc=64% dl=2.6  ttft=0.2s  end=stop  hit=92.8%  pcie=0.0%
+[server] live | s1 tg=145/4096 169.4t/s | total 169t/s
+[server] live | s1 tg=508/4096 177.1t/s | total 177t/s
+[server] live | s1 tg=863/4096 176.7t/s | total 177t/s
+[server] live | s1 tg=1292/4096 187.4t/s | total 187t/s
+[server] s1 done  pp=47/0c 0.1s  tg=1478 189.2t/s acc=58% dl=1.9  ttft=0.1s  end=stop  hit=97.0%  pcie=0.0%
+[server] live | s1 tg=357/4096 199.0t/s | total 199t/s
+[server] live | s1 tg=740/4096 194.5t/s | total 195t/s
+[server] live | s1 tg=1099/4096 189.1t/s | total 189t/s
+[server] live | s1 tg=1471/4096 188.0t/s | total 188t/s
+[server] live | s1 tg=1877/4096 190.8t/s | total 191t/s
+[server] live | s1 tg=2313/4096 195.2t/s | total 195t/s
+[server] live | s1 tg=2690/4096 194.0t/s | total 194t/s
+[server] s1 done  pp=54/0c 0.2s  tg=2750 193.9t/s acc=59% dl=2.0  ttft=0.2s  end=stop  hit=97.2%  pcie=0.0%
+[server] live | s1 tg=378/4096 207.0t/s | total 207t/s
+[server] live | s1 tg=810/4096 210.8t/s | total 211t/s
+[server] live | s1 tg=1222/4096 209.1t/s | total 209t/s
+[server] live | s1 tg=1737/4096 221.0t/s | total 221t/s
+[server] live | s1 tg=2187/4096 221.6t/s | total 222t/s
+[server] live | s1 tg=2609/4096 219.7t/s | total 220t/s
+[server] live | s1 tg=3064/4096 220.6t/s | total 221t/s
+[server] live | s1 tg=3486/4096 219.2t/s | total 219t/s
+[server] s1 done  pp=47/0c 0.2s  tg=3691 218.2t/s acc=62% dl=2.4  ttft=0.2s  end=stop  hit=96.2%  pcie=0.0%
+[server] live | s1 tg=143/4096 180.6t/s | total 181t/s
+[server] s1 done  pp=50/0c 0.2s  tg=187 187.9t/s acc=62% dl=1.9  ttft=0.2s  end=stop  hit=93.4%  pcie=0.0%
+[server] s1 done  pp=41/0c 0.1s  tg=257 191.8t/s acc=61% dl=1.9  ttft=0.1s  end=stop  hit=97.1%  pcie=0.0%
+[server] s1 done  pp=45/0c 0.1s  tg=155 177.2t/s acc=58% dl=1.7  ttft=0.1s  end=stop  hit=94.2%  pcie=0.0%
+[server] live | s1 tg=169/4096 189.7t/s | total 190t/s
+[server] live | s1 tg=710/4096 244.5t/s | total 245t/s
+[server] live | s1 tg=1278/4096 260.1t/s | total 260t/s
+[server] s1 done  pp=47/0c 0.1s  tg=1315 260.6t/s acc=74% dl=3.1  ttft=0.1s  end=stop  hit=95.5%  pcie=0.0%
+[server] live | s1 tg=311/4096 170.7t/s | total 171t/s
+[server] live | s1 tg=689/4096 179.7t/s | total 180t/s
+[server] live | s1 tg=1140/4096 195.1t/s | total 195t/s
+[server] live | s1 tg=1558/4096 198.4t/s | total 198t/s
+[server] s1 done  pp=54/0c 0.2s  tg=1880 196.8t/s acc=61% dl=2.0  ttft=0.2s  end=stop  hit=94.9%  pcie=0.0%
+[server] live | s1 tg=147/4096 177.4t/s | total 177t/s
+[server] live | s1 tg=485/4096 171.1t/s | total 171t/s
+[server] live | s1 tg=811/4096 167.3t/s | total 167t/s
+[server] live | s1 tg=1156/4096 168.7t/s | total 169t/s
+[server] s1 done  pp=52/0c 0.2s  tg=1384 167.6t/s acc=52% dl=1.6  ttft=0.2s  end=stop  hit=97.3%  pcie=0.0%
+[server] live | s1 tg=163/4096 201.6t/s | total 202t/s
+[server] live | s1 tg=537/4096 190.6t/s | total 191t/s
+[server] live | s1 tg=932/4096 193.3t/s | total 193t/s
+[server] live | s1 tg=1367/4096 200.2t/s | total 200t/s
+[server] live | s1 tg=1701/4096 192.6t/s | total 193t/s
+[server] live | s1 tg=2075/4096 191.1t/s | total 191t/s
+[server] live | s1 tg=2439/4096 189.6t/s | total 190t/s
+[server] s1 done  pp=65/0c 0.2s  tg=2658 187.5t/s acc=58% dl=1.8  ttft=0.2s  end=stop  hit=97.0%  pcie=0.0%
+[server] live | s1 tg=175/4096 215.7t/s | total 216t/s
+[server] live | s1 tg=548/4096 194.2t/s | total 194t/s
+[server] live | s1 tg=894/4096 184.9t/s | total 185t/s
+[server] live | s1 tg=1235/4096 180.5t/s | total 181t/s
+[server] live | s1 tg=1597/4096 180.4t/s | total 180t/s
+[server] live | s1 tg=1959/4096 180.4t/s | total 180t/s
+[server] live | s1 tg=2304/4096 179.0t/s | total 179t/s
+[server] live | s1 tg=2671/4096 179.5t/s | total 179t/s
+[server] live | s1 tg=3028/4096 179.2t/s | total 179t/s
+[server] s1 done  pp=51/0c 0.2s  tg=3134 179.0t/s acc=55% dl=1.7  ttft=0.2s  end=stop  hit=97.6%  pcie=0.0%
+[server] s1 done  pp=41/0c 0.2s  tg=241 201.4t/s acc=62% dl=2.2  ttft=0.2s  end=stop  hit=93.9%  pcie=0.0%
+[server] live | s1 tg=182/4096 202.2t/s | total 202t/s
+[server] s1 done  pp=36/0c 0.1s  tg=185 202.4t/s acc=59% dl=2.1  ttft=0.1s  end=stop  hit=97.0%  pcie=0.0%
+[server] s1 done  pp=37/0c 0.1s  tg=177 216.4t/s acc=68% dl=2.5  ttft=0.1s  end=stop  hit=90.4%  pcie=0.0%
+[server] live | s1 tg=456/4096 244.0t/s | total 244t/s
+[server] s1 done  pp=46/0c 0.1s  tg=738 276.1t/s acc=74% dl=3.5  ttft=0.1s  end=stop  hit=94.5%  pcie=0.0%
+[server] live | s1 tg=360/4096 196.6t/s | total 197t/s
+[server] s1 done  pp=48/0c 0.2s  tg=458 196.1t/s acc=56% dl=2.2  ttft=0.2s  end=stop  hit=93.4%  pcie=0.0%
+[server] live | s1 tg=333/4096 178.4t/s | total 178t/s
+[server] live | s1 tg=693/4096 178.6t/s | total 179t/s
+[server] live | s1 tg=1095/4096 186.2t/s | total 186t/s
+[server] s1 done  pp=47/0c 0.1s  tg=1450 191.5t/s acc=58% dl=1.9  ttft=0.1s  end=stop  hit=96.8%  pcie=0.0%
+[server] live | s1 tg=158/4096 197.1t/s | total 197t/s
+[server] live | s1 tg=547/4096 194.7t/s | total 195t/s
+[server] live | s1 tg=919/4096 190.8t/s | total 191t/s
+[server] live | s1 tg=1284/4096 188.1t/s | total 188t/s
+[server] live | s1 tg=1698/4096 192.1t/s | total 192t/s
+[server] live | s1 tg=2160/4096 199.0t/s | total 199t/s
+[server] live | s1 tg=2567/4096 199.6t/s | total 200t/s
+[server] s1 done  pp=54/0c 0.2s  tg=2747 197.7t/s acc=61% dl=2.0  ttft=0.2s  end=stop  hit=97.1%  pcie=0.0%
+[server] live | s1 tg=157/4096 196.6t/s | total 197t/s
+[server] live | s1 tg=571/4096 202.8t/s | total 203t/s
+[server] live | s1 tg=1003/4096 208.0t/s | total 208t/s
+[server] live | s1 tg=1416/4096 207.5t/s | total 208t/s
+[server] live | s1 tg=1973/4096 223.2t/s | total 223t/s
+[server] live | s1 tg=2404/4096 221.4t/s | total 221t/s
+[server] live | s1 tg=2852/4096 221.6t/s | total 222t/s
+[server] live | s1 tg=3304/4096 222.1t/s | total 222t/s
+[server] s1 done  pp=47/0c 0.2s  tg=3639 220.3t/s acc=63% dl=2.4  ttft=0.2s  end=stop  hit=96.4%  pcie=0.0%
+[server] live | s1 tg=153/4096 192.4t/s | total 192t/s
+[server] s1 done  pp=50/0c 0.2s  tg=170 188.9t/s acc=58% dl=2.0  ttft=0.2s  end=stop  hit=93.8%  pcie=0.0%
+[server] s1 done  pp=41/0c 0.1s  tg=182 167.2t/s acc=48% dl=1.6  ttft=0.1s  end=stop  hit=97.5%  pcie=0.0%
+[server] s1 done  pp=45/0c 0.1s  tg=126 180.6t/s acc=58% dl=1.8  ttft=0.1s  end=stop  hit=93.9%  pcie=0.0%
+[server] live | s1 tg=164/4096 183.9t/s | total 184t/s
+[server] live | s1 tg=571/4096 196.5t/s | total 196t/s
+[server] s1 done  pp=47/0c 0.1s  tg=581 195.3t/s acc=62% dl=1.9  ttft=0.1s  end=stop  hit=96.0%  pcie=0.0%
+[server] live | s1 tg=298/4096 161.7t/s | total 162t/s
+[server] live | s1 tg=652/4096 169.5t/s | total 170t/s
+[server] live | s1 tg=1033/4096 176.7t/s | total 177t/s
+[server] live | s1 tg=1408/4096 179.3t/s | total 179t/s
+[server] s1 done  pp=54/0c 0.2s  tg=1548 178.2t/s acc=57% dl=1.8  ttft=0.2s  end=stop  hit=94.5%  pcie=0.0%
+[server] live | s1 tg=328/4096 177.9t/s | total 178t/s
+[server] live | s1 tg=659/4096 171.0t/s | total 171t/s
+[server] live | s1 tg=1009/4096 172.2t/s | total 172t/s
+[server] s1 done  pp=52/0c 0.2s  tg=1272 170.9t/s acc=53% dl=1.6  ttft=0.2s  end=stop  hit=97.2%  pcie=0.0%
+[server] live | s1 tg=158/4096 194.6t/s | total 195t/s
+[server] live | s1 tg=531/4096 188.3t/s | total 188t/s
+[server] live | s1 tg=906/4096 187.9t/s | total 188t/s
+[server] live | s1 tg=1272/4096 186.1t/s | total 186t/s
+[server] live | s1 tg=1654/4096 186.8t/s | total 187t/s
+[server] live | s1 tg=2043/4096 188.1t/s | total 188t/s
+[server] live | s1 tg=2388/4096 185.5t/s | total 186t/s
+[server] live | s1 tg=2739/4096 184.1t/s | total 184t/s
+[server] live | s1 tg=3068/4096 181.7t/s | total 182t/s
+[server] s1 done  pp=65/0c 0.2s  tg=3128 180.9t/s acc=58% dl=1.7  ttft=0.2s  end=stop  hit=97.1%  pcie=0.0%
+[server] live | s1 tg=324/4096 178.4t/s | total 178t/s
+[server] live | s1 tg=672/4096 175.7t/s | total 176t/s
+[server] live | s1 tg=1013/4096 173.5t/s | total 174t/s
+[server] live | s1 tg=1375/4096 175.3t/s | total 175t/s
+[server] live | s1 tg=1730/4096 175.6t/s | total 176t/s
+[server] live | s1 tg=2078/4096 175.3t/s | total 175t/s
+[server] s1 done  pp=51/0c 0.2s  tg=2373 176.3t/s acc=54% dl=1.7  ttft=0.2s  end=stop  hit=97.8%  pcie=0.0%
+[server] live | s1 tg=151/4096 182.0t/s | total 182t/s
+[server] s1 done  pp=41/0c 0.2s  tg=340 200.8t/s acc=60% dl=2.2  ttft=0.2s  end=stop  hit=94.1%  pcie=0.0%
+[server] s1 done  pp=36/0c 0.1s  tg=246 188.5t/s acc=56% dl=1.9  ttft=0.1s  end=stop  hit=96.8%  pcie=0.0%
+[server] s1 done  pp=37/0c 0.1s  tg=154 205.0t/s acc=57% dl=2.4  ttft=0.1s  end=stop  hit=92.5%  pcie=0.0%
+[server] live | s1 tg=186/4096 211.5t/s | total 212t/s
+[server] s1 done  pp=46/0c 0.1s  tg=294 209.7t/s acc=62% dl=2.3  ttft=0.1s  end=stop  hit=95.3%  pcie=0.0%
+[server] s1 done  pp=48/0c 0.1s  tg=396 213.6t/s acc=62% dl=2.4  ttft=0.2s  end=stop  hit=94.2%  pcie=0.0%
+[server] live | s1 tg=164/4096 191.4t/s | total 191t/s
+[server] live | s1 tg=522/4096 181.8t/s | total 182t/s
+[server] live | s1 tg=909/4096 186.2t/s | total 186t/s
+[server] live | s1 tg=1353/4096 196.3t/s | total 196t/s
+[server] s1 done  pp=47/0c 0.1s  tg=1440 197.5t/s acc=59% dl=2.0  ttft=0.2s  end=stop  hit=96.8%  pcie=0.0%
+[server] live | s1 tg=348/4096 192.5t/s | total 192t/s
+[server] live | s1 tg=687/4096 179.7t/s | total 180t/s
+[server] live | s1 tg=1081/4096 185.2t/s | total 185t/s
+[server] live | s1 tg=1513/4096 192.7t/s | total 193t/s
+[server] live | s1 tg=1920/4096 194.7t/s | total 195t/s
+[server] live | s1 tg=2340/4096 197.0t/s | total 197t/s
+[server] s1 done  pp=54/0c 0.2s  tg=2358 196.9t/s acc=60% dl=2.0  ttft=0.2s  end=stop  hit=97.3%  pcie=0.0%
+[server] live | s1 tg=374/4096 206.4t/s | total 206t/s
+[server] live | s1 tg=826/4096 216.0t/s | total 216t/s
+[server] live | s1 tg=1265/4096 217.2t/s | total 217t/s
+[server] live | s1 tg=1765/4096 225.0t/s | total 225t/s
+[server] live | s1 tg=2196/4096 223.0t/s | total 223t/s
+[server] live | s1 tg=2635/4096 222.3t/s | total 222t/s
+[server] live | s1 tg=3031/4096 218.6t/s | total 219t/s
+[server] s1 done  pp=47/0c 0.2s  tg=3322 215.9t/s acc=61% dl=2.4  ttft=0.2s  end=stop  hit=96.5%  pcie=0.0%
+[server] live | s1 tg=160/4096 204.1t/s | total 204t/s
+[server] s1 done  pp=50/0c 0.2s  tg=167 193.6t/s acc=65% dl=2.0  ttft=0.2s  end=stop  hit=92.5%  pcie=0.0%
+[server] s1 done  pp=41/0c 0.1s  tg=193 164.8t/s acc=53% dl=1.5  ttft=0.1s  end=stop  hit=97.6%  pcie=0.0%
+[server] s1 done  pp=45/0c 0.1s  tg=138 170.0t/s acc=56% dl=1.7  ttft=0.1s  end=stop  hit=94.4%  pcie=0.0%
+[server] live | s1 tg=179/4096 200.8t/s | total 201t/s
+[server] live | s1 tg=540/4096 186.4t/s | total 186t/s
+[server] s1 done  pp=47/0c 0.1s  tg=694 190.0t/s acc=58% dl=1.9  ttft=0.1s  end=stop  hit=96.4%  pcie=0.0%
+[server] live | s1 tg=304/4096 166.5t/s | total 167t/s
+[server] live | s1 tg=643/4096 168.0t/s | total 168t/s
+[server] s1 done  pp=54/0c 0.2s  tg=955 173.7t/s acc=54% dl=1.7  ttft=0.2s  end=stop  hit=94.0%  pcie=0.0%
+[server] live | s1 tg=154/4096 183.7t/s | total 184t/s
+[server] live | s1 tg=488/4096 171.7t/s | total 172t/s
+[server] live | s1 tg=836/4096 172.5t/s | total 172t/s
+[server] live | s1 tg=1171/4096 170.9t/s | total 171t/s
+[server] live | s1 tg=1519/4096 171.4t/s | total 171t/s
+[server] s1 done  pp=52/0c 0.2s  tg=1822 172.5t/s acc=56% dl=1.7  ttft=0.2s  end=stop  hit=96.8%  pcie=0.0%
+[server] live | s1 tg=160/4096 198.8t/s | total 199t/s
+[server] live | s1 tg=542/4096 192.6t/s | total 193t/s
+[server] live | s1 tg=875/4096 181.5t/s | total 181t/s
+[server] live | s1 tg=1217/4096 178.3t/s | total 178t/s
+[server] live | s1 tg=1611/4096 182.4t/s | total 182t/s
+[server] live | s1 tg=2038/4096 188.0t/s | total 188t/s
+[server] live | s1 tg=2401/4096 186.8t/s | total 187t/s
+[server] live | s1 tg=2752/4096 185.2t/s | total 185t/s
+[server] live | s1 tg=3084/4096 182.8t/s | total 183t/s
+[server] live | s1 tg=3424/4096 181.4t/s | total 181t/s
+[server] s1 done  pp=65/0c 0.2s  tg=3670 180.6t/s acc=58% dl=1.8  ttft=0.2s  end=stop  hit=96.8%  pcie=0.0%
+[server] live | s1 tg=158/4096 198.2t/s | total 198t/s
+[server] live | s1 tg=528/4096 188.1t/s | total 188t/s
+[server] live | s1 tg=865/4096 179.5t/s | total 179t/s
+[server] live | s1 tg=1228/4096 179.8t/s | total 180t/s
+[server] live | s1 tg=1584/4096 179.3t/s | total 179t/s
+[server] live | s1 tg=1944/4096 179.1t/s | total 179t/s
+[server] live | s1 tg=2310/4096 179.5t/s | total 179t/s
+[server] s1 done  pp=51/0c 0.2s  tg=2393 179.2t/s acc=58% dl=1.7  ttft=0.2s  end=stop  hit=97.6%  pcie=0.0%
+[server] stopping (Ctrl+C again to force)
+[server] stopped

@@ -1,0 +1,57 @@
+run                                                  n  200  empty  cut  think med  min   max  total max  1st token, s  answer starts, s  of
+Qwen3-4B, llama.cpp, 8192                           48   48      0    0        545  208  3590       4045          0.07              3.82  48
+Qwen3-4B, llama.cpp, 4096                           48   48      0    0        520  168  2708       3205          0.07              3.93  48
+Qwen3-4B, llama.cpp, 2048                           48   48      1    3        474  227  2048       2048          0.07              3.65  47
+Qwen3-4B, llama.cpp, 1024                           48   48      7   12        494  221  1024       1024          0.07              3.29  41
+Qwen3-4B, llama.cpp, 512                            48   48     24    9        508  160   512        512          0.06              2.40  24
+  1024 + thinking_budget_tokens 512                 48   48      0   16        511  214   516       1024          0.07              3.50  48
+  1024, thinking off                                48   48      0    9          1   -1     3       1024          0.04              0.04  48
+Qwen4-35B-A3B, Basalt, no answer reserve, 8192      48   48      0    0        160   16  2022       4210          0.16              1.02  48
+Qwen4-35B-A3B, Basalt, no answer reserve, 4096      48   48      0    0        234   21  1826       3691          0.17              1.43  48
+Qwen4-35B-A3B, Basalt, no answer reserve, 2048      48   48      1   15        198   20  2048       2048          0.16              1.16  47
+Qwen4-35B-A3B, Basalt, no answer reserve, 1024      48   48     11   11        220   16  1024       1024          0.16              0.98  37
+Qwen4-35B-A3B, Basalt, no answer reserve, 512       48   48     21    1        242   23   512        512          0.15              0.78  27
+Qwen4-35B-A3B, Basalt as shipped, 8192              48   48      0    0        200   20  2442       3834          0.16              1.16  48
+Qwen4-35B-A3B, Basalt as shipped, 1024              48   48      0   20        201   21   512       1024          0.16              1.18  48
+  1024 + thinking_budget_tokens 512                 48   48      0   20        270   21   512       1024          0.16              1.49  48
+  1024 + reasoning_effort low                       48   48      0   13         95   13   512       1024          0.15              0.65  48
+  1024, thinking off                                48   48      0    5          0    0     0       1024          0.14              0.14  48
+
+Read off one run with a limit of 8192: whole / cut / empty, and how many came back empty (and cut) when the limit was really set
+Qwen3-4B, llama.cpp                          512:  18 /  5 / 25   measured: empty 24, cut  9
+Qwen3-4B, llama.cpp                         1024:  30 / 12 /  6   measured: empty  7, cut 12
+Qwen3-4B, llama.cpp                         2048:  43 /  2 /  3   measured: empty  1, cut  3
+Qwen3-4B, llama.cpp                         3072:  45 /  2 /  1
+Qwen3-4B, llama.cpp                         4096:  48 /  0 /  0   measured: empty  0, cut  0
+Qwen4-35B-A3B, Basalt, no answer reserve     512:  24 /  6 / 18   second long run: empty 19   measured: empty 21, cut  1
+Qwen4-35B-A3B, Basalt, no answer reserve    1024:  26 / 14 /  8   second long run: empty 11   measured: empty 11, cut 11
+Qwen4-35B-A3B, Basalt, no answer reserve    2048:  36 / 12 /  0   second long run: empty  1   measured: empty  1, cut 15
+Qwen4-35B-A3B, Basalt, no answer reserve    3072:  44 /  4 /  0   second long run: empty  0
+Qwen4-35B-A3B, Basalt, no answer reserve    4096:  47 /  1 /  0   second long run: empty  0   measured: empty  0, cut  0
+
+The two long runs of the table: 96 replies, 95 fit into 4096, the longest 4210
+
+Thinking tokens in the three tries of one request, limit 8192:
+  qwen3-4b-full-8192 {'en-mid-03': [3590, 2747, 1853], 'en-long-02': [943, 2270, 1016], 'en-long-01': [492, 1195, 644], 'ru-long-01': [968, 850, 1143], 'ru-short-01': [953, 983, 262], 'ru-long-02': [645, 747, 737], 'en-mid-02': [514, 497, 739], 'ru-mid-02': [738, 278, 324], 'ru-mid-03': [651, 327, 613], 'en-short-01': [595, 576, 369], 'en-short-03': [246, 589, 330], 'en-mid-01': [337, 584, 264], 'en-short-02': [363, 398, 227], 'ru-short-03': [363, 346, 390], 'ru-mid-01': [309, 208, 246], 'ru-short-02': [253, 227, 274]}
+  qwen4-35b-noroom-full-8192 {'en-long-02': [610, 1532, 2022], 'en-mid-03': [1831, 1003, 682], 'ru-long-01': [1399, 1504, 1570], 'en-long-01': [1457, 1372, 976], 'ru-mid-02': [884, 665, 346], 'ru-mid-01': [828, 358, 144], 'ru-mid-03': [134, 811, 435], 'ru-long-02': [495, 732, 124], 'ru-short-01': [46, 240, 609], 'en-short-01': [146, 174, 124], 'en-mid-01': [139, 124, 98], 'ru-short-03': [47, 27, 137], 'en-mid-02': [85, 101, 136], 'en-short-02': [65, 46, 126], 'ru-short-02': [39, 101, 64], 'en-short-03': [21, 16, 20]}
+
+Which requests came back empty at 1024:
+  qwen3-4b-1024 {'en-mid-03': 3, 'en-long-02': 3, 'ru-short-01': 1}
+  qwen4-35b-noroom-1024 {'en-long-01': 2, 'en-long-02': 2, 'ru-mid-02': 1, 'ru-long-01': 3, 'en-mid-03': 2, 'ru-mid-01': 1}
+
+Server logs, 48 replies per run, in the order of the runs:
+  basalt-shipped.log: 240 replies, 0 warnings about an empty answer; empty replies in the files of these runs: 0
+  basalt-noroom.log: 144 replies, 22 warnings about an empty answer; empty replies in the files of these runs: 22
+  llama-server-1.log: 192 replies; lines with 'empty', 'no answer' or 'warning': 0
+  llama-server-2.log: 154 replies; lines with 'empty', 'no answer' or 'warning': 0; the first try at 2048 = replies 49-96, at the limit: 5
+  llama-server-3.log: 48 replies; lines with 'empty', 'no answer' or 'warning': 0
+  first try at 2048, damaged file: 46 of 48 records readable, empty 3, cut 2
+
+August, the same requests on Strix Halo boxes, temperature 0, from ../../runs/ (the dinner is en-mid-03):
+  Qwen3.6-35B-A3B, 1024: empty 56 of 96 in 6 runs on 2 boxes; the dinner: empty 6 of 6
+  Qwen3.6-35B-A3B, 4096: empty 1 of 96 in 6 runs on 2 boxes; the dinner: empty 0 of 6
+  Gemma 4 26B, 1024: empty 4 of 48 in 3 runs on 1 box; the dinner: empty 3 of 3
+  the dinner at 1024 in August, both models: empty 9 of 9; in December, Qwen3-4B on the laptop (this folder): empty 3 of 3
+The two Qwen3.6 claims before and after the second box was added (box a, then both):
+  3 runs, 48 requests: empty 62.5 %; 9 runs, 144 requests, 114 with an answer: first token after 214 ms
+  6 runs, 96 requests: empty 58.3 %; 18 runs, 288 requests, 231 with an answer: first token after 212 ms

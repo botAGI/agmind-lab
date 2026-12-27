@@ -1,0 +1,26 @@
+published file                             original name                    replacements  sha256 of the published file, read back from the disk
+empty-response.json                        empty-response.json                         1  348d6730c1990acb4641db3677c03db01bb82a19a4bd19fac11e141cc8f45edc
+logs/basalt-noroom.log                     basalt-server-noroom.log                    1  deb452887822178356cde5c36212a8f2f8682bcaeba8f3a20d3d25af35f6c554
+logs/basalt-shipped.log                    basalt-server.log                           1  cebf9781316888c8d781585a72a822293a60cf6ac0d02915b1395bc4d5d2bbfd
+logs/llama-server-1.log                    llama-server.log                            1  3d701116fb67a2e6107a531ccf7db055995ce1be3351c78701bf510c71f09161
+logs/llama-server-2.log                    llama-server-check.log                      1  30c60c78b90efba2e88553a6e1deea98ef1c6de801c160d333ea21159edad454
+logs/llama-server-3.log                    llama-server-2048.log                       1  bb4558d04e8c1b44a2281ff4f11aea41e83a004b98b35f0037bce83a46e810af
+not-counted/qwen3-4b-2048-first.jsonl      qwen3-4b-2048-first.jsonl                   0  7220d35de7e18d3635491467ebc62763d153ec4ba7410fd2ab4c67a2a8f27c43  unchanged
+qwen3-4b-1024-budget512.jsonl              qwen3-4b-1024-budget512.jsonl               0  211f4497c19638da9ee7513009fe2a6d1bb60cb9984318b273a2a8a03ae89599  unchanged
+qwen3-4b-1024-nothink.jsonl                qwen3-4b-1024-nothink.jsonl                 0  7fd14b06aebc176ca18471130a74f2870d922c4bde398eb126c01162e98f23a6  unchanged
+qwen3-4b-1024.jsonl                        qwen3-4b-1024.jsonl                         0  fa319c7af95e5b26fee66b2aaf862a974cb3188aec7c4b8211836bed53b0475b  unchanged
+qwen3-4b-2048.jsonl                        qwen3-4b-2048.jsonl                         0  aaf0a2e29f53b13ff66f9140ec7781e85c35854ae079b5085967999fd09670d6  unchanged
+qwen3-4b-4096.jsonl                        qwen3-4b-4096.jsonl                         0  6024ec51c5f9d8d72d55d04d1303e9c219be439bf508c7711ca086a2db6924f0  unchanged
+qwen3-4b-512.jsonl                         qwen3-4b-512.jsonl                          0  c75f53e052bf95aaf4332700907086760b059720ed156804ce0ec06e80e6cb88  unchanged
+qwen3-4b-full-8192.jsonl                   qwen3-4b-full-8192.jsonl                    0  1172bf1ac1de32feaf08f53b35fd55e467d1c5bb23b6564d8873ea18bae2ed8c  unchanged
+qwen4-35b-1024-budget512.jsonl             qwen4-35b-1024-budget512.jsonl              0  5140b0c35f5621d85cc7c3e9d877fe891572335a769572d38ed88c69806dd613  unchanged
+qwen4-35b-1024-low.jsonl                   qwen4-35b-1024-low.jsonl                    0  25299ce881b7530ba7de2d78c5a829b781170e90b357480e01535fe19a3b4b76  unchanged
+qwen4-35b-1024-nothink.jsonl               qwen4-35b-1024-nothink.jsonl                0  067e52b96f0b7c6855af8996d739f3db8495a3b64b40eaf264518503e2e0d943  unchanged
+qwen4-35b-1024.jsonl                       qwen4-35b-1024.jsonl                        0  59a962730aee0d13f0c0b7ca5fa46ab915d759f6f437125ebbed5948990821d4  unchanged
+qwen4-35b-full-8192.jsonl                  qwen4-35b-full-8192.jsonl                   0  b5b55b6d531cf8cc72d882ac46dd8c65f5fed8790b1a0d19620b36c255e1a418  unchanged
+qwen4-35b-noroom-1024.jsonl                qwen4-35b-noroom-1024.jsonl                 0  76da2d461ad014cc78a932fb1c409373294a1dfa9ab627e6f4b25dbac8d4e77c  unchanged
+qwen4-35b-noroom-2048.jsonl                qwen4-35b-noroom-2048.jsonl                 0  28dd1710ab4d3793cbe87be4a30c2f74234e700334fddd15424d82c852914a14  unchanged
+qwen4-35b-noroom-4096.jsonl                qwen4-35b-noroom-4096.jsonl                 0  07c00c7be15c5a536c359fff6224a7cfc89619b18491a18c26d49e27b1aa2616  unchanged
+qwen4-35b-noroom-512.jsonl                 qwen4-35b-noroom-512.jsonl                  0  c52614b5f1b620733f42856c83232d0ba0f999a455640a4756178ebcacd7035f  unchanged
+qwen4-35b-noroom-full-8192.jsonl           qwen4-35b-noroom-full-8192.jsonl            0  10cd2492c1c647846429f3331ada61878d6a154e5673cc18db664102fcd4f34e  unchanged
+24 files, 18 unchanged, 6 replacements, nothing forbidden left

@@ -21,6 +21,7 @@ Small experiments of the AGmind lab. One folder is one question. Every folder ha
 | [2026-12-26-search-in-many-languages](2026-12-26-search-in-many-languages) | Five embedding models in 122 languages; Armenian, Georgian, Kazakh and Uzbek up close | [table](https://agmind.ai/reports/embedding-models-122-languages/), [Armenian](https://agmind.ai/reports/armenian-embedding-model/), [Georgian](https://agmind.ai/reports/georgian-embedding-model/), [Kazakh](https://agmind.ai/reports/kazakh-embedding-model/), [Uzbek](https://agmind.ai/reports/uzbek-embedding-model/) |
 | [2026-12-26-small-search-model](2026-12-26-small-search-model) | A small search model for one language, trained on a laptop | [recipe](https://agmind.ai/reports/train-search-model-any-language/) |
 | [2026-12-26-thank-you-energy](2026-12-26-thank-you-energy) | What does a "thank you" cost a local model, and how did we get it wrong first? | [read](https://agmind.ai/reports/thank-you-llm-energy/) |
+| [2026-12-27-empty-answers](2026-12-27-empty-answers) | How many tokens does a thinking model need before it answers? | [read](https://agmind.ai/reports/max-tokens-reasoning-model/) |
 
 License: CC BY 4.0, as the rest of the repository. Test sets of other people keep their own terms; each folder says where to get them and does not copy them.
 

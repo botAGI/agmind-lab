@@ -1,0 +1,11 @@
+27 December 2026, one laptop
+
+card        NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12 GB, driver 620.85.02
+llama.cpp   source archive of commit 1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c, CUDA build.
+            llama-server --version prints "1.1.0-dev (build 0, commit unknown)": an archive has no git history inside.
+            sha256 of the llama-server file: d3101ae59029a5fd26a652496d91a5dfde5e7cc9320625054304282ede942580
+model       Qwen3-4B-Q4_K_M.gguf, sha256 7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5
+basalt      0.7.2, archive basalt-v0.7.2-linux-x64, sha256 of bin/basalt: d3858c84155ff59c1127ed6d6ce5a848e2f14c2af0789fba3a2a592d147aee49
+model       Qwen4-35B-A3B-NVFP4.basalt, sha256 09bc931b1a7b8e2544fcc2b9d8c567f72e778fd4b4cbad0d7c21f7a74e3d07c0
+sampling    Qwen3-4B: temperature 0.6, top_p 0.95, top_k 20.  Qwen4-35B-A3B: temperature 1.0, top_p 0.95, top_k 20.  Seeds 1, 2, 3.
+ask.py      run once with openai 3.66.0 against the llama.cpp server above

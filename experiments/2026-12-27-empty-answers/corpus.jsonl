@@ -1,0 +1,16 @@
+{"band": "short", "expect": {"max_words": 60}, "id": "en-short-01", "lang": "en", "prompt": "Write a two-sentence text message to a neighbor asking them to water your plants this weekend."}
+{"band": "short", "expect": {"max_words": 80}, "id": "en-short-02", "lang": "en", "prompt": "Reply to your manager politely declining a Saturday shift. One short paragraph."}
+{"band": "short", "expect": {"max_words": 80}, "id": "en-short-03", "lang": "en", "prompt": "Give three practical tips for keeping a laptop battery healthy. One line each."}
+{"band": "mid", "expect": {"max_words": 200}, "id": "en-mid-01", "lang": "en", "prompt": "Explain to a ten-year-old why the sky is blue, in simple words. Under 150 words."}
+{"band": "mid", "expect": {"max_words": 220}, "id": "en-mid-02", "lang": "en", "prompt": "Write a short email to your landlord reporting a leaking kitchen tap. Ask for a repair visit and suggest two time slots this week."}
+{"band": "mid", "expect": {"max_words": 220}, "id": "en-mid-03", "lang": "en", "prompt": "Plan a simple three-course dinner for four guests, one of whom is vegetarian. List the dishes and a short shopping list."}
+{"band": "long", "expect": {"max_words": 320}, "id": "en-long-01", "lang": "en", "prompt": "A friend is choosing between buying a used car and leasing a new one. Write a balanced comparison covering costs, risks and convenience, and end with a recommendation."}
+{"band": "long", "expect": {"max_words": 320}, "id": "en-long-02", "lang": "en", "prompt": "Write a step-by-step beginner's guide to baking bread at home with common kitchen tools, including approximate timing for each step."}
+{"band": "short", "expect": {"max_words": 60}, "id": "ru-short-01", "lang": "ru", "prompt": "Напиши короткое сообщение соседке с просьбой забрать твою посылку у курьера завтра днём. Два предложения."}
+{"band": "short", "expect": {"max_words": 80}, "id": "ru-short-02", "lang": "ru", "prompt": "Вежливо откажись от приглашения на день рождения коллеги. Один короткий абзац."}
+{"band": "short", "expect": {"max_words": 80}, "id": "ru-short-03", "lang": "ru", "prompt": "Дай три практических совета, как не забывать пить воду в течение дня. По одной строке на совет."}
+{"band": "mid", "expect": {"max_words": 200}, "id": "ru-mid-01", "lang": "ru", "prompt": "Объясни ребёнку десяти лет, почему зимой холодно, простыми словами. До 150 слов."}
+{"band": "mid", "expect": {"max_words": 220}, "id": "ru-mid-02", "lang": "ru", "prompt": "Напиши письмо в управляющую компанию: в подъезде вторую неделю не горит свет на третьем этаже. Попроси устранить проблему и указать срок."}
+{"band": "mid", "expect": {"max_words": 220}, "id": "ru-mid-03", "lang": "ru", "prompt": "Составь план выходного дня дома для семьи с двумя детьми в дождливую погоду. Список занятий с коротким пояснением к каждому."}
+{"band": "long", "expect": {"max_words": 320}, "id": "ru-long-01", "lang": "ru", "prompt": "Друг выбирает между съёмной квартирой рядом с работой подороже и вариантом подешевле, но с часовой дорогой. Разбери плюсы и минусы обоих вариантов и дай рекомендацию."}
+{"band": "long", "expect": {"max_words": 320}, "id": "ru-long-02", "lang": "ru", "prompt": "Напиши пошаговую инструкцию для новичка, как пересадить комнатное растение, с перечнем того, что понадобится."}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "How many tokens does a thinking model need before it answers?"
+authors:
+  - name: "AGmind"
+    website: "https://agmind.ai/"
+date-released: 2026-12-27
+url: "https://agmind.ai/reports/max-tokens-reasoning-model/"
+repository: "https://github.com/botAGI/agmind-lab/tree/main/experiments/2026-12-27-empty-answers"
+license: CC-BY-4.0
