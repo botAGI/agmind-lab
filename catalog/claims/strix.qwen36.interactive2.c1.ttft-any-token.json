@@ -38,7 +38,7 @@
   "comparison_class": "controlled"
  },
  "limitations": [
-  "Nine runs across three cells across two commercially identical units — repeated, not unit-replicated."
+  "Eighteen runs of 16 requests each (288 total): three cells, three runs of each on each of two commercially identical units. The median is over the 231 requests that returned an answer."
  ],
  "evidence_level": "lab_unit_replicated",
  "status": "active"

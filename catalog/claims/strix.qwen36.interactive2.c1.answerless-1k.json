@@ -26,7 +26,7 @@
   "comparison_class": "controlled"
  },
  "limitations": [
-  "Three runs of 16 requests each (48 total) across two commercially identical units — repeated, not unit-replicated.",
+  "Six runs of 16 requests each (96 total), three on each of two commercially identical units.",
   "Specific to a 1024-token budget and this corpus.",
   "Failed requests are counted in the denominator, as required."
  ],

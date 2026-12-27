@@ -51,7 +51,7 @@ Measured on **AMD Ryzen AI Max+ 395 / Radeon 8060S (gfx1151, Strix Halo)**, llam
 | **Reasoning on vs off**, time to first answer token | 20,191 ms vs 210 ms at equal task success ([claim](https://agmind.ai/compare/thinking-vs-no-thinking-qwen36/)) |
 | **Concurrency ladder** c1/c4/c8, first answer token | 210 / 338 / 865 ms, 100% completion ([report](https://agmind.ai/reports/concurrency-capacity-strix-halo/)) |
 
-Full table of all 40 claims: [RESULTS.md](RESULTS.md) · machine-readable: [claims.json](https://agmind.ai/claims.json)
+Full table of all 46 claims: [RESULTS.md](RESULTS.md) · machine-readable: [claims.json](https://agmind.ai/claims.json)
 
 ## Verify a number yourself
 
