@@ -1,0 +1,739 @@
+[
+ {
+  "service": "ChatGPT",
+  "terms": "https://openai.com/ru-RU/policies/row-terms-of-use/",
+  "saved": "2026-12-28",
+  "passages": 78,
+  "questions": [
+   {
+    "question": "Можно ли выдать его текст за свой?",
+    "right_passages": [
+     15
+    ],
+    "words_in_the_passage": "созданы человеком"
+   },
+   {
+    "question": "Можно ли ему верить?",
+    "right_passages": [
+     29
+    ],
+    "words_in_the_passage": "единственный источник правдивой"
+   },
+   {
+    "question": "Вернут ли деньги за подписку?",
+    "right_passages": [
+     36
+    ],
+    "words_in_the_passage": "возврату не подлежат"
+   },
+   {
+    "question": "Удалят ли меня, если я долго не захожу?",
+    "right_passages": [
+     40
+    ],
+    "words_in_the_passage": "неактивна более года"
+   },
+   {
+    "question": "Сколько мне заплатят, если он навредит?",
+    "right_passages": [
+     45
+    ],
+    "words_in_the_passage": "СТО ДОЛЛАРОВ"
+   },
+   {
+    "question": "Со скольки лет можно пользоваться?",
+    "right_passages": [
+     7
+    ],
+    "words_in_the_passage": "не менее 13 лет"
+   },
+   {
+    "question": "Учится ли он на моих переписках?",
+    "right_passages": [
+     25,
+     26
+    ],
+    "words_in_the_passage": "обучения наших моделей|Использование нами контента"
+   },
+   {
+    "question": "Кому принадлежит то, что он мне написал?",
+    "right_passages": [
+     23
+    ],
+    "words_in_the_passage": "владеете Выходными|Право собственности на контент"
+   },
+   {
+    "question": "Где мы будем судиться?",
+    "right_passages": [
+     2,
+     50,
+     51,
+     52,
+     54,
+     55,
+     56,
+     58,
+     59,
+     61,
+     63
+    ],
+    "words_in_the_passage": "арбитраж|АРБИТРАЖ"
+   },
+   {
+    "question": "Приложение само обновляется?",
+    "right_passages": [
+     18
+    ],
+    "words_in_the_passage": "автоматически обновляться"
+   },
+   {
+    "question": "Заплатят ли мне за мою идею?",
+    "right_passages": [
+     21
+    ],
+    "words_in_the_passage": "Мы ценим ваши отзывы"
+   },
+   {
+    "question": "Можно ли продать картинку, которую он нарисовал?",
+    "right_passages": [
+     23
+    ],
+    "words_in_the_passage": "Право собственности на контент"
+   },
+   {
+    "question": "Предупредят ли, если подорожает?",
+    "right_passages": [
+     37
+    ],
+    "words_in_the_passage": "повышения цен"
+   },
+   {
+    "question": "Что будет с моими деньгами, если вы закроетесь?",
+    "right_passages": [
+     42
+    ],
+    "words_in_the_passage": "прекратить предоставление наших Сервисов"
+   },
+   {
+    "question": "Кто будет судьёй в нашем споре?",
+    "right_passages": [
+     54,
+     56
+    ],
+    "words_in_the_passage": "Арбитражный форум|Арбитром может быть"
+   },
+   {
+    "question": "По законам какой страны всё это?",
+    "right_passages": [
+     78
+    ],
+    "words_in_the_passage": "Применимое право"
+   }
+  ]
+ },
+ {
+  "service": "WhatsApp",
+  "terms": "https://www.whatsapp.com/legal/terms-of-service?lang=ru",
+  "saved": "2026-12-28",
+  "passages": 96,
+  "questions": [
+   {
+    "question": "Зачем вам номера моих друзей?",
+    "right_passages": [
+     19
+    ],
+    "words_in_the_passage": "Адресная книга"
+   },
+   {
+    "question": "Могут ли меня отключить без причины?",
+    "right_passages": [
+     12,
+     24,
+     39,
+     59
+    ],
+    "words_in_the_passage": "по любой причине|Прекращение"
+   },
+   {
+    "question": "Кому принадлежат мои сообщения и фото?",
+    "right_passages": [
+     32,
+     35
+    ],
+    "words_in_the_passage": "Ваши права|предоставляете WhatsApp"
+   },
+   {
+    "question": "Можно ли отсюда позвонить в скорую?",
+    "right_passages": [
+     15
+    ],
+    "words_in_the_passage": "экстренн|неотложн"
+   },
+   {
+    "question": "Со скольки лет можно пользоваться?",
+    "right_passages": [
+     20,
+     71,
+     72
+    ],
+    "words_in_the_passage": "[Вв]озраст"
+   },
+   {
+    "question": "Кто платит за интернет, пока я там сижу?",
+    "right_passages": [
+     21,
+     22
+    ],
+    "words_in_the_passage": "которые мы не предоставляем|тариф"
+   },
+   {
+    "question": "Читаете ли вы мои сообщения?",
+    "right_passages": [
+     23
+    ],
+    "words_in_the_passage": "Политике конфиденциальности WhatsApp описаны|шифрован"
+   },
+   {
+    "question": "Можно ли взять ваш логотип себе на сайт?",
+    "right_passages": [
+     33
+    ],
+    "words_in_the_passage": "^Права WhatsApp"
+   },
+   {
+    "question": "Всё упало из-за грозы, кто виноват?",
+    "right_passages": [
+     58
+    ],
+    "words_in_the_passage": "форс-мажор"
+   },
+   {
+    "question": "Сколько ждать, пока спор решат миром?",
+    "right_passages": [
+     86
+    ],
+    "words_in_the_passage": "60 \\(шестидесяти\\) дней"
+   }
+  ]
+ },
+ {
+  "service": "TikTok",
+  "terms": "https://www.tiktok.com/legal/page/row/terms-of-service/ru",
+  "saved": "2026-12-28",
+  "passages": 158,
+  "questions": [
+   {
+    "question": "Заплатят ли мне за мои видео?",
+    "right_passages": [
+     19,
+     72,
+     76
+    ],
+    "words_in_the_passage": "не обязаны выплачивать|без выплаты вам вознаграждения|Политика вознаграждений"
+   },
+   {
+    "question": "Что останется, если я удалю аккаунт?",
+    "right_passages": [
+     61,
+     115,
+     122
+    ],
+    "words_in_the_passage": "может остаться|теряют силу"
+   },
+   {
+    "question": "Могут ли меня заблокировать без предупреждения?",
+    "right_passages": [
+     117
+    ],
+    "words_in_the_passage": "без предварительного уведомления"
+   },
+   {
+    "question": "Со скольки лет можно пользоваться?",
+    "right_passages": [
+     37,
+     38,
+     39
+    ],
+    "words_in_the_passage": "не менее 13 лет|минимальному возрасту"
+   },
+   {
+    "question": "Что нельзя выкладывать?",
+    "right_passages": [
+     40
+    ],
+    "words_in_the_passage": "Запрещается создавать, публиковать"
+   },
+   {
+    "question": "Как пожаловаться на чужой ролик?",
+    "right_passages": [
+     54
+    ],
+    "words_in_the_passage": "подачи жалоб"
+   },
+   {
+    "question": "Можно ли спросить у нейросети про болячку?",
+    "right_passages": [
+     96
+    ],
+    "words_in_the_passage": "здоровье, финансы"
+   },
+   {
+    "question": "Кто вернёт деньги, если приложение сломано?",
+    "right_passages": [
+     144
+    ],
+    "words_in_the_passage": "Apple вернет вам сумму"
+   },
+   {
+    "question": "Почему мне показывают именно такие ролики?",
+    "right_passages": [
+     25,
+     29
+    ],
+    "words_in_the_passage": "персонализиру"
+   }
+  ]
+ },
+ {
+  "service": "Steam",
+  "terms": "https://store.steampowered.com/subscriber_agreement/russian/",
+  "saved": "2026-12-28",
+  "passages": 141,
+  "questions": [
+   {
+    "question": "Купленная игра моя?",
+    "right_passages": [
+     23
+    ],
+    "words_in_the_passage": "не порождает никакого титула|лицензию\\. Настоящим передается"
+   },
+   {
+    "question": "Можно ли продать аккаунт?",
+    "right_passages": [
+     16
+    ],
+    "words_in_the_passage": "не имеете права продавать"
+   },
+   {
+    "question": "Можно ли вывести деньги с кошелька?",
+    "right_passages": [
+     57
+    ],
+    "words_in_the_passage": "не подлежат возврату|не являются частной"
+   },
+   {
+    "question": "Что будет за читы?",
+    "right_passages": [
+     75,
+     77,
+     83,
+     84
+    ],
+    "words_in_the_passage": "[Чч]ит-код"
+   },
+   {
+    "question": "Меня взломали, куда писать?",
+    "right_passages": [
+     15
+    ],
+    "words_in_the_passage": "незамедлительно уведомить об этом Valve"
+   },
+   {
+    "question": "Мой заказ на приставку уже точно принят?",
+    "right_passages": [
+     20,
+     21
+    ],
+    "words_in_the_passage": "только после того, как отправим вам Устройства|принимаем ваше предложение"
+   },
+   {
+    "question": "Можно ли сделать копию игры для друга?",
+    "right_passages": [
+     44
+    ],
+    "words_in_the_passage": "полностью или частично копировать"
+   },
+   {
+    "question": "Накрутил себе победы, это нарушение?",
+    "right_passages": [
+     79
+    ],
+    "words_in_the_passage": "фальсифицирование статистики"
+   },
+   {
+    "question": "Заплатят ли мне за мою работу в Мастерской?",
+    "right_passages": [
+     95
+    ],
+    "words_in_the_passage": "вознаграждени\\w+ за публикацию|Мастерскую, доступны"
+   }
+  ]
+ },
+ {
+  "service": "Spotify",
+  "terms": "https://www.spotify.com/by-ru/legal/end-user-agreement/",
+  "saved": "2026-12-28",
+  "passages": 116,
+  "questions": [
+   {
+    "question": "Что вы берёте с моего телефона?",
+    "right_passages": [
+     59
+    ],
+    "words_in_the_passage": "процессор"
+   },
+   {
+    "question": "Можно ли скачать музыку себе?",
+    "right_passages": [
+     80
+    ],
+    "words_in_the_passage": "[Кк]опировани|копировать|загруз"
+   },
+   {
+    "question": "Могут ли забрать моё имя?",
+    "right_passages": [
+     18,
+     19
+    ],
+    "words_in_the_passage": "имя пользователя"
+   },
+   {
+    "question": "Вернут ли деньги за подписку?",
+    "right_passages": [
+     17,
+     34,
+     97
+    ],
+    "words_in_the_passage": "возврат|возмещ|возвращ"
+   },
+   {
+    "question": "Кому принадлежит то, что я загрузил?",
+    "right_passages": [
+     48,
+     50,
+     51,
+     52,
+     54,
+     55,
+     56,
+     57,
+     58,
+     84
+    ],
+    "words_in_the_passage": "Пользовательски\\w+ материал"
+   },
+   {
+    "question": "Можно ли ребёнку слушать без родителей?",
+    "right_passages": [
+     4,
+     5,
+     6
+    ],
+    "words_in_the_passage": "несовершеннолетн"
+   },
+   {
+    "question": "Работает ли через чужую колонку?",
+    "right_passages": [
+     10
+    ],
+    "words_in_the_passage": "динамики и другие устройства"
+   },
+   {
+    "question": "Интернет отключили, вернёте деньги?",
+    "right_passages": [
+     17
+    ],
+    "words_in_the_passage": "перебоями в работе интернет"
+   },
+   {
+    "question": "Купил подписку не у вас, кто вернёт деньги?",
+    "right_passages": [
+     24,
+     28
+    ],
+    "words_in_the_passage": "через третьи стороны"
+   },
+   {
+    "question": "Бесплатный месяц кончился, деньги сами спишут?",
+    "right_passages": [
+     8,
+     32,
+     37,
+     38,
+     39
+    ],
+    "words_in_the_passage": "[Пп]робн\\w+ верси"
+   },
+   {
+    "question": "Увидят ли чужие, что я слушаю?",
+    "right_passages": [
+     53
+    ],
+    "words_in_the_passage": "осторожны при публикации|общедоступн"
+   },
+   {
+    "question": "Сколько мне заплатят, если я выиграю спор?",
+    "right_passages": [
+     104
+    ],
+    "words_in_the_passage": "в вашу пользу"
+   }
+  ]
+ },
+ {
+  "service": "Apple",
+  "terms": "https://www.apple.com/legal/internet-services/itunes/ru/terms.html",
+  "saved": "2026-12-28",
+  "passages": 142,
+  "questions": [
+   {
+    "question": "Можно ли сделать бомбу?",
+    "right_passages": [
+     93
+    ],
+    "words_in_the_passage": "ядерн"
+   },
+   {
+    "question": "Кто получит мой аккаунт, если я умру?",
+    "right_passages": [
+     16
+    ],
+    "words_in_the_passage": "наследник"
+   },
+   {
+    "question": "Может ли купленный фильм пропасть?",
+    "right_passages": [
+     29,
+     39
+    ],
+    "words_in_the_passage": "удален из наших|удален[оы]? из"
+   },
+   {
+    "question": "Сколько мне заплатят, если вы навредите?",
+    "right_passages": [
+     9,
+     13,
+     25,
+     36,
+     37,
+     41,
+     61,
+     69,
+     73,
+     84,
+     85,
+     86,
+     90,
+     91,
+     100,
+     114,
+     133,
+     138,
+     142
+    ],
+    "words_in_the_passage": "двести пятьдесят|ответственност"
+   },
+   {
+    "question": "Можно ли сложить два бесплатных месяца?",
+    "right_passages": [
+     44
+    ],
+    "words_in_the_passage": "нельзя сочетать"
+   },
+   {
+    "question": "Ушёл из семьи, что станет с покупками?",
+    "right_passages": [
+     64
+    ],
+    "words_in_the_passage": "Изменение состава Семьи"
+   },
+   {
+    "question": "Ребёнок накупил монеток в игре, вернут?",
+    "right_passages": [
+     71,
+     72
+    ],
+    "words_in_the_passage": "ПОКУПКИ В ПРИЛОЖЕНИИ|Покупки в приложении"
+   },
+   {
+    "question": "Сколько песен туда влезет?",
+    "right_passages": [
+     103
+    ],
+    "words_in_the_passage": "ста тысяч"
+   },
+   {
+    "question": "Записываете ли вы, что я слушаю?",
+    "right_passages": [
+     104
+    ],
+    "words_in_the_passage": "регистрирует информацию о композициях"
+   },
+   {
+    "question": "Можно ли по вашим тренировкам лечить спину?",
+    "right_passages": [
+     106
+    ],
+    "words_in_the_passage": "медицинских консультаций"
+   }
+  ]
+ },
+ {
+  "service": "Netflix",
+  "terms": "https://help.netflix.com/legal/termsofuse?locale=ru",
+  "saved": "2026-12-28",
+  "passages": 52,
+  "questions": [
+   {
+    "question": "Вернут ли деньги за подписку?",
+    "right_passages": [
+     36
+    ],
+    "words_in_the_passage": "не возмещаются"
+   },
+   {
+    "question": "Можно ли дать пароль другу?",
+    "right_passages": [
+     8,
+     43,
+     44
+    ],
+    "words_in_the_passage": "Совместное использование аккаунта|не проживающим с|позволяете другим людям|не раскрывать учетные"
+   },
+   {
+    "question": "Могут ли поднять цену?",
+    "right_passages": [
+     9,
+     15,
+     26,
+     38,
+     39
+    ],
+    "words_in_the_passage": "изменять планы|цен\\w+"
+   },
+   {
+    "question": "Почему пропал мой сериал?",
+    "right_passages": [
+     10
+    ],
+    "words_in_the_passage": "не гарантируем, что определенный"
+   },
+   {
+    "question": "Можно ли вырезать рекламу?",
+    "right_passages": [
+     16
+    ],
+    "words_in_the_passage": "\\(iii\\) обходить"
+   },
+   {
+    "question": "Какой нужен интернет, чтобы не тормозило?",
+    "right_passages": [
+     24
+    ],
+    "words_in_the_passage": "Мбит/с"
+   },
+   {
+    "question": "Почему деньги сняли в другой день?",
+    "right_passages": [
+     30
+    ],
+    "words_in_the_passage": "дата оплаты может меняться"
+   },
+   {
+    "question": "Куда писать, если не работает?",
+    "right_passages": [
+     48
+    ],
+    "words_in_the_passage": "Служба поддержки"
+   },
+   {
+    "question": "Не согласен с новыми правилами, что делать?",
+    "right_passages": [
+     51
+    ],
+    "words_in_the_passage": "не желаете принимать такие изменения"
+   }
+  ]
+ },
+ {
+  "service": "Google",
+  "terms": "https://policies.google.com/terms?hl=ru",
+  "saved": "2026-12-28",
+  "passages": 153,
+  "questions": [
+   {
+    "question": "Можно ли верить советам про здоровье?",
+    "right_passages": [
+     104
+    ],
+    "words_in_the_passage": "медицинск"
+   },
+   {
+    "question": "За что удалят мой аккаунт?",
+    "right_passages": [
+     119
+    ],
+    "words_in_the_passage": "удалить Ваш аккаунт|лишить Вас доступа|приостан"
+   },
+   {
+    "question": "Кому принадлежат мои фото?",
+    "right_passages": [
+     30,
+     52,
+     53,
+     54,
+     61,
+     62,
+     63,
+     73,
+     90,
+     91,
+     117
+    ],
+    "words_in_the_passage": "остаетесь|принадлежит Вам|Ваш контент|права на интеллектуальную"
+   },
+   {
+    "question": "Где вы используете нейросети?",
+    "right_passages": [
+     23
+    ],
+    "words_in_the_passage": "системы искусственного интеллекта и машинное"
+   },
+   {
+    "question": "Можно ли перепродать ваши программы?",
+    "right_passages": [
+     100
+    ],
+    "words_in_the_passage": "не имеете права копировать"
+   },
+   {
+    "question": "В какой стране с вами судиться?",
+    "right_passages": [
+     126
+    ],
+    "words_in_the_passage": "законодательством штата Калифорния"
+   },
+   {
+    "question": "Почему правила опять поменялись?",
+    "right_passages": [
+     134
+    ],
+    "words_in_the_passage": "Мы можем обновлять эти условия"
+   },
+   {
+    "question": "Что вы считаете моим?",
+    "right_passages": [
+     139
+    ],
+    "words_in_the_passage": "Все, что Вы создаете, загружаете"
+   },
+   {
+    "question": "Вы сами ставите программы на телефон?",
+    "right_passages": [
+     93
+    ],
+    "words_in_the_passage": "предустанавливается"
+   }
+  ]
+ }
+]

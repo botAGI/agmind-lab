@@ -1,0 +1,105 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8097/v1  openai+anthropic  stats http://127.0.0.1:8097/
+[server] Qwen4-35B-A3B  kv=int8 ctx=32768 drafter=mtp spec=8 temp=1.0 top_p=0.95 top_k=20
+[server] engine log: ~/.cache/basalt/2b6e2668d86e1b56/engine.log
+[server] planning weight allocation
+[server] auto     ram-experts=14.0GB pool-affinity=auto pool=15
+[server] ram      floor 4.4 GiB (0.0 file cache) of 18.4 GiB free, 0.0 GiB experts on SSD, RAM copy target 9.4 GiB
+[server] placed   cuda0 9.9GiB 2.2s
+[server] placed   ram 9.9GiB 5.1s
+[server] loaded   19.9GiB 7.5s  cuda0=9.9GiB ram=10.0GiB
+[server] kv       0.1/0.6GiB cuda0 elastic slots=1 ceiling=32768
+[server] slots    slots 1 × up to 32768 ctx, others queue
+[server] weights  loaded, ctx=32768 images=off
+[server] live | s1 tg=7/8000 | total 0t/s
+[server] s1 done  pp=6656/0c 0.9s 7129t/s  tg=11 211.9t/s acc=88% dl=3.7  ttft=1.0s  end=stop  hit=53.5%  pcie=0.0%
+[server] s1 done  pp=6652/6598c 0.2s  tg=9 125.0t/s acc=42% dl=2.2  ttft=0.2s  end=stop  hit=64.4%  pcie=0.0%
+[server] s1 done  pp=6653/6598c 0.2s  tg=11 249.4t/s acc=73% dl=3.7  ttft=0.2s  end=stop  hit=87.8%  pcie=0.0%
+[server] s1 done  pp=6658/6598c 0.2s  tg=11 200.4t/s acc=64% dl=2.8  ttft=0.2s  end=stop  hit=88.2%  pcie=0.0%
+[server] s1 done  pp=6658/6598c 0.2s  tg=11 217.4t/s acc=58% dl=2.8  ttft=0.2s  end=stop  hit=93.8%  pcie=0.0%
+[server] s1 done  pp=6652/6598c 0.2s  tg=8 197.5t/s acc=67% dl=2.0  ttft=0.2s  end=stop  hit=95.6%  pcie=0.0%
+[server] s1 done  pp=6655/6598c 0.2s  tg=10 275.5t/s acc=70% dl=3.3  ttft=0.2s  end=stop  hit=95.8%  pcie=0.0%
+[server] s1 done  pp=6655/6598c 0.2s  tg=11 274.3t/s acc=62% dl=3.7  ttft=0.2s  end=stop  hit=96.7%  pcie=0.0%
+[server] s1 done  pp=6652/6598c 0.2s  tg=11 192.0t/s acc=43% dl=2.2  ttft=0.2s  end=stop  hit=96.9%  pcie=0.0%
+[server] s1 done  pp=6651/6598c 0.2s  tg=10 243.9t/s acc=88% dl=2.5  ttft=0.2s  end=stop  hit=97.6%  pcie=0.0%
+[server] s1 done  pp=6656/6598c 0.2s  tg=9 276.9t/s acc=100% dl=3.0  ttft=0.2s  end=stop  hit=97.6%  pcie=0.0%
+[server] s1 done  pp=6660/6598c 0.2s  tg=11 231.1t/s acc=58% dl=2.8  ttft=0.2s  end=stop  hit=97.7%  pcie=0.0%
+[server] s1 done  pp=6656/6598c 0.2s  tg=11 294.1t/s acc=58% dl=3.7  ttft=0.2s  end=stop  hit=97.8%  pcie=0.0%
+[server] s1 done  pp=6659/6598c 0.2s  tg=11 318.8t/s acc=89% dl=3.7  ttft=0.2s  end=stop  hit=97.7%  pcie=0.0%
+[server] s1 done  pp=6656/6598c 0.2s  tg=11 273.0t/s acc=86% dl=2.8  ttft=0.2s  end=stop  hit=97.1%  pcie=0.0%
+[server] s1 done  pp=6653/6598c 0.2s  tg=11 215.7t/s acc=67% dl=2.2  ttft=0.2s  end=stop  hit=96.8%  pcie=0.0%
+[server] live | s1 tg=1/8000 | total 0t/s
+[server] s1 done  pp=10795/0c 1.3s 8256t/s  tg=10 180.2t/s acc=45% dl=2.0  ttft=1.3s  end=stop  hit=96.0%  pcie=0.0%
+[server] s1 done  pp=10798/10740c 0.2s  tg=11 291.0t/s acc=58% dl=3.7  ttft=0.2s  end=stop  hit=98.1%  pcie=0.0%
+[server] s1 done  pp=10796/10740c 0.2s  tg=11 257.6t/s acc=100% dl=2.8  ttft=0.2s  end=stop  hit=97.6%  pcie=0.0%
+[server] s1 done  pp=10801/10740c 0.2s  tg=10 219.8t/s acc=55% dl=2.5  ttft=0.2s  end=stop  hit=95.8%  pcie=0.0%
+[server] s1 done  pp=10794/10740c 0.2s  tg=11 294.1t/s acc=64% dl=3.7  ttft=0.2s  end=stop  hit=96.3%  pcie=0.0%
+[server] s1 done  pp=10800/10740c 0.2s  tg=11 240.2t/s acc=64% dl=2.8  ttft=0.2s  end=stop  hit=96.8%  pcie=0.0%
+[server] s1 done  pp=10796/10740c 0.2s  tg=8 195.1t/s acc=57% dl=2.0  ttft=0.2s  end=stop  hit=95.6%  pcie=0.0%
+[server] s1 done  pp=10801/10740c 0.2s  tg=11 303.0t/s acc=80% dl=3.7  ttft=0.2s  end=stop  hit=97.3%  pcie=0.0%
+[server] s1 done  pp=10802/10740c 0.2s  tg=11 231.1t/s acc=54% dl=2.8  ttft=0.2s  end=stop  hit=97.1%  pcie=0.0%
+[server] s1 done  pp=10799/10740c 0.2s  tg=11 249.4t/s acc=89% dl=2.8  ttft=0.2s  end=stop  hit=96.7%  pcie=0.0%
+[server] live | s1 tg=1/8000 | total 0t/s
+[server] s1 done  pp=10386/0c 1.3s 8086t/s  tg=11 261.9t/s acc=88% dl=2.8  ttft=1.3s  end=stop  hit=97.4%  pcie=0.0%
+[server] s1 done  pp=10388/10329c 0.2s  tg=14 247.8t/s acc=57% dl=2.8  ttft=0.2s  end=stop  hit=97.0%  pcie=0.0%
+[server] s1 done  pp=10387/10329c 0.2s  tg=14 380.4t/s acc=100% dl=4.7  ttft=0.2s  end=stop  hit=97.4%  pcie=0.0%
+[server] s1 done  pp=10383/10329c 0.1s  tg=11 302.2t/s acc=80% dl=3.7  ttft=0.1s  end=stop  hit=95.4%  pcie=0.0%
+[server] s1 done  pp=10381/10329c 0.1s  tg=11 251.7t/s acc=70% dl=2.8  ttft=0.1s  end=stop  hit=97.3%  pcie=0.0%
+[server] s1 done  pp=10387/10329c 0.1s  tg=11 238.1t/s acc=82% dl=2.8  ttft=0.1s  end=stop  hit=96.1%  pcie=0.0%
+[server] s1 done  pp=10391/10329c 0.1s  tg=11 211.1t/s acc=67% dl=2.2  ttft=0.1s  end=stop  hit=95.1%  pcie=0.0%
+[server] s1 done  pp=10389/10329c 0.1s  tg=12 239.0t/s acc=88% dl=2.4  ttft=0.1s  end=stop  hit=97.5%  pcie=0.0%
+[server] s1 done  pp=10386/10329c 0.1s  tg=10 228.3t/s acc=89% dl=2.5  ttft=0.1s  end=stop  hit=96.2%  pcie=0.0%
+[server] live | s1 tg=1/8000 | total 0t/s
+[server] s1 done  pp=14185/0c 1.6s 8817t/s  tg=11 246.1t/s acc=70% dl=2.8  ttft=1.6s  end=stop  hit=95.8%  pcie=0.0%
+[server] s1 done  pp=14189/14132c 0.1s  tg=12 225.6t/s acc=82% dl=2.4  ttft=0.1s  end=stop  hit=96.7%  pcie=0.0%
+[server] s1 done  pp=14190/14132c 0.1s  tg=11 324.5t/s acc=88% dl=3.7  ttft=0.1s  end=stop  hit=96.9%  pcie=0.0%
+[server] s1 done  pp=14185/14132c 0.1s  tg=11 222.2t/s acc=54% dl=2.8  ttft=0.1s  end=stop  hit=95.3%  pcie=0.0%
+[server] s1 done  pp=14189/14132c 0.1s  tg=11 299.7t/s acc=80% dl=3.7  ttft=0.1s  end=stop  hit=96.5%  pcie=0.0%
+[server] s1 done  pp=14191/14132c 0.1s  tg=11 204.5t/s acc=44% dl=2.8  ttft=0.1s  end=stop  hit=96.1%  pcie=0.0%
+[server] s1 done  pp=14190/14132c 0.1s  tg=11 265.7t/s acc=75% dl=2.8  ttft=0.1s  end=stop  hit=98.1%  pcie=0.0%
+[server] s1 done  pp=14188/14132c 0.1s  tg=11 219.1t/s acc=75% dl=2.2  ttft=0.1s  end=stop  hit=97.7%  pcie=0.0%
+[server] s1 done  pp=14192/14132c 0.1s  tg=11 215.3t/s acc=67% dl=2.2  ttft=0.1s  end=stop  hit=97.3%  pcie=0.0%
+[server] live | s1 tg=1/8000 | total 0t/s
+[server] s1 done  pp=10876/0c 1.2s 8954t/s  tg=11 215.7t/s acc=88% dl=2.2  ttft=1.2s  end=stop  hit=96.6%  pcie=0.0%
+[server] s1 done  pp=10875/10820c 0.1s  tg=11 263.8t/s acc=88% dl=2.8  ttft=0.1s  end=stop  hit=97.4%  pcie=0.0%
+[server] s1 done  pp=10877/10820c 0.1s  tg=11 207.2t/s acc=45% dl=2.2  ttft=0.1s  end=stop  hit=97.9%  pcie=0.0%
+[server] s1 done  pp=10875/10820c 0.1s  tg=11 271.6t/s acc=100% dl=2.8  ttft=0.1s  end=stop  hit=98.5%  pcie=0.0%
+[server] s1 done  pp=10878/10820c 0.1s  tg=11 255.2t/s acc=78% dl=2.8  ttft=0.1s  end=stop  hit=96.6%  pcie=0.0%
+[server] s1 done  pp=10878/10820c 0.1s  tg=8 325.2t/s acc=71% dl=4.0  ttft=0.1s  end=stop  hit=96.8%  pcie=0.0%
+[server] s1 done  pp=10878/10820c 0.1s  tg=11 282.8t/s acc=58% dl=3.7  ttft=0.1s  end=stop  hit=97.8%  pcie=0.0%
+[server] s1 done  pp=10878/10820c 0.1s  tg=11 220.0t/s acc=53% dl=2.8  ttft=0.1s  end=stop  hit=98.0%  pcie=0.0%
+[server] s1 done  pp=10882/10820c 0.1s  tg=10 250.6t/s acc=100% dl=2.5  ttft=0.1s  end=stop  hit=98.3%  pcie=0.0%
+[server] s1 done  pp=10881/10820c 0.1s  tg=11 303.0t/s acc=80% dl=3.7  ttft=0.1s  end=stop  hit=95.7%  pcie=0.0%
+[server] s1 done  pp=10880/10820c 0.1s  tg=11 228.2t/s acc=58% dl=2.8  ttft=0.1s  end=stop  hit=95.5%  pcie=0.0%
+[server] s1 done  pp=10880/10820c 0.1s  tg=13 252.4t/s acc=60% dl=3.2  ttft=0.1s  end=stop  hit=95.7%  pcie=0.0%
+[server] live | s1 tg=1/8000 | total 0t/s
+[server] s1 done  pp=18031/0c 2.0s 8976t/s  tg=11 210.7t/s acc=67% dl=2.2  ttft=2.0s  end=stop  hit=93.5%  pcie=0.0%
+[server] s1 done  pp=18037/17976c 0.1s  tg=10 277.0t/s acc=67% dl=3.3  ttft=0.1s  end=stop  hit=95.6%  pcie=0.0%
+[server] s1 done  pp=18033/17976c 0.1s  tg=11 246.1t/s acc=70% dl=2.8  ttft=0.1s  end=stop  hit=96.9%  pcie=0.0%
+[server] s1 done  pp=18036/17976c 0.1s  tg=14 216.4t/s acc=62% dl=2.3  ttft=0.1s  end=stop  hit=95.8%  pcie=0.0%
+[server] s1 done  pp=18034/17976c 0.1s  tg=11 229.2t/s acc=75% dl=2.8  ttft=0.1s  end=stop  hit=96.3%  pcie=0.0%
+[server] s1 done  pp=18034/17976c 0.1s  tg=11 252.9t/s acc=78% dl=2.8  ttft=0.1s  end=stop  hit=96.7%  pcie=0.0%
+[server] s1 done  pp=18039/17976c 0.1s  tg=11 279.2t/s acc=100% dl=2.8  ttft=0.1s  end=stop  hit=97.9%  pcie=0.0%
+[server] s1 done  pp=18033/17976c 0.1s  tg=14 269.2t/s acc=80% dl=3.5  ttft=0.1s  end=stop  hit=95.1%  pcie=0.0%
+[server] s1 done  pp=18035/17976c 0.1s  tg=12 237.6t/s acc=78% dl=2.4  ttft=0.1s  end=stop  hit=97.8%  pcie=0.0%
+[server] s1 done  pp=18036/17976c 0.1s  tg=15 199.7t/s acc=62% dl=2.1  ttft=0.1s  end=stop  hit=93.1%  pcie=0.0%
+[server] s1 done  pp=4953/0c 0.6s 7745t/s  tg=11 254.0t/s acc=90% dl=2.8  ttft=0.6s  end=stop  hit=97.3%  pcie=0.0%
+[server] s1 done  pp=4953/4898c 0.1s  tg=10 304.0t/s acc=88% dl=3.3  ttft=0.1s  end=stop  hit=97.3%  pcie=0.0%
+[server] s1 done  pp=4952/4898c 0.1s  tg=11 227.3t/s acc=58% dl=2.8  ttft=0.1s  end=stop  hit=97.7%  pcie=0.0%
+[server] s1 done  pp=4956/4898c 0.1s  tg=10 262.5t/s acc=64% dl=3.3  ttft=0.1s  end=stop  hit=96.3%  pcie=0.0%
+[server] s1 done  pp=4953/4898c 0.1s  tg=11 262.5t/s acc=78% dl=2.8  ttft=0.1s  end=stop  hit=98.0%  pcie=0.0%
+[server] s1 done  pp=4956/4898c 0.1s  tg=11 275.7t/s acc=67% dl=3.7  ttft=0.1s  end=stop  hit=96.0%  pcie=0.0%
+[server] s1 done  pp=4955/4898c 0.1s  tg=11 224.9t/s acc=50% dl=2.8  ttft=0.1s  end=stop  hit=97.8%  pcie=0.0%
+[server] s1 done  pp=4953/4898c 0.1s  tg=11 257.0t/s acc=78% dl=2.8  ttft=0.1s  end=stop  hit=97.1%  pcie=0.0%
+[server] s1 done  pp=4955/4898c 0.1s  tg=11 298.1t/s acc=100% dl=3.7  ttft=0.1s  end=stop  hit=97.4%  pcie=0.0%
+[server] s1 done  pp=7782/0c 0.9s 8907t/s  tg=14 273.4t/s acc=80% dl=3.5  ttft=0.9s  end=stop  hit=95.0%  pcie=0.0%
+[server] s1 done  pp=7782/7725c 0.1s  tg=14 279.4t/s acc=100% dl=3.5  ttft=0.1s  end=stop  hit=97.1%  pcie=0.0%
+[server] s1 done  pp=7779/7725c 0.1s  tg=11 252.3t/s acc=70% dl=2.8  ttft=0.1s  end=stop  hit=97.8%  pcie=0.0%
+[server] s1 done  pp=7781/7725c 0.1s  tg=9 167.3t/s acc=36% dl=1.8  ttft=0.1s  end=stop  hit=96.9%  pcie=0.0%
+[server] s1 done  pp=7783/7725c 0.1s  tg=12 272.1t/s acc=80% dl=3.0  ttft=0.1s  end=stop  hit=97.2%  pcie=0.0%
+[server] s1 done  pp=7780/7725c 0.1s  tg=13 261.0t/s acc=64% dl=3.2  ttft=0.1s  end=stop  hit=96.7%  pcie=0.0%
+[server] s1 done  pp=7781/7725c 0.1s  tg=12 238.6t/s acc=57% dl=3.0  ttft=0.1s  end=stop  hit=96.8%  pcie=0.0%
+[server] s1 done  pp=7779/7725c 0.1s  tg=12 265.5t/s acc=80% dl=3.0  ttft=0.1s  end=stop  hit=97.9%  pcie=0.0%
+[server] s1 done  pp=7780/7725c 0.1s  tg=11 235.0t/s acc=58% dl=2.8  ttft=0.1s  end=stop  hit=97.5%  pcie=0.0%
+[server] stopping (Ctrl+C again to force)
+[server] stopped

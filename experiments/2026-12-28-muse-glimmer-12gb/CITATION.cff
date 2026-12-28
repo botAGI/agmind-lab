@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Muse Glimmer 1.5 30B on a laptop GPU with 12 GB, and Qwen4-35B-A3B next to it"
+authors:
+  - name: "AGmind"
+    website: "https://agmind.ai/"
+date-released: 2026-12-29
+url: "https://agmind.ai/reports/muse-glimmer-1-5-30b-12gb-gpu/"
+repository: "https://github.com/botAGI/agmind-lab/tree/main/experiments/2026-12-28-muse-glimmer-12gb"
+license: CC-BY-4.0

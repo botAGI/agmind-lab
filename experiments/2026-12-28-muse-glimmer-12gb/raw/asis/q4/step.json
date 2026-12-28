@@ -1,0 +1,131 @@
+{
+ "model": "q4",
+ "file": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+ "command": "llama-server -m Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+ "started": "2026-12-28 14:48:19",
+ "cooldown": {
+  "before_c": 64.12,
+  "after_c": 54.81,
+  "waited_s": 6.1
+ },
+ "start": {
+  "ok": true,
+  "load_s": 5.9,
+  "vram_mib": 10590
+ },
+ "window": 4096,
+ "log_lines": [
+  "cmn  common_fit_a: fitting params to device memory ...",
+  "common_params_fit_impl: projected to use 29047 MiB of device memory vs. 11671 MiB of free device memory",
+  "common_fit_params: fitting params to free memory took 1.10 seconds",
+  "llama_model_loader: - kv   7:            muse-glimmer.rope.freq_base_swa f32              = 500000.000000",
+  "print_info: n_swa                 = 2048",
+  "print_info: is_swa_any            = 1",
+  "print_info: freq_base_swa         = 500000.0",
+  "print_info: freq_scale_swa        = 1",
+  "print_info: n_embd_head_k_swa     = 128",
+  "print_info: n_embd_head_v_swa     = 128",
+  "print_info: n_rot_swa             = 128",
+  "load_tensors: offloaded 37/53 layers to GPU",
+  "load_tensors:   CPU_Mapped model buffer size =   721.42 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =  4155.14 MiB",
+  "load_tensors:        CUDA0 model buffer size = 10070.52 MiB",
+  "llama_context: n_ctx                 = 4096",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: flash_attn            = auto",
+  "llama_kv_cache_iswa: creating non-SWA KV cache, size = 4096 cells",
+  "llama_kv_cache:        CPU KV buffer size =    16.00 MiB",
+  "llama_kv_cache:      CUDA0 KV buffer size =    36.00 MiB",
+  "llama_kv_cache_iswa: creating     SWA KV cache, size = 4096 cells",
+  "llama_kv_cache:        CPU KV buffer size =    48.00 MiB",
+  "llama_kv_cache:      CUDA0 KV buffer size =   108.00 MiB",
+  "sched_reserve:      CUDA0 compute buffer size =   187.42 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =    73.15 MiB",
+  "srv    load_model: initializing, n_slots = 4, n_ctx_slot = 4096, kv_unified = 'true'",
+  "srv    load_model: prompt sharing between slots is disabled: not supported with a sliding window, it needs --swa-full",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096",
+  "slot   load_model: id  1 | task -1 | new slot, n_ctx = 4096",
+  "slot   load_model: id  2 | task -1 | new slot, n_ctx = 4096",
+  "slot   load_model: id  3 | task -1 | new slot, n_ctx = 4096"
+ ],
+ "requests": [
+  {
+   "name": "short 1",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 943,
+    "prompt_tokens": 180,
+    "total_tokens": 1123,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 180,
+    "prompt_ms": 640.765,
+    "prompt_per_token_ms": 3.5598055555555557,
+    "prompt_per_second": 280.9142197217389,
+    "predicted_n": 943,
+    "predicted_ms": 90645.648,
+    "predicted_per_token_ms": 96.2268025477707,
+    "predicted_per_second": 10.39211501913473
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 91.29,
+   "first_token_s": 0.93,
+   "first_answer_token_s": 20.3,
+   "answer": "B-дерево и LSM-дерево — два основных способа организации хранения данных в базах данных. Оба обеспечивают быстрый поиск по ключу, но делают это принципиально по-разному: B-дерево оптимизировано для чтения и обновлений на месте, а LSM-дерево — для записи.\n\n### B-дерево\n\nB-дерево — сбалансированное дерево, где каждый узел хранит много ключей (десятки или сотни) и указатели на дочерние узлы. Листья содержат данные или ссылки на них. Все листья находятся на одинаковой глубине, поэтому поиск всегда занимает O(log N) операций чтения страниц с диска.\n\nКлючевая особенность — обновление на месте (in-place). При вставке или изменении записи база находит нужную страницу, загружает её в память, изменяет и записывает обратно на то же место. Если страница переполняется, она делится пополам, а родительский узел получает новый ключ-разделитель. Это сохраняет структуру дерева сбалансированной.\n\n**Пример работы.** Пусть у нас есть ключи 10, 20, 30, 40, 50. Корень хранит разделители 30, а листья — [10, 20] и [40, 50]. Поиск ключа 40: идём в корень, видим, что 40 > 30, спускаемся в правый лист и находим его за 2 шага. Вставка 35: правый лист переполняется, делится на [35, 40] и [50], в корень добавляется разделитель 35. Чтение быстро, но каждая запись — это случайное чтение и запись на диск.\n\n### LSM-дерево\n\nLSM (Log-Structured Merge) дерево построено на противоположном принципе: никогда не перезаписывать данные на месте. Все новые записи сначала пишутся в память — в так называемый MemTable (обычно красно-чёрное дерево или skip-list). Когда MemTable заполняется, он сбрасывается (flush) на диск как неизменяемый файл SSTable, отсортированный по ключам.\n\nНовые SSTable накапливаются, и периодически запускается компакция (compaction): несколько старых файлов сливаются в один больший, удаляются устаревшие версии и tombstone-маркеры удалённых записей. Запись — это просто добавление в память и последовательная запись на диск, что очень быстро.\n\n**Пример работы.** Вставляем ключи 10, 30, 20 в MemTable. Он заполнился и сбросился в SSTable-1: [10, 20, 30]. Затем вставляем 20 (новое значение) и 40. MemTable содержит [20', 40]. Поиск 20 сначала проверяет MemTable и находит свежую версию 20'. Позже компакция сливает SSTable-1 и MemTable в один файл [10, 20', 30, 40], отбрасывая старую версию 20. Чтение может потребовать проверки нескольких файлов, поэтому LSM-деревья используют индекс Bloom Filter, чтобы быстро отсечь файлы, где ключа точно нет.\n\n### Итог\n\nB-дерево: предсказуемое время чтения, сложность записи из-за случайного I/O и делений страниц. Подходит для систем с интенсивным чтением и транзакциями, например InnoDB.\n\nLSM-дерево: очень высокая скорость записи, но цена — фоновые компакции, потребление CPU и рост задержки чтения. Подходит для систем с высокой нагрузкой на запись, например Cassandra, RocksDB, LevelDB.",
+   "reasoning": "Explain difference B-tree vs LSM-tree, example each. About 400 words. Russian presumably. User Russian. Provide ~400 words. Count roughly 380-420.\n\nNeed structure. B-tree: in-place updates, balanced, disk pages, random I/O, read optimized. LSM: write-optimized, append-only SSTables, memtable, compaction, read amplification.\n\nExamples: B-tree insert, search. LSM insert to memtable, flush, compaction.\n\nAim ~400 words. Let's draft ~400.\n\nCount approximate: Let's write ~ 390 words.\n\nNeed ensure Russian.\n\nDraft:\n\n\"B-дерево и LSM-дерево — ...\"\n\nLet's produce about 400 words, not exact count needed? Probably approx.\n\nWrite paragraphs.\n\nEstimate words: Let's craft ~ 380.\n\nI'll write and roughly count sections: intro 40, B-tree principles 90, example 70, LSM principles 90, example 70, comparison 40 = 400.\n\nProceed.",
+   "gpu": {
+    "mean_w": 53.2,
+    "peak_w": 170.35,
+    "peak_vram_mib": 10596,
+    "peak_temp_c": 69.47
+   }
+  },
+  {
+   "name": "short 2",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 729,
+    "prompt_tokens": 180,
+    "total_tokens": 909,
+    "prompt_tokens_details": {
+     "cached_tokens": 175
+    }
+   },
+   "timings": {
+    "cache_n": 175,
+    "prompt_n": 5,
+    "prompt_ms": 191.485,
+    "prompt_per_token_ms": 38.297000000000004,
+    "prompt_per_second": 26.111705877744992,
+    "predicted_n": 729,
+    "predicted_ms": 69870.872,
+    "predicted_per_token_ms": 95.97647252747254,
+    "predicted_per_second": 10.419220186632277
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 70.07,
+   "first_token_s": 0.48,
+   "first_answer_token_s": 16.67,
+   "answer": "B-дерево и LSM-дерево — два основных способа организации хранения данных в базах данных, но они оптимизированы под разные задачи: первое — под быстрые чтения, второе — под быстрые записи.\n\n### B-дерево\n\nB-дерево хранит данные на диске в виде сбалансированного дерева, где каждый узел — это страница, например, 4 КБ или 16 КБ. Ключи в узле отсортированы, а указатели ведут к дочерним узлам или к записям.\n\nПри чтении база загружает только те страницы, по которым идёт поиск, и находит ключ за логарифмическое число шагов. При записи происходит обновление на месте: старая версия страницы перезаписывается новой. Если страница заполнилась, она делится пополам, а дерево перебалансируется.\n\n**Пример работы.** Пусть в базе есть таблица пользователей по `id`. При поиске пользователя с `id = 42` база читает корень, видит, что 42 находится между 30 и 50, переходит в левый дочерний узел, затем в листовой узел и находит запись. При обновлении имени пользователя база переписывает листовую страницу на диске. Это быстро для чтения, но каждая запись — это случайный доступ к диску.\n\n### LSM-дерево\n\nLSM-дерево (Log-Structured Merge Tree) построено на противоположном принципе: записи никогда не обновляются на месте. Новые данные сначала пишутся в оперативную память в структуру, называемую MemTable, а также в журнал WAL для надёжности.\n\nКогда MemTable заполняется, он сбрасывается на диск как отсортированный неизменяемый файл — SSTable. Поиск нужно выполнять во всех уровнях: сначала в MemTable, затем в свежих SSTable, затем в старых. Чтобы не накапливать слишком много файлов, фоновый процесс compaction сливает несколько SSTable в один больший, удаляя устаревшие и удалённые записи.\n\n**Пример работы.** При вставке пользователя с `id = 42` база просто добавляет запись в MemTable и в WAL — это очень быстрый последовательный доступ. Когда MemTable заполнится, он станет файлом `sst-001`. Позже compaction объединит `sst-001` и `sst-002` в один файл `sst-003`, где запись для `id = 42` будет только одна, самая свежая.\n\n### Итог\n\nB-дерево даёт предсказуемые быстрые чтения и простую логику, но медленные записи из-за случайного I/O. LSM-дерево даёт очень быстрые записи и высокую пропускную способность, но ценой более сложных чтений и фоновой работы по слиянию файлов.",
+   "reasoning": "Explain difference B-tree vs LSM-tree, example each. About 400 words. Russian presumably. User Russian. Provide ~400 words. Count roughly 380-420.\n\nNeed structure. B-tree: in-place updates, balanced, disk pages, random I/O, read optimized. LSM: write-optimized, append-only SSTables, memtable, compaction, read amplification.\n\nExamples: B-tree insert, search. LSM insert to memtable, flush, compaction.\n\nAim ~400 words. Let's draft ~400.\n\nCount approximate: Let's write ~ 390 words.\n\nNeed ensure Russian.\n\nDraft paragraphs:\n\nB-дерево... ~120 words\nLSM ~120\nПример B ~80\nПример LSM ~80\nИтог ~30\n\nTotal ~430 maybe okay \"около 400\".\n\nWrite final.",
+   "gpu": {
+    "mean_w": 53.8,
+    "peak_w": 123.7,
+    "peak_vram_mib": 10596,
+    "peak_temp_c": 72.25
+   }
+  }
+ ],
+ "gpu_whole_step": {
+  "mean_w": 52.3,
+  "peak_w": 170.35,
+  "peak_vram_mib": 10596,
+  "peak_temp_c": 72.25
+ }
+}

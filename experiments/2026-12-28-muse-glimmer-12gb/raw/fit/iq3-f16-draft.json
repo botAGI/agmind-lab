@@ -1,0 +1,82 @@
+{
+ "model": "iq3",
+ "kv": "f16",
+ "flags": [
+  "--model-draft",
+  "~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf",
+  "-ngld",
+  "99",
+  "--spec-type",
+  "draft-dflash",
+  "--spec-draft-n-max",
+  "15"
+ ],
+ "largest_window": 0,
+ "probes": [
+  {
+   "window": 131072,
+   "ok": false,
+   "why": "server exited with code 1",
+   "log_lines": [
+    "0.04.348.158 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 1870902272",
+    "0.04.413.666 E llama_model_load: error loading model: unable to allocate CUDA0 buffer",
+    "0.04.413.671 E llama_model_load_from_file_impl: failed to load model",
+    "0.04.413.674 E common_speculative_init_result: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.04.413.681 E srv    load_model: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.04.415.996 E srv  server_run_i: exiting due to model loading error"
+   ]
+  },
+  {
+   "window": 65536,
+   "ok": false,
+   "why": "server exited with code 1",
+   "log_lines": [
+    "0.02.302.451 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 1870902272",
+    "0.02.379.023 E llama_model_load: error loading model: unable to allocate CUDA0 buffer",
+    "0.02.379.029 E llama_model_load_from_file_impl: failed to load model",
+    "0.02.379.031 E common_speculative_init_result: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.02.379.039 E srv    load_model: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.02.379.819 E srv  server_run_i: exiting due to model loading error"
+   ]
+  },
+  {
+   "window": 32768,
+   "ok": false,
+   "why": "server exited with code 1",
+   "log_lines": [
+    "0.01.397.981 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 1870902272",
+    "0.01.470.877 E llama_model_load: error loading model: unable to allocate CUDA0 buffer",
+    "0.01.470.882 E llama_model_load_from_file_impl: failed to load model",
+    "0.01.470.885 E common_speculative_init_result: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.01.470.893 E srv    load_model: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.01.471.764 E srv  server_run_i: exiting due to model loading error"
+   ]
+  },
+  {
+   "window": 16384,
+   "ok": false,
+   "why": "server exited with code 1",
+   "log_lines": [
+    "0.01.389.431 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 1870902272",
+    "0.01.462.145 E llama_model_load: error loading model: unable to allocate CUDA0 buffer",
+    "0.01.462.150 E llama_model_load_from_file_impl: failed to load model",
+    "0.01.462.152 E common_speculative_init_result: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.01.462.160 E srv    load_model: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.01.463.328 E srv  server_run_i: exiting due to model loading error"
+   ]
+  },
+  {
+   "window": 8192,
+   "ok": false,
+   "why": "server exited with code 1",
+   "log_lines": [
+    "0.01.512.961 E ggml_gallocr_reserve_n_impl: failed to allocate CUDA0 buffer of size 488018048",
+    "0.01.512.962 E graph_reserve: failed to allocate compute buffers",
+    "0.01.513.098 E llama_init_from_model: failed to initialize the context: failed to allocate compute pp buffers",
+    "0.01.513.102 E common_speculative_init_result: failed to create MTP context",
+    "0.01.513.107 E srv    load_model: failed to create MTP context",
+    "0.01.513.869 E srv  server_run_i: exiting due to model loading error"
+   ]
+  }
+ ]
+}

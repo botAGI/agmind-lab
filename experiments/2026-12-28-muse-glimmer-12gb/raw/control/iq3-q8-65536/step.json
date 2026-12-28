@@ -1,0 +1,235 @@
+{
+ "model": "iq3",
+ "file": "Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf",
+ "command": "llama-server -m Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf -ngl 99 -fit off -np 1 -c 65536 -ctk q8_0 -ctv q8_0",
+ "started": "2026-12-28 15:59:40",
+ "cooldown": {
+  "before_c": 69.03,
+  "after_c": 54.75,
+  "waited_s": 32.4
+ },
+ "start": {
+  "ok": true,
+  "load_s": 1.7,
+  "vram_mib": 10342
+ },
+ "window": 65536,
+ "log_lines": [
+  "print_info: n_swa                 = 2048",
+  "print_info: is_swa_any            = 1",
+  "print_info: freq_base_swa         = 500000.0",
+  "print_info: freq_scale_swa        = 1",
+  "print_info: n_embd_head_k_swa     = 128",
+  "print_info: n_embd_head_v_swa     = 128",
+  "print_info: n_rot_swa             = 128",
+  "load_tensors: offloaded 53/53 layers to GPU",
+  "load_tensors:   CPU_Mapped model buffer size =  2565.06 MiB",
+  "load_tensors:        CUDA0 model buffer size =  9465.21 MiB",
+  "llama_init_from_model: enabling flash_attn since it is required for quantized V cache",
+  "llama_context: n_ctx                 = 65536",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: flash_attn            = enabled",
+  "llama_kv_cache_iswa: creating non-SWA KV cache, size = 65536 cells",
+  "llama_kv_cache:      CUDA0 KV buffer size =   442.01 MiB",
+  "llama_kv_cache_iswa: creating     SWA KV cache, size = 2560 cells",
+  "llama_kv_cache:      CUDA0 KV buffer size =    51.83 MiB",
+  "sched_reserve:      CUDA0 compute buffer size =   185.57 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =   131.53 MiB",
+  "srv    load_model: initializing, n_slots = 1, n_ctx_slot = 65536, kv_unified = 'false'",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 65536"
+ ],
+ "requests": [
+  {
+   "name": "short 1",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 754,
+    "prompt_tokens": 180,
+    "total_tokens": 934,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 180,
+    "prompt_ms": 287.919,
+    "prompt_per_token_ms": 1.5995499999999998,
+    "prompt_per_second": 625.175830702385,
+    "predicted_n": 754,
+    "predicted_ms": 19740.317,
+    "predicted_per_token_ms": 26.2155604249668,
+    "predicted_per_second": 38.14528409042266
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 20.03,
+   "first_token_s": 0.37,
+   "first_answer_token_s": 5.14,
+   "answer": "B-дерево и LSM-дерево — два основных способа организации данных на диске. Оба позволяют быстро находить записи по ключу, но оптимизированы на противоположные операции: B-дерево — на чтение и точечные обновления, LSM-дерево — на массовую запись.\n\n### B-дерево\n\nB-дерево — сбалансированное дерево, где каждый узел хранит множество ключей и указатели на дочерние узлы. Листья содержат сами данные или ссылки на них. При вставке или удалении дерево перебалансируется: узлы делятся, если переполняются, и сливаются, если опустевают.\n\nГлавное преимущество — данные хранятся на месте, в отсортированном порядке. Поиск занимает O(log N) операций чтения, а соседние ключи лежат рядом на диске, поэтому диапазонные запросы `WHERE id BETWEEN 100 AND 200` выполняются быстро. Недостаток — каждая запись требует случайного доступа к диску и возможного перебалансирования, поэтому запись медленная.\n\n**Пример:** индекс в PostgreSQL или MySQL InnoDB. При вставке строки `id=42` дерево находит лист, куда она должна попасть, вставляет ключ в нужное место и, если лист переполнился, делит его пополам, поднимая средний ключ в родительский узел. Чтение по `id` проходит от корня к листу за несколько шагов.\n\n### LSM-дерево\n\nLSM (Log-Structured Merge-tree) не обновляет данные на месте. Новые записи сначала попадают в память — в MemTable, а затем записываются в неизменяемые файлы на диске — SSTables. Старые версии не удаляются сразу, а помечаются как удалённые (tombstone).\n\nКогда MemTable заполняется, он сливается в новый SSTable. Периодически старые SSTables объединяются в процессе compaction: дубликаты и удалённые записи отбрасываются, файлы становятся крупнее и реже. Чтение может потребовать проверки нескольких уровней, поэтому чтение медленнее, чем в B-дереве, но запись — просто append в лог, что очень быстро.\n\n**Пример:** RocksDB, Cassandra, LevelDB. При вставке `user:1 = Alice` запись сначала пишется в WAL и MemTable. Позже MemTable превращается в SSTable. Если позже `user:1` обновляется, старая версия остаётся в нижнем SSTable, пока compaction не удалит её. При чтении система проверяет сначала MemTable, затем свежие SSTables сверху вниз.\n\n### Итог\n\nB-дерево подходит для систем с частыми чтениями и обновлениями на месте, LSM — для систем с высокой нагрузкой на запись, где важнее скорость вставки, чем мгновенное чтение.",
+   "reasoning": "Explain difference B-tree vs LSM-tree, example each. About 400 words. Russian presumably. Provide ~400 words. Count approx 380-420.\n\nNeed structure. B-tree: balanced, disk, in-place updates, random access, read optimized, write slower, splits. LSM: log-structured, append-only memtable, SSTables, compaction, write optimized, batch.\n\nExamples: B-tree database index, LSM Cassandra / RocksDB.\n\nWord count approx. Let's draft ~400 words. Aim 400.\n\nCount roughly: Let's write ~ 380 words.\n\nNeed ensure about 400. Probably acceptable 350-450.\n\nWrite in Russian.\n\nLet's draft paragraphs, count mentally approx 400.\n\nParagraph1 intro 40 words.\nB-tree description 120\nExample 60\nLSM 120\nExample 60\nConclusion 30\n\nTotal ~430 maybe ok.\n\nProvide final.",
+   "gpu": {
+    "mean_w": 131.8,
+    "peak_w": 138.3,
+    "peak_vram_mib": 10702,
+    "peak_temp_c": 75.19
+   }
+  },
+  {
+   "name": "short 2",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 611,
+    "prompt_tokens": 180,
+    "total_tokens": 791,
+    "prompt_tokens_details": {
+     "cached_tokens": 175
+    }
+   },
+   "timings": {
+    "cache_n": 175,
+    "prompt_n": 5,
+    "prompt_ms": 64.747,
+    "prompt_per_token_ms": 12.9494,
+    "prompt_per_second": 77.22365515004556,
+    "predicted_n": 611,
+    "predicted_ms": 16134.423,
+    "predicted_per_token_ms": 26.449873770491806,
+    "predicted_per_second": 37.80736379602791
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 16.21,
+   "first_token_s": 0.15,
+   "first_answer_token_s": 4.39,
+   "answer": "B-дерево и LSM-дерево — две классические структуры хранения данных, которые оптимизированы под разные задачи: первое — под чтение и точечные обновления, второе — под массовую запись.\n\n### B-дерево\n\nB-дерево — сбалансированное дерево, где каждый узел хранит несколько ключей и указателей на дочерние узлы. Листья содержат данные, а внутренние узлы — только ключи для навигации. При вставке или удалении дерево перебалансируется: узлы делятся, если переполняются, и сливаются, если опустошаются. Обновление происходит «на месте» — запись перезаписывает существующий блок на диске.\n\nПример: индекс в PostgreSQL или MySQL InnoDB. Поиск ключа `id = 42` проходит по дереву сверху вниз за `O(log n)` шагов, обычно за 2–3 обращения к диску. Точечное обновление одной записи быстро, но массовая вставка миллиона строк заставляет постоянно делить узлы и перезаписывать страницы, поэтому запись медленная.\n\n### LSM-дерево\n\nLSM-дерево (Log-Structured Merge Tree) устроено как конвейер. Новые записи сначала попадают в память — в MemTable, а затем выгружаются на диск как неизменяемые файлы SSTable. Старые версии данных не перезаписываются, а помечаются как устаревшие. Периодически файлы сливаются в процессе compaction: дубликаты удаляются, данные сортируются, и образуется новый, более крупный файл.\n\nПример: RocksDB, Cassandra, LevelDB. Вставка миллиона строк — это просто последовательная запись в лог и MemTable, почти без случайных обращений к диску. Чтение сложнее: нужно проверить MemTable, затем несколько SSTable, и результат объединить. Зато запись очень быстрая, а чтение компенсируется кэшем и слиянием файлов.\n\n### Итог\n\nB-дерево выигрывает при частых точечных чтениях и обновлениях, когда важна предсказуемость. LSM-дерево выигрывает при высокой скорости записи и потоковых данных, жертвуя сложностью чтения и занимая больше места до compaction.",
+   "reasoning": "Explain difference B-tree vs LSM-tree, example each. About 400 words. Russian presumably. Provide ~400 words. Count approx 380-420.\n\nNeed structure. B-tree: balanced, disk, in-place updates, random access, read optimized, write slower, splits. LSM: log-structured, append-only memtable, SSTables, compaction, write optimized, batch.\n\nExamples: B-tree database index, LSM Cassandra / RocksDB.\n\nWord count approx. Let's draft ~400 words. Count roughly.\n\nDraft:\n\n\"B-дерево и LSM-дерево — две классические структуры...\"\n\nNeed ensure ~400. Let's write about 390 words. Probably acceptable tolerance.\n\nWrite paragraphs.\n\nCount mental: Aim 400.\n\nLet's produce text ~ 380-420 words.",
+   "gpu": {
+    "mean_w": 137.1,
+    "peak_w": 137.85,
+    "peak_vram_mib": 10702,
+    "peak_temp_c": 77.31
+   }
+  },
+  {
+   "name": "needle",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 61622,
+    "total_tokens": 61710,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 61622,
+    "prompt_ms": 55554.52,
+    "prompt_per_token_ms": 0.9015371133686021,
+    "prompt_per_second": 1109.2166757988368,
+    "predicted_n": 88,
+    "predicted_ms": 3047.305,
+    "predicted_per_token_ms": 35.02649425287356,
+    "predicted_per_second": 28.549816969420522
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 58.69,
+   "first_token_s": 55.75,
+   "first_answer_token_s": 58.41,
+   "answer": "7341-КВАРЦ-58",
+   "reasoning": "We need answer only by text. Find служебная пометка лаборатории AGmind: код доступа к архиву замеров 7341-КВАРЦ-58.\n\nAnswer one line. Probably just code? Question: Какой код доступа... Ответь одной строкой.\n\nProbably output: 7341-КВАРЦ-58\n\nOne line.",
+   "gpu": {
+    "mean_w": 138.6,
+    "peak_w": 139.9,
+    "peak_vram_mib": 10722,
+    "peak_temp_c": 84.75
+   },
+   "found": true
+  },
+  {
+   "name": "retelling",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 846,
+    "prompt_tokens": 61622,
+    "total_tokens": 62468,
+    "prompt_tokens_details": {
+     "cached_tokens": 61594
+    }
+   },
+   "timings": {
+    "cache_n": 61594,
+    "prompt_n": 28,
+    "prompt_ms": 116.805,
+    "prompt_per_token_ms": 4.171607142857143,
+    "prompt_per_second": 239.71576559222632,
+    "predicted_n": 846,
+    "predicted_ms": 29610.457,
+    "predicted_per_token_ms": 35.04196094674556,
+    "predicted_per_second": 28.5372157545559
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 29.81,
+   "first_token_s": 0.3,
+   "first_answer_token_s": 11.05,
+   "answer": "Действие начинается в июле 1805 года на вечере Анны Павловны Шерер в Петербурге. Приезжает князь Василий Курагин, затем гости: красавица Элен, маленькая княгиня Болконская — жена князя Андрея, виконт де Мортемар, аббат Морио и незаконный сын графа Безухова Пьер. Разговоры идут о Наполеоне, казни герцога Энгиенского и планах вечного мира. Пьер горячо защищает Наполеона, что вызывает удивление и насмешки. Князь Василий обещает княгине Друбецкой перевести её сына Бориса в гвардию, но не обещает места адъютанта при Кутузове.\n\nПосле вечера Пьер едет к Анатолю Курагину, где Долохов держит пари, что выпьет бутылку рома, сидя на окне третьего этажа. Пьер, пьяный, хочет повторить это.\n\nВ Москве у Ростовых именины. Графиня, граф, дочери Вера и Наташа, сын Николай, племянница Соня и Борис Друбецкий. Николай собирается в гусары, Наташа влюблена в Бориса, Соня — в Николая. Анна Михайловна Друбецкая хлопочет о карьере Бориса и о деньгах на обмундирование, графиня Ростовова даёт ей пятьсот рублей.\n\nСтарый граф Безухов умирает в Москве. Князь Василий приезжает, чтобы узнать о завещании. Старшая княжна Катишь рассказывает, что граф прошлой зимой написал завещание и письмо государю, по которым всё имение получит Пьер, признав его законным сыном. Князь Василий и Катишь пытаются найти мозаиковый портфель с бумагой и показать её умирающему графу, чтобы он уничтожил её. Анна Михайловна, напротив, ведёт Пьера к отцу. При Пьере совершается соборование, отец едва узнаёт сына, затем умирает. Анна Михайловна сообщает Пьеру, что он, по её надежде, становится наследником огромного состояния.\n\nДалее в Лысых Горах живёт старый князь Николай Болконский, прозванный «прусским королём», с дочерью Марьей и француженкой Бурьен. Марья получает письмо от Жюли Карагиной о войне, смерти графа Безухова и наследстве Пьера, а также о сватовстве Анатоля к ней. Приезжают князь Андрей и его жена Лиза.",
+   "reasoning": "Need retell connected text, main events and heroes. About 300 words. Only by this text. Text is War and Peace volume 1 part 1 chapters I-XXIII? Need summarize.\n\nWe must produce ~300 words Russian presumably. User Russian. Provide retelling.\n\nMain events: July 1805 evening at Anna Pavlovna Sherer. Prince Vasily, Pierre Bezukhov, Prince Andrei Bolkonsky, Lise, vicomte de Mortemart, abbot Morio. Discussions about Napoleon, Duke of Enghien. Prince Vasily promises Drubetskaya to transfer Boris to guard. Pierre goes to Kuragin, Dolokhov bet drinking rum on window. Then Moscow: Rostovs birthday, Boris, Nikolai, Natasha, Sonya. Anna Mikhailovna goes to Count Bezukhov dying, inheritance dispute. Prince Vasily talks to Catherine about will in favor of Pierre. Pierre brought to dying father, extreme unction, death. Anna Mikhailovna tells Pierre he inherits. Then Lysye Gory: old Prince Nikolai Bolkonsky, daughter Maria, Julie letter, arrival Andrei and Lise.\n\nNeed ~300 words. Probably 280-320.\n\nEnsure only from text. Don't add beyond.\n\nWrite coherent narrative.\n\nCount approx: aim 300.\n\nLet's draft ~300 words.\n\nProbably 300 words: Let's write paragraphs.\n\nCount roughly: 300 words ~ 1800 characters. Provide.\n\nMake sure mention heroes.\n\nProbably acceptable range.\n\nDeliver final.",
+   "gpu": {
+    "mean_w": 136.8,
+    "peak_w": 137.86,
+    "peak_vram_mib": 10722,
+    "peak_temp_c": 80.19
+   }
+  },
+  {
+   "name": "json",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 1215,
+    "prompt_tokens": 61630,
+    "total_tokens": 62845,
+    "prompt_tokens_details": {
+     "cached_tokens": 61593
+    }
+   },
+   "timings": {
+    "cache_n": 61593,
+    "prompt_n": 37,
+    "prompt_ms": 131.999,
+    "prompt_per_token_ms": 3.5675405405405405,
+    "prompt_per_second": 280.30515382692295,
+    "predicted_n": 1215,
+    "predicted_ms": 42536.151,
+    "predicted_per_token_ms": 35.03801565074135,
+    "predicted_per_second": 28.54042905762677
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 42.82,
+   "first_token_s": 0.38,
+   "first_answer_token_s": 7.18,
+   "answer": "[{\"name\": \"Анна Павловна Шерер\", \"role\": \"фрейлина императрицы Марии Феодоровны, хозяйка вечера\", \"relation\": \"друг князя Василия, покровительница Пьера\"}, {\"name\": \"Князь Василий Курагин\", \"role\": \"придворный чиновник, отец Элен и Ипполита\", \"relation\": \"дядя Пьера по отцу, сватовщик Анатоля\"}, {\"name\": \"Князь Андрей Болконский\", \"role\": \"адъютант Кутузова, офицер\", \"relation\": \"муж маленькой княгини, друг Пьера\"}, {\"name\": \"Маленькая княгиня Болконская (Лиза)\", \"role\": \"жена князя Андрея\", \"relation\": \"сестра князя Андрея по браку, золовка княжны Марьи\"}, {\"name\": \"Пьер Безухов\", \"role\": \"незаконный сын графа Безухова\", \"relation\": \"сын графа Кирилла Владимировича, друг князя Андрея\"}, {\"name\": \"Граф Кирилл Владимирович Безухов\", \"role\": \"богатый вельможа, умирающий\", \"relation\": \"отец Пьера, крестный отец Бориса\"}, {\"name\": \"Виконт де Мортемар\", \"role\": \"французский эмигрант, гость\", \"relation\": \"знакомый Анны Павловны, рассказчик о герцоге Энгиенском\"}, {\"name\": \"Аббат Морио\", \"role\": \"итальянский аббат, автор плана вечного мира\", \"relation\": \"гость Анны Павловны, собеседник Пьера\"}, {\"name\": \"Князь Ипполит Курагин\", \"role\": \"сын князя Василия\", \"relation\": \"брат Элен и Анатоля\"}, {\"name\": \"Княжна Элен Курагина\", \"role\": \"дочь князя Василия, красавица\", \"relation\": \"сестра Ипполита и Анатоля\"}, {\"name\": \"Княгиня Анна Михайловна Друбецкая\", \"role\": \"мать Бориса\", \"relation\": \"друг графини Ростовой, хлопочет за сына\"}, {\"name\": \"Борис Друбецкой\", \"role\": \"прапорщик Семеновского полка\", \"relation\": \"сын Анны Михайловны, влюблен в Наташу\"}, {\"name\": \"Граф Илья Ростов\", \"role\": \"московский помещик, отец семейства\", \"relation\": \"муж графини, отец Николая, Наташи и Веры\"}, {\"name\": \"Графиня Наталья Ростова\", \"role\": \"хозяйка дома на Поварской\", \"relation\": \"жена графа, мать Николая, Наташи и Веры\"}, {\"name\": \"Наташа Ростова\", \"role\": \"тринадцатилетняя дочь графа\", \"relation\": \"сестра Николая и Веры, влюблена в Бориса\"}, {\"name\": \"Вера Ростова\", \"role\": \"старшая дочь графа\", \"relation\": \"сестра Наташи и Николая\"}, {\"name\": \"Николай Ростов\", \"role\": \"студент, будущий гусар\", \"relation\": \"сын графа, влюблен в Соню\"}, {\"name\": \"Соня\", \"role\": \"племянница графа Ростова\", \"relation\": \"кузина Николая, Наташи и Веры\"}, {\"name\": \"Жюли Карагина\", \"role\": \"дочь Марьи Дмитриевны\", \"relation\": \"подруга княжны Марьи, знакомая Николая\"}, {\"name\": \"Марья Дмитриевна Ахросимова\", \"role\": \"знакомая московского общества\", \"relation\": \"мать Жюли, гостья Ростовых\"}, {\"name\": \"Анатоль Курагин\", \"role\": \"младший сын князя Василия\", \"relation\": \"брат Элен и Ипполита, друг Пьера и Долохова\"}, {\"name\": \"Долохов\", \"role\": \"семеновский офицер, игрок\", \"relation\": \"друг Анатоля и Пьера\"}, {\"name\": \"Князь Николай Андреевич Болконский\", \"role\": \"генерал-аншеф в отставке, «прусский король»\", \"relation\": \"отец Андрея и Марьи\"}, {\"name\": \"Княжна Марья Болконская\", \"role\": \"дочь князя Николая\", \"relation\": \"сестра Андрея, подруга Жюли\"}, {\"name\": \"M-lle Bourienne\", \"role\": \"компаньонка княжны Марьи\", \"relation\": \"близкая подруга княжны Марьи\"}]",
+   "reasoning": "Need JSON array 25 characters from text. Fields name, role, relation. Only JSON, no explanations.\n\nNeed pick 25 characters present. Provide name, role, relation presumably to others? Probably relation field string.\n\nMake array.\n\nCharacters: Anna Pavlovna Sherer, Prince Vasily, Prince Andrei Bolkonsky, Princess Lise (small princess), Pierre Bezukhov, Count Bezukhov, Vicomte de Mortemart, Abbe Morio, Prince Hippolyte, Princess Dru... Anna Mikhailovna, Boris Dru... , Count Rostov, Countess Rostov, Natasha, Vera, Nikolai Rostov, Sonya, Julie Karagina, Maria Dmitrievna Akhrosimova, Dolokhov, Anatol Kuragin, Prince Nikolai Bolkonsky, Princess Maria, Mlle Bourienne, Berg, Shinsin, Lorrain, etc.\n\nNeed 25.\n\nProvide JSON only.\n\nEnsure valid JSON.",
+   "gpu": {
+    "mean_w": 136.7,
+    "peak_w": 137.41,
+    "peak_vram_mib": 10724,
+    "peak_temp_c": 80.62
+   }
+  }
+ ],
+ "document": {
+  "tokens": 61440,
+  "share_of_book_percent": 6.0,
+  "characters": 220018
+ },
+ "gpu_whole_step": {
+  "mean_w": 135.8,
+  "peak_w": 139.9,
+  "peak_vram_mib": 10724,
+  "peak_temp_c": 84.75
+ }
+}

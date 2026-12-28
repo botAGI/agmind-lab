@@ -1,0 +1,639 @@
+{
+ "model": "iq2",
+ "file": "Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf",
+ "command": "llama-server -m Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf \\\n  -ngl 99 -np 1 -c 40960 --reasoning-effort low \\\n  --model-draft dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf -ngld 99 \\\n  --spec-type draft-dflash --spec-draft-n-max 4",
+ "started": "2026-12-28 18:48:33",
+ "cooldown": {
+  "before_c": 67.62,
+  "after_c": 54.88,
+  "waited_s": 26.3
+ },
+ "start": {
+  "ok": true,
+  "load_s": 4.5,
+  "vram_mib": 11272
+ },
+ "window": 40960,
+ "log_lines": [
+  "cmn  common_fit_a: fitting params to device memory ...",
+  "common_params_fit_impl: projected to use 10819 MiB of device memory vs. 11671 MiB of free device memory",
+  "common_fit_params: fitting params to free memory took 0.61 seconds",
+  "print_info: n_swa                 = 2048",
+  "print_info: is_swa_any            = 1",
+  "print_info: freq_base_swa         = 500000.0",
+  "print_info: freq_scale_swa        = 1",
+  "print_info: n_embd_head_k_swa     = 128",
+  "print_info: n_embd_head_v_swa     = 128",
+  "print_info: n_rot_swa             = 128",
+  "load_tensors: offloaded 53/53 layers to GPU",
+  "load_tensors:   CPU_Mapped model buffer size =  2565.06 MiB",
+  "load_tensors:        CUDA0 model buffer size =  7902.61 MiB",
+  "llama_context: n_ctx                 = 40960",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: flash_attn            = auto",
+  "llama_kv_cache_iswa: creating non-SWA KV cache, size = 40960 cells",
+  "llama_kv_cache:      CUDA0 KV buffer size =   520.00 MiB",
+  "llama_kv_cache_iswa: creating     SWA KV cache, size = 2560 cells",
+  "llama_kv_cache:      CUDA0 KV buffer size =    97.50 MiB",
+  "sched_reserve:      CUDA0 compute buffer size =   159.57 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =   107.53 MiB",
+  "print_info: n_swa                 = 2048",
+  "print_info: is_swa_any            = 1",
+  "print_info: freq_base_swa         = 500000.0",
+  "print_info: freq_scale_swa        = 1",
+  "print_info: n_embd_head_k_swa     = 128",
+  "print_info: n_embd_head_v_swa     = 128",
+  "print_info: n_rot_swa             = 128",
+  "load_tensors: offloaded 6/6 layers to GPU",
+  "load_tensors:        CUDA0 model buffer size =  1784.23 MiB",
+  "llama_context: n_ctx                 = 40960",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: flash_attn            = auto",
+  "llama_kv_cache_iswa: creating non-SWA KV cache, size = 40960 cells",
+  "llama_kv_cache_iswa: creating     SWA KV cache, size = 2560 cells",
+  "llama_kv_cache:      CUDA0 KV buffer size =    50.00 MiB",
+  "sched_reserve:      CUDA0 compute buffer size =   465.41 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =   107.53 MiB",
+  "srv    load_model: initializing, n_slots = 1, n_ctx_slot = 40960, kv_unified = 'false'",
+  "sched_reserve:      CUDA0 compute buffer size =   465.41 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =   107.53 MiB",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 40960"
+ ],
+ "same_prompt_as_with_the_level_in_the_request": true,
+ "requests": [
+  {
+   "name": "short 1",
+   "effort": null,
+   "usage": {
+    "completion_tokens": 781,
+    "prompt_tokens": 180,
+    "total_tokens": 961,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 180,
+    "prompt_ms": 322.313,
+    "prompt_per_token_ms": 1.7906277777777777,
+    "prompt_per_second": 558.4633570473421,
+    "predicted_n": 781,
+    "predicted_ms": 16347.264,
+    "predicted_per_token_ms": 20.958030769230767,
+    "predicted_per_second": 47.714406520871016,
+    "draft_n": 1468,
+    "draft_n_accepted": 413
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 16.67,
+   "first_token_s": 0.41,
+   "first_answer_token_s": 3.8,
+   "answer": "B-дерево и LSM-дерево — две разные стратегии хранения данных в базах данных и файловых системах. Они отличаются тем, как обрабатываются записи, как происходит чтение и запись и как поддерживается согласованность данных.\n\n**B-дерево**\n\nB-дерево — это сбалансированное дерево, которое хранится на диске и поддерживает записи в месте. Каждый узел содержит несколько ключей и указатели на дочерние узлы. Листья содержат данные. При вставке или удалении дерево перестраивается: узлы могут разделяться или объединяться, чтобы дерево оставалось сбалансированным и высота оставалась минимальной.\n\nПример работы: вставка ключа 50 в дерево с ключами 10, 20, 30, 40, 60, 70. Если узел переполняется, он разделяется, средний ключ поднимается в родительский узел, а остальные ключи распределяются между двумя дочерними узлами. Поиск ключа 50 проходит по дереву сверху вниз: сначала проверяется корень, затем выбирается подходящий дочерний узел, и так до листа. Чтение одного ключа требует небольшого числа дисковых операций, а запись может затрагивать несколько узлов.\n\nB-дерево хорошо подходит для операций чтения и точечных запросов, а также для баз данных, где важна низкая задержка чтения и поддержка индексов. Примеры: индексы в PostgreSQL, InnoDB в MySQL.\n\n**LSM-дерево**\n\nLSM-дерево — это Log-Structured Merge tree. Оно оптимизировано для записи. Новые записи сначала записываются в память в структуру MemTable, а затем периодически сбрасываются на диск в виде неизменяемых файлов SSTable. Старые версии данных не удаляются сразу, а сохраняются в отдельных файлах. При чтении система проверяет MemTable и несколько SSTable, выбирая самую свежую версию ключа. Периодически файлы объединяются в процессе compaction: старые версии удаляются, а данные объединяются в новый файл.\n\nПример работы: запись ключа 50 с значением 5 сначала попадает в MemTable. Позже MemTable сбрасывается в SSTable1. Затем запись ключа 50 с значением 6 попадает в MemTable и затем в SSTable2. При чтении ключа 50 система сначала проверяет MemTable, затем SSTable2, затем SSTable1 и находит самую свежую версию — 6. При compaction SSTable1 и SSTable2 объединяются в один файл, где остаётся только значение 6.\n\nLSM-дерево хорошо подходит для систем с высокой частотой записи, например Cassandra, RocksDB, LevelDB. Запись быстрая, потому что не нужно перестраивать дерево на диске, но чтение может быть медленнее из-за необходимости проверять несколько файлов, а compaction требует дополнительных ресурсов.\n\nТаким образом, B-дерево оптимизировано для чтения и точечных операций, а LSM-дерево — для записи и массовой вставки данных.",
+   "reasoning": "Explain difference B-tree vs LSM-tree, example each. About 400 words. Russian presumably. Need ~400 words. Provide explanation.\n\nProbably structure: B-tree disk-based, LSM log-structured merge.\n\nB-tree: balanced, in-place updates, random access, read optimized, write slower, splits.\n\nLSM: write optimized, append-only SSTables, memtable, compaction, merge, read amplification.\n\nExamples: B-tree database like PostgreSQL index, point query. LSM like Cassandra, RocksDB, write heavy.\n\nCount words approx 400. Need aim 380-420.\n\nWrite in Russian.\n\nLet's draft ~400 words count roughly.\n\nParagraphs.\n\nCount roughly: Let's write ~ 380 words.\n\nNeed ensure length.\n\nDraft:\n\n\"B-дерево и LSM-дерево — две разные стратегии хранения данных...\"\n\nLet's produce final about 400 words.",
+   "gpu": {
+    "mean_w": 131.9,
+    "peak_w": 143.84,
+    "peak_vram_mib": 11738,
+    "peak_temp_c": 74.81
+   }
+  },
+  {
+   "name": "short 2",
+   "effort": null,
+   "usage": {
+    "completion_tokens": 744,
+    "prompt_tokens": 180,
+    "total_tokens": 924,
+    "prompt_tokens_details": {
+     "cached_tokens": 175
+    }
+   },
+   "timings": {
+    "cache_n": 175,
+    "prompt_n": 5,
+    "prompt_ms": 64.113,
+    "prompt_per_token_ms": 12.8226,
+    "prompt_per_second": 77.98730366696302,
+    "predicted_n": 744,
+    "predicted_ms": 15381.407,
+    "predicted_per_token_ms": 20.701759084791384,
+    "predicted_per_second": 48.30507378161178,
+    "draft_n": 1372,
+    "draft_n_accepted": 400
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 15.46,
+   "first_token_s": 0.12,
+   "first_answer_token_s": 2.98,
+   "answer": "B-дерево и LSM-дерево — два разных подхода к организации данных на диске. Они отличаются тем, как обрабатываются записи, как происходит чтение и запись и как поддерживается согласованность данных.\n\n### B-дерево\n\nB-дерево — это сбалансированное дерево, которое хранится на диске и поддерживает данные в актуальном состоянии. Каждый узел содержит несколько ключей и указатели на дочерние узлы. При вставке или удалении дерево перестраивается: узлы могут разделяться или объединяться, чтобы дерево оставалось сбалансированным и высота оставалась минимальной.\n\nПример работы: вставка ключа `50` в дерево с ключами `10, 20, 30, 40`. Если узел переполняется, он разделяется, средний ключ поднимается в родительский узел, а остальные ключи распределяются между двумя дочерними узлами. Поиск ключа `30` проходит по дереву сверху вниз: сначала проверяется корень, затем выбирается подходящий дочерний узел, и так до листа.\n\nПреимущества B-дерева: быстрый поиск по ключу, предсказуемая производительность чтения, поддержка операций вставки, удаления и обновления на месте. Недостаток: каждая запись может вызывать перестройку дерева, поэтому запись может быть дорогой, особенно при больших деревьях.\n\n### LSM-дерево\n\nLSM-дерево (Log-Structured Merge Tree) — это структура, оптимизированная для записи. Новые данные сначала записываются в память в виде MemTable, а затем периодически сбрасываются на диск в виде неизменяемых файлов SSTable. Старые версии данных не удаляются сразу, а объединяются при компакции: несколько SSTable сливаются в один новый файл, удаляя устаревшие записи.\n\nПример работы: запись ключа `A=1` попадает в MemTable. При сбросе MemTable создаётся SSTable1 с записью `A=1`. Затем запись `A=2` попадает в MemTable и сбрасывается в SSTable2. При чтении ключа `A` система сначала проверяет MemTable, затем SSTable2, затем SSTable1 — находит самую свежую версию. При компакции SSTable1 и SSTable2 объединяются в один файл, где остаётся только `A=2`.\n\nПреимущества LSM-дерева: очень быстрая запись, так как запись — это просто добавление в MemTable, а сброс — последовательная запись на диск. Недостаток: чтение может быть медленным, так как нужно проверять несколько файлов, а компакция требует много работы и занимает место на диске.\n\n### Главное отличие\n\nB-дерево хранит данные в актуальном виде и оптимизировано для чтения и точечных операций. LSM-дерево хранит данные в виде набора неизменяемых файлов и оптимизировано для записи, жертвуя скоростью чтения ради скорости записи.",
+   "reasoning": "Explain difference B-tree vs LSM-tree, example each. About 400 words. Russian presumably. Need ~400 words. Provide explanation.\n\nProbably structure: B-tree disk-based, LSM log-structured merge.\n\nB-tree: balanced, in-place updates, random access, read optimized, write slower, splits.\n\nLSM: write optimized, append-only SSTables, memtable, compaction, merge, read amplification.\n\nExamples: B-tree database like PostgreSQL index, point query. LSM like Cassandra, RocksDB, LevelDB, write heavy.\n\nNeed ~400 words. Count roughly. Aim 380-420.\n\nWrite in Russian.\n\nEnsure length. Let's draft ~400 words.\n\nCount approximate: Let's write paragraphs.\n\nProbably ~ 380 words acceptable.\n\nMake clear.\n\n",
+   "gpu": {
+    "mean_w": 137.4,
+    "peak_w": 137.75,
+    "peak_vram_mib": 11738,
+    "peak_temp_c": 77.41
+   }
+  },
+  {
+   "name": "needle",
+   "effort": null,
+   "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 37019,
+    "total_tokens": 37113,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 37019,
+    "prompt_ms": 31813.745,
+    "prompt_per_token_ms": 0.859389637753586,
+    "prompt_per_second": 1163.616543729762,
+    "predicted_n": 94,
+    "predicted_ms": 1221.723,
+    "predicted_per_token_ms": 13.136806451612904,
+    "predicted_per_second": 76.12200146841796,
+    "draft_n": 104,
+    "draft_n_accepted": 67
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 33.1,
+   "first_token_s": 31.93,
+   "first_answer_token_s": 33.01,
+   "answer": "7341-КВАРЦ-58",
+   "reasoning": "We need answer only from text. Find служебная пометка лаборатории AGmind: код доступа к архиву замеров 7341-КВАРЦ-58.\n\nAnswer one line. Probably just code? Question: Какой код доступа ... указан ... Ответь одной строкой.\n\nProbably output: 7341-КВАРЦ-58\n\nOne line.\n\nEnsure recipient user.",
+   "gpu": {
+    "mean_w": 138.3,
+    "peak_w": 140.84,
+    "peak_vram_mib": 11770,
+    "peak_temp_c": 83.38
+   },
+   "found": true
+  },
+  {
+   "name": "retelling",
+   "effort": null,
+   "usage": {
+    "completion_tokens": 859,
+    "prompt_tokens": 37019,
+    "total_tokens": 37878,
+    "prompt_tokens_details": {
+     "cached_tokens": 36991
+    }
+   },
+   "timings": {
+    "cache_n": 36991,
+    "prompt_n": 28,
+    "prompt_ms": 140.652,
+    "prompt_per_token_ms": 5.023285714285714,
+    "prompt_per_second": 199.0728891164008,
+    "predicted_n": 859,
+    "predicted_ms": 22818.799,
+    "predicted_per_token_ms": 26.59533682983683,
+    "predicted_per_second": 37.60057661229235,
+    "draft_n": 1944,
+    "draft_n_accepted": 372
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 23.02,
+   "first_token_s": 0.24,
+   "first_answer_token_s": 4.56,
+   "answer": "В июле 1805 года на вечере Анны Павловны Шерер в Петербурге собралась высшая знать. Первым приехал князь Василий, первый приехавший на её вечер. В разговоре с хозяйкой он обсуждал политику: войну с Бонапартом, нейтральность Пруссии, назначение барона Функе. Анна Павловна, энтузиастка, горячо уверяла, что Россия одна должна спасти Европу и что император Александр исполнит своё призвание. Князь Василий, ленивый и равнодушный, в ответ предложил ей устроить брак его младшего сына Анатоля с княжной Болконской — сестрой мужа маленькой княгини Лизы.\n\nНа вечере были виконт де Мортемар, аббат Морио, красавица Элен — дочь князя Василия, князь Ипполит, молодой князь Андрей Болконский с женой Лизой, и незаконный сын графа Безухова Пьер. Пьер, воспитанный за границей, впервые видит петербургский салон и горячо спорит с виконтом и аббатом о Наполеоне: он считает казнь герцога Энгиенского государственной необходимостью и величием души, а революцию — великим делом. Анна Павловна пытается его остановить, но он продолжает говорить о свободе и равенстве.\n\nКнязь Василий уходит на праздник английского посланника, по дороге в передней обещает княгине Друбецкой, матери Бориса, доложить государю о переводе её сына в гвардию. Борис действительно переведён прапорщиком в Семеновский полк, но адъютантом к Кутузову не назначен.\n\nПосле вечера Пьер идёт к князю Андрею, потом к Анатолю Курагину, где пьяные молодые люди устраивают пари: Долохов выпивает бутылку рома, сидя на окне третьего этажа. Пьер, нарушив данное князю Андрею честное слово, тоже пытается повторить это.\n\nВскоре действие переносится в Москву. Князь Василий исполнил обещание княгине Друбецкой, но она бедна и её процесс съедает всё имущество. Она приезжает к Ростовым, где именинницы Наталья и её меньшая дочь Наташа. В доме Ростовых живут Борис, Николай — старший сын графа, Соня — племянница, и маленький Петруша. Николай собирается идти в гусары, Борис влюблен в Наташу, Соня — в Николая. Графиня Ростовская даёт Анне Михайловне 500 рублей на мундир Бориса.\n\nАнна Михайловна с Борисом едет к умирающему графу Кириллу Владимировичу Безухову, крестившему Бориса. Князь Василий говорит, что надежды мало. Пьер, высланный из Петербурга за буйство — за связывание квартального с медведем и пуск медведя в Мойку — приезжает в Москву, к отцу. Князь Василий запрещает ему видеть графа. Борис приходит к Пьеру, рассказывает, что они бедны и ничего не ждут от богача, и приглашает его обедать у Ростовых.",
+   "reasoning": "Need retell connected text, main events and heroes. About 300 words. Only based on text provided. Text is War and Peace volume 1 part 1 chapters I-XV partial.\n\nWe need summarize: Anna Pavlovna Scherer's evening July 1805, Prince Vasily, etc. Pierre Bezukhov, Prince Andrey Bolkonsky, Lise, Hippolyte, Elene, vicomte Mortemart, abbe Morio. Pierre's arguments about Napoleon. Prince Vasily promises to Princess Drubetskaya about Boris. Then Moscow: Rostov family, birthday, Boris, Nikolai, Natasha, Sonya. Pierre expelled from Petersburg for prank with bear and kvartalnoy. Visit to Bezukhov dying. Anna Mikhailovna Drubetskaya tries get money for Boris uniform. etc.\n\nNeed ~300 words. Probably 280-320.\n\nProvide coherent retelling.\n\nEnsure only from text.",
+   "gpu": {
+    "mean_w": 137.0,
+    "peak_w": 137.74,
+    "peak_vram_mib": 11770,
+    "peak_temp_c": 79.56
+   }
+  },
+  {
+   "name": "json",
+   "effort": null,
+   "usage": {
+    "completion_tokens": 1320,
+    "prompt_tokens": 37027,
+    "total_tokens": 38347,
+    "prompt_tokens_details": {
+     "cached_tokens": 36990
+    }
+   },
+   "timings": {
+    "cache_n": 36990,
+    "prompt_n": 37,
+    "prompt_ms": 162.459,
+    "prompt_per_token_ms": 4.3907837837837835,
+    "prompt_per_second": 227.74977071137948,
+    "predicted_n": 1320,
+    "predicted_ms": 21710.574,
+    "predicted_per_token_ms": 16.459874147081123,
+    "predicted_per_second": 60.753805956489224,
+    "draft_n": 1848,
+    "draft_n_accepted": 857
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 22.02,
+   "first_token_s": 0.35,
+   "first_answer_token_s": 6.78,
+   "answer": "[{\"name\": \"Анна Павловна Шерер\", \"role\": \"фрейлина императрицы Марии Феодоровны, хозяйка вечера\", \"relation\": \"приятельница князя Василия\"}, {\"name\": \"Князь Василий\", \"role\": \"придворный вельможа, отец Элен и Ипполита\", \"relation\": \"друг Анны Павловны Шерер\"}, {\"name\": \"Элен\", \"role\": \"красавица, дочь князя Василия\", \"relation\": \"дочь князя Василия\"}, {\"name\": \"Ипполит\", \"role\": \"сын князя Василия, брат Элен\", \"relation\": \"сын князя Василия\"}, {\"name\": \"Лиза Болконская\", \"role\": \"младшая княгиня Болконская, жена князя Андрея\", \"relation\": \"жена князя Андрея Болконского\"}, {\"name\": \"Князь Андрей Болконский\", \"role\": \"муж Лизы, адъютант Кутузова\", \"relation\": \"муж Лизы Болконской\"}, {\"name\": \"Пьер Безухов\", \"role\": \"незаконный сын графа Безухова\", \"relation\": \"сын графа Кирилла Владимировича Безухова\"}, {\"name\": \"Аббат Морио\", \"role\": \"итальянец, автор плана вечного мира\", \"relation\": \"гость Анны Павловны Шерер\"}, {\"name\": \"Виконт де Мортемар\", \"role\": \"французский эмигрант, рассказчик\", \"relation\": \"гость Анны Павловны Шерер\"}, {\"name\": \"Анна Михайловна Друбецкая\", \"role\": \"княгиня, мать Бориса\", \"relation\": \"мать Бориса Друбецкого\"}, {\"name\": \"Борис Друбецкий\", \"role\": \"прапорщик Семеновского полка, сын княгини Друбецкой\", \"relation\": \"сын княгини Анны Михайловны Друбецкой\"}, {\"name\": \"Николай Ростов\", \"role\": \"студент, сын графа Ростова\", \"relation\": \"сын графа Ильи Ростова\"}, {\"name\": \"Наташа Ростов\", \"role\": \"меньшая дочь графини Ростовой\", \"relation\": \"дочь графини Ростовой\"}, {\"name\": \"Вера Ростов\", \"role\": \"старшая дочь графини Ростовой\", \"relation\": \"дочь графини Ростовой\"}, {\"name\": \"Соня\", \"role\": \"племянница графа Ростова\", \"relation\": \"племянница графа Ростова\"}, {\"name\": \"Граф Ростов\", \"role\": \"Илья Ростов, хозяин дома на Поварской\", \"relation\": \"отец Николая и Наташи\"}, {\"name\": \"Графиня Ростов\", \"role\": \"Наталья Ростова, мать детей\", \"relation\": \"жена графа Ростова\"}, {\"name\": \"Долохов\", \"role\": \"семеновский офицер, игрок и бретер\", \"relation\": \"приятель Анатоля Курагина\"}, {\"name\": \"Анатоль Курагин\", \"role\": \"сын князя Василия Курагина, хозяин игорного общества\", \"relation\": \"сын князя Василия Курагина\"}, {\"name\": \"Стивенс\", \"role\": \"англичанин, моряк, участник пари\", \"relation\": \"противник Долохова в пари\"}, {\"name\": \"Граф Безухов\", \"role\": \"Кирилл Владимирович Безухов, богач, умирающий\", \"relation\": \"отец Пьера Безухова\"}, {\"name\": \"Берг\", \"role\": \"поручик Семеновского полка\", \"relation\": \"товарищ Бориса по полку\"}, {\"name\": \"Шиншин\", \"role\": \"старый холостяк, двоюродный брат графини\", \"relation\": \"двоюродный брат графини Ростовой\"}, {\"name\": \"Митенька\", \"role\": \"дворянин, управляющий делами графа Ростова\", \"relation\": \"слуга графа Ростова\"}, {\"name\": \"Ma tante\", \"role\": \"старушка, тетушка Анны Павловны\", \"relation\": \"тетушка Анны Павловны Шерер\"}, {\"name\": \"Жюли Карагина\", \"role\": \"дочь Марии Львовны Карагиной\", \"relation\": \"гостья Ростовых\"}]",
+   "reasoning": "Need JSON array of 25 characters from text. Fields name, role, relation. Only JSON, no explanations.\n\nWe need pick 25 characters. Likely main: Anna Pavlovna Sherer, Prince Vasily, Elena, Hippolyte, Lise Bolkonskaya, Prince Andrey Bolkonsky, Pierre Bezukhov, Abbe Morio, Vicomte de Mortemart, Princess Drubetskaya, Boris, Nikolai Rostov, Natasha Rostov, Vera Rostov, Sonya, Count Rostov, Countess Rostov, Dolokhov, Anatol Kuragin, Stevens, etc.\n\nNeed role, relation. Probably role description, relation to whom? Provide plausible.\n\nEnsure 25 objects.\n\nMake JSON array only.\n\nNames in Russian? Probably as in text. Use names.\n\nProvide:\n\n1 Anna Pavlovna Sherer - hostess, relation: friend of Prince Vasily\netc.\n\nNeed ensure valid JSON.\n\nLet's craft 25.\n\nList:\n\nAnna Pavlovna Sherer\nPrince Vasily\nElena (Helene)\nHippolyte\nLise Bolkonskaya\nAndrey Bolkonsky\nPierre Bezukhov\nAbbe Morio\nVicomte de Mortemart\nAnna Mikhailovna Drubetskaya\nBoris Drubetsky\nNikolai Rostov\nNatasha Rostov\nVera Rostov\nSonya\nCount Rostov (Ilia)\nCountess Rostov (Natalia)\nDolokhov\nAnatol Kuragin\nStevens (Englishman)\nCount Bezukhov (Kirill Vladimirovich)\nBerg\nShinshin\nMitenka\nMa tante (old lady)\nJulie Karagina\n\nThat's 25.\n\nProvide role, relation.\n\nJSON only.",
+   "gpu": {
+    "mean_w": 136.5,
+    "peak_w": 137.7,
+    "peak_vram_mib": 11770,
+    "peak_temp_c": 79.56
+   }
+  }
+ ],
+ "document": {
+  "tokens": 36864,
+  "share_of_book_percent": 3.6,
+  "characters": 131790
+ },
+ "answers": [
+  {
+   "task": "t01_shopping",
+   "total_s": 5.24,
+   "tokens": 392,
+   "message": {
+    "role": "assistant",
+    "content": "Горошек консервированный — 1500 драм\nКартофель — 800 драм\nКолбаса — 2500 драм\nЛук — 400 драм\nМайонез — 1200 драм\nМорковь — 600 драм\nЯйца — 1000 драм",
+    "reasoning_content": "Compose shopping list for Olivier salad for 4 people: exactly 7 items, each on new line format «название — цена драм», alphabetically, total < 10000 dram. Nothing except list.\n\nNeed 7 items alphabetical. Prices plausible.\n\nItems: Картофель, Лук, Майонез, Морковь, Огурцы? Actually Olivier: картофель, морковь, яйца, горошек, колбаса, лук, майонез.\n\nAlphabetical Russian: Горошек консервированный, Картофель, Колбаса, Лук, Майонез, Морковь, Яйца\n\nCheck alphabetical: Г, К, К, Л, М, М, Я . Колбаса vs Картофель: Кар... vs Кол... 'а' < 'о' so Картофель before Колбаса correct.\n\nPrices sum <10000.\n\nAssign:\nГорошек консервированный — 1500 драм\nКартофель — 800 драм\nКолбаса — 2500 драм\nЛук — 400 драм\nМайонез — 1200 драм\nМорковь — 600 драм\nЯйца — 1000 драм\n\nSum: 1500+800=2300+2500=4800+400=5200+1200=6400+600=7000+1000=8000 <10000\n\nFormat exactly «название — цена драм» Use dash —\n\nOutput only list."
+   },
+   "rules": {
+    "seven_lines": true,
+    "format": true,
+    "alphabet": true,
+    "sum": true
+   }
+  },
+  {
+   "task": "t02_landlord_sms",
+   "total_s": 2.51,
+   "tokens": 194,
+   "message": {
+    "role": "assistant",
+    "content": "Здравствуйте! Оплату за декабрь переведу 20 декабря, а не 15-го. Спасибо.",
+    "reasoning_content": "Write SMS to landlord: payment for December will transfer 20 December, not 15th. Up to 160 characters, must include date, without words \"извините\", \"простите\" and \"к сожалению\".\n\nNeed produce SMS. Probably Russian.\n\nCount characters <=160.\n\nExample: \"Здравствуйте! Оплату за декабрь переведу 20 декабря, а не 15-го. Спасибо за понимание.\"\n\nCount? Let's estimate <160.\n\nEnsure date present: 20 декабря.\n\nNo forbidden words.\n\nProvide just SMS? Probably just text.\n\nMake sure not exceed.\n\nLet's craft: \"Здравствуйте! Оплату за декабрь переведу 20 декабря, а не 15-го. Спасибо.\"\n\nCount: Let's count roughly: 13+1... Probably <100.\n\nDeliver."
+   },
+   "rules": {
+    "len160": true,
+    "date": true,
+    "no_sorry": true
+   }
+  },
+  {
+   "task": "t03_courier",
+   "total_s": 3.35,
+   "tokens": 219,
+   "message": {
+    "role": "assistant",
+    "content": "Подъезд находится за зелёным забором.\nВход с правой стороны здания.\nДверь открывается кодом, который я пришлю.",
+    "reasoning_content": "Courier asks how find our entrance. Answer exactly three sentences, each on new line. No digits.\n\nNeed Russian? Probably answer in Russian. Three sentences, each new line. No digits.\n\nWe must ensure three sentences. Each sentence ends with period? Probably.\n\nExample:\nПодъезд находится за зелёным забором.\nВход с правой стороны здания.\nДверь открывается кодом, который я пришлю.\n\nThat's three sentences, each new line. No digits. Ensure no numbers words? \"цифры\" means digits 0-9. Words like \"один\" maybe okay but avoid. Use above.\n\nCheck: \"Подъезд находится за зелёным забором.\" sentence1\n\"Вход с правой стороны здания.\" sentence2\n\"Дверь открывается кодом, который я пришлю.\" sentence3\n\nGood.\n\nNo extra lines? Exactly three lines.\n\nDeliver."
+   },
+   "rules": {
+    "three_lines": true,
+    "three_sent": true,
+    "no_digits": true
+   }
+  },
+  {
+   "task": "t04_greeting",
+   "total_s": 8.53,
+   "tokens": 677,
+   "message": {
+    "role": "assistant",
+    "content": "Дорогая коллега, поздравляю тебя с Новым годом и желаю счастья, здоровья, команда",
+    "reasoning_content": "Write congratulation to colleague with New Year exactly 12 words, no exclamation marks. Last word must be \"команда\".\n\nNeed count 12 words.\n\nLet's craft: \"Дорогая [name?]\" Need colleague generic.\n\nSentence: \"Дорогая коллега, поздравляю тебя с Новым годом и желаю счастья, здоровья и успеха команде\" Count:\n\n1 Дорогая\n2 коллега,\n3 поздравляю\n4 тебя\n5 с\n6 Новым\n7 годом\n8 и\n9 желаю\n10 счастья,\n11 здоровья\n12 и ??? Wait need last word команда.\n\nLet's recount design 12 words ending команда.\n\n1 Дорогая\n2 коллега,\n3 поздравляю\n4 тебя\n5 с\n6 Новым\n7 годом\n8 и\n9 желаю\n10 счастья\n11 здоровья\n12 команде ??? But last word must be «команда» exactly, not команде. So need 12th = команда.\n\nSo need 11 before.\n\n1 Дорогая\n2 коллега,\n3 поздравляю\n4 тебя\n5 с\n6 Новым\n7 годом\n8 и\n9 желаю\n10 счастья\n11 здоровья\n12 команда\n\nBut grammar: желаю счастья здоровья команда - weird. Maybe: \"Дорогая коллега, поздравляю тебя с Новым годом и желаю счастья, здоровья, команда\" No.\n\nAlternative structure: \"Дорогая коллега, поздравляю тебя с Новым годом и желаю счастья, здоровья и команда\" Count:\n\n1 Дорогая\n2 коллега,\n3 поздравляю\n4 тебя\n5 с\n6 Новым\n7 годом\n8 и\n9 желаю\n10 счастья,\n11 здоровья\n12 и ??? no.\n\nNeed 12th команда, so 11th something.\n\nTry: \"Дорогая коллега, поздравляю тебя с Новым годом и желаю счастья, здоровья, команда\" That's 12? Let's count: 1 Дорогая,2 коллега,3 поздравляю,4 тебя,5 с,6 Новым,7 годом,8 и,9 желаю,10 счастья,11 здоровья,12 команда ??? Wait we missed? Actually list: after здоровья, команда is 12? Let's enumerate: 1 Дорогая, 2 коллега, 3 поздравляю, 4 тебя, 5 с, 6 Новым, 7 годом, 8 и, 9 желаю, 10 счастья, 11 здоровья, 12 команда. Yes! Because I counted 11 здоровья, 12 команда. Perfect. Grammar slightly odd but acceptable? \"желаю счастья, здоровья, команда\" maybe missing verb? Could be list? Might be okay.\n\nBetter: \"Дорогая коллега, поздравляю тебя с Новым годом и желаю счастья, здоровья и команда\" That would be 13.\n\nOur version 12 works, no exclamation.\n\nProvide just that sentence? Probably just output greeting.\n\nEnsure exactly 12 words."
+   },
+   "rules": {
+    "twelve_words": true,
+    "no_bang": true,
+    "last_word": true
+   }
+  },
+  {
+   "task": "t05_lift_notice",
+   "total_s": 2.42,
+   "tokens": 155,
+   "message": {
+    "role": "assistant",
+    "content": "СОБРАНИЕ ЖИЛЬЦОВ\n22 декабря в 19:00\nво дворе",
+    "reasoning_content": "Write announcement for lift: meeting residents 22 December at 19:00 in yard. First line title uppercase, under it no more than three lines text. Time write strictly in format HH:MM.\n\nNeed Russian? Probably.\n\nTitle uppercase: СОБРАНИЕ ЖИЛЬЦОВ\n\nThen <=3 lines.\n\nInclude date 22 декабря, time 19:00, place во дворе.\n\nMake 2 lines.\n\nEnsure first line uppercase letters.\n\nProbably:\n\nСОБРАНИЕ ЖИЛЬЦОВ\n22 декабря в 19:00\nво дворе.\n\nThat's 2 lines under.\n\nOk."
+   },
+   "rules": {
+    "title_upper": true,
+    "max4": true,
+    "time": true,
+    "date": true
+   }
+  },
+  {
+   "task": "t06_runs",
+   "total_s": 3.1,
+   "tokens": 252,
+   "message": {
+    "role": "assistant",
+    "content": "Понедельник: 5 км\nВторник: 0 км\nСреда: 6 км\nЧетверг: 5 км\nПятница: 0 км\nСуббота: 7 км\nВоскресенье: 7 км",
+    "reasoning_content": "Составь план пробежек на неделю: ровно 7 строк, по одной на день, с понедельника по воскресенье по порядку, в формате «День: N км». Всего за неделю ровно 30 км. Два дня отдыха, у них 0 км.\n\nNeed 7 lines, Monday to Sunday, format \"День: N км\". Total 30 km. Two days rest 0 km.\n\nNeed integers? Probably N integer? Could be? Safer integers sum 30 across 5 days.\n\nPick: Monday 5, Tuesday 0, Wednesday 6, Thursday 5, Friday 0, Saturday 7, Sunday 7 = 30. 5+6+5+7+7=30.\n\nOutput exactly 7 lines.\n\nEnsure format: «День: N км» Probably use Russian days: Понедельник: 5 км etc.\n\nNo extra text? Probably just 7 lines."
+   },
+   "rules": {
+    "seven_lines": true,
+    "days_order": true,
+    "sum30": true,
+    "two_rest": true
+   }
+  },
+  {
+   "task": "t07_taxi_review",
+   "total_s": 2.42,
+   "tokens": 154,
+   "message": {
+    "role": "assistant",
+    "content": "Водитель приехал за 5 минут, что было очень быстро. Поездка была комфортной, и я оцениваю её на 4 звезды.",
+    "reasoning_content": "Write review about taxi ride 4 stars. Exactly two sentences. Mention driver arrived in 5 minutes. Do not use words \"отлично\" and \"ужасно\".\n\nNeed exactly two sentences. Russian.\n\nSentence1: Водитель приехал за 5 минут, что было очень быстро. Sentence2: Поездка была комфортной и я оцениваю её на 4 звезды.\n\nCheck: two sentences. Contains mention. No forbidden words.\n\nEnsure punctuation: two periods.\n\nProbably fine.\n\nMake sure not extra sentence? Title? Just output review.\n\n"
+   },
+   "rules": {
+    "two_sent": true,
+    "five_min": true,
+    "banned": true
+   }
+  },
+  {
+   "task": "t08_translate",
+   "total_s": 1.77,
+   "tokens": 133,
+   "message": {
+    "role": "assistant",
+    "content": "I will be ten minutes late, start without me",
+    "reasoning_content": "Translate to English: «Я опоздаю на десять минут, начинайте без меня». In answer only translation, one line, without quotes.\n\nWe need output only translation.\n\nProbably: I will be ten minutes late, start without me.\n\nOr I am ten minutes late, start without me.\n\n\"Я опоздаю на десять минут\" future: I will be ten minutes late.\n\n\"начинайте без меня\" start without me.\n\nOne line.\n\nProbably: I will be ten minutes late, start without me.\n\nNo quotes.\n\nEnsure only that."
+   },
+   "rules": {
+    "one_line": true,
+    "no_cyr": true,
+    "ten_min": true,
+    "no_quotes": true
+   }
+  },
+  {
+   "task": "t09_recipe",
+   "total_s": 3.73,
+   "tokens": 287,
+   "message": {
+    "role": "assistant",
+    "content": "1. Взбей два яйца с молоком и солью.\n2. Нагревай сковороду с маслом.\n3. Вылей смесь на сковороду.\n4. Жди две минуты, переверни яичницу.\n5. Подай горячую яичницу ребёнку.",
+    "reasoning_content": "Give recipe omelette for child: numbered list exactly 5 steps (1. 2. 3. 4. 5.), each step not longer than 10 words. No introductions and explanations.\n\nNeed Russian? User Russian. Provide list.\n\nEach step <=10 words. Count words.\n\n1. Взбей два яйца с молоком и солью. -> Взбей(1) два(2) яйца(3) с(4) молоком(5) и(6) солью(7). OK\n\n2. Нагревай сковороду с маслом. -> Нагревай1 сковороду2 с3 маслом4.\n\n3. Вылей смесь на сковороду. -> Вылей1 смесь2 на3 сковороду4.\n\n4. Жди две минуты, переверни яичницу. -> Жди1 две2 минуты,3 переверни4 яичницу5.\n\n5. Подай горячую яичницу ребёнку. -> Подай1 горячую2 яичницу3 ребёнку4.\n\nExactly 5 steps."
+   },
+   "rules": {
+    "five_lines": true,
+    "numbered": true,
+    "short_steps": true
+   }
+  },
+  {
+   "task": "t10_lost_cat",
+   "total_s": 3.19,
+   "tokens": 247,
+   "message": {
+    "role": "assistant",
+    "content": "Потерялся серый кот БАРСИК. Видел в районе дома. Пожалуйста, сообщите, если нашли. Телефон: +374 12 345 678",
+    "reasoning_content": "Write message in chat home: lost gray cat nickname Barsik. Not more than 40 words. Must phone number format +374 XX XXX XXX (invent). Nickname write uppercase letters.\n\nNeed <=40 words. Count.\n\nExample: \"Потерялся серый кот БАРСИК. Видел в районе дома. Пожалуйста, сообщите, если нашли. Телефон: +374 12 345 678\"\n\nCount words: Потерялся(1) серый(2) кот(3) БАРСИК.(4) Видел(5) в(6) районе(7) дома.(8) Пожалуйста,(9) сообщите,(10) если(11) нашли.(12) Телефон:(13) +374(14) 12(15) 345(16) 678(17) => 17 words <40.\n\nGood.\n\nEnsure format +374 XX XXX XXX : we have +374 12 345 678 matches.\n\nProvide message."
+   },
+   "rules": {
+    "words40": true,
+    "phone": true,
+    "caps": true
+   }
+  },
+  {
+   "task": "t11_gifts",
+   "total_s": 3.5,
+   "tokens": 255,
+   "message": {
+    "role": "assistant",
+    "content": "1. Набор шерстяных носков — 2500 драм\n2. Термокружка с крышкой — 4500 драм\n3. Книга «История Армении» — 7000 драм\n4. Зимний свитер — 10000 драм\n5. Наручные часы — 13500 драм",
+    "reasoning_content": "Предложи 5 подарков папе на Новый год дешевле 15 000 драм каждый. Формат строки: «N. подарок — цена драм». Цены по возрастанию.\n\nNeed 5 gifts for dad, New Year, cheaper than 15000 dram each. Format line: \"N. подарок — цена драм\". Prices ascending.\n\nProbably Armenian dram. Suggest gifts.\n\nNeed ensure prices ascending, <15000.\n\nList:\n\n1. ... — 2500 драм\n2. ... — 4500 драм\n3. ... — 7000 драм\n4. ... — 10000 драм\n5. ... — 13500 драм\n\nMake plausible: thermal mug, socks set, book, sweater, watch? Watch maybe 13500.\n\nEnsure format exactly.\n\nProbably just list.\n\nUse Russian.\n\n"
+   },
+   "rules": {
+    "five_numbered": true,
+    "each_lt": true,
+    "ascending": true
+   }
+  },
+  {
+   "task": "t12_weekday",
+   "total_s": 1.54,
+   "tokens": 121,
+   "message": {
+    "role": "assistant",
+    "content": "пятница",
+    "reasoning_content": "Answer one word: what day of week will be Jan 1 2027?\n\nNeed compute. Today Thursday, 17 Dec 2026.\n\nDec 17 Thu. Dec 18 Fri, 19 Sat, 20 Sun, 21 Mon, 22 Tue, 23 Wed, 24 Thu, 25 Fri, 26 Sat, 27 Sun, 28 Mon, 29 Tue, 30 Wed, 31 Thu, Jan 1 Fri.\n\nSo Friday. In Russian: пятница\n\nOne word."
+   },
+   "rules": {
+    "one_word": true,
+    "friday": true
+   }
+  },
+  {
+   "task": "t13_bill",
+   "total_s": 0.96,
+   "tokens": 72,
+   "message": {
+    "role": "assistant",
+    "content": "5060",
+    "reasoning_content": "We in four ate dinner 18400 dram and leave 10% tip. How much each pays? Answer one number, no spaces and no units.\n\nCompute: 18400 * 1.10 = 20240. Divide by 4 = 5060.\n\nAnswer: 5060"
+   },
+   "rules": {
+    "bare_number": true,
+    "value": true
+   }
+  },
+  {
+   "task": "t14_password",
+   "total_s": 2.99,
+   "tokens": 197,
+   "message": {
+    "role": "assistant",
+    "content": "Пароль — это секретное слово, которое ты придумываешь, чтобы никто другой не мог открыть твою страничку в телефоне. Его нужно держать в тайне и не рассказывать даже друзьям, иначе они смогут зайти вместо тебя. Ты помнишь свой пароль?",
+    "reasoning_content": "Explain to grandmother what password is, exactly in three sentences, without words \"аккаунт\", \"логин\" and \"доступ\". Last sentence must be question.\n\nNeed 3 sentences. Russian.\n\nSentence1: Пароль — это секретное слово, которое ты придумываешь, чтобы никто другой не мог открыть твою страничку в телефоне.\nSentence2: Его нужно держать в тайне и не рассказывать даже друзьям, иначе они смогут зайти вместо тебя.\nSentence3: Ты помнишь свой пароль? Question.\n\nCheck forbidden words: аккаунт, логин, доступ. Not present. Exactly 3 sentences."
+   },
+   "rules": {
+    "three_sent": true,
+    "banned": true,
+    "question": true
+   }
+  },
+  {
+   "task": "t15_alarm",
+   "total_s": 2.68,
+   "tokens": 140,
+   "message": {
+    "role": "assistant",
+    "content": "Ставлю будильник на 7:15 по будням.",
+    "reasoning_content": "Поставь будильник на 7:15 по будням.\n\nNeed set_alarm time 07:15? Format HH:MM. days mon-fri.\n\n",
+    "tool_calls": [
+     {
+      "type": "function",
+      "function": {
+       "name": "set_alarm",
+       "arguments": "{\"time\":\"07:15\",\"days\":[\"mon\", \"tue\", \"wed\", \"thu\", \"fri\"]}"
+      },
+      "id": "3PAE5MbPaiwyHtntRgddmaILPIV0pU82"
+     }
+    ]
+   },
+   "rules": {
+    "call": true,
+    "time": true,
+    "days": true
+   }
+  },
+  {
+   "task": "t16_sms",
+   "total_s": 1.17,
+   "tokens": 101,
+   "message": {
+    "role": "assistant",
+    "content": "Отправляю Арману сообщение.",
+    "reasoning_content": "Send SMS to Arman.",
+    "tool_calls": [
+     {
+      "type": "function",
+      "function": {
+       "name": "send_sms",
+       "arguments": "{\"contact\":\"Арман\",\"text\":\"Буду в 19:30 у метро Барекамутюн\"}"
+      },
+      "id": "fTmXyjQUGJjoGRKqbHq7b9JMJeEFyI6I"
+     }
+    ]
+   },
+   "rules": {
+    "call": true,
+    "contact": true,
+    "text": true
+   }
+  },
+  {
+   "task": "t17_calendar",
+   "total_s": 2.26,
+   "tokens": 196,
+   "message": {
+    "role": "assistant",
+    "content": "Записываю в календарь: стоматолог 23 декабря в 16:00 на час.",
+    "reasoning_content": "Запиши в календарь: стоматолог 23 декабря в 16:00, на час.\n\nToday Thursday 17 Dec 2026. So 23 Dec 2026.\n\nAdd calendar event title стоматолог, date 2026-12-23, start 16:00, duration 60",
+    "tool_calls": [
+     {
+      "type": "function",
+      "function": {
+       "name": "add_calendar_event",
+       "arguments": "{\"title\":\"стоматолог\",\"date\":\"2026-12-23\",\"start\":\"16:00\",\"duration_min\":60}"
+      },
+      "id": "dgLzT1EN5d320sDD7Y6dFmHn7pEH3pHk"
+     }
+    ]
+   },
+   "rules": {
+    "call": true,
+    "date": true,
+    "start": true,
+    "duration": true
+   }
+  },
+  {
+   "task": "t18_currency",
+   "total_s": 1.79,
+   "tokens": 132,
+   "message": {
+    "role": "assistant",
+    "content": "Переведу 250 долларов в армянские драмы.",
+    "reasoning_content": "Сколько будет 250 долларов в драмах? Convert currency USD to AMD? Dram = Armenian dram AMD. Use tool convert_currency amount 250 from USD to AMD",
+    "tool_calls": [
+     {
+      "type": "function",
+      "function": {
+       "name": "convert_currency",
+       "arguments": "{\"amount\":250.0,\"from\":\"USD\",\"to\":\"AMD\"}"
+      },
+      "id": "e9cgrro2IDraSySj2nmkvq6k7XRd8B2P"
+     }
+    ]
+   },
+   "rules": {
+    "call": true,
+    "amount": true,
+    "codes": true
+   }
+  },
+  {
+   "task": "t19_reminder",
+   "total_s": 2.07,
+   "tokens": 170,
+   "message": {
+    "role": "assistant",
+    "content": "Создаю напоминание на пятницу, 18 декабря, в 9:00.",
+    "reasoning_content": "Напомни мне в пятницу в 9 утра оплатить интернет.\n\nToday Thursday 17 Dec 2026. Friday is 18 Dec 2026.\n\nCreate reminder: text \"оплатить интернет\", date 2026-12-18, time 09:00",
+    "tool_calls": [
+     {
+      "type": "function",
+      "function": {
+       "name": "create_reminder",
+       "arguments": "{\"text\":\"Оплатить интернет\",\"date\":\"2026-12-18\",\"time\":\"09:00\"}"
+      },
+      "id": "Y4L7nw3jZ6up3LOY7bCfHx6rtKAQqgia"
+     }
+    ]
+   },
+   "rules": {
+    "call": true,
+    "date": true,
+    "time": true,
+    "text": true
+   }
+  },
+  {
+   "task": "t20_shopping_list",
+   "total_s": 1.15,
+   "tokens": 99,
+   "message": {
+    "role": "assistant",
+    "content": "Добавляю молоко, хлеб и яйца в список покупок.",
+    "reasoning_content": "Add to shopping list milk, bread, eggs.",
+    "tool_calls": [
+     {
+      "type": "function",
+      "function": {
+       "name": "add_to_shopping_list",
+       "arguments": "{\"items\":[\"молоко\", \"хлеб\", \"яйца\"]}"
+      },
+      "id": "ul5kky6RcYPU1XaQluyjYhw1xIsftlQG"
+     }
+    ]
+   },
+   "rules": {
+    "call": true,
+    "items": true,
+    "three": true
+   }
+  }
+ ],
+ "tasks": {
+  "rules_passed": 64,
+  "rules_total": 64,
+  "valid_tool_calls": 6,
+  "tool_tasks": 6
+ },
+ "gpu_whole_step": {
+  "mean_w": 133.6,
+  "peak_w": 143.84,
+  "peak_vram_mib": 11774,
+  "peak_temp_c": 83.38
+ }
+}

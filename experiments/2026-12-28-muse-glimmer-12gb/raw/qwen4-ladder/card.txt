@@ -1,0 +1,2 @@
+NVIDIA GeForce RTX 5070 Ti Laptop GPU, 620.85.02, [N/A]
+7c5ba7afed7f83bc6ef40553c71900eb13f25e43ede75f9b2304fd068bb70880  ladder.py

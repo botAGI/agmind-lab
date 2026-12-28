@@ -1,0 +1,46 @@
+{
+ "model": "iq3",
+ "kv": "f16",
+ "flags": [],
+ "largest_window": 114688,
+ "probes": [
+  {
+   "window": 131072,
+   "ok": false,
+   "why": "RemoteDisconnected('Remote end closed connection without response')",
+   "log_lines": [
+    "~/muse-stand/src/llama.cpp-b13747/ggml/src/ggml-cuda/ggml-cuda.cu:115: CUDA error",
+    "0.01.541.704 E CUDA error: out of memory",
+    "#4  0x00007f359d2e4cd1 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from ~/muse-stand/src/llama.cpp-b13747/build-cuda/bin/libggml-cuda.so.1"
+   ]
+  },
+  {
+   "window": 65536,
+   "ok": true,
+   "load_s": 1.5,
+   "vram_mib": 11150
+  },
+  {
+   "window": 98304,
+   "ok": true,
+   "load_s": 1.5,
+   "vram_mib": 11598
+  },
+  {
+   "window": 114688,
+   "ok": true,
+   "load_s": 1.5,
+   "vram_mib": 11822
+  },
+  {
+   "window": 122880,
+   "ok": false,
+   "why": "RemoteDisconnected('Remote end closed connection without response')",
+   "log_lines": [
+    "~/muse-stand/src/llama.cpp-b13747/ggml/src/ggml-cuda/ggml-cuda.cu:115: CUDA error",
+    "0.01.517.700 E CUDA error: out of memory",
+    "#4  0x00007f832c4e4cd1 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from ~/muse-stand/src/llama.cpp-b13747/build-cuda/bin/libggml-cuda.so.1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+
+## No flags at all: llama-server -m FILE
+
+| file | layers on the card | window it chose | tok/s, 1st answer | tok/s, 2nd answer | first word, s | first word, s | peak VRAM, MiB |
+|---|---|---|---|---|---|---|---|
+| GSQ-RCO IQ2_XS | 53/53 | 176,128 | 42.7 | 42.4 | 4.5 | 4.0 | 11324 |
+
+## Largest window with every layer on the card (steps of 8,192)
+
+| file | cache |  | window | VRAM, MiB |
+|---|---|---|---|---|
+| GSQ-RCO IQ2_XS | f16 |  | 229,376 | 11826 |
+
+## The window filled with a novel
+
+| file | cache | window | tokens of the request | of them the book | read, tok/s | first token, s | line found | no document, tok/s | retelling, tok/s | JSON, tok/s | peak VRAM, MiB |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| GSQ-RCO IQ3_XXS | f16 | 8,192 | 4,180 | 3,962 | 1,225 | 3.5 | yes | 38.4 | 36.7 | 36.6 | 10366 |
+
+## The same with the DFlash-2 drafter
+
+| file | cache | window | tokens of the request | of them the book | read, tok/s | first token, s | line found | no document, tok/s | retelling, tok/s | JSON, tok/s | peak VRAM, MiB |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| GSQ-RCO IQ2_XS | f16 | 8,192 | 4,180 | 3,962 | 1,206 | 3.5 | yes | 36.5 | 36.3 | 65.6 | 11358 |
+
+## Twenty everyday tasks in Russian, rules kept of 64
+
+| model and effort | answers, the control included | rules kept, run by run, the control last | answers at temperature 1.0 | tokens per answer, median of these | of them thinking | seconds per answer, median of these | slowest of these, s | cut |
+|---|---|---|---|---|---|---|---|---|
+| iq2-low | 20 | 64 | 20 | 186 | 134 | 4.6 | 24.5 | 0 |
+| qwen4-low | 20 | 62 | 20 | 132 | 68 | 0.8 | 2.6 | 0 |
+
+## The same tasks added up
+
+| model and effort | runs at temperature 1.0 | rules kept in these runs | tasks without a broken rule | valid tool calls, the control included | of |  |
+|---|---|---|---|---|---|---|
+| iq2-low | 1 | 64 of 64 | 20 of 20 | 6 | 6 |  |
+| qwen4-low | 1 | 62 of 64 | 18 of 20 | 6 | 6 |  |
+| all runs of Muse Glimmer |  |  |  | 6 | 6 |  |
+
+## The servers behind the tasks and the contracts (raw/starts)
+
+| run | layers on the card | window | weights on the card, MiB |
+|---|---|---|---|
+| tasks-iq2-low | 53/53 | 32,768 | 7,902 |
+
+## The drafter on the everyday tasks
+
+| run | answers | seconds for all | tool calls | tok/s | text answers | tok/s | draft tokens accepted, % |
+|---|---|---|---|---|---|---|---|
+| iq2-low | 20 | 110.5 | 6 | 41.5 | 14 | 42.2 |  |
+
+## How many draft tokens at a time, IQ2_XS
+
+| window | --spec-draft-n-max | no document, tok/s | retelling, tok/s | JSON, tok/s |
+|---|---|---|---|---|
+| 8,192 | 4 | 48.5 | 46.1 | 61.8 |
+
+## 84 questions to the terms of eight services
+
+| model and effort | questions | right passage named first | among the three named | seconds, median | first question to a document, s | all questions, s | tokens per answer, median | prompt, up to tokens |
+|---|---|---|---|---|---|---|---|---|
+| qwen4-off | 84 | 71 | 80 | 0.3 | 0.9 to 2.3 | 31.9 | 11.0 | 18,039 |
+
+## Qwen4-35B-A3B in Basalt 0.7.2 with its MTP drafter, the same novel
+
+| window | tokens read | read, tok/s | first token, s | line found | no document, tok/s | retelling, tok/s | JSON, tok/s | VRAM, MiB | memory of the server, GiB | free memory left, GiB |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 8,192 | 6,635 | 7,605 | 0.9 | yes | 170.7 | 176.7 | 208.5 | 11024 | 15.0 | 5.7 |
+
+## This repeat against our records, request by request
+
+| run | answers | the same to the letter | same first passage | right first in the repeat | among three in the repeat |
+|---|---|---|---|---|---|
+| tasks-iq2-low | 20 | 20 |  |  |  |
+| tasks-qwen4-low | 20 | 10 |  |  |  |
+| terms-qwen4-off | 84 | 73 | 83 | 71 | 80 |
+
+## System memory of the server process, every two seconds (raw/ram*.csv)
+
+| model file | window | at the end, GiB | of it its own, without pages of the model file, GiB | peak while loading included, GiB | free memory left, GiB | samples |
+|---|---|---|---|---|---|---|
+| Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf | 8,192 | 3.6 | 1.2 | 11.8 | 19.7 | 52 |
+| Qwen4-35B-A3B-NVFP4.basalt | 32,768 | 17.7 | 17.4 | 17.8 | 2.8 | 36 |
+| Qwen4-35B-A3B-NVFP4.basalt | 8,192 | 14.6 | 14.4 | 14.6 | 5.7 | 14 |
+
+## The two commands of the write-up, word for word, a check of its own (page-commands.sh)
+
+| command | file | layers on the card | window | same prompt as with the level in the request | tokens of the request | first token, s | line found | no document, tok/s | retelling, tok/s | JSON, tok/s | peak VRAM, MiB | rules kept, temperature 0 | valid tool calls |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| drafter | GSQ-RCO IQ2_XS | 53/53 | 40,960 | yes | 37,019 | 31.9 | yes | 48.4 | 37.6 | 60.7 | 11774 | 64 of 64 | 6 of 6 |

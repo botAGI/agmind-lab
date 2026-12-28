@@ -1,0 +1,30 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8097/v1  openai+anthropic  stats http://127.0.0.1:8097/
+[server] Qwen4-35B-A3B  kv=int8 ctx=262144 drafter=mtp spec=8 temp=1.0 top_p=0.95 top_k=20
+[server] engine log: ~/.cache/basalt/2b6e2668d86e1b56/engine.log
+[server] planning weight allocation
+[server] auto     ram-experts=13.4GB pool-affinity=auto pool=15
+[server] ram      floor 4.4 GiB (0.0 file cache) of 17.7 GiB free, 0.0 GiB experts on SSD, RAM copy target 9.7 GiB
+[server] placed   cuda0 9.7GiB 2.1s
+[server] placed   ram 10.2GiB 5.3s
+[server] loaded   19.9GiB 7.9s  cuda0=9.7GiB ram=10.2GiB
+[server] kv       0.4/3.5GiB cuda0 elastic slots=1 ceiling=262144
+[server] slots    slots 1 × up to 262144 ctx, others queue
+[server] weights  loaded, ctx=262144 images=off
+[server] live | s1 tg=144/512 174.9t/s | total 175t/s
+[server] s1 done  pp=57/0c 0.2s  tg=512 199.8t/s acc=63% dl=2.1  ttft=0.2s  end=length  hit=92.3%  pcie=0.0%
+[server] live | s1 tg=187/512 192.9t/s | total 193t/s
+[server] s1 done  pp=57/52c 0.0s  tg=512 200.4t/s acc=63% dl=1.9  ttft=0.0s  end=length  hit=95.0%  pcie=0.0%
+[server] s1 read  pp=60928/260337 9505t/s 7s
+[server] s1 read  pp=127744/260337 9645t/s 13s
+[server] s1 read  pp=194560/260337 9381t/s 21s
+[server] s1 read  pp=239104/260337 9162t/s 26s
+[server] live | s1 tg=1/48 | total 0t/s
+[server] s1 done  pp=260337/0c 30.9s 8431t/s  tg=13 76.0t/s acc=26% dl=1.9  ttft=31.0s  end=stop  hit=49.4%  pcie=0.0%
+[server] live | s1 tg=257/512 145.3t/s | total 145t/s
+[server] s1 done  pp=260336/260298c 0.2s  tg=424 146.7t/s acc=52% dl=1.6  ttft=0.2s  end=stop  hit=92.0%  pcie=0.0%
+[server] live | s1 tg=127/768 165.4t/s | total 165t/s
+[server] live | s1 tg=531/768 191.2t/s | total 191t/s
+[server] s1 done  pp=260343/260298c 0.2s  tg=768 201.6t/s acc=64% dl=2.5  ttft=0.2s  end=length  hit=94.6%  pcie=0.0%
+[server] stopping (Ctrl+C again to force)
+[server] stopped

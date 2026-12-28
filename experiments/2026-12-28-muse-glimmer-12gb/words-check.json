@@ -1,0 +1,209 @@
+{
+ "method": "Cyrillic runs of letters, lower-cased; unknown = not morph.word_is_known(); words from tasks.json are skipped",
+ "pymorphy3": "2.0.6",
+ "models": {
+  "iq3-low": {
+   "answers": 80,
+   "russian_words": 1024,
+   "unknown_words": 3,
+   "unknown_share_pct": 0.29,
+   "answers_with_unknown": 2,
+   "unknown_list": [
+    [
+     "термостакан",
+     2
+    ],
+    [
+     "премиум",
+     1
+    ]
+   ],
+   "per_answer": [
+    {
+     "task": "t11_gifts",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "термостакан"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "термостакан",
+      "премиум"
+     ]
+    }
+   ]
+  },
+  "iq2-low": {
+   "answers": 80,
+   "russian_words": 952,
+   "unknown_words": 4,
+   "unknown_share_pct": 0.42,
+   "answers_with_unknown": 4,
+   "unknown_list": [
+    [
+     "термокружка",
+     4
+    ]
+   ],
+   "per_answer": [
+    {
+     "task": "t11_gifts",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "термокружка"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "термокружка"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "термокружка"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "термокружка"
+     ]
+    }
+   ]
+  },
+  "q4-low": {
+   "answers": 80,
+   "russian_words": 1030,
+   "unknown_words": 4,
+   "unknown_share_pct": 0.39,
+   "answers_with_unknown": 3,
+   "unknown_list": [
+    [
+     "термокружка",
+     3
+    ],
+    [
+     "мач",
+     1
+    ]
+   ],
+   "per_answer": [
+    {
+     "task": "t11_gifts",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "термокружка",
+      "мач"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "термокружка"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "термокружка"
+     ]
+    }
+   ]
+  },
+  "qwen4-low": {
+   "answers": 80,
+   "russian_words": 1271,
+   "unknown_words": 7,
+   "unknown_share_pct": 0.55,
+   "answers_with_unknown": 6,
+   "unknown_list": [
+    [
+     "термокружка",
+     3
+    ],
+    [
+     "мультитул",
+     2
+    ],
+    [
+     "нарежи",
+     1
+    ],
+    [
+     "приела",
+     1
+    ]
+   ],
+   "per_answer": [
+    {
+     "task": "t09_recipe",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "нарежи"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 1,
+     "temperature": 1.0,
+     "unknown": [
+      "термокружка"
+     ]
+    },
+    {
+     "task": "t07_taxi_review",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "приела"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 2,
+     "temperature": 1.0,
+     "unknown": [
+      "термокружка"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 3,
+     "temperature": 1.0,
+     "unknown": [
+      "мультитул"
+     ]
+    },
+    {
+     "task": "t11_gifts",
+     "seed": 0,
+     "temperature": 0.0,
+     "unknown": [
+      "термокружка",
+      "мультитул"
+     ]
+    }
+   ]
+  }
+ }
+}

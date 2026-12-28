@@ -1,0 +1,27 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:8097/v1  openai+anthropic  stats http://127.0.0.1:8097/
+[server] Qwen4-35B-A3B  kv=int8 ctx=65536 drafter=mtp spec=8 temp=1.0 top_p=0.95 top_k=20
+[server] engine log: ~/.cache/basalt/2b6e2668d86e1b56/engine.log
+[server] planning weight allocation
+[server] auto     ram-experts=13.4GB pool-affinity=auto pool=15
+[server] ram      floor 4.4 GiB (0.0 file cache) of 17.7 GiB free, 0.0 GiB experts on SSD, RAM copy target 9.5 GiB
+[server] placed   cuda0 9.9GiB 2.1s
+[server] placed   ram 10.0GiB 5.0s
+[server] loaded   19.9GiB 7.4s  cuda0=9.9GiB ram=10.0GiB
+[server] kv       0.2/1.0GiB cuda0 elastic slots=1 ceiling=65536
+[server] slots    slots 1 × up to 65536 ctx, others queue
+[server] weights  loaded, ctx=65536 images=off
+[server] live | s1 tg=144/512 174.2t/s | total 174t/s
+[server] s1 done  pp=57/0c 0.2s  tg=512 184.7t/s acc=57% dl=1.9  ttft=0.2s  end=length  hit=92.6%  pcie=0.0%
+[server] live | s1 tg=146/512 151.1t/s | total 151t/s
+[server] s1 done  pp=57/52c 0.0s  tg=512 174.2t/s acc=57% dl=1.8  ttft=0.0s  end=length  hit=96.0%  pcie=0.0%
+[server] s1 read  pp=64065/64104 9572t/s 7s
+[server] s1 done  pp=64104/0c 7.0s 9152t/s  tg=14 142.1t/s acc=92% dl=3.5  ttft=7.1s  end=stop  hit=45.6%  pcie=0.0%
+[server] live | s1 tg=103/512 121.1t/s | total 121t/s
+[server] live | s1 tg=408/512 142.8t/s | total 143t/s
+[server] s1 done  pp=64103/64065c 0.1s  tg=493 142.2t/s acc=42% dl=1.4  ttft=0.2s  end=stop  hit=96.6%  pcie=0.0%
+[server] live | s1 tg=133/768 160.8t/s | total 161t/s
+[server] live | s1 tg=578/768 203.8t/s | total 204t/s
+[server] s1 done  pp=64110/64065c 0.2s  tg=768 204.4t/s acc=58% dl=2.3  ttft=0.2s  end=length  hit=97.9%  pcie=0.0%
+[server] stopping (Ctrl+C again to force)
+[server] stopped

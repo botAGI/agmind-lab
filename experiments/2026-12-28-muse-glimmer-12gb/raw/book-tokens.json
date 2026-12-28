@@ -1,0 +1,58 @@
+[
+ {
+  "window": 8192,
+  "tokens_asked_for": 4096,
+  "tokens_of_the_book": 3962,
+  "tokens_of_the_hidden_line": 27,
+  "characters": 14491
+ },
+ {
+  "window": 32768,
+  "tokens_asked_for": 28672,
+  "tokens_of_the_book": 28608,
+  "tokens_of_the_hidden_line": 27,
+  "characters": 102455
+ },
+ {
+  "window": 40960,
+  "tokens_asked_for": 36864,
+  "tokens_of_the_book": 36801,
+  "tokens_of_the_hidden_line": 27,
+  "characters": 131706
+ },
+ {
+  "window": 65536,
+  "tokens_asked_for": 61440,
+  "tokens_of_the_book": 61404,
+  "tokens_of_the_hidden_line": 27,
+  "characters": 219934
+ },
+ {
+  "window": 114688,
+  "tokens_asked_for": 110592,
+  "tokens_of_the_book": 110429,
+  "tokens_of_the_hidden_line": 27,
+  "characters": 392672
+ },
+ {
+  "window": 131072,
+  "tokens_asked_for": 126976,
+  "tokens_of_the_book": 126966,
+  "tokens_of_the_hidden_line": 27,
+  "characters": 451155
+ },
+ {
+  "window": 188416,
+  "tokens_asked_for": 184320,
+  "tokens_of_the_book": 184313,
+  "tokens_of_the_hidden_line": 27,
+  "characters": 658063
+ },
+ {
+  "window": 229376,
+  "tokens_asked_for": 225280,
+  "tokens_of_the_book": 225185,
+  "tokens_of_the_hidden_line": 27,
+  "characters": 802430
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "model": "iq2",
+ "kv": "f16",
+ "flags": [
+  "--model-draft",
+  "~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf",
+  "-ngld",
+  "99",
+  "--spec-type",
+  "draft-dflash",
+  "--spec-draft-n-max",
+  "15"
+ ],
+ "largest_window": 40960,
+ "probes": [
+  {
+   "window": 131072,
+   "ok": false,
+   "why": "server exited with code 1",
+   "log_lines": [
+    "0.01.437.573 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 1870902272",
+    "0.01.485.852 E llama_model_load: error loading model: unable to allocate CUDA0 buffer",
+    "0.01.485.859 E llama_model_load_from_file_impl: failed to load model",
+    "0.01.485.861 E common_speculative_init_result: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.01.485.868 E srv    load_model: failed to load draft model, '~/muse-stand/models/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf'",
+    "0.01.487.098 E srv  server_run_i: exiting due to model loading error"
+   ]
+  },
+  {
+   "window": 65536,
+   "ok": false,
+   "why": "RemoteDisconnected('Remote end closed connection without response')",
+   "log_lines": [
+    "~/muse-stand/src/llama.cpp-b13747/ggml/src/ggml-cuda/ggml-cuda.cu:115: CUDA error",
+    "0.01.730.140 E CUDA error: out of memory",
+    "#4  0x00007ff58d6e4cd1 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from ~/muse-stand/src/llama.cpp-b13747/build-cuda/bin/libggml-cuda.so.1"
+   ]
+  },
+  {
+   "window": 32768,
+   "ok": true,
+   "load_s": 1.7,
+   "vram_mib": 11664
+  },
+  {
+   "window": 49152,
+   "ok": false,
+   "why": "RemoteDisconnected('Remote end closed connection without response')",
+   "log_lines": [
+    "0.03.664.122 E CUDA error: the resource allocation failed",
+    "~/muse-stand/src/llama.cpp-b13747/ggml/src/ggml-cuda/ggml-cuda.cu:115: CUDA error",
+    "#4  0x00007f7a968e4cd1 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from ~/muse-stand/src/llama.cpp-b13747/build-cuda/bin/libggml-cuda.so.1"
+   ]
+  },
+  {
+   "window": 40960,
+   "ok": true,
+   "load_s": 1.7,
+   "vram_mib": 11670
+  }
+ ]
+}

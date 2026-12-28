@@ -1,0 +1,7 @@
+The same 84 questions answered by a search instead of a reader, 28 December 2026, same laptop, CPU.
+Every passage and every sentence of a document is turned into a vector; the passage is scored by itself, by its best sentence, or by the sum of both.
+Counts: right passage first / among the three best, of 84. Printed by search_baseline.py; run a few hours before this measurement, for another page.
+
+model                                by passage  by sentence   by both
+BAAI/bge-m3                               50/68        48/61     53/65
+intfloat/multilingual-e5-small            30/47        31/44     36/52

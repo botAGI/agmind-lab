@@ -1,0 +1,82 @@
+{
+ "model": "iq2",
+ "kv": "q8",
+ "flags": [],
+ "largest_window": 368640,
+ "probes": [
+  {
+   "window": 131072,
+   "ok": true,
+   "load_s": 1.4,
+   "vram_mib": 9728
+  },
+  {
+   "window": 589824,
+   "ok": false,
+   "why": "server exited with code 1",
+   "log_lines": [
+    "0.01.116.785 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 4171245312",
+    "0.01.117.471 E llama_init_from_model: failed to initialize the context: failed to allocate buffer for kv cache",
+    "0.01.117.475 E cmn  common_init_: failed to create context with model '~/muse-stand/models/Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf'",
+    "0.01.117.478 E cmn  common_init_: failed to create context with model '~/muse-stand/models/Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf'",
+    "0.01.117.481 E srv    load_model: failed to create_context with model '~/muse-stand/models/Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf'",
+    "0.01.118.920 E srv  server_run_i: exiting due to model loading error"
+   ]
+  },
+  {
+   "window": 360448,
+   "ok": true,
+   "load_s": 1.4,
+   "vram_mib": 11722
+  },
+  {
+   "window": 475136,
+   "ok": false,
+   "why": "server exited with code 1",
+   "log_lines": [
+    "0.01.132.918 E graph_reserve: failed to allocate compute buffers",
+    "0.01.135.828 E llama_init_from_model: failed to initialize the context: failed to allocate compute pp buffers",
+    "0.01.135.832 E cmn  common_init_: failed to create context with model '~/muse-stand/models/Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf'",
+    "0.01.135.835 E cmn  common_init_: failed to create context with model '~/muse-stand/models/Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf'",
+    "0.01.135.838 E srv    load_model: failed to create_context with model '~/muse-stand/models/Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf'",
+    "0.01.136.724 E srv  server_run_i: exiting due to model loading error"
+   ]
+  },
+  {
+   "window": 417792,
+   "ok": false,
+   "why": "server exited with code -6",
+   "log_lines": [
+    "~/muse-stand/src/llama.cpp-b13747/ggml/src/ggml-cuda/ggml-cuda.cu:115: CUDA error",
+    "0.01.169.486 E CUDA error: out of memory",
+    "#4  0x00007f676e8e4cd1 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from ~/muse-stand/src/llama.cpp-b13747/build-cuda/bin/libggml-cuda.so.1"
+   ]
+  },
+  {
+   "window": 385024,
+   "ok": false,
+   "why": "RemoteDisconnected('Remote end closed connection without response')",
+   "log_lines": [
+    "0.01.419.886 E CUDA error: out of memory",
+    "0.01.419.889 E ~/muse-stand/src/llama.cpp-b13747/ggml/src/ggml-cuda/ggml-cuda.cu:115: CUDA error",
+    "#4  0x00007f779e0e4cd1 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from ~/muse-stand/src/llama.cpp-b13747/build-cuda/bin/libggml-cuda.so.1"
+   ]
+  },
+  {
+   "window": 368640,
+   "ok": true,
+   "load_s": 1.4,
+   "vram_mib": 11794
+  },
+  {
+   "window": 376832,
+   "ok": false,
+   "why": "RemoteDisconnected('Remote end closed connection without response')",
+   "log_lines": [
+    "0.01.411.601 E CUDA error: out of memory",
+    "~/muse-stand/src/llama.cpp-b13747/ggml/src/ggml-cuda/ggml-cuda.cu:115: CUDA error",
+    "#4  0x00007f3049ae4cd1 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from ~/muse-stand/src/llama.cpp-b13747/build-cuda/bin/libggml-cuda.so.1"
+   ]
+  }
+ ]
+}

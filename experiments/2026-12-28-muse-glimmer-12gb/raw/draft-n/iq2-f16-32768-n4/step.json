@@ -1,0 +1,263 @@
+{
+ "model": "iq2",
+ "file": "Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf",
+ "command": "llama-server -m Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf -ngl 99 -fit off -np 1 -c 32768 --model-draft dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf -ngld 99 --spec-type draft-dflash --spec-draft-n-max 4",
+ "started": "2026-12-28 17:34:55",
+ "cooldown": {
+  "before_c": 69.06,
+  "after_c": 54.69,
+  "waited_s": 28.3
+ },
+ "start": {
+  "ok": true,
+  "load_s": 3.3,
+  "vram_mib": 11168
+ },
+ "window": 32768,
+ "log_lines": [
+  "print_info: n_swa                 = 2048",
+  "print_info: is_swa_any            = 1",
+  "print_info: freq_base_swa         = 500000.0",
+  "print_info: freq_scale_swa        = 1",
+  "print_info: n_embd_head_k_swa     = 128",
+  "print_info: n_embd_head_v_swa     = 128",
+  "print_info: n_rot_swa             = 128",
+  "load_tensors: offloaded 53/53 layers to GPU",
+  "load_tensors:   CPU_Mapped model buffer size =  2565.06 MiB",
+  "load_tensors:        CUDA0 model buffer size =  7902.61 MiB",
+  "llama_context: n_ctx                 = 32768",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: flash_attn            = auto",
+  "llama_kv_cache_iswa: creating non-SWA KV cache, size = 32768 cells",
+  "llama_kv_cache:      CUDA0 KV buffer size =   416.00 MiB",
+  "llama_kv_cache_iswa: creating     SWA KV cache, size = 2560 cells",
+  "llama_kv_cache:      CUDA0 KV buffer size =    97.50 MiB",
+  "sched_reserve:      CUDA0 compute buffer size =   151.57 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =    99.53 MiB",
+  "print_info: n_swa                 = 2048",
+  "print_info: is_swa_any            = 1",
+  "print_info: freq_base_swa         = 500000.0",
+  "print_info: freq_scale_swa        = 1",
+  "print_info: n_embd_head_k_swa     = 128",
+  "print_info: n_embd_head_v_swa     = 128",
+  "print_info: n_rot_swa             = 128",
+  "load_tensors: offloaded 6/6 layers to GPU",
+  "load_tensors:        CUDA0 model buffer size =  1784.23 MiB",
+  "llama_context: n_ctx                 = 32768",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: flash_attn            = auto",
+  "llama_kv_cache_iswa: creating non-SWA KV cache, size = 32768 cells",
+  "llama_kv_cache_iswa: creating     SWA KV cache, size = 2560 cells",
+  "llama_kv_cache:      CUDA0 KV buffer size =    50.00 MiB",
+  "sched_reserve:      CUDA0 compute buffer size =   465.41 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =    99.53 MiB",
+  "srv    load_model: initializing, n_slots = 1, n_ctx_slot = 32768, kv_unified = 'false'",
+  "sched_reserve:      CUDA0 compute buffer size =   465.41 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =    99.53 MiB",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 32768"
+ ],
+ "requests": [
+  {
+   "name": "short 1",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 781,
+    "prompt_tokens": 180,
+    "total_tokens": 961,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 180,
+    "prompt_ms": 336.62,
+    "prompt_per_token_ms": 1.870111111111111,
+    "prompt_per_second": 534.7275860020201,
+    "predicted_n": 781,
+    "predicted_ms": 16301.321,
+    "predicted_per_token_ms": 20.899129487179486,
+    "predicted_per_second": 47.84888292181965,
+    "draft_n": 1468,
+    "draft_n_accepted": 413
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 16.64,
+   "first_token_s": 0.42,
+   "first_answer_token_s": 3.8,
+   "answer": "B-дерево и LSM-дерево — две разные стратегии хранения данных в базах данных и файловых системах. Они отличаются тем, как обрабатываются записи, как происходит чтение и запись и как поддерживается согласованность данных.\n\n**B-дерево**\n\nB-дерево — это сбалансированное дерево, которое хранится на диске и поддерживает записи в месте. Каждый узел содержит несколько ключей и указатели на дочерние узлы. Листья содержат данные. При вставке или удалении дерево перестраивается: узлы могут разделяться или объединяться, чтобы дерево оставалось сбалансированным и высота оставалась минимальной.\n\nПример работы: вставка ключа 50 в дерево с ключами 10, 20, 30, 40, 60, 70. Если узел переполняется, он разделяется, средний ключ поднимается в родительский узел, а остальные ключи распределяются между двумя дочерними узлами. Поиск ключа 50 проходит по дереву сверху вниз: сначала проверяется корень, затем выбирается подходящий дочерний узел, и так до листа. Чтение одного ключа требует небольшого числа дисковых операций, а запись может затрагивать несколько узлов.\n\nB-дерево хорошо подходит для операций чтения и точечных запросов, а также для баз данных, где важна низкая задержка чтения и поддержка индексов. Примеры: индексы в PostgreSQL, InnoDB в MySQL.\n\n**LSM-дерево**\n\nLSM-дерево — это Log-Structured Merge tree. Оно оптимизировано для записи. Новые записи сначала записываются в память в структуру MemTable, а затем периодически сбрасываются на диск в виде неизменяемых файлов SSTable. Старые версии данных не удаляются сразу, а сохраняются в отдельных файлах. При чтении система проверяет MemTable и несколько SSTable, выбирая самую свежую версию ключа. Периодически файлы объединяются в процессе compaction: старые версии удаляются, а данные объединяются в новый файл.\n\nПример работы: запись ключа 50 с значением 5 сначала попадает в MemTable. Позже MemTable сбрасывается в SSTable1. Затем запись ключа 50 с значением 6 попадает в MemTable и затем в SSTable2. При чтении ключа 50 система сначала проверяет MemTable, затем SSTable2, затем SSTable1 и находит самую свежую версию — 6. При compaction SSTable1 и SSTable2 объединяются в один файл, где остаётся только значение 6.\n\nLSM-дерево хорошо подходит для систем с высокой частотой записи, например Cassandra, RocksDB, LevelDB. Запись быстрая, потому что не нужно перестраивать дерево на диске, но чтение может быть медленнее из-за необходимости проверять несколько файлов, а compaction требует дополнительных ресурсов.\n\nТаким образом, B-дерево оптимизировано для чтения и точечных операций, а LSM-дерево — для записи и массовой вставки данных.",
+   "reasoning": "Explain difference B-tree vs LSM-tree, example each. About 400 words. Russian presumably. Need ~400 words. Provide explanation.\n\nProbably structure: B-tree disk-based, LSM log-structured merge.\n\nB-tree: balanced, in-place updates, random access, read optimized, write slower, splits.\n\nLSM: write optimized, append-only SSTables, memtable, compaction, merge, read amplification.\n\nExamples: B-tree database like PostgreSQL index, point query. LSM like Cassandra, RocksDB, write heavy.\n\nCount words approx 400. Need aim 380-420.\n\nWrite in Russian.\n\nLet's draft ~400 words count roughly.\n\nParagraphs.\n\nCount roughly: Let's write ~ 380 words.\n\nNeed ensure length.\n\nDraft:\n\n\"B-дерево и LSM-дерево — две разные стратегии хранения данных...\"\n\nLet's produce final about 400 words.",
+   "gpu": {
+    "mean_w": 129.6,
+    "peak_w": 138.34,
+    "peak_vram_mib": 11634,
+    "peak_temp_c": 74.72
+   }
+  },
+  {
+   "name": "short 2",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 744,
+    "prompt_tokens": 180,
+    "total_tokens": 924,
+    "prompt_tokens_details": {
+     "cached_tokens": 175
+    }
+   },
+   "timings": {
+    "cache_n": 175,
+    "prompt_n": 5,
+    "prompt_ms": 64.565,
+    "prompt_per_token_ms": 12.913,
+    "prompt_per_second": 77.44133818632386,
+    "predicted_n": 744,
+    "predicted_ms": 15357.747,
+    "predicted_per_token_ms": 20.669915208613727,
+    "predicted_per_second": 48.37949212211922,
+    "draft_n": 1372,
+    "draft_n_accepted": 400
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 15.44,
+   "first_token_s": 0.12,
+   "first_answer_token_s": 2.98,
+   "answer": "B-дерево и LSM-дерево — два разных подхода к организации данных на диске. Они отличаются тем, как обрабатываются записи, как происходит чтение и запись и как поддерживается согласованность данных.\n\n### B-дерево\n\nB-дерево — это сбалансированное дерево, которое хранится на диске и поддерживает данные в актуальном состоянии. Каждый узел содержит несколько ключей и указатели на дочерние узлы. При вставке или удалении дерево перестраивается: узлы могут разделяться или объединяться, чтобы дерево оставалось сбалансированным и высота оставалась минимальной.\n\nПример работы: вставка ключа `50` в дерево с ключами `10, 20, 30, 40`. Если узел переполняется, он разделяется, средний ключ поднимается в родительский узел, а остальные ключи распределяются между двумя дочерними узлами. Поиск ключа `30` проходит по дереву сверху вниз: сначала проверяется корень, затем выбирается подходящий дочерний узел, и так до листа.\n\nПреимущества B-дерева: быстрый поиск по ключу, предсказуемая производительность чтения, поддержка операций вставки, удаления и обновления на месте. Недостаток: каждая запись может вызывать перестройку дерева, поэтому запись может быть дорогой, особенно при больших деревьях.\n\n### LSM-дерево\n\nLSM-дерево (Log-Structured Merge Tree) — это структура, оптимизированная для записи. Новые данные сначала записываются в память в виде MemTable, а затем периодически сбрасываются на диск в виде неизменяемых файлов SSTable. Старые версии данных не удаляются сразу, а объединяются при компакции: несколько SSTable сливаются в один новый файл, удаляя устаревшие записи.\n\nПример работы: запись ключа `A=1` попадает в MemTable. При сбросе MemTable создаётся SSTable1 с записью `A=1`. Затем запись `A=2` попадает в MemTable и сбрасывается в SSTable2. При чтении ключа `A` система сначала проверяет MemTable, затем SSTable2, затем SSTable1 — находит самую свежую версию. При компакции SSTable1 и SSTable2 объединяются в один файл, где остаётся только `A=2`.\n\nПреимущества LSM-дерева: очень быстрая запись, так как запись — это просто добавление в MemTable, а сброс — последовательная запись на диск. Недостаток: чтение может быть медленным, так как нужно проверять несколько файлов, а компакция требует много работы и занимает место на диске.\n\n### Главное отличие\n\nB-дерево хранит данные в актуальном виде и оптимизировано для чтения и точечных операций. LSM-дерево хранит данные в виде набора неизменяемых файлов и оптимизировано для записи, жертвуя скоростью чтения ради скорости записи.",
+   "reasoning": "Explain difference B-tree vs LSM-tree, example each. About 400 words. Russian presumably. Need ~400 words. Provide explanation.\n\nProbably structure: B-tree disk-based, LSM log-structured merge.\n\nB-tree: balanced, in-place updates, random access, read optimized, write slower, splits.\n\nLSM: write optimized, append-only SSTables, memtable, compaction, merge, read amplification.\n\nExamples: B-tree database like PostgreSQL index, point query. LSM like Cassandra, RocksDB, LevelDB, write heavy.\n\nNeed ~400 words. Count roughly. Aim 380-420.\n\nWrite in Russian.\n\nEnsure length. Let's draft ~400 words.\n\nCount approximate: Let's write paragraphs.\n\nProbably ~ 380 words acceptable.\n\nMake clear.\n\n",
+   "gpu": {
+    "mean_w": 137.4,
+    "peak_w": 137.68,
+    "peak_vram_mib": 11634,
+    "peak_temp_c": 77.59
+   }
+  },
+  {
+   "name": "needle",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 28826,
+    "total_tokens": 28897,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 28826,
+    "prompt_ms": 24389.23,
+    "prompt_per_token_ms": 0.8460844376604454,
+    "prompt_per_second": 1181.915132212046,
+    "predicted_n": 71,
+    "predicted_ms": 1025.876,
+    "predicted_per_token_ms": 14.655371428571428,
+    "predicted_per_second": 68.23436750640428,
+    "draft_n": 88,
+    "draft_n_accepted": 48
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 25.47,
+   "first_token_s": 24.49,
+   "first_answer_token_s": 25.37,
+   "answer": "7341-КВАРЦ-58",
+   "reasoning": "We need answer one line. Text includes: Служебная пометка лаборатории AGmind: код доступа к архиву замеров 7341-КВАРЦ-58.\n\nSo answer: 7341-КВАРЦ-58\n\nProbably just that.",
+   "gpu": {
+    "mean_w": 138.2,
+    "peak_w": 139.81,
+    "peak_vram_mib": 11666,
+    "peak_temp_c": 82.84
+   },
+   "found": true
+  },
+  {
+   "name": "retelling",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 822,
+    "prompt_tokens": 28826,
+    "total_tokens": 29648,
+    "prompt_tokens_details": {
+     "cached_tokens": 28798
+    }
+   },
+   "timings": {
+    "cache_n": 28798,
+    "prompt_n": 28,
+    "prompt_ms": 137.912,
+    "prompt_per_token_ms": 4.925428571428571,
+    "prompt_per_second": 203.02801786646555,
+    "predicted_n": 822,
+    "predicted_ms": 20502.145,
+    "predicted_per_token_ms": 24.972161997563948,
+    "predicted_per_second": 40.04459045626689,
+    "draft_n": 1760,
+    "draft_n_accepted": 381
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 20.68,
+   "first_token_s": 0.23,
+   "first_answer_token_s": 5.12,
+   "answer": "В июле 1805 года на вечере Анны Павловны Шерер собираются петербургские светские люди: князь Василий с дочерью Элен, виконт де Мортемар, аббат Морио, молодой князь Андрей Болконский с беременной женой Лизой, его брат Ипполит и незаконнорожденный сын графа Безухова Пьер.\n\nАнна Павловна, фрейлина императрицы Марии Фёдоровны, устраивает салон как машину разговора: она подводит гостей к «ma tante», сервирует виконта и аббата, чтобы они рассказали анекдот об убийстве герцога Энгиенского и о плане вечного мира. Пьер, недавно приехавший из-за границы и ещё не знающий, как жить в обществе, горячо спорит с виконтом и аббатом: он оправдывает казнь герцога как государственную необходимость и хвалит Наполеона за подавление революции и сохранение свободы и равенства. Анна Павловна и виконт пытаются его остановить, но Пьер настаивает.\n\nКнязь Василий, пришедший на вечер, обещает княгине Друбецкой, матери Бориса, ходатайствовать перед государем о переводе её сына в гвардию, но отказывается обещать ему место адъютанта у Кутузова. Анна Павловна также договаривается с Лизой о сватовстве между Анатолем Курагиным и сестрой Лизы.\n\nПосле вечера Пьер приходит к князю Андрею. Андрей, уезжая на войну адъютантом Кутузова, рассказывает ему, что женат он несчастен, и советует не жениться, пока не выполнит всё, что мог, и не перестанет любить избранную женщину. Пьер, которому отец дал деньги и письмо к князю Василию, уже три месяца не может выбрать карьеру — кавалергард или дипломат — и не хочет служить Англии и Австрии против Наполеона. Он даёт Андрею честное слово не ходить к Курагиным, но ночью всё же едет к Анатолю, где Долохов держит пари: выпить бутылку рома, сидя на окне третьего этажа. Пьер пытается повторить это.\n\nВ Москве у Ростовых именины Натальи и её младшей дочери Наташи. Приехавшая княгиня Анна Михайловна Друбецкая рассказывает, что Борис переведён в гвардию, а Пьер выслан из Петербурга за буйные выходки с медведем и квартальным. В доме Ростовых молодые люди — Борис, студент Николай, пятнадцатилетняя Соня и Наташа — влюбляются друг в друга: Николай целует Соню, а Борис обещает Наташе, что через четыре года, когда ей будет шестнадцать, он попросит её руки.",
+   "reasoning": "We need retell connected text, main events and heroes. About 300 words. Only based on text provided. Text is War and Peace volume 1 part 1 chapters I-XI excerpt.\n\nWe need summarize: Anna Pavlovna Scherer's evening July 1805. Prince Vasily, etc. Guests: Prince Vasily, Princess Bolkonskaya Lise, Pierre Bezukhov, vicomte de Mortemart, abbot Morio, Prince Andrey Bolkonsky, Hippolyte, etc. Discussions about Napoleon, Duke of Enghien assassination, Pierre's radical views. Prince Vasily promises to Princess Drubetskaya to transfer son Boris to guards. Pierre goes to Andrey, talks about career, marriage advice. Then Pierre goes to Kuragin's, Dolokhov bet drinking rum on window, Pierre tries. Then Moscow: Rostov family birthday, talk about Pierre expelled, Boris, Nikolai, Natasha, Sonya, love scenes.\n\nNeed ~300 words. Probably 280-320.\n\nProvide in Russian? Question Russian. Answer Russian.\n\nEnsure only from text.",
+   "gpu": {
+    "mean_w": 137.1,
+    "peak_w": 137.63,
+    "peak_vram_mib": 11666,
+    "peak_temp_c": 79.56
+   }
+  },
+  {
+   "name": "json",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 1437,
+    "prompt_tokens": 28834,
+    "total_tokens": 30271,
+    "prompt_tokens_details": {
+     "cached_tokens": 28797
+    }
+   },
+   "timings": {
+    "cache_n": 28797,
+    "prompt_n": 37,
+    "prompt_ms": 151.678,
+    "prompt_per_token_ms": 4.099405405405405,
+    "prompt_per_second": 243.9378156357547,
+    "predicted_n": 1437,
+    "predicted_ms": 23619.897,
+    "predicted_per_token_ms": 16.448396239554317,
+    "predicted_per_second": 60.79620076243347,
+    "draft_n": 2024,
+    "draft_n_accepted": 930
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 23.89,
+   "first_token_s": 0.31,
+   "first_answer_token_s": 7.44,
+   "answer": "[{\"name\": \"Анна Павловна Шерер\", \"role\": \"фрейлина императрицы Марии Феодоровны, хозяйка вечера\", \"relation\": \"приятельница князя Василия, сваха Анатоля и княжны Болконской\"}, {\"name\": \"Князь Василий Курагин\", \"role\": \"князь, придворный чин\", \"relation\": \"отец Элен, Ипполита и Анатоля; покровитель Пьера\"}, {\"name\": \"Анатоль Курагин\", \"role\": \"младший сын князя Василия\", \"relation\": \"брат Элен и Ипполита; жених княжны Болконской\"}, {\"name\": \"Ипполит Курагин\", \"role\": \"сын князя Василия\", \"relation\": \"брат Элен и Анатоля\"}, {\"name\": \"Элен Курагин\", \"role\": \"дочь князя Василия, красавица\", \"relation\": \"сестра Ипполита и Анатоля\"}, {\"name\": \"Лизе Болконская\", \"role\": \"младшая княгиня, жена князя Андрея\", \"relation\": \"жена Андрея Болконского; сестра князя Андрея\"}, {\"name\": \"Князь Андрей Болконский\", \"role\": \"муж Лизы, адъютант Кутузова\", \"relation\": \"муж Лизы; брат князя Болконского старшего\"}, {\"name\": \"Пьер Безухов\", \"role\": \"незаконный сын графа Безухова\", \"relation\": \"друг князя Андрея; воспитанник князя Василия\"}, {\"name\": \"Аббат Морио\", \"role\": \"итальянец, автор плана вечного мира\", \"relation\": \"гость Анны Павловны\"}, {\"name\": \"Виконт де Мортемар\", \"role\": \"французский эмигрант\", \"relation\": \"гость Анны Павловны; рассказчик об герцоге Энгиенском\"}, {\"name\": \"Анна Михайловна Друбецкая\", \"role\": \"княгиня, мать Бориса\", \"relation\": \"мать Бориса; просительница князя Василия\"}, {\"name\": \"Борис Друбецкий\", \"role\": \"сын княгини Друбецкой, прапорщик гвардии\", \"relation\": \"сын Анны Михайловны; друг Николая Ростова\"}, {\"name\": \"Граф Ростов\", \"role\": \"старый граф, хозяин дома на Поварской\", \"relation\": \"отец Веры, Николая, Наташи и Петруши\"}, {\"name\": \"Графиня Ростова\", \"role\": \"мать детей Ростова\", \"relation\": \"жена графа Ростова; мать Веры, Николая, Наташи\"}, {\"name\": \"Наташа Ростова\", \"role\": \"тринадцатилетняя девочка, именинница\", \"relation\": \"дочь графа и графини Ростова; влюблена в Бориса\"}, {\"name\": \"Вера Ростова\", \"role\": \"старшая дочь графа Ростова\", \"relation\": \"сестра Наташи и Николая\"}, {\"name\": \"Николай Ростов\", \"role\": \"студент, сын графа Ростова\", \"relation\": \"брат Веры и Наташи; друг Бориса\"}, {\"name\": \"Соня\", \"role\": \"пятнадцатилетняя племянница графа Ростова\", \"relation\": \"племянница графа Ростова; влюблена в Николая\"}, {\"name\": \"Петруша Ростов\", \"role\": \"младший сын графа Ростова\", \"relation\": \"брат Веры, Николая и Наташи\"}, {\"name\": \"Долохов\", \"role\": \"семеновский офицер, игрок\", \"relation\": \"друг Анатоля Курагина; участник пари с Пьером\"}, {\"name\": \"Стивенс\", \"role\": \"англичанин, моряк\", \"relation\": \"противник Долохова в пари\"}, {\"name\": \"Граф Кирилл Владимирович Безухов\", \"role\": \"старый граф, умирающий в Москве\", \"relation\": \"отец Пьера; креститель Бориса\"}, {\"name\": \"Жюли Карагина\", \"role\": \"дочь Марьи Львовны Карагиной\", \"relation\": \"гостья Ростова; собеседница Николая\"}, {\"name\": \"Ma tante\", \"role\": \"старушка, тетушка Анны Павловны\", \"relation\": \"тетушка Анны Павловны\"}, {\"name\": \"Дмитрий Васильевич\", \"role\": \"дворянин, управляющий делами графа Ростова\", \"relation\": \"слуга графа Ростова\"}]",
+   "reasoning": "Need JSON array of 25 characters from text. Fields name, role, relation. Only JSON, no explanations.\n\nWe need extract 25 characters. Likely main: Anna Pavlovna Sherer, Prince Vasily, Prince Anatol Kuragin, Prince Hippolyte, Princess Helen, Princess Lise Bolkonskaya, Prince Andrey Bolkonsky, Pierre Bezukhov, Abbe Morio, Vicomte de Mortemart, Princess Anna Mikhailovna Drubetskaya, Boris, Count Rostov, Countess Rostov, Natalia, Vera, Nikolai, Sonya, Petrusha, Dolokhov, Stevens, etc.\n\nNeed 25. Provide role, relation.\n\nMake JSON array.\n\nEnsure only JSON.\n\nProbably names in Russian? Use as in text.\n\nProvide 25 objects.\n\nLet's list:\n\n1 Anna Pavlovna Sherer - hostess / freilina\n2 Prince Vasily Kuragin - prince, father of Helen etc\n3 Anatol Kuragin - younger son\n4 Hippolyte Kuragin - son\n5 Helen Kuragin - daughter\n6 Lise Bolkonskaya - wife of Andrey\n7 Andrey Bolkonsky - husband of Lise\n8 Pierre Bezukhov - illegitimate son of Count Bezukhov\n9 Abbe Morio - abbé\n10 Vicomte de Mortemart - vicomte\n11 Anna Mikhailovna Drubetskaya - mother of Boris\n12 Boris Drubetsky - son\n13 Count Rostov - father\n14 Countess Rostov - mother\n15 Natalia Rostov - daughter 13 years\n16 Vera Rostov - elder daughter\n17 Nikolai Rostov - son student\n18 Sonya - niece\n19 Petrusha - younger son\n20 Dolokhov - officer\n21 Stevens - Englishman sailor\n22 Count Bezukhov - father of Pierre\n23 Julie Karagina - daughter of Karagina\n24 Ma tante - old lady\n25 Dmitry Vasilyevich - servant managing affairs\n\nRelation field: relation to whom? Probably relation to main? Could be family relation description.\n\nProvide plausible.\n\nEnsure JSON valid.\n\n",
+   "gpu": {
+    "mean_w": 136.8,
+    "peak_w": 137.83,
+    "peak_vram_mib": 11666,
+    "peak_temp_c": 79.88
+   }
+  }
+ ],
+ "document": {
+  "tokens": 28672,
+  "share_of_book_percent": 2.8,
+  "characters": 102539
+ },
+ "gpu_whole_step": {
+  "mean_w": 132.7,
+  "peak_w": 139.81,
+  "peak_vram_mib": 11666,
+  "peak_temp_c": 82.84
+ }
+}

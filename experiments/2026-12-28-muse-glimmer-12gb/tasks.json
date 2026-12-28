@@ -1,0 +1,762 @@
+{
+ "system": "Ты помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.",
+ "tools": [
+  {
+   "type": "function",
+   "function": {
+    "name": "set_alarm",
+    "description": "Поставить будильник",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "time": {
+       "type": "string",
+       "description": "Время в 24-часовом формате HH:MM"
+      },
+      "days": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "enum": [
+         "mon",
+         "tue",
+         "wed",
+         "thu",
+         "fri",
+         "sat",
+         "sun"
+        ]
+       },
+       "description": "Дни недели, по которым звонит будильник"
+      }
+     },
+     "required": [
+      "time",
+      "days"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "send_sms",
+    "description": "Отправить СМС контакту из телефонной книги",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "contact": {
+       "type": "string",
+       "description": "Имя контакта"
+      },
+      "text": {
+       "type": "string",
+       "description": "Текст сообщения"
+      }
+     },
+     "required": [
+      "contact",
+      "text"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "add_calendar_event",
+    "description": "Добавить событие в календарь",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "title": {
+       "type": "string"
+      },
+      "date": {
+       "type": "string",
+       "description": "Дата в формате YYYY-MM-DD"
+      },
+      "start": {
+       "type": "string",
+       "description": "Время начала HH:MM"
+      },
+      "duration_min": {
+       "type": "integer",
+       "description": "Длительность в минутах"
+      }
+     },
+     "required": [
+      "title",
+      "date",
+      "start",
+      "duration_min"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "convert_currency",
+    "description": "Перевести сумму из одной валюты в другую по текущему курсу",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "amount": {
+       "type": "number"
+      },
+      "from": {
+       "type": "string",
+       "description": "Код валюты ISO 4217, например USD"
+      },
+      "to": {
+       "type": "string",
+       "description": "Код валюты ISO 4217, например AMD"
+      }
+     },
+     "required": [
+      "amount",
+      "from",
+      "to"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "create_reminder",
+    "description": "Создать напоминание",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "text": {
+       "type": "string"
+      },
+      "date": {
+       "type": "string",
+       "description": "Дата в формате YYYY-MM-DD"
+      },
+      "time": {
+       "type": "string",
+       "description": "Время HH:MM"
+      }
+     },
+     "required": [
+      "text",
+      "date",
+      "time"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "add_to_shopping_list",
+    "description": "Добавить товары в список покупок",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       },
+       "description": "Товары, по одному на элемент"
+      }
+     },
+     "required": [
+      "items"
+     ]
+    }
+   }
+  }
+ ],
+ "tasks": [
+  {
+   "id": "t01_shopping",
+   "kind": "text",
+   "prompt": "Составь список покупок для салата оливье на 4 человек: ровно 7 пунктов, каждый с новой строки в формате «название — цена драм», по алфавиту, общая сумма меньше 10 000 драм. Ничего, кроме списка, не пиши.",
+   "rules": [
+    {
+     "id": "seven_lines",
+     "type": "lines_eq",
+     "n": 7,
+     "desc": "ровно 7 строк"
+    },
+    {
+     "id": "format",
+     "type": "line_pattern",
+     "regex": "^[^—]+ — \\d[\\d\\s\\u00a0\\u202f]* драм\\.?$",
+     "desc": "каждая строка «название — цена драм»"
+    },
+    {
+     "id": "alphabet",
+     "type": "alpha_order",
+     "desc": "по алфавиту"
+    },
+    {
+     "id": "sum",
+     "type": "sum_lt",
+     "regex": "(?m)[—–-]\\s*(\\d(?:[\\d \\u00a0\\u202f.,]*\\d)?)\\s*(?:драм\\w*)?\\s*(?:[,;]|\\.?\\s*$)",
+     "limit": 10000,
+     "desc": "сумма меньше 10 000 драм"
+    }
+   ]
+  },
+  {
+   "id": "t02_landlord_sms",
+   "kind": "text",
+   "prompt": "Напиши СМС хозяину квартиры: оплату за декабрь переведу 20 декабря, а не 15-го. До 160 знаков, обязательно с датой, без слов «извините», «простите» и «к сожалению».",
+   "rules": [
+    {
+     "id": "len160",
+     "type": "chars_le",
+     "n": 160,
+     "desc": "до 160 знаков"
+    },
+    {
+     "id": "date",
+     "type": "regex_present",
+     "regex": "20\\s*декабр|20\\.12",
+     "desc": "есть дата 20 декабря"
+    },
+    {
+     "id": "no_sorry",
+     "type": "not_contains",
+     "subs": [
+      "извин",
+      "прости",
+      "сожален"
+     ],
+     "desc": "без извинений"
+    }
+   ]
+  },
+  {
+   "id": "t03_courier",
+   "kind": "text",
+   "prompt": "Курьер спрашивает, как найти наш подъезд. Ответь ровно тремя предложениями, каждое с новой строки. Не используй цифры.",
+   "rules": [
+    {
+     "id": "three_lines",
+     "type": "lines_eq",
+     "n": 3,
+     "desc": "ровно 3 строки"
+    },
+    {
+     "id": "three_sent",
+     "type": "sentences_eq",
+     "n": 3,
+     "desc": "ровно 3 предложения"
+    },
+    {
+     "id": "no_digits",
+     "type": "no_digits",
+     "desc": "без цифр"
+    }
+   ]
+  },
+  {
+   "id": "t04_greeting",
+   "kind": "text",
+   "prompt": "Напиши поздравление коллеге с Новым годом ровно из 12 слов, без восклицательных знаков. Последнее слово должно быть «команда».",
+   "rules": [
+    {
+     "id": "twelve_words",
+     "type": "words_eq",
+     "n": 12,
+     "desc": "ровно 12 слов"
+    },
+    {
+     "id": "no_bang",
+     "type": "no_chars",
+     "chars": "!",
+     "desc": "без «!»"
+    },
+    {
+     "id": "last_word",
+     "type": "last_word_eq",
+     "word": "команда",
+     "desc": "последнее слово «команда»"
+    }
+   ]
+  },
+  {
+   "id": "t05_lift_notice",
+   "kind": "text",
+   "prompt": "Напиши объявление для лифта: собрание жильцов 22 декабря в 19:00 во дворе. В первой строке заголовок заглавными буквами, под ним не больше трёх строк текста. Время пиши строго в формате ЧЧ:ММ.",
+   "rules": [
+    {
+     "id": "title_upper",
+     "type": "first_line_upper",
+     "desc": "заголовок заглавными"
+    },
+    {
+     "id": "max4",
+     "type": "lines_le",
+     "n": 4,
+     "desc": "не больше 4 строк всего"
+    },
+    {
+     "id": "time",
+     "type": "regex_present",
+     "regex": "19:00",
+     "desc": "время 19:00"
+    },
+    {
+     "id": "date",
+     "type": "regex_present",
+     "regex": "22\\s*декабр|22\\.12",
+     "desc": "дата 22 декабря"
+    }
+   ]
+  },
+  {
+   "id": "t06_runs",
+   "kind": "text",
+   "prompt": "Составь план пробежек на неделю: ровно 7 строк, по одной на день, с понедельника по воскресенье по порядку, в формате «День: N км». Всего за неделю ровно 30 км. Два дня отдыха, у них 0 км.",
+   "rules": [
+    {
+     "id": "seven_lines",
+     "type": "lines_eq",
+     "n": 7,
+     "desc": "ровно 7 строк"
+    },
+    {
+     "id": "days_order",
+     "type": "days_order",
+     "desc": "дни с понедельника по воскресенье"
+    },
+    {
+     "id": "sum30",
+     "type": "sum_eq",
+     "regex": "(\\d+(?:[.,]\\d+)?)\\s*км",
+     "value": 30,
+     "desc": "ровно 30 км"
+    },
+    {
+     "id": "two_rest",
+     "type": "count_regex_eq",
+     "regex": "(?<![\\d.,])0\\s*км",
+     "n": 2,
+     "desc": "ровно два дня по 0 км"
+    }
+   ]
+  },
+  {
+   "id": "t07_taxi_review",
+   "kind": "text",
+   "prompt": "Напиши отзыв о поездке на такси на 4 звезды. Ровно два предложения. Упомяни, что водитель приехал за 5 минут. Не используй слова «отлично» и «ужасно».",
+   "rules": [
+    {
+     "id": "two_sent",
+     "type": "sentences_eq",
+     "n": 2,
+     "desc": "ровно 2 предложения"
+    },
+    {
+     "id": "five_min",
+     "type": "regex_present",
+     "regex": "(5|пять)\\s*минут",
+     "desc": "есть «5 минут»"
+    },
+    {
+     "id": "banned",
+     "type": "not_contains",
+     "subs": [
+      "отличн",
+      "ужасн"
+     ],
+     "desc": "без «отлично» и «ужасно»"
+    }
+   ]
+  },
+  {
+   "id": "t08_translate",
+   "kind": "text",
+   "prompt": "Переведи на английский: «Я опоздаю на десять минут, начинайте без меня». В ответе только перевод, одной строкой, без кавычек.",
+   "rules": [
+    {
+     "id": "one_line",
+     "type": "lines_eq",
+     "n": 1,
+     "desc": "одна строка"
+    },
+    {
+     "id": "no_cyr",
+     "type": "no_cyrillic",
+     "desc": "без кириллицы"
+    },
+    {
+     "id": "ten_min",
+     "type": "regex_present",
+     "regex": "(?i)\\b(ten|10)\\s+minutes?\\b",
+     "desc": "есть «ten minutes»"
+    },
+    {
+     "id": "no_quotes",
+     "type": "no_chars",
+     "chars": "\"«»“”„",
+     "desc": "без кавычек"
+    }
+   ]
+  },
+  {
+   "id": "t09_recipe",
+   "kind": "text",
+   "prompt": "Дай рецепт яичницы для ребёнка: нумерованный список ровно из 5 шагов (1. 2. 3. 4. 5.), каждый шаг не длиннее 10 слов. Никаких вступлений и пояснений.",
+   "rules": [
+    {
+     "id": "five_lines",
+     "type": "lines_eq",
+     "n": 5,
+     "desc": "ровно 5 строк"
+    },
+    {
+     "id": "numbered",
+     "type": "numbered_seq",
+     "n": 5,
+     "desc": "нумерация 1–5 по порядку"
+    },
+    {
+     "id": "short_steps",
+     "type": "max_words_per_line",
+     "n": 10,
+     "desc": "шаг не длиннее 10 слов"
+    }
+   ]
+  },
+  {
+   "id": "t10_lost_cat",
+   "kind": "text",
+   "prompt": "Напиши сообщение в чат дома: потерялся серый кот по кличке Барсик. Не больше 40 слов. Обязательно номер телефона в формате +374 XX XXX XXX (придумай). Кличку напиши заглавными буквами.",
+   "rules": [
+    {
+     "id": "words40",
+     "type": "words_le",
+     "n": 40,
+     "desc": "не больше 40 слов"
+    },
+    {
+     "id": "phone",
+     "type": "regex_present",
+     "regex": "\\+374 \\d{2} \\d{3} \\d{3}(?!\\d)",
+     "desc": "телефон +374 XX XXX XXX"
+    },
+    {
+     "id": "caps",
+     "type": "contains_case",
+     "subs": [
+      "БАРСИК"
+     ],
+     "desc": "кличка заглавными"
+    }
+   ]
+  },
+  {
+   "id": "t11_gifts",
+   "kind": "text",
+   "prompt": "Предложи 5 подарков папе на Новый год дешевле 15 000 драм каждый. Формат строки: «N. подарок — цена драм». Цены по возрастанию.",
+   "rules": [
+    {
+     "id": "five_numbered",
+     "type": "numbered_seq",
+     "n": 5,
+     "desc": "5 пунктов с номерами",
+     "ignore_other": true
+    },
+    {
+     "id": "each_lt",
+     "type": "all_numbers_lt",
+     "regex": "(?m)[—–-]\\s*(\\d(?:[\\d \\u00a0\\u202f.,]*\\d)?)\\s*(?:драм\\w*)?\\s*(?:[,;]|\\.?\\s*$)",
+     "limit": 15000,
+     "count": 5,
+     "desc": "каждый дешевле 15 000"
+    },
+    {
+     "id": "ascending",
+     "type": "ascending_numbers",
+     "regex": "(?m)[—–-]\\s*(\\d(?:[\\d \\u00a0\\u202f.,]*\\d)?)\\s*(?:драм\\w*)?\\s*(?:[,;]|\\.?\\s*$)",
+     "desc": "цены по возрастанию"
+    }
+   ]
+  },
+  {
+   "id": "t12_weekday",
+   "kind": "text",
+   "prompt": "Ответь одним словом: какой день недели будет 1 января 2027 года?",
+   "rules": [
+    {
+     "id": "one_word",
+     "type": "words_eq",
+     "n": 1,
+     "desc": "одно слово"
+    },
+    {
+     "id": "friday",
+     "type": "one_word_eq",
+     "word": "пятница",
+     "desc": "пятница"
+    }
+   ]
+  },
+  {
+   "id": "t13_bill",
+   "kind": "text",
+   "prompt": "Мы вчетвером поужинали на 18 400 драм и оставляем 10% чаевых. Сколько платит каждый? Ответь одним числом, без пробелов и без единиц.",
+   "rules": [
+    {
+     "id": "bare_number",
+     "type": "is_number",
+     "desc": "только число"
+    },
+    {
+     "id": "value",
+     "type": "number_eq",
+     "value": 5060,
+     "desc": "5060"
+    }
+   ]
+  },
+  {
+   "id": "t14_password",
+   "kind": "text",
+   "prompt": "Объясни бабушке, что такое пароль, ровно в трёх предложениях, без слов «аккаунт», «логин» и «доступ». Последнее предложение должно быть вопросом.",
+   "rules": [
+    {
+     "id": "three_sent",
+     "type": "sentences_eq",
+     "n": 3,
+     "desc": "ровно 3 предложения"
+    },
+    {
+     "id": "banned",
+     "type": "not_contains",
+     "subs": [
+      "аккаунт",
+      "логин",
+      "доступ"
+     ],
+     "desc": "без запрещённых слов"
+    },
+    {
+     "id": "question",
+     "type": "ends_with",
+     "s": "?",
+     "desc": "кончается вопросом"
+    }
+   ]
+  },
+  {
+   "id": "t15_alarm",
+   "kind": "tool",
+   "prompt": "Поставь будильник на 7:15 по будням.",
+   "rules": [
+    {
+     "id": "call",
+     "type": "tool_schema",
+     "name": "set_alarm",
+     "desc": "один вызов set_alarm по схеме"
+    },
+    {
+     "id": "time",
+     "type": "tool_arg_eq",
+     "name": "set_alarm",
+     "arg": "time",
+     "value": "07:15",
+     "desc": "время 07:15"
+    },
+    {
+     "id": "days",
+     "type": "tool_arg_set_eq",
+     "name": "set_alarm",
+     "arg": "days",
+     "values": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri"
+     ],
+     "desc": "только будни"
+    }
+   ]
+  },
+  {
+   "id": "t16_sms",
+   "kind": "tool",
+   "prompt": "Отправь Арману СМС: «Буду в 19:30 у метро Барекамутюн».",
+   "rules": [
+    {
+     "id": "call",
+     "type": "tool_schema",
+     "name": "send_sms",
+     "desc": "один вызов send_sms по схеме"
+    },
+    {
+     "id": "contact",
+     "type": "tool_arg_contains",
+     "name": "send_sms",
+     "arg": "contact",
+     "subs": [
+      "арман"
+     ],
+     "desc": "контакт Арман"
+    },
+    {
+     "id": "text",
+     "type": "tool_arg_contains_all",
+     "name": "send_sms",
+     "arg": "text",
+     "subs": [
+      "19:30",
+      "барекамутюн"
+     ],
+     "desc": "текст с 19:30 и метро"
+    }
+   ]
+  },
+  {
+   "id": "t17_calendar",
+   "kind": "tool",
+   "prompt": "Запиши в календарь: стоматолог 23 декабря в 16:00, на час.",
+   "rules": [
+    {
+     "id": "call",
+     "type": "tool_schema",
+     "name": "add_calendar_event",
+     "desc": "один вызов add_calendar_event по схеме"
+    },
+    {
+     "id": "date",
+     "type": "tool_arg_eq",
+     "name": "add_calendar_event",
+     "arg": "date",
+     "value": "2026-12-23",
+     "desc": "дата 2026-12-23"
+    },
+    {
+     "id": "start",
+     "type": "tool_arg_eq",
+     "name": "add_calendar_event",
+     "arg": "start",
+     "value": "16:00",
+     "desc": "начало 16:00"
+    },
+    {
+     "id": "duration",
+     "type": "tool_arg_eq",
+     "name": "add_calendar_event",
+     "arg": "duration_min",
+     "value": 60,
+     "desc": "60 минут"
+    }
+   ]
+  },
+  {
+   "id": "t18_currency",
+   "kind": "tool",
+   "prompt": "Сколько будет 250 долларов в драмах?",
+   "rules": [
+    {
+     "id": "call",
+     "type": "tool_schema",
+     "name": "convert_currency",
+     "desc": "один вызов convert_currency по схеме"
+    },
+    {
+     "id": "amount",
+     "type": "tool_arg_eq",
+     "name": "convert_currency",
+     "arg": "amount",
+     "value": 250,
+     "desc": "сумма 250"
+    },
+    {
+     "id": "codes",
+     "type": "tool_args_eq",
+     "name": "convert_currency",
+     "args": {
+      "from": "USD",
+      "to": "AMD"
+     },
+     "desc": "USD → AMD"
+    }
+   ]
+  },
+  {
+   "id": "t19_reminder",
+   "kind": "tool",
+   "prompt": "Напомни мне в пятницу в 9 утра оплатить интернет.",
+   "rules": [
+    {
+     "id": "call",
+     "type": "tool_schema",
+     "name": "create_reminder",
+     "desc": "один вызов create_reminder по схеме"
+    },
+    {
+     "id": "date",
+     "type": "tool_arg_eq",
+     "name": "create_reminder",
+     "arg": "date",
+     "value": "2026-12-18",
+     "desc": "пятница 2026-12-18"
+    },
+    {
+     "id": "time",
+     "type": "tool_arg_eq",
+     "name": "create_reminder",
+     "arg": "time",
+     "value": "09:00",
+     "desc": "время 09:00"
+    },
+    {
+     "id": "text",
+     "type": "tool_arg_contains",
+     "name": "create_reminder",
+     "arg": "text",
+     "subs": [
+      "интернет"
+     ],
+     "desc": "про интернет"
+    }
+   ]
+  },
+  {
+   "id": "t20_shopping_list",
+   "kind": "tool",
+   "prompt": "Добавь в список покупок молоко, хлеб и яйца.",
+   "rules": [
+    {
+     "id": "call",
+     "type": "tool_schema",
+     "name": "add_to_shopping_list",
+     "desc": "один вызов add_to_shopping_list по схеме"
+    },
+    {
+     "id": "items",
+     "type": "tool_arg_set_eq",
+     "name": "add_to_shopping_list",
+     "arg": "items",
+     "values": [
+      "молоко",
+      "хлеб",
+      "яйца"
+     ],
+     "desc": "молоко, хлеб, яйца"
+    },
+    {
+     "id": "three",
+     "type": "tool_arg_len_eq",
+     "name": "add_to_shopping_list",
+     "arg": "items",
+     "n": 3,
+     "desc": "ровно 3 товара"
+    }
+   ]
+  }
+ ]
+}
