@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Which fix keeps English and Chinese words out of the Russian of Qwen4-35B-A3B?"
+authors:
+  - name: "AGmind"
+    website: "https://agmind.ai/"
+date-released: 2026-12-30
+url: "https://agmind.ai/reports/qwen4-35b-a3b-language-mixing-russian-fix/"
+repository: "https://github.com/botAGI/agmind-lab/tree/main/experiments/2026-12-29-qwen4-russian-fixes"
+license: CC-BY-4.0

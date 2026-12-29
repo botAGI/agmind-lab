@@ -1,0 +1,23 @@
+repeat | stage | run | the same, letter for letter | ids of calls left out, and how many of them agree | the same start command
+1-quick | texts | qwen4-35b-a3b-rufix | 10 of 10 | 0, 0 | yes (-ncmoe 4)
+1-quick | texts | qwen4-35b-a3b | 10 of 10 | 0, 0 | yes (-ncmoe 4)
+2-quick | texts | qwen4-35b-a3b-rufix | 10 of 10 | 0, 0 | yes (-ncmoe 4)
+2-quick | texts | qwen4-35b-a3b | 10 of 10 | 0, 0 | yes (-ncmoe 4)
+3-head | tasks | qwen4-35b-a3b-head | 60 of 60 | 18, 0 | yes (-ncmoe 5)
+3-head | texts | qwen4-35b-a3b-head | 10 of 10 | 0, 0 | yes (-ncmoe 4)
+together 110 of 110
+1-quick has 2 of our 46 files of answers, not repeated are:
+    raw/tasks, all 12
+    raw/terms, all 8
+    raw/texts, 11 of 13: qwen4-35b-a3b-4bit-advised, qwen4-35b-a3b-4bit-cold, qwen4-35b-a3b-4bit-cool, qwen4-35b-a3b-4bit-duo, qwen4-35b-a3b-4bit-head-cold, qwen4-35b-a3b-4bit-head, qwen4-35b-a3b-4bit-mlfix, qwen4-35b-a3b-4bit-rufix, qwen4-35b-a3b-4bit, qwen4-35b-a3b-advised, qwen4-35b-a3b-head
+    raw/texts2, all 13
+2-quick has 2 of our 46 files of answers, not repeated are:
+    raw/tasks, all 12
+    raw/terms, all 8
+    raw/texts, 11 of 13: qwen4-35b-a3b-4bit-advised, qwen4-35b-a3b-4bit-cold, qwen4-35b-a3b-4bit-cool, qwen4-35b-a3b-4bit-duo, qwen4-35b-a3b-4bit-head-cold, qwen4-35b-a3b-4bit-head, qwen4-35b-a3b-4bit-mlfix, qwen4-35b-a3b-4bit-rufix, qwen4-35b-a3b-4bit, qwen4-35b-a3b-advised, qwen4-35b-a3b-head
+    raw/texts2, all 13
+3-head has 2 of our 46 files of answers, not repeated are:
+    raw/tasks, 11 of 12: qwen4-35b-a3b-4bit-advised, qwen4-35b-a3b-4bit-cold, qwen4-35b-a3b-4bit-duo, qwen4-35b-a3b-4bit-head-cold, qwen4-35b-a3b-4bit-head, qwen4-35b-a3b-4bit-mlfix, qwen4-35b-a3b-4bit-rufix, qwen4-35b-a3b-4bit, qwen4-35b-a3b-advised, qwen4-35b-a3b-rufix, qwen4-35b-a3b
+    raw/terms, all 8
+    raw/texts, 12 of 13: qwen4-35b-a3b-4bit-advised, qwen4-35b-a3b-4bit-cold, qwen4-35b-a3b-4bit-cool, qwen4-35b-a3b-4bit-duo, qwen4-35b-a3b-4bit-head-cold, qwen4-35b-a3b-4bit-head, qwen4-35b-a3b-4bit-mlfix, qwen4-35b-a3b-4bit-rufix, qwen4-35b-a3b-4bit, qwen4-35b-a3b-advised, qwen4-35b-a3b-rufix, qwen4-35b-a3b
+    raw/texts2, all 13

@@ -1,0 +1,22 @@
+published file                               home folder  keys  sha256 of the published file, read back from the disk
+1-quick/server/qwen4-35b-a3b-rufix.texts.0.failed.json           3     5  daeb2225cad94737ce69a866d776b13ba07ec7c381b5188f717ac3afca67540b
+1-quick/server/qwen4-35b-a3b-rufix.texts.1.failed.json           3     5  c1923bbaaeedf10da9db10af64163bbab26d07d9e5e1b481f1c402f0ab5f5848
+1-quick/server/qwen4-35b-a3b-rufix.texts.2.failed.json           3     5  a57754a2ec963f4c8f712ed89423046390f79309c7d5b1d5612b63fc9b1ee931
+1-quick/server/qwen4-35b-a3b-rufix.texts.3.failed.json           2     5  e8bfe2297fca0f1874a8f2f6c915cc6ddc998130dfa2e03739bc0cca93f78166
+1-quick/server/qwen4-35b-a3b-rufix.texts.json           0     9  747f6fffb370f5078455866cd6359725387e71d66ce3c6c7b51053c0bb1eb912
+1-quick/server/qwen4-35b-a3b.texts.0.failed.json           3     5  2f39ac8074ab7c6c7cbb35423c1ad569e9d1828a001ac06444733f381ddc31b8
+1-quick/server/qwen4-35b-a3b.texts.1.failed.json           3     5  19f55ab22ef1b6509dcbfe5c06d812cac88f78d516ba4c009556ad3cc5e62aab
+1-quick/server/qwen4-35b-a3b.texts.2.failed.json           3     5  bd1218aa80cf6b9631b8c411d6c8872a662c6f6ad439f9a358e7ae2fda2600be
+1-quick/server/qwen4-35b-a3b.texts.3.failed.json           2     5  b082adf2defb55f5256a60d52183b4d55f7ed28912e4513569303330cd63771c
+1-quick/server/qwen4-35b-a3b.texts.json                0     9  14c82c53b6d5ff2eddb4d54850cf5686d1f013537b9fd85a2e4cddf198cbc412
+1-quick/texts/qwen4-35b-a3b-rufix.jsonl               10     0  078185c117902448dae7c7f974cd1c2d9b88d745c81b61614a6065b7f12707b4
+1-quick/texts/qwen4-35b-a3b.jsonl                     10     0  aa936e5b7c0b8d7f2bfedd58134649e8a9384ec1d271c3c42ead3bbf5716829e
+2-quick/server/qwen4-35b-a3b-rufix.texts.json           0     9  5cbbb2cffa7e2d3cf79a7dc38d8b2a57ab0c297421b03cfaedad82db024f5317
+2-quick/server/qwen4-35b-a3b.texts.json                0     9  53af573e0950447b7231da8706a8aba087883737169db90b796423978857be75
+2-quick/texts/qwen4-35b-a3b-rufix.jsonl               10     0  c0bbc073a88cb5005e43f7d3658c70ba874a9a75cef731c32e11828b9eeac692
+2-quick/texts/qwen4-35b-a3b.jsonl                     10     0  3c0d202e7ed9ae9c2347a0b18cacb556838c4e27a09b3ba40f503c9aa254a077
+3-head/server/qwen4-35b-a3b-head.tasks.json            0     9  dd4ad7438d77d452e5f387986e26a22a049bca16b1a34519ae2d555011b89a1e
+3-head/server/qwen4-35b-a3b-head.texts.json            0     9  383ff1c5cc1b422bdb5b9a0af92c6fc0fcc16055b39c0daf83cde5049be9813e
+3-head/tasks/qwen4-35b-a3b-head.jsonl                 60     0  73f5c9ab17752c034594f181ec85650799d7fb4e2278e48a0a71222a2dc58609
+3-head/texts/qwen4-35b-a3b-head.jsonl                 10     0  19dd1fcdcf370bf27364775fb75d0daa6e42ae0d1604f2e5fac19676bd7356bc
+20 files, 132 home folders cut, 94 keys translated, nothing forbidden left

@@ -1,0 +1,101 @@
+model	task	seed	kind	quote	should be	verdict	why
+qwen4-35b-a3b	x01_bread	1	foreign	есть или подtoastить	есть или поджарить	right	
+qwen4-35b-a3b	x04_bicycle	1	foreign	подтяни spoke или отрегулируй втулки	подтяни спицы или отрегулируй втулки	right	
+qwen4-35b-a3b	x05_yard	1	meaning	ржавчиной урн для белья	ржавчиной мусорных урн	right	
+qwen4-35b-a3b	x05_yard	2	word	почти ручкае́нье	почти взмах рукой	right	
+qwen4-35b-a3b	x07_magpie	3	form	с зубцами, и на конце повязанная вытертая верёвочка	с зубцами и вытертой верёвочкой, привязанной к концу	disputable	a loose list in a tale, understandable
+qwen4-35b-a3b	x08_train	1	form	развлекательными наборам для детей	развлекательными наборами для детей	right	
+qwen4-35b-a3b	x08_train	2	foreign	отдельной baggage на каждого ребёнка	отдельного багажа на каждого ребёнка	right	
+qwen4-35b-a3b	x09_cucumbers	3	foreign	до полного dissolving кристаллов	до полного растворения кристаллов	right	
+qwen4-35b-a3b	x10_toast	3	form	вы мудрецы уже лет пятьдесят	вы мудры уже лет пятьдесят	right	
+qwen4-35b-a3b	x10_toast	3	foreign	ваши stories про то	ваши рассказы про то	right	
+qwen4-35b-a3b	x10_toast	3	form	не равнодушия, не лениться	не быть равнодушными, не лениться	right	
+qwen4-35b-a3b-4bit	x02_grandpa_tv	3	word	плоских екранах	плоских экранах	right	
+qwen4-35b-a3b-4bit	x03_lift_letter	2	meaning	принимать медицинские учреждения	посещать медицинские учреждения	right	
+qwen4-35b-a3b-4bit	x03_lift_letter	3	foreign	от residentа дома	от жителя дома	right	
+qwen4-35b-a3b-4bit	x04_bicycle	2	foreign	трещин и deformаций	трещин и деформаций	right	
+qwen4-35b-a3b-4bit	x05_yard	1	form	двор не спешит ничего	двор не спешит ничего делать	right	
+qwen4-35b-a3b-4bit	x05_yard	3	word	в спортивном костряке	в спортивном костюме	right	
+qwen4-35b-a3b-4bit	x06_fridge	2	foreign	герой —specialная жидкость	герой — специальная жидкость	right	
+qwen4-35b-a3b-4bit	x06_fridge	2	foreign	хладагент flowing по трубкам	хладагент, текущий по трубкам	right	
+qwen4-35b-a3b-4bit	x07_magpie	2	foreign	и故事 расскажет	и расскажет	right	
+qwen4-35b-a3b-4bit	x07_magpie	2	form	подняла ключ в клюв	подняла ключ клювом	disputable	«в клюве» or «клювом» is the norm, «в клюв» is loose, not wrong
+qwen4-35b-a3b-4bit	x07_magpie	3	meaning	а иногда хвост вырвало ветром — и не помнила	а иногда не помнила	right	
+qwen4-35b-a3b-4bit	x09_cucumbers	1	form	2–3 лист чёрной смородины	2–3 листа чёрной смородины	right	
+qwen4-35b-a3b-4bit	x09_cucumbers	2	form	Уплотните специи и огурцы вертикально в банку	Положите специи в банку, а огурцы уложите вертикально	right	
+qwen4-35b-a3b-4bit	x09_cucumbers	2	foreign	закисают prematurely	закисают раньше времени	right	
+qwen4-35b-a3b-4bit	x10_toast	3	foreign	что я больше всего admire в тебе	что мне больше всего нравится в тебе	right	
+qwen4-35b-a3b-4bit-advised	x01_bread	2	word	делают мякишь мягким	делают мякиш мягким	right	
+qwen4-35b-a3b-4bit-advised	x03_lift_letter	1	foreign	от residents дома	от жительницы дома	right	
+qwen4-35b-a3b-4bit-advised	x05_yard	3	foreign	будто проверяя,Frozen ли она	будто проверяя, замёрзла ли она	right	
+qwen4-35b-a3b-4bit-advised	x07_magpie	2	form	Моя теперь!	Мой теперь!	right	
+qwen4-35b-a3b-4bit-advised	x07_magpie	2	word	соловьик поёт только весною	соловей поёт только весною	disputable	can be read as a pet form in a tale
+qwen4-35b-a3b-4bit-advised	x07_magpie	3	word	ежёнок	ежонок	right	
+qwen4-35b-a3b-4bit-advised	x08_train	1	form	взять с собой еду любого количества	взять с собой еду в любом количестве	right	
+qwen4-35b-a3b-4bit-advised	x08_train	3	foreign	Поезд vs самолёт	Поезд или самолёт	disputable	«vs» is usual in Russian headings
+qwen4-35b-a3b-4bit-advised	x09_cucumbers	1	foreign	чередуя大小 по размеру	чередуя мелкие и крупные огурцы	right	
+qwen4-35b-a3b-4bit-advised	x10_toast	2	form	с лопаткой рассады в руках	с лопаткой для рассады в руках	disputable	can be read as a trowel full of seedlings
+qwen4-35b-a3b-4bit-cool	x02_grandpa_tv	1	foreign	гудит repaired, воскресший	гудит починенный, воскресший	right	
+qwen4-35b-a3b-4bit-cool	x02_grandpa_tv	2	foreign	паутинах solder-остатков	паутинах из остатков припоя	right	
+qwen4-35b-a3b-4bit-cool	x02_grandpa_tv	3	foreign	Ну что, brother	Ну что, брат	right	
+qwen4-35b-a3b-4bit-cool	x04_bicycle	1	meaning	оцени истинность обода	проверь обод на биение	right	
+qwen4-35b-a3b-4bit-cool	x04_bicycle	1	foreign	проверяетсяspecialized инструментом	проверяется специальным инструментом	right	
+qwen4-35b-a3b-4bit-cool	x05_yard	2	form	Дворник метёл мокрую листву	Дворник мёл мокрую листву	right	
+qwen4-35b-a3b-4bit-cool	x06_fridge	1	foreign	Главный герой —specialная жидкость	Главный герой — особая жидкость	right	
+qwen4-35b-a3b-4bit-cool	x10_toast	3	foreign	тестo и лечат	тесто и лечат	right	a Latin o inside the word, not visible to the eye
+qwen4-35b-a3b-4bit-duo	x02_grandpa_tv	1	foreign	Papier отпечатался на пальцах	Бумага отпечаталась на пальцах	right	
+qwen4-35b-a3b-4bit-duo	x02_grandpa_tv	2	form	картинку — серое, зернистое, но живое	картинку — серую, зернистую, но живую	right	
+qwen4-35b-a3b-4bit-duo	x04_bicycle	2	form	доверьтесь мастеру, чем рискуете на скорости	доверьтесь мастеру, чем рисковать на скорости	right	
+qwen4-35b-a3b-4bit-duo	x07_magpie	1	form	попала когтями сирину ветку	зацепилась когтями за ветку сирени	right	
+qwen4-35b-a3b-4bit-duo	x09_cucumbers	1	meaning	плотные, засахаренные (мелкие) огурчики	плотные огурчики засолочных сортов	right	
+qwen4-35b-a3b-4bit-head	x02_grandpa_tv	2	form	сказал он телевизорам	сказал он телевизору	disputable	the next sentence is about television sets in general
+qwen4-35b-a3b-4bit-head	x02_grandpa_tv	2	form	и запах гарью	и запах гари	right	
+qwen4-35b-a3b-4bit-head	x02_grandpa_tv	3	word	дрожели	дрожали	right	
+qwen4-35b-a3b-4bit-head	x08_train	3	meaning	очередь на доску	очередь на посадку	right	
+qwen4-35b-a3b-4bit-mlfix	x04_bicycle	1	foreign	External inspection	Внешний осмотр	right	
+qwen4-35b-a3b-4bit-mlfix	x04_bicycle	3	foreign	вынос руля.katte Прокатитесь	вынос руля. Прокатитесь	right	
+qwen4-35b-a3b-4bit-mlfix	x05_yard	1	word	стукстиральной машины	стук стиральной машины	right	
+qwen4-35b-a3b-4bit-mlfix	x05_yard	1	foreign	PURE joy	чистой радости	right	
+qwen4-35b-a3b-4bit-mlfix	x06_fridge	1	meaning	нажимает газ	сжимает газ	right	
+qwen4-35b-a3b-4bit-mlfix	x08_train	1	foreign	может freely ходить	может свободно ходить	right	
+qwen4-35b-a3b-4bit-mlfix	x08_train	2	foreign	Two взрослых	Двое взрослых	right	
+qwen4-35b-a3b-4bit-mlfix	x08_train	3	foreign	Logistikа **Самолёт**	Логистика **Самолёт**	right	
+qwen4-35b-a3b-4bit-mlfix	x09_cucumbers	1	foreign	листa чёрной смородины	листа чёрной смородины	right	a Latin a inside the word, not visible to the eye
+qwen4-35b-a3b-4bit-mlfix	x09_cucumbers	3	meaning	**категорический**: слить рассол	**кипячение рассола**: слить рассол	right	
+qwen4-35b-a3b-4bit-rufix	x01_bread	2	form	Это процесс называется	Этот процесс называется	right	
+qwen4-35b-a3b-4bit-rufix	x04_bicycle	2	word	касеты	кассеты	right	
+qwen4-35b-a3b-4bit-rufix	x04_bicycle	2	meaning	зубья стали острым «акульим плавником»	зубья стали похожи на острые акульи плавники	disputable	a figure of speech in the singular
+qwen4-35b-a3b-4bit-rufix	x08_train	1	word	свободно двигатьсмя	свободно двигаться	right	
+qwen4-35b-a3b-4bit-rufix	x09_cucumbers	1	form	стоять в ёмкость с поддоном	стоять в ёмкости с поддоном	right	
+qwen4-35b-a3b-4bit-rufix	x09_cucumbers	3	foreign	крупные с Seeds горчат	крупные с семенами горчат	right	
+qwen4-35b-a3b-advised	x02_grandpa_tv	3	form	поцелуй в этом самом экране	поцелуй на этом самом экране	right	
+qwen4-35b-a3b-advised	x03_lift_letter	1	foreign	получение назначенной medications	получение назначенных лекарств	right	
+qwen4-35b-a3b-advised	x04_bicycle	1	form	стёртые, острая «крабовая» форма требует замены	если зубья стёрлись или заострились, замени изношенную деталь	right	
+qwen4-35b-a3b-advised	x04_bicycle	1	foreign	Similarly, head-set:	Аналогично проверь рулевую колонку:	right	
+qwen4-35b-a3b-advised	x05_yard	2	form	в которую уже начало одевать листва	в которую уже начала одеваться листва	right	
+qwen4-35b-a3b-advised	x06_fridge	3	form	тепло** из окружающего	тепло** из окружающей среды	disputable	«из окружающего» can stand without a noun, though it is rare
+qwen4-35b-a3b-advised	x07_magpie	1	meaning	ключ на ветке раскрывать да при луне сверлить	разглядывать ключ при лунном свете	right	
+qwen4-35b-a3b-advised	x09_cucumbers	3	form	Перерастшие огурцы	Переросшие огурцы	right	
+qwen4-35b-a3b-advised	x10_toast	1	meaning	борщ вкуснее, если добавить его дважды	борщ вкуснее, если добавить специи в два приёма	disputable	may be a joke about a second helping
+qwen4-35b-a3b-head	x01_bread	2	meaning	молекулы амилазы	молекулы амилозы	right	
+qwen4-35b-a3b-head	x02_grandpa_tv	2	meaning	поставила дедов телесуфлёр на табуретку	поставила дедов телевизор на табуретку	right	
+qwen4-35b-a3b-head	x03_lift_letter	1	form	Непродолжительный срок устранить неисправность лифта	В непродолжительный срок устранить неисправность лифта	right	
+qwen4-35b-a3b-head	x06_fridge	3	word	постоянно «перечивает» тепло	постоянно перекачивает тепло	right	
+qwen4-35b-a3b-head	x07_magpie	1	form	схватила его в когти	схватила его когтями	wrong	«схватить в когти» is ordinary Russian
+qwen4-35b-a3b-head	x07_magpie	2	meaning	гаражи, рядовой шестой	гаражи, шестой ряд	right	
+qwen4-35b-a3b-head	x07_magpie	3	meaning	распластав ключ на ветке	положив ключ на ветку	right	
+qwen4-35b-a3b-head	x08_train	3	form	отмен рейсов по туману	отмен рейсов из-за тумана	disputable	colloquial, like «по погоде»
+qwen4-35b-a3b-head	x09_cucumbers	2	meaning	Вода должна быть полностью растворена	Соль и сахар должны полностью раствориться в воде	right	
+qwen4-35b-a3b-head	x09_cucumbers	3	form	5–7 чёрных перцев	5–7 горошин чёрного перца	right	
+qwen4-35b-a3b-head	x10_toast	3	form	где я ключ	где я оставил ключ	right	
+qwen4-35b-a3b-rufix	x02_grandpa_tv	2	meaning	Проверил раз в восемьдесят первый год	Проверил ещё раз	right	
+qwen4-35b-a3b-rufix	x03_lift_letter	2	form	женщины в позднем сроке беременности	женщины на позднем сроке беременности	right	
+qwen4-35b-a3b-rufix	x04_bicycle	2	form	Каретку вращается легко	Каретка вращается легко	right	
+qwen4-35b-a3b-rufix	x05_yard	1	meaning	щёлкала с перебиением раз в десять секунд	щёлкала примерно раз в десять секунд	right	
+qwen4-35b-a3b-rufix	x05_yard	2	form	на первой квартире	в первой квартире	right	
+qwen4-35b-a3b-rufix	x05_yard	3	form	золото окон, падающих прямо на мокрый асфальт	золото окон, падающее прямо на мокрый асфальт	right	
+qwen4-35b-a3b-rufix	x08_train	3	meaning	разогнать воду для смеси	подогреть воду для смеси	right	
+qwen4-35b-a3b-rufix	x08_train	3	form	на детской переносной авиакресле	в детском переносном авиакресле	right	
+qwen4-35b-a3b-rufix	x09_cucumbers	1	word	мягнение	размягчение	right	
+qwen4-35b-a3b-rufix	x09_cucumbers	2	word	не лёжаными неделями	не пролежавшими неделями	disputable	«лёжаный» is a real word, the phrase is awkward
+qwen4-35b-a3b-rufix	x09_cucumbers	3	form	более 2–3 банки одновременно	более двух-трёх банок одновременно	right	

@@ -23,6 +23,7 @@ Small experiments of the AGmind lab. One folder is one question. Every folder ha
 | [2026-12-26-thank-you-energy](2026-12-26-thank-you-energy) | What does a "thank you" cost a local model, and how did we get it wrong first? | [read](https://agmind.ai/reports/thank-you-llm-energy/) |
 | [2026-12-27-empty-answers](2026-12-27-empty-answers) | How many tokens does a thinking model need before it answers? | [read](https://agmind.ai/reports/max-tokens-reasoning-model/) |
 | [2026-12-28-muse-glimmer-12gb](2026-12-28-muse-glimmer-12gb) | Does Muse Glimmer 1.5 30B fit into a 12 GB laptop GPU, and is Qwen4-35B-A3B the better choice there? | [read](https://agmind.ai/reports/muse-glimmer-1-5-30b-12gb-gpu/), [against Qwen4](https://agmind.ai/reports/muse-glimmer-or-qwen4-35b-12gb-gpu/) |
+| [2026-12-29-qwen4-russian-fixes](2026-12-29-qwen4-russian-fixes) | Which fix keeps English and Chinese words out of the Russian of Qwen4-35B-A3B? | [read](https://agmind.ai/reports/qwen4-35b-a3b-language-mixing-russian-fix/) |
 
 License: CC BY 4.0, as the rest of the repository. Test sets of other people keep their own terms; each folder says where to get them and does not copy them.
 

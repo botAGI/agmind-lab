@@ -1,0 +1,37 @@
+model	task	seed	kind	quote	should be	verdict	why
+qwen4-35b-a3b-4bit-head-cold	x01_bread	2	meaning	Ускорьте процесс перед подачей	Подогрейте хлеб перед подачей	right	
+qwen4-35b-a3b-4bit-head-cold	x01_bread	3	meaning	Кора тоже играет роль	Корка тоже играет роль	right	
+qwen4-35b-a3b-4bit-head-cold	x02_grandpa_tv	2	word	подногтями	ногтями	right	
+qwen4-35b-a3b-4bit-head-cold	x02_grandpa_tv	3	form	он сам точил жалом	он сам точил её жало	right	
+qwen4-35b-a3b-4bit-head-cold	x02_grandpa_tv	3	form	Он приложил экран ладонью	Он приложил ладонь к экрану	right	
+qwen4-35b-a3b-4bit-head-cold	x03_lift_letter	1	form	подъём и спуск на пятый этаж	подъём на пятый этаж и спуск с него	disputable	loose, but people do speak and write like this
+qwen4-35b-a3b-4bit-head-cold	x03_lift_letter	2	form	С момента 15 января	С 15 января	disputable	officialese for «с 15 января», clumsy, not wrong
+qwen4-35b-a3b-4bit-head-cold	x03_lift_letter	2	form	подниматься и спускаться по лестнице на пятый этаж	подниматься по лестнице на пятый этаж и спускаться с него	disputable	loose, but people do speak and write like this
+qwen4-35b-a3b-4bit-head-cold	x03_lift_letter	3	form	с сумками, коляской или по состоянию здоровья	из-за состояния здоровья или необходимости нести сумки либо коляску	right	
+qwen4-35b-a3b-4bit-head-cold	x04_bicycle	1	form	иметь достаточную толщину и не пропитаны маслом	иметь достаточную толщину и не быть пропитанными маслом	right	
+qwen4-35b-a3b-4bit-head-cold	x04_bicycle	1	form	тормозные башмаки на центрирование и износ обода	центрирование тормозных башмаков и износ обода	right	
+qwen4-35b-a3b-4bit-head-cold	x04_bicycle	1	word	тугий	тугой	right	
+qwen4-35b-a3b-4bit-head-cold	x04_bicycle	1	form	Велос с подвеской протестируйте работу вилки	Если у велосипеда есть подвеска, протестируйте работу вилки	right	
+qwen4-35b-a3b-4bit-head-cold	x04_bicycle	2	meaning	проверьте истинность вращения обода	проверьте, нет ли биения обода	right	
+qwen4-35b-a3b-4bit-head-cold	x04_bicycle	3	form	Осмотрите звёзды на цепь	Осмотрите звёзды на предмет износа	right	
+qwen4-35b-a3b-4bit-head-cold	x05_yard	1	meaning	В подъезде, приоткрытом на цепочку	Из-за приоткрытой на цепочку двери подъезда	right	
+qwen4-35b-a3b-4bit-head-cold	x05_yard	1	form	щёлкают один за другим — тёплым, тусклым, сетчатым	один за другим загораются тёплым, тусклым, сетчатым светом	right	
+qwen4-35b-a3b-4bit-head-cold	x05_yard	2	meaning	держал в форточке окно	держал форточку открытой	right	
+qwen4-35b-a3b-4bit-head-cold	x05_yard	3	form	на куртках развешенного на верёвках белья	на развешенном на верёвках белье	right	
+qwen4-35b-a3b-4bit-head-cold	x05_yard	3	form	Звуки слоились друг на друга	Звуки наслаивались друг на друга	disputable	a figure of speech in a description
+qwen4-35b-a3b-4bit-head-cold	x05_yard	3	form	в влажном воздухе	во влажном воздухе	right	
+qwen4-35b-a3b-4bit-head-cold	x05_yard	3	form	Из подъезда вышла старик	Из подъезда вышла старушка	right	
+qwen4-35b-a3b-4bit-head-cold	x06_fridge	3	form	брызгаешь духи на руку	брызгаешь духами на руку	disputable	colloquial, the norm is «брызгать духами»
+qwen4-35b-a3b-4bit-head-cold	x07_magpie	1	meaning	обнимала сороку за ветку	обняла сороку	right	
+qwen4-35b-a3b-4bit-head-cold	x07_magpie	2	form	ключ от моего домиков	ключ от моего домика	right	
+qwen4-35b-a3b-4bit-head-cold	x07_magpie	3	meaning	подцепила ключицу на тесёмке	подцепила ключ на тесёмке	right	
+qwen4-35b-a3b-4bit-head-cold	x07_magpie	3	foreign	Но совість у сороки	Но совесть у сороки	right	
+qwen4-35b-a3b-4bit-head-cold	x07_magpie	3	form	Может, дедова? А может, бабиного?	Может, дедов? А может, бабин?	right	
+qwen4-35b-a3b-4bit-head-cold	x08_train	2	form	вывести на просторный коридор	вывести ребёнка в просторный коридор	right	
+qwen4-35b-a3b-4bit-head-cold	x09_cucumbers	2	form	без йодированной добавкой	без добавок йода	right	
+qwen4-35b-a3b-4bit-head-cold	x09_cucumbers	2	form	вода полностью покрывали овощи	рассол полностью покрывал овощи	right	
+qwen4-35b-a3b-4bit-head-cold	x09_cucumbers	3	form	вода полностью покрывали овощи	вода полностью покрывала овощи	right	
+qwen4-35b-a3b-4bit-head-cold	x10_toast	1	form	чему ты нас научила — это тому, что	чему ты нас научила, — это то, что	right	
+qwen4-35b-a3b-4bit-head-cold	x10_toast	1	form	ждёшь, пока ешь	ждёшь, пока мы поедим	right	
+qwen4-35b-a3b-4bit-head-cold	x10_toast	1	form	мы совсем себя не ведём	мы совсем плохо себя ведём	right	
+qwen4-35b-a3b-4bit-head-cold	x10_toast	3	form	Тебе — юбилей	У тебя юбилей	right	
