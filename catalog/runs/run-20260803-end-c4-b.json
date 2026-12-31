@@ -26,5 +26,5 @@
     "power_not_measured",
     "ambient_not_instrumented"
   ],
-  "notes": "Node-b quiesced. Die steady ~78.0 C (median, last 30 min), max 82.0 C over the 3-hour pass; runs ~6 C hotter than node-a at identical pace; ambient not instrumented."
+  "notes": "Node-b quiesced. Die steady ~78.0 C (median, last 30 min), max 82.0 C over the 3-hour pass; runs ~6 C hotter than node-a at identical pace; ambient not instrumented. The bundle is published in a redacted edition of December 2026: a login name in the launch command of its manifest is replaced by REDACTED, the manifest's checksum is recalculated, all other files are unchanged."
 }

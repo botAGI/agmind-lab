@@ -3,7 +3,9 @@
 The raw evidence behind every number published at [agmind.ai](https://agmind.ai/).
 
 Each directory under `runs/` is one measurement run's **evidence bundle**,
-exactly as the harness sealed it:
+exactly as the harness sealed it. 13 bundles are an exception: they are
+published in a redacted edition, with a login name taken out of a path
+([REDACTION.md](REDACTION.md)). A bundle holds:
 
 ```text
 runs/<run-id>/
@@ -72,15 +74,21 @@ duckdb -c "SELECT median(ttft_ms) FROM read_json_auto(['runs/run-20260803-ds-cac
 
 - **Invalid and failed runs are preserved**, marked with their reason —
   never deleted. A rerun gets a new run ID.
-- Checksums prove a bundle has not changed since publication here. They do
+- Checksums prove that a bundle matches the edition published here. For the 13
+  redacted bundles that is the redacted edition, not the original. They do
   not prove the operator ran the test honestly — that is what the open
   harness and external reproduction are for:
   [agmind-bench](https://github.com/botAGI/agmind-bench).
-- Manifests record the exact launch commands, including local filesystem
-  paths on the lab machines (node-b bundles embed its historical
-  `/home/REDACTED/agmind-models` mount; later runs use the neutral
-  `/var/lib/agmind/models`). That is provenance, not configuration advice —
-  sealed bundles are never edited retroactively, checksums included.
+- Manifests record the launch commands, including local filesystem paths on
+  the lab machines. That is provenance, not configuration advice. The node-a
+  runs use the neutral `/var/lib/agmind/models`; the 13 node-b manifests show
+  `/home/REDACTED/agmind-models`, where `REDACTED` stands for a login name
+  that was taken out.
+- Sealed bundles are not edited after publication, with that one exception.
+  The 13 bundles are a redacted edition of December 2026: the login name in
+  the launch command and the checksum of that manifest changed, in every
+  version of this history. Records, metrics, logs and published numbers did
+  not. [REDACTION.md](REDACTION.md) lists the bundles.
 
 ## License
 

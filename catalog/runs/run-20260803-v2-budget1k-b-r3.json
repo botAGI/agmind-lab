@@ -24,5 +24,5 @@
     "telemetry_not_captured",
     "power_not_measured"
   ],
-  "notes": "Node-b quiesced: zero other containers. Replication unit, model artifact byte-identical (same sha256)."
+  "notes": "Node-b quiesced: zero other containers. Replication unit, model artifact byte-identical (same sha256). The bundle is published in a redacted edition of December 2026: a login name in the launch command of its manifest is replaced by REDACTED, the manifest's checksum is recalculated, all other files are unchanged."
 }

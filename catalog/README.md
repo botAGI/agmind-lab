@@ -28,6 +28,10 @@ rules for active claims, comparison-class enforcement. Invalid mini-catalogs in
   (`evidence_gaps`), never guessed.
 - `active`/`released` records require full identity (hashes, digests, fingerprints).
 - Runs are immutable: a repeat gets a new ID; `invalid`/`failed` runs stay.
+- 13 node-b bundles are published in a redacted edition under the same run IDs:
+  a login name in the launch command of the manifest is replaced by `REDACTED`.
+  Nothing was measured again. The `notes` of these runs say so, and
+  `REDACTION.md` in agmind-lab lists them.
 - An active claim references only measurement-grade runs and exactly one
   workload@revision; cross-system aggregation requires a `comparison_class`.
 - Nothing here is deleted to hide a result — states are `superseded`/`retracted`.

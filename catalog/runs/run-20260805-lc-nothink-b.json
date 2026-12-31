@@ -24,5 +24,5 @@
     "telemetry_not_captured",
     "power_not_measured"
   ],
-  "notes": "Re-measurement under harness 0.4.1: grounded decline gate (a code-shaped value in an answer must be quotable from the document), archived answer texts, and host quiescence recorded as a container inventory rather than asserted in prose. Verifies the gate defect reported in errata 2026-08-05 did not change the published control verdict."
+  "notes": "Re-measurement under harness 0.4.1: grounded decline gate (a code-shaped value in an answer must be quotable from the document), archived answer texts, and host quiescence recorded as a container inventory rather than asserted in prose. Verifies the gate defect reported in errata 2026-08-05 did not change the published control verdict. The bundle is published in a redacted edition of December 2026: a login name in the launch command of its manifest is replaced by REDACTED, the manifest's checksum is recalculated, all other files are unchanged."
 }
