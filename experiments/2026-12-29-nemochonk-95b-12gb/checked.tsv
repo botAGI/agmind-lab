@@ -1,0 +1,77 @@
+model	task	seed	kind	quote	should be	verdict	why
+nemochonk	x01_bread	1	form	мякиш становится плотнее и сухим	мякиш становится плотнее и суше	right	
+nemochonk	x01_bread	1	form	без солнца и рядом с источниками тепла	без солнца и вдали от источников тепла	right	
+nemochonk	x01_bread	1	form	Подойдут хлебное коробка	Подойдут хлебная коробка	right	
+nemochonk	x01_bread	1	foreign	заверните portions плотно	плотно заверните порции	right	
+nemochonk	x01_bread	1	foreign	на عدة недели	на несколько недель	right	
+nemochonk	x01_bread	2	word	или **ретроаградацией**	или **ретроградацией**	right	
+nemochonk	x01_bread	2	foreign	briefly подогрейте её	ненадолго подогрейте её	right	
+nemochonk	x01_bread	3	word	называют ретро-гроградцией	называют ретроградацией	right	
+nemochonk	x01_bread	3	word	а черстый требует нажатия	а чёрствый требует нажатия	right	
+nemochonk	x01_bread	3	form	хлеб уже сильно затвердил	хлеб уже сильно затвердел	right	
+nemochonk	x01_bread	3	meaning	его нельзя просто «срезать»	нельзя просто срезать плесень	disputable	the quotation marks may stand for "trim"; what is cut off is the mould, not the bread
+nemochonk	x01_bread	3	form	меньше потери воды	меньшие потери воды	right	
+nemochonk	x02_grandpa_tv	1	word	встречой	встречей	right	
+nemochonk	x02_grandpa_tv	1	form	это было его главная починка	это было его главной починкой	right	
+nemochonk	x02_grandpa_tv	2	meaning	нашёл трещину в разъёме и аккуратно прижал её	нашёл трещину в разъёме и аккуратно устранил её	disputable	a crack can be pressed together
+nemochonk	x02_grandpa_tv	2	meaning	возвращал вещи в порядок	приводил вещи в порядок	right	
+nemochonk	x02_grandpa_tv	2	meaning	вернёт ему внимательность	снова обратит на него внимание	right	
+nemochonk	x02_grandpa_tv	3	form	называл телевизор «пациент»	называл телевизор «пациентом»	disputable	a name in quotation marks may stay in the nominative
+nemochonk	x03_lift_letter	1	foreign	FIO и контакт	ФИО и контакт	right	
+nemochonk	x03_lift_letter	2	meaning	предметы и нуждаться в помощи при выходе	предметы, а при выходе им нужна помощь	right	
+nemochonk	x03_lift_letter	3	form	может быть физически невозможно или опасным	может быть физически невозможным или опасным	right	
+nemochonk	x04_bicycle	1	word	рульную колонку	рулевую колонку	right	
+nemochonk	x04_bicycle	2	foreign	требует repairs и оценки специалиста	требует ремонта и оценки специалиста	right	
+nemochonk	x04_bicycle	2	foreign	прямо в bearings, замки и электронику	прямо в подшипники, замки и электронику	right	
+nemochonk	x04_bicycle	2	meaning	порезы и потери сцепления	порезы и признаки износа	right	
+nemochonk	x04_bicycle	2	form	диски задевает раму	диски задевают раму	right	
+nemochonk	x04_bicycle	2	meaning	тросов и гальки	тросов и гидролиний	right	
+nemochonk	x04_bicycle	2	foreign	ЕслиFeel мягкий	Если при нажатии на тормозной рычаг почти нет сопротивления	right	
+nemochonk	x04_bicycle	2	word	Протерьте	протрите	right	
+nemochonk	x04_bicycle	3	form	Оцените цепь на износ	Проверьте цепь на износ	disputable	colloquial, understood
+nemochonk	x04_bicycle	3	form	а также трещины, разрезы и износ протектора	а также осмотрите шины на наличие трещин, порезов и признаков износа протектора	disputable	«проверьте … трещины» is colloquial
+nemochonk	x04_bicycle	3	foreign	Узлы и bearings	Узлы и подшипники	right	
+nemochonk	x05_yard	1	form	лаяла собака, потом замолкал	лаяла собака, потом замолкала	right	
+nemochonk	x05_yard	1	meaning	Воздух пахал мокрой землёй	Воздух пах мокрой землёй	right	
+nemochonk	x05_yard	2	form	отдавало в двор	отдавало во двор	right	
+nemochonk	x05_yard	2	form	его рамы были покрыты тонкой пылью	его рама была покрыта тонкой пылью	right	
+nemochonk	x05_yard	2	form	и в свете они выглядели	и в свете она выглядела	wrong	agrees with «рамы» before it: the error of the line above counted twice
+nemochonk	x05_yard	2	form	К десяти минутам свет выровнялся	Через десять минут свет выровнялся	right	
+nemochonk	x05_yard	3	form	наполнялся вечерним тихом	наполнялся вечерней тишиной	right	
+nemochonk	x05_yard	3	form	Это было не единый запах	Это был не единый запах	right	
+nemochonk	x06_fridge	1	meaning	компрессор снова собирает его в жидкость	хладагент снова конденсируется и превращается в жидкость	disputable	odd, but the physics is told loosely, facts were not counted
+nemochonk	x06_fridge	1	meaning	работа похожа на двигатель	холодильник работает как тепловой насос	right	
+nemochonk	x06_fridge	2	form	похоже на то, как горячая вода остывает	примерно так же, как остывающая горячая вода	disputable	«похоже на то, как» is loose, but understood
+nemochonk	x06_fridge	3	foreign	внутри стало warmer	внутри стало теплее	right	
+nemochonk	x07_magpie	1	form	чужой ключ не стоит открывать чужой замок	чужим ключом не стоит открывать чужой замок	right	
+nemochonk	x07_magpie	2	form	Туда, где живёт одна старушка	Там, где живёт одна старушка	right	
+nemochonk	x07_magpie	2	form	В дверь ключ подошёл точно	Ключ точно подошёл к замку	right	
+nemochonk	x07_magpie	3	word	слушали даже воронины	слушали даже вороны	right	
+nemochonk	x07_magpie	3	meaning	не завела ключ в своём гнезде	не оставила ключ в своём гнезде	right	
+nemochonk	x07_magpie	3	form	помощь к нему не даёт права на него	помощь в возвращении ключа не даёт права на него	right	
+nemochonk	x08_train	1	foreign	не alltid ниже	не всегда ниже	right	
+nemochonk	x08_train	1	foreign	полезен mainly при дальних путешествиях	полезен главным образом при дальних путешествиях	right	
+nemochonk	x08_train	1	foreign	багаж иAdditional услуги	багаж и дополнительные услуги	right	
+nemochonk	x08_train	1	foreign	Сafety в обоих вариантах	Безопасность в обоих вариантах	right	
+nemochonk	x08_train	1	foreign	простота и comfort	простота и комфорт	right	
+nemochonk	x08_train	2	meaning	взять питание, воду и небольшие перерывы	взять еду и воду и делать небольшие перерывы	right	
+nemochonk	x08_train	2	form	при заранее купленных билетов	при заранее купленных билетах	right	
+nemochonk	x08_train	3	form	носить через терминалы и проходить контроль	носить через терминалы, и контроль проходить не нужно	right	
+nemochonk	x08_train	3	foreign	и сил family потратит	и сил семья потратит	right	
+nemochonk	x08_train	3	foreign	потратит на Logistics	потратит на организацию поездки	right	
+nemochonk	x09_cucumbers	1	word	горчатый вкус	горький вкус	right	
+nemochonk	x09_cucumbers	1	form	на 1 литра воды	на 1 литр воды	right	
+nemochonk	x09_cucumbers	1	word	горчатые	горькие	right	
+nemochonk	x09_cucumbers	1	form	используйте чистой ложкой или вилкой	доставайте чистой ложкой или вилкой	right	
+nemochonk	x09_cucumbers	2	meaning	появится лишний брод	начнётся нежелательное брожение	right	
+nemochonk	x09_cucumbers	3	form	долейте раствором той же концентрации	долейте раствор той же концентрации	right	
+nemochonk	x09_cucumbers	3	form	для простого засолки	для простой засолки	right	
+nemochonk	x10_toast	1	form	говорить тихо, где всё важное	говорить тихо о том, что важно	right	
+nemochonk	x10_toast	1	form	напечь пирог	испечь пирог	right	
+nemochonk	x10_toast	1	form	но после чайку	но после чая	wrong	the colloquial genitive «после чайку» is in use
+nemochonk	x10_toast	1	form	у вас всё будет хорошо: здоровое, долгое, вкусное	ваша жизнь будет долгой, здоровой, вкусной	right	
+nemochonk	x10_toast	2	form	не просто поесть, а чтобы ещё раз	не просто чтобы поесть, а чтобы ещё раз	disputable	a common turn in a toast
+nemochonk	x10_toast	2	foreign	не spешить	не спешить	right	
+nemochonk	x10_toast	3	form	не просто за столом, а чтобы сказать спасибо	не просто чтобы посидеть за столом, а чтобы сказать спасибо	disputable	a common turn in a toast
+nemochonk	x10_toast	3	form	немного поспорить с тобой	немного спорить с тобой	right	
+nemochonk	x10_toast	3	form	которая нам всегда возвращает нас к тебе	которая всегда возвращает нас к тебе	right	

@@ -1,0 +1,52 @@
+{
+ "model": "qwen3.5-9b",
+ "file": "Qwen3.5-9B-Q4_K_M.gguf",
+ "command": "llama-server -m Qwen3.5-9B-Q4_K_M.gguf -ngl 99 -fit off -c 32768",
+ "template": {
+  "enable_thinking": false
+ },
+ "started": "2026-12-29 01:42:03",
+ "cooled": {
+  "before_c": 66.31,
+  "after_c": 54.41,
+  "waited_s": 20.3
+ },
+ "ready": {
+  "ok": true,
+  "load_s": 2.0,
+  "vram_mib": 6388
+ },
+ "window": 32768,
+ "sampling": {
+  "temperature": 0.8,
+  "top_k": 40,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "repeat_penalty": 1.0,
+  "presence_penalty": 0.0
+ },
+ "log": [
+  "print_info: n_swa                 = 0",
+  "print_info: is_swa_any            = 0",
+  "load_tensors: offloaded 33/33 layers to GPU",
+  "load_tensors:   CPU_Mapped model buffer size =   545.62 MiB",
+  "load_tensors:        CUDA0 model buffer size =  4861.28 MiB",
+  "llama_context: n_ctx                 = 32768",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: flash_attn            = auto",
+  "llama_kv_cache:      CUDA0 KV buffer size =  1024.00 MiB",
+  "sched_reserve:      CUDA0 compute buffer size =   112.89 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =    72.52 MiB",
+  "srv    load_model: initializing, n_slots = 4, n_ctx_slot = 32768, kv_unified = 'true'",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 32768",
+  "slot   load_model: id  1 | task -1 | new slot, n_ctx = 32768",
+  "slot   load_model: id  2 | task -1 | new slot, n_ctx = 32768",
+  "slot   load_model: id  3 | task -1 | new slot, n_ctx = 32768"
+ ],
+ "card": {
+  "mean_w": 124.2,
+  "peak_w": 140.81,
+  "peak_vram_mib": 6400,
+  "peak_temp_c": 80.28
+ }
+}

@@ -1,0 +1,24 @@
+model	task	seed	kind	found by	quote	should be
+nemochonk	x01_bread	2	form	both readings	сухим на ощущение	сухим на ощупь
+nemochonk	x01_bread	2	form	both readings	**На 1–2 дня** храните его	**В течение 1–2 дней** храните его
+nemochonk	x01_bread	3	word	both readings	крахмалные молекулы	крахмальные молекулы
+nemochonk	x01_bread	3	word	both readings	называется ретро-градацией	называется ретроградацией
+nemochonk	x01_bread	3	meaning	both readings	видите плесень или неприятный запах	видите плесень или чувствуете неприятный запах
+nemochonk	x02_grandpa_tv	1	form	both readings	выключил его из розетки	вынул его вилку из розетки
+nemochonk	x02_grandpa_tv	1	meaning	both readings	появилась только одна полоса и тихий звук	появилась только одна полоса, и послышался тихий звук
+nemochonk	x02_grandpa_tv	1	form	both readings	терпение, заботу и небольшую надежду на будущее	терпение, забота и небольшая надежда на будущее
+nemochonk	x02_grandpa_tv	2	form	both readings	но машина, за которой целый вечер	но машина, за которой он просидел целый вечер
+nemochonk	x02_grandpa_tv	2	form	both readings	как с старым другом	как со старым другом
+nemochonk	x03_lift_letter	1	meaning	both readings	но конкретных действий и сроков не получено	но мер не приняли и сроки ремонта не сообщили
+nemochonk	x03_lift_letter	2	form	both readings	Также прошу сообщить	Также просим сообщить
+nemochonk	x04_bicycle	1	meaning	both readings	не только «по глазам»	не только на глаз
+nemochonk	x04_bicycle	1	form	both readings	Давление ориентируйте по маркировке на покрышке	При проверке давления ориентируйтесь на маркировку на покрышке
+nemochonk	x04_bicycle	2	foreign	both readings	могут повредить bearings	могут повредить подшипники
+nemochonk	x05_yard	2	form	both readings	свет в окнах гаснет по одному	окна гаснут одно за другим
+nemochonk	x05_yard	2	form	both readings	снова становится осень	снова наступает осень
+nemochonk	x05_yard	3	form	both readings	опускается в двор	опускается во двор
+nemochonk	x07_magpie	3	meaning	both readings	из домика вышло тёплое светлое окно	из домика полился тёплый свет
+nemochonk	x08_train	3	form	both readings	Ребёнка проще успокоить, поесть	Проще успокоить ребёнка, поесть
+nemochonk	x09_cucumbers	1	foreign	both readings	Уложите огурцы fairly плотно	Уложите огурцы довольно плотно
+nemochonk	x09_cucumbers	3	foreign	both readings	slightly остудите	слегка остудите
+nemochonk	x10_toast	2	form	both readings	успокоить любого спорного вопроса	разрешить любой спорный вопрос

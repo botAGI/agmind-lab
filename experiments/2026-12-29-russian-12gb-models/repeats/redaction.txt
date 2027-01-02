@@ -1,0 +1,6 @@
+published file                               home folder  keys  sha256 of the published file, read back from the disk
+quick/server/gemma-4-12b.tasks.json                    0     9  b63cb4c83becb12aa1fec91d41ac1e40e9122e02e5ad6450f18a0e2e7f81efd4
+quick/server/gemma-4-12b.texts.json                    0     9  9104246a424de88f49860d0df5f08d6c62cb371d21c3eac2d52d12cf32eea906
+quick/tasks/gemma-4-12b.jsonl                         60     0  b03cf783afe9472c06f6b20926e9bbc5fd11be42464303584c34be55479c98f9
+quick/texts/gemma-4-12b.jsonl                         10     0  e41adb2912e874523b23a5cc277bf30c7bbd962b444b99965c47651f6eb6e322
+4 files, 70 home folders cut, 18 keys translated, nothing forbidden left

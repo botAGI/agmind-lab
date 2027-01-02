@@ -1,0 +1,234 @@
+{
+ "model": "nemo",
+ "file": "NemoChonk-Nano-95B-A7B-Preview-UD-IQ2_XXS.gguf",
+ "command": "llama-server -m NemoChonk-Nano-95B-A7B-Preview-UD-IQ2_XXS.gguf -cmoe -c 32768 -ub 8192 -b 8192 --moe-cache-mib 4096 --moe-cache-cpu-share 0.8",
+ "started": "2026-12-29 10:45:51",
+ "cooldown": {
+  "before_c": 66.5,
+  "after_c": 54.72,
+  "waited_s": 24.3
+ },
+ "start": {
+  "ok": true,
+  "load_s": 2.3,
+  "vram_mib": 11298
+ },
+ "window": 32768,
+ "log_lines": [
+  "cmn  common_fit_a: fitting params to device memory ...",
+  "common_params_fit_impl: projected to use 11162 MiB of device memory vs. 11671 MiB of free device memory",
+  "common_fit_params: fitting params to free memory took 0.31 seconds",
+  "print_info: n_swa                 = 0",
+  "print_info: is_swa_any            = 0",
+  "llama_model_loader: tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance",
+  "load_tensors: offloaded 41/41 layers to GPU",
+  "load_tensors:   CPU_Mapped model buffer size =   432.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB"
+ ],
+ "requests": [
+  {
+   "name": "short 1",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 882,
+    "prompt_tokens": 45,
+    "total_tokens": 927,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 45,
+    "prompt_ms": 904.601,
+    "prompt_per_token_ms": 20.102244444444445,
+    "prompt_per_second": 49.74568898331972,
+    "predicted_n": 882,
+    "predicted_ms": 18566.492,
+    "predicted_per_token_ms": 21.074338251986376,
+    "predicted_per_second": 47.451074764150384
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 19.47,
+   "first_token_s": 0.94,
+   "first_answer_token_s": 9.91,
+   "answer": "**B-дерево** — это сбалансированное дерево, обычно хранящее данные в страницах фиксированного размера. Ключи упорядочены, а поиск выполняется по пути от корня к листу. При вставке или обновлении запись изменяется непосредственно в странице; если страница переполняется, она разделяется, а родительская страница обновляется. Поэтому B-дерево хорошо подходит для точечных запросов, диапазонного сканирования и случайных обновлений, но при высокой нагрузке на запись требует обновления нескольких страниц.\n\n**LSM-дерево** (*Log-Structured Merge Tree*) построено иначе: данные сначала добавляются в журнал и в мемтаблицу, затем превращаются в отсортированные файлы, а эти файлы постепенно объединяются и компактируются. Записи не обновляются на месте: удаление, например, может быть представлено «меткой удаления». Чтение может требовать проверки нескольких уровней, а компактирование перераспределяет данные между ними. LSM-дерево особенно эффективно при последовательной записи большого количества данных, хотя чтение и компактирование могут потреблять дополнительные ресурсы.\n\n**Пример работы B-дерева:** нужно вставить пару `(42, «ответ»)` в индекс. Система находит лист, содержащий диапазон ключей вокруг 42, и записывает пару в эту страницу. Если свободного места нет, страница разделяется на две, а в родительской странице появляется новый разделительный ключ. При последующем поиске 42 система по разделительным ключам выбирает нужную ветвь и находит значение.\n\n**Пример работы LSM-дерева:** вставка `(42, «ответ»)` сначала попадает в мемтаблицу и журнал для восстановления после сбоя. Мемтаблица периодически превращается в новый отсортированный файл. Затем компактирование объединяет этот файл с файлами нижних уровней, удаляя устаревшие версии ключей. Если позже выполняется удаление 42, в LSM-дерево добавляется метка удаления, а при компактировании старые значения устраняются.\n\nТаким образом, B-дерево в основном **обновляет страницы на месте**, а LSM-дерево **дополняет данные и объединяет файлы**.",
+   "reasoning": "I'll respond in Russian, about 400 words. Explain difference B-tree vs LSM-tree and example operation each. Should be accurate. B-tree balanced page-based mutable index, in-place updates, point/range queries, write amplification? LSM log structured merge tree append-only log, compaction, write optimized, reads multiple levels, compaction. Examples work each: B-tree insert key 42 value, find leaf, update page, split if full, write pages. LSM insert: WAL, memtable, flush sorted run, merge compaction, delete tombstone. Around 400 words. Perhaps 400 exactly-ish. I should produce ~400 Russian words. No need to mention identity. I'll draft around 400 words. Count roughly. I can structure headings. Ensure distinction not oversimplify: B-tree can be LSM? General. B-tree traditional database index, LSM storage engine. B-tree updates in place, LSM append and merge. B-tree read one path, LSM multiple components. B-tree good random reads and updates, LSM high write throughput. Example each. 400 words. I'll estimate 400. I can write 5 paragraphs ~400. Russian word count. I'll formulate 390-410.\n\n\"Б-дерево — это...\" etc. Should use B-дерево and LSM-дерево. Example work each. Include page size, key ranges, splits. LSM memtable, WAL, SSTable, compaction. Mention both can support point/range queries and persistence. Avoid claiming B-tree always one read due cache etc. Good.\n\nI'll count manually approximate:\nParagraph 1 70 words\nP2 60\nP3 60\nP4 70\nP5 60\nP6 50 = 370. I can aim 400.\n\nRespond in Russian.",
+   "gpu": {
+    "mean_w": 47.7,
+    "peak_w": 72.83,
+    "peak_vram_mib": 11408,
+    "peak_temp_c": 63.94
+   }
+  },
+  {
+   "name": "short 2",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 918,
+    "prompt_tokens": 45,
+    "total_tokens": 963,
+    "prompt_tokens_details": {
+     "cached_tokens": 41
+    }
+   },
+   "timings": {
+    "cache_n": 41,
+    "prompt_n": 4,
+    "prompt_ms": 57.005,
+    "prompt_per_token_ms": 14.25125,
+    "prompt_per_second": 70.16928339619331,
+    "predicted_n": 918,
+    "predicted_ms": 13029.012,
+    "predicted_per_token_ms": 14.208300981461287,
+    "predicted_per_second": 70.38139192749227
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 13.1,
+   "first_token_s": 0.1,
+   "first_answer_token_s": 6.19,
+   "answer": "**B-дерево** и **LSM-дерево** — два разных подхода к хранению данных. B-дерево оптимизирует чтение и обновление страниц, а LSM-дерево — массовые записи.\n\n**B-дерево** хранит ключи в узлах, обычно упорядоченных по значению ключа. Узлы часто соответствуют страницам диска или блокам памяти. Данные обновляются «на месте»: при вставке, удалении или изменении записи дерево перераспределяет элементы между узлами. Если узел переполнен, он разделяется, а изменения могут затронуть родительские узлы. Для восстановления после сбоя обычно используется журнал операций.\n\n**Пример работы B-дерева:** нужно вставить запись с ключом 42. Алгоритм находит подходящий лист, вставляет ключ в отсортированном порядке и, если лист переполнен, разделяет его. Затем выполняется поиск по диапазону: например, получить все ключи от 10 до 20. Такой индекс удобен для баз данных с частыми точечными запросами, обновлениями и диапазонными сканированиями.\n\n**LSM-дерево** («лог структурированного слияния») сначала записывает операции в журнал и мемтаблицу, а затем превращает данные в неизменяемые отсортированные фрагменты — *runs*. Эти фрагменты периодически объединяются и сжимаются: удаляются устаревшие версии, объединяются данные, выполняется сортировка. Поэтому запись почти всегда последовательная, но чтение может требовать проверки нескольких фрагментов. Для ускорения поиска используются, например, bloom-фильтры.\n\n**Пример работы LSM-дерева:** при записи значения алгоритм добавляет операцию в журнал и мемтаблицу. Позже мемтаблица превращается в новый фрагмент на диске. При запросе система проверяет мемтаблицу и фрагменты, выбирая актуальное значение. Затем фоновый процесс выполняет компактцию, объединяя фрагменты и удаляя устаревшие записи.\n\nГлавное различие: **B-дерево** больше ориентировано на обновления и эффективный поиск, а **LSM-дерево** — на высокую скорость записи и массовые операции. B-дерево может иметь меньшую запись, но сложные обновления страниц; LSM упрощает запись, однако требует компактции и может увеличивать запись и чтение.",
+   "reasoning": "I'll respond in Russian, about 400 words. Explain difference B-tree vs LSM-tree and examples of each operation. Should be accurate. I should formulate ~400 Russian words. Should consider B-tree: balanced tree, pages, in-place updates, point/range queries, secondary indexes, write heavy random updates, page size, log structured merge: log + sorted runs, compaction, append writes, reads multiple runs, bloom filters, compaction, write amplification, read amplification. Examples: B-tree insert record, update, range query; LSM put, compaction, query. Should distinguish not simply B vs LSM. Around 400 words. I can write 400-ish. No need to count exactly. I'll draft ~400 Russian words. Ensure examples work each. Perhaps headings. 400 words Russian. I'll estimate.\n\n\"Б-дерево и LSM-дерево — два разных подхода...\" 400. I can produce 5 paragraphs and bullets. Should explain examples. I'll count roughly 400. I can aim 390-420.\n\nText:\n\nБ-дерево и LSM-дерево — два разных подхода к хранению и индексации данных, но они решают разные задачи: B-дерево оптимизирует чтение и обновление страниц, а LSM — массовые записи.\n\nB-дерево... etc.\n\nI'll write around 400. Ensure no inaccuracies: B-tree nodes sorted keys, pages, update in place, WAL for durability. LSM log and memtable, immutable sorted runs, compaction. Example B-tree: insert key 42 in leaf, split if full, update parent; range query. LSM: write to WAL and memtable, flush to run, compaction, query checks memtable and runs with bloom filters. Tradeoffs. Good.\n\nPerhaps 400 words exactly not necessary. Respond in Russian.",
+   "gpu": {
+    "mean_w": 92.4,
+    "peak_w": 110.03,
+    "peak_vram_mib": 11408,
+    "peak_temp_c": 74.09
+   }
+  },
+  {
+   "name": "needle",
+   "effort": "low",
+   "error": {
+    "code": 500,
+    "message": "Compute error.",
+    "type": "server_error"
+   },
+   "usage": null,
+   "timings": null,
+   "ok": false,
+   "total_s": 14.64,
+   "first_token_s": null,
+   "first_answer_token_s": null,
+   "answer": "",
+   "reasoning": "",
+   "gpu": {
+    "mean_w": 113.4,
+    "peak_w": 131.07,
+    "peak_vram_mib": 11818,
+    "peak_temp_c": 79.62
+   },
+   "found": false
+  },
+  {
+   "name": "retelling",
+   "effort": "low",
+   "error": {
+    "code": 500,
+    "message": "Compute error.",
+    "type": "server_error"
+   },
+   "usage": null,
+   "timings": null,
+   "ok": false,
+   "total_s": 12.4,
+   "first_token_s": null,
+   "first_answer_token_s": null,
+   "answer": "",
+   "reasoning": "",
+   "gpu": {
+    "mean_w": 130.7,
+    "peak_w": 136.01,
+    "peak_vram_mib": 11806,
+    "peak_temp_c": 81.0
+   }
+  },
+  {
+   "name": "json",
+   "effort": "low",
+   "error": {
+    "code": 500,
+    "message": "Compute error.",
+    "type": "server_error"
+   },
+   "usage": null,
+   "timings": null,
+   "ok": false,
+   "total_s": 12.38,
+   "first_token_s": null,
+   "first_answer_token_s": null,
+   "answer": "",
+   "reasoning": "",
+   "gpu": {
+    "mean_w": 131.7,
+    "peak_w": 135.68,
+    "peak_vram_mib": 11806,
+    "peak_temp_c": 81.12
+   }
+  }
+ ],
+ "document": {
+  "tokens": 28672,
+  "share_of_book_percent": 2.5,
+  "characters": 92827
+ },
+ "gpu_whole_step": {
+  "mean_w": 95.6,
+  "peak_w": 136.01,
+  "peak_vram_mib": 11818,
+  "peak_temp_c": 81.12
+ }
+}

@@ -1,0 +1,17 @@
+repeat | stage | run | the same, letter for letter | ids of calls left out, and how many of them agree | the same start command
+quick | tasks | nemochonk | 58 of 60 | 18, 0 | yes
+    differ, 2: t04_greeting seed 1; t04_greeting seed 2
+together 58 of 60
+quick has 1 of our 13 files of answers, not repeated are:
+    cold/tasks, all 1
+    cold/texts, all 1
+    cold/texts2, all 1
+    half/tasks, all 1
+    half/texts, all 1
+    half/texts2, all 1
+    raw/terms, all 1
+    raw/texts, all 1
+    raw/texts2, all 1
+    raw/think, all 1
+    raw/work/tasks, all 1
+    raw/work/terms, all 1

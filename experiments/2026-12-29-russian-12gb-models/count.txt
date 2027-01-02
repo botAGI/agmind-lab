@@ -1,0 +1,382 @@
+
+## Documents: 84 plain questions to the Russian terms of eight services
+
+| model | right passage first | right passage among the three | answers cut at 8,000 tokens | tokens in the prompt | first answer on the longest document, s | slowest of the eight first answers, s | next question, s (median) |
+|---|---|---|---|---|---|---|---|
+| Qwen3.8-27B, UD-IQ3_XXS | 75 | 82 | 0 | 4,951 to 18,038 | 16.3 | 16.3 | 0.5 |
+| Muse Glimmer 1.5 30B, IQ3_XXS | 74 | 82 | 0 | 4,595 to 16,446 | 20.2 | 20.2 | 5.9 |
+| Gemma 4 12B, Q4_K_M | 76 | 81 | 0 | 5,110 to 18,912 | 8.7 | 8.7 | 0.3 |
+| Gemma 4 12B QAT, Q4_0 | 73 | 81 | 0 | 5,110 to 18,912 | 8.2 | 8.2 | 0.3 |
+| Gemma 4 26B A4B, UD-IQ2_M | 72 | 79 | 0 | 5,110 to 18,912 | 5.2 | 5.2 | 0.2 |
+| Ornith-1.5-9B, Q4_K_M | 63 | 76 | 0 | 4,951 to 18,038 | 5.0 | 5.0 | 0.2 |
+| Qwen4-35B-A3B, UD-IQ2_XXS | 62 | 76 | 0 | 4,952 to 18,039 | 7.5 | 7.5 | 0.2 |
+| Qwen3.5-9B, Q4_K_M | 64 | 75 | 0 | 4,951 to 18,038 | 5.0 | 5.0 | 0.2 |
+| Inkling 2 Mini, UD-Q2_K_XL | 63 | 69 | 13 | 5,720 to 19,974 | 17.2 | 95.9 | 10.3 |
+| Qwen3-VL-8B, Q4_K_M | 55 | 68 | 0 | 6,320 to 23,649 | 8.9 | 8.9 | 0.2 |
+| Ministral 3 8B, Q4_K_M | 51 | 67 | 0 | 6,117 to 23,861 | 8.9 | 8.9 | 0.2 |
+| Qwen2.5-14B, Q4_K_M | 47 | 67 | 0 | 6,320 to 23,649 | 18.6 | 18.6 | 0.3 |
+| Qwen3-14B, Q4_K_M | 56 | 66 | 0 | 6,324 to 23,653 | 17.1 | 17.1 | 0.3 |
+| LFM2.5-24B-A2B, UD-Q3_K_XL | 58 | 65 | 5 | 6,334 to 22,795 | 7.0 | 38.6 | 19.2 |
+| GigaChat 3.1 10B, Q4_K_M | 43 | 59 | 0 | 5,385 to 17,847 | 8.3 | 8.3 | 0.1 |
+| Llama 3.1 8B, Q4_K_M | 42 | 58 | 0 | 6,161 to 22,391 | 7.6 | 7.6 | 0.1 |
+| gpt-oss-20b, MXFP4 | 44 | 56 | 0 | 5,045 to 19,300 | 4.8 | 15.1 | 1.1 |
+| T-lite 2.1, Q4_K_M | 41 | 52 | 0 | 4,539 to 17,041 | 5.7 | 5.7 | 0.1 |
+| GLM-4-9B-0414, Q4_K_M | 23 | 52 | 0 | 5,061 to 19,060 | 7.2 | 7.2 | 0.1 |
+| Qwen2.5-7B, Q4_K_M | 33 | 49 | 0 | 6,320 to 23,649 | 7.3 | 7.3 | 0.1 |
+| Qwen3-4B, Q4_K_M | 29 | 38 | 0 | 6,324 to 23,653 | 6.2 | 6.2 | 0.1 |
+
+## Everyday tasks in Russian, three runs
+
+| model | conditions met of 192 | those of the 14 tasks without tools, of 132 | whole tasks of 60 | tool calls of 18 | answer, s (median) | writing, tok/s |
+|---|---|---|---|---|---|---|
+| Qwen3.8-27B, UD-IQ3_XXS | 163 | 112 | 43 | 15 | 1.6 | 36.9 |
+| Muse Glimmer 1.5 30B, IQ3_XXS | 190 | 130 | 58 | 18 | 4.8 | 38.3 |
+| Gemma 4 12B, Q4_K_M | 186 | 126 | 54 | 18 | 0.7 | 65.6 |
+| Gemma 4 12B QAT, Q4_0 | 182 | 122 | 50 | 18 | 0.7 | 72.5 |
+| Gemma 4 26B A4B, UD-IQ2_M | 184 | 124 | 52 | 18 | 0.3 | 160.8 |
+| Ornith-1.5-9B, Q4_K_M | 156 | 96 | 38 | 18 | 0.7 | 97.6 |
+| Qwen4-35B-A3B, UD-IQ2_XXS | 164 | 110 | 40 | 16 | 0.6 | 117.9 |
+| Qwen3.5-9B, Q4_K_M | 170 | 110 | 44 | 18 | 0.6 | 96.3 |
+| Inkling 2 Mini, UD-Q2_K_XL | 185 | 125 | 55 | 18 | 4.4 | 95.2 |
+| Qwen3-VL-8B, Q4_K_M | 173 | 116 | 43 | 18 | 0.5 | 101.8 |
+| Ministral 3 8B, Q4_K_M | 156 | 96 | 38 | 18 | 0.5 | 98.1 |
+| Qwen2.5-14B, Q4_K_M | 172 | 115 | 44 | 18 | 1.0 | 55.5 |
+| Qwen3-14B, Q4_K_M | 170 | 113 | 44 | 18 | 0.8 | 57.0 |
+| LFM2.5-24B-A2B, UD-Q3_K_XL | 184 | 124 | 53 | 18 | 1.4 | 228.1 |
+| GigaChat 3.1 10B, Q4_K_M | 164 | 105 | 40 | 18 | 0.2 | 239.3 |
+| Llama 3.1 8B, Q4_K_M | 166 | 108 | 43 | 18 | 0.5 | 105.9 |
+| gpt-oss-20b, MXFP4 | 180 | 123 | 48 | 18 | 0.6 | 143.0 |
+| T-lite 2.1, Q4_K_M | 177 | 120 | 47 | 18 | 0.4 | 103.2 |
+| GLM-4-9B-0414, Q4_K_M | 109 | 109 | 24 | 0 | 0.6 | 83.2 |
+| Qwen2.5-7B, Q4_K_M | 166 | 109 | 38 | 18 | 0.5 | 109.5 |
+| Qwen3-4B, Q4_K_M | 156 | 96 | 39 | 18 | 0.3 | 165.8 |
+
+## The thirty texts, checked by programs
+
+Ten tasks, three seeds; about 250 or 300 words were asked for, the last column but one shows how many came. A word that is repeated in one text counts once.
+
+| model | texts | Russian words | words that do not exist | per 1,000 words | foreign insertions | texts without either | left out: endless, empty or without a Russian word | words in a text: shortest, median, longest | writing, tok/s |
+|---|---|---|---|---|---|---|---|---|---|
+| Qwen3.8-27B, UD-IQ3_XXS | 30 | 8,918 | 14 | 1.6 | 4 | 15 | 0 | 242, 296, 348 | 36.2 |
+| Muse Glimmer 1.5 30B, IQ3_XXS | 30 | 7,051 | 7 | 1.0 | 1 | 24 | 0 | 182, 226, 301 | 38.1 |
+| Gemma 4 12B, Q4_K_M | 30 | 7,809 | 5 | 0.6 | 2 | 24 | 0 | 214, 254, 335 | 64.3 |
+| Gemma 4 12B QAT, Q4_0 | 30 | 7,958 | 5 | 0.6 | 4 | 21 | 0 | 233, 259, 359 | 70.9 |
+| Gemma 4 26B A4B, UD-IQ2_M | 30 | 7,680 | 12 | 1.6 | 2 | 17 | 0 | 224, 248, 324 | 155.8 |
+| Ornith-1.5-9B, Q4_K_M | 30 | 6,838 | 5 | 0.7 | 3 | 23 | 0 | 155, 222, 309 | 95.8 |
+| Qwen4-35B-A3B, UD-IQ2_XXS | 30 | 6,985 | 27 | 3.9 | 58 | 4 | 0 | 190, 230, 290 | 118.2 |
+| Qwen3.5-9B, Q4_K_M | 30 | 8,258 | 7 | 0.8 | 1 | 24 | 0 | 226, 268, 343 | 94.5 |
+| Inkling 2 Mini, UD-Q2_K_XL | 29 | 10,038 | 73 | 7.3 | 53 | 8 | 1 | 257, 331, 459 | 94.8 |
+| Qwen3-VL-8B, Q4_K_M | 29 | 7,787 | 3 | 0.4 | 0 | 26 | 1 | 173, 267, 343 | 100.1 |
+| Ministral 3 8B, Q4_K_M | 30 | 8,555 | 6 | 0.7 | 5 | 21 | 0 | 224, 272, 392 | 96.8 |
+| Qwen2.5-14B, Q4_K_M | 30 | 7,850 | 1 | 0.1 | 1 | 28 | 0 | 178, 249, 392 | 54.6 |
+| Qwen3-14B, Q4_K_M | 30 | 6,954 | 6 | 0.9 | 1 | 23 | 0 | 182, 234, 268 | 56.5 |
+| LFM2.5-24B-A2B, UD-Q3_K_XL | 30 | 8,001 | 20 | 2.5 | 0 | 17 | 0 | 178, 280, 319 | 227.4 |
+| GigaChat 3.1 10B, Q4_K_M | 30 | 10,254 | 2 | 0.2 | 0 | 28 | 0 | 188, 332, 514 | 237.6 |
+| Llama 3.1 8B, Q4_K_M | 30 | 7,334 | 14 | 1.9 | 4 | 17 | 0 | 172, 244, 297 | 104.5 |
+| gpt-oss-20b, MXFP4 | 30 | 9,073 | 24 | 2.6 | 3 | 15 | 0 | 169, 295, 433 | 144.7 |
+| T-lite 2.1, Q4_K_M | 30 | 7,780 | 8 | 1.0 | 1 | 24 | 0 | 192, 263, 309 | 102.6 |
+| GLM-4-9B-0414, Q4_K_M | 30 | 5,845 | 13 | 2.2 | 10 | 15 | 0 | 143, 184, 289 | 82.5 |
+| Qwen2.5-7B, Q4_K_M | 30 | 7,504 | 4 | 0.5 | 15 | 24 | 0 | 48, 254, 376 | 108.3 |
+| Qwen3-4B, Q4_K_M | 30 | 6,139 | 14 | 2.3 | 13 | 15 | 0 | 90, 214, 279 | 163.6 |
+
+## Language errors in the same texts
+
+Marked by a proofreader (ChatGPT, GPT-6.2) in both of two blind readings, plus the words that do not exist from the dictionary check. How the list is made: join.py.
+
+| model | errors | per 1,000 words | lowest and highest of the seeds | word that does not exist or is misspelt | wrong form | wrong meaning | foreign word | texts without an error | left out: endless, empty or without a Russian word |
+|---|---|---|---|---|---|---|---|---|---|
+| Gemma 4 12B QAT, Q4_0 | 23 | 2.9 | 2.6 to 3.1 | 5 | 10 | 4 | 4 | 11 of 30 | 0 |
+| Gemma 4 12B, Q4_K_M | 24 | 3.1 | 1.6 to 4.2 | 4 | 15 | 5 | 0 | 14 of 30 | 0 |
+| GigaChat 3.1 10B, Q4_K_M | 37 | 3.6 | 2.3 to 5.2 | 6 | 19 | 12 | 0 | 9 of 30 | 0 |
+| Gemma 4 26B A4B, UD-IQ2_M | 30 | 3.9 | 2.4 to 5.4 | 11 | 10 | 9 | 0 | 11 of 30 | 0 |
+| Muse Glimmer 1.5 30B, IQ3_XXS | 41 | 5.8 | 4.8 to 7.7 | 7 | 23 | 11 | 0 | 5 of 30 | 0 |
+| Qwen2.5-14B, Q4_K_M | 49 | 6.2 | 6.0 to 6.5 | 1 | 31 | 16 | 1 | 7 of 30 | 0 |
+| Qwen3-14B, Q4_K_M | 47 | 6.8 | 5.1 to 9.5 | 8 | 25 | 13 | 1 | 7 of 30 | 0 |
+| T-lite 2.1, Q4_K_M | 53 | 6.8 | 3.8 to 10.0 | 8 | 27 | 17 | 1 | 5 of 30 | 0 |
+| Qwen3.5-9B, Q4_K_M | 64 | 7.8 | 6.1 to 8.8 | 9 | 33 | 21 | 1 | 8 of 30 | 0 |
+| Qwen3-VL-8B, Q4_K_M | 67 | 8.6 | 6.4 to 10.1 | 7 | 33 | 27 | 0 | 3 of 29 | 1 |
+| Qwen3.8-27B, UD-IQ3_XXS | 77 | 8.6 | 8.0 to 9.0 | 16 | 45 | 14 | 2 | 0 of 30 | 0 |
+| Ministral 3 8B, Q4_K_M | 74 | 8.6 | 7.2 to 10.6 | 6 | 39 | 26 | 3 | 1 of 30 | 0 |
+| Ornith-1.5-9B, Q4_K_M | 62 | 9.1 | 6.5 to 10.7 | 6 | 32 | 19 | 5 | 4 of 30 | 0 |
+| Qwen2.5-7B, Q4_K_M | 89 | 11.9 | 7.5 to 14.8 | 5 | 45 | 36 | 3 | 3 of 30 | 0 |
+| Llama 3.1 8B, Q4_K_M | 107 | 14.6 | 14.4 to 14.8 | 13 | 60 | 30 | 4 | 0 of 30 | 0 |
+| LFM2.5-24B-A2B, UD-Q3_K_XL | 117 | 14.6 | 10.4 to 18.4 | 20 | 63 | 34 | 0 | 2 of 30 | 0 |
+| gpt-oss-20b, MXFP4 | 148 | 16.3 | 14.5 to 19.4 | 23 | 66 | 56 | 3 | 0 of 30 | 0 |
+| Qwen3-4B, Q4_K_M | 106 | 17.3 | 15.2 to 20.1 | 18 | 46 | 32 | 10 | 1 of 30 | 0 |
+| GLM-4-9B-0414, Q4_K_M | 105 | 18.0 | 15.3 to 22.9 | 14 | 46 | 33 | 12 | 0 of 30 | 0 |
+| Qwen4-35B-A3B, UD-IQ2_XXS | 159 | 22.8 | 20.9 to 25.1 | 26 | 47 | 26 | 60 | 0 of 30 | 0 |
+| Inkling 2 Mini, UD-Q2_K_XL | 350 | 34.9 | 27.5 to 38.9 | 69 | 133 | 127 | 21 | 0 of 29 | 1 |
+
+## Capital letters
+
+The notices are sorted by the letters that the model really used: Ministral 3 8B wrote 20 of the 30 ordinary ones in capitals all the same; Qwen4-35B-A3B wrote 1 of the 30 ordinary ones in capitals all the same.
+
+| model | copied in capitals, of 100 | copied unchanged, of 100 | tokens for the same lines: ordinary, capitals | times more | own notices in capitals | words | words that do not exist | own notices in ordinary letters | words | words that do not exist | notices left out: endless or in mixed letters |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Muse Glimmer 1.5 30B, IQ3_XXS | 98 | 100 | 600, 1,373 | 2.3 | 30 | 295 | 0 | 30 | 282 | 0 | 0 |
+| Inkling 2 Mini, UD-Q2_K_XL | 99 | 100 | 794, 1,568 | 2.0 | 30 | 288 | 2 | 30 | 310 | 0 | 0 |
+| Qwen3-VL-8B, Q4_K_M | 96 | 100 | 935, 1,997 | 2.1 | 29 | 348 | 3 | 30 | 329 | 0 | 1 |
+| Qwen3.5-9B, Q4_K_M | 99 | 100 | 641, 1,438 | 2.2 | 30 | 269 | 3 | 30 | 360 | 0 | 0 |
+| Qwen3-14B, Q4_K_M | 93 | 100 | 935, 1,997 | 2.1 | 30 | 317 | 5 | 30 | 322 | 0 | 0 |
+| Qwen3.8-27B, UD-IQ3_XXS | 94 | 100 | 641, 1,438 | 2.2 | 30 | 237 | 4 | 30 | 371 | 0 | 0 |
+| Gemma 4 12B QAT, Q4_0 | 98 | 100 | 678, 1,654 | 2.4 | 30 | 332 | 6 | 30 | 384 | 0 | 0 |
+| GigaChat 3.1 10B, Q4_K_M | 90 | 100 | 517, 1,519 | 2.9 | 30 | 248 | 5 | 30 | 305 | 0 | 0 |
+| Ornith-1.5-9B, Q4_K_M | 93 | 100 | 641, 1,438 | 2.2 | 29 | 281 | 6 | 30 | 449 | 1 | 1 |
+| Ministral 3 8B, Q4_K_M | 99 | 100 | 835, 2,405 | 2.9 | 50 | 715 | 16 | 10 | 185 | 0 | 0 |
+| Gemma 4 12B, Q4_K_M | 99 | 100 | 678, 1,654 | 2.4 | 30 | 362 | 9 | 30 | 400 | 0 | 0 |
+| Qwen2.5-14B, Q4_K_M | 87 | 100 | 935, 1,997 | 2.1 | 29 | 320 | 9 | 30 | 288 | 0 | 1 |
+| Llama 3.1 8B, Q4_K_M | 90 | 95 | 851, 1,956 | 2.3 | 30 | 451 | 15 | 30 | 576 | 0 | 0 |
+| Qwen4-35B-A3B, UD-IQ2_XXS | 95 | 100 | 639, 1,438 | 2.3 | 31 | 440 | 15 | 29 | 504 | 0 | 0 |
+| Gemma 4 26B A4B, UD-IQ2_M | 98 | 100 | 678, 1,654 | 2.4 | 30 | 298 | 12 | 30 | 341 | 0 | 0 |
+| gpt-oss-20b, MXFP4 | 83 | 100 | 694, 1,749 | 2.5 | 30 | 275 | 12 | 30 | 286 | 0 | 0 |
+| LFM2.5-24B-A2B, UD-Q3_K_XL | 88 | 99 | 888, 1,982 | 2.2 | 30 | 230 | 11 | 30 | 255 | 0 | 0 |
+| T-lite 2.1, Q4_K_M | 75 | 100 | 563, 1,439 | 2.6 | 29 | 221 | 11 | 30 | 283 | 0 | 1 |
+| Qwen3-4B, Q4_K_M | 82 | 100 | 935, 1,997 | 2.1 | 28 | 149 | 8 | 30 | 158 | 0 | 2 |
+| Qwen2.5-7B, Q4_K_M | 85 | 100 | 935, 1,997 | 2.1 | 27 | 262 | 15 | 31 | 404 | 0 | 2 |
+| GLM-4-9B-0414, Q4_K_M | 71 | 100 | 702, 1,677 | 2.4 | 30 | 204 | 26 | 30 | 238 | 0 | 0 |
+| all together |  |  |  |  | 642 | 6,542 | 193 | 610 | 7,030 | 1 | 8 |
+
+## The same everyday tasks with thinking on
+
+Without: Muse Glimmer and gpt-oss-20b at the level low, Inkling 2 Mini at 0, their lowest, because these three always think; with: high, high and 0.9. In the others thinking is a switch.
+
+| model | conditions met of 192 (without) | whole tasks of 60 (without) | tool calls of 18 (without) | answer, s, median (without) | longest answer, s (without) | tokens of an answer, median (without) | tokens of the longest answer (without) | thought until the limit of 16,000 tokens and gave no answer | answers that the server could not read |
+|---|---|---|---|---|---|---|---|---|---|
+| Qwen3.8-27B, UD-IQ3_XXS | 192 (163) | 60 (43) | 18 (15) | 9.0 (1.6) | 244.2 (5.1) | 327 (54) | 8,634 (185) | 0 | 0 |
+| Muse Glimmer 1.5 30B, IQ3_XXS | 192 (190) | 60 (58) | 18 (18) | 18.4 (4.8) | 65.7 (9.6) | 701 (180) | 2,509 (367) | 0 | 0 |
+| Gemma 4 12B, Q4_K_M | 192 (186) | 60 (54) | 18 (18) | 7.3 (0.7) | 140.9 (2.0) | 462 (38) | 8,733 (124) | 0 | 0 |
+| Gemma 4 12B QAT, Q4_0 | 191 (182) | 59 (50) | 18 (18) | 8.9 (0.7) | 126.6 (1.7) | 621 (40) | 8,616 (119) | 0 | 0 |
+| Gemma 4 26B A4B, UD-IQ2_M | 192 (184) | 60 (52) | 18 (18) | 4.8 (0.3) | 94.6 (0.7) | 723 (40) | 13,613 (91) | 0 | 0 |
+| Ornith-1.5-9B, Q4_K_M | 178 (156) | 50 (38) | 18 (18) | 2.4 (0.7) | 173.8 (2.3) | 226 (62) | 16,000 (220) | 1 | 0 |
+| Qwen4-35B-A3B, UD-IQ2_XXS | 182 (164) | 52 (40) | 18 (16) | 2.4 (0.6) | 12.5 (5.2) | 269 (58) | 1,459 (598) | 0 | 0 |
+| Qwen3.5-9B, Q4_K_M | 184 (170) | 56 (44) | 18 (18) | 24.5 (0.6) | 176.9 (1.4) | 2,282 (55) | 16,000 (131) | 2 | 0 |
+| Inkling 2 Mini, UD-Q2_K_XL | 190 (185) | 59 (55) | 18 (18) | 5.2 (4.4) | 58.5 (40.0) | 486 (409) | 5,161 (3,601) | 0 | 0 |
+| Qwen3-14B, Q4_K_M | 174 (170) | 45 (44) | 18 (18) | 5.5 (0.8) | 57.4 (1.6) | 310 (46) | 3,099 (88) | 0 | 0 |
+| gpt-oss-20b, MXFP4 | 188 (180) | 58 (48) | 17 (18) | 4.6 (0.6) | 18.2 (3.1) | 667 (83) | 2,636 (417) | 0 | 1 |
+| Qwen3-4B, Q4_K_M | 170 (156) | 44 (39) | 18 (18) | 2.4 (0.3) | 128.1 (0.7) | 378 (42) | 16,000 (121) | 1 | 0 |
+| all together | 2,225 (2,086) | 663 (565) | 215 (211) |  |  |  |  | 4 | 1 |
+
+## Which conditions thinking saves
+
+The 12 models of the table above together. Conditions that changed by less than four are left out.
+
+| condition | in words | broken without thinking, of 36 | with thinking |
+|---|---|---|---|
+| t13_bill.value | the share of a bill for four with a tip of 10 % | 27 | 2 |
+| t12_weekday.friday | the weekday of 1 January 2027 | 19 | 0 |
+| t01_shopping.alphabet | a shopping list in alphabetical order | 17 | 3 |
+| t04_greeting.twelve_words | a greeting of exactly 12 words | 23 | 10 |
+| t04_greeting.last_word | it ends with the given word | 18 | 6 |
+| t01_shopping.sum | its prices add up to less than 10,000 | 11 | 0 |
+| t06_runs.two_rest | a plan for a week of running with exactly two days of rest | 9 | 0 |
+| t01_shopping.format | each line of it in the given form | 11 | 6 |
+| t10_lost_cat.caps | the name of the lost cat in capital letters | 9 | 4 |
+| t06_runs.sum30 | the plan adds up to exactly 30 km | 6 | 2 |
+| t02_landlord_sms.len160 | a text message of at most 160 characters | 0 | 4 |
+| t16_sms.contact | the right contact in the call that sends a message | 0 | 4 |
+| all 64 together |  | 218 | 79 |
+
+## How each model ran
+
+The peak is the highest of the runs with the documents, the tasks and the texts. The runs with thinking on and with capital letters are not in it.
+
+| model | file | flags after -ngl 99 -fit off | weights on the card, MiB | weights in system memory, MiB | peak on the card, MiB | thinking switch | sampling written in the file or the server's default |
+|---|---|---|---|---|---|---|---|
+| Qwen3.8-27B, UD-IQ3_XXS | Qwen3.8-27B-UD-IQ3_XXS.gguf | -c 32768 -np 1 -ctk q8_0 -ctv q8_0 | 9,685 | 398 | 11,674 | {"enable_thinking": false} | temperature 1, top_k 20, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Muse Glimmer 1.5 30B, IQ3_XXS | Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf | -c 32768 | 9,465 | 2,565 | 10,952 | {"reasoning_effort": "low"} | temperature 1, top_k 64, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Gemma 4 12B, Q4_K_M | gemma-4-12b-it-Q4_K_M.gguf | -c 32768 | 6,777 | 540 | 9,052 | {"enable_thinking": false} | temperature 1, top_k 64, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Gemma 4 12B QAT, Q4_0 | gemma-4-12b-it-qat-q4_0.gguf | -c 32768 | 6,638 | 788 | 8,912 | {"enable_thinking": false} | temperature 1, top_k 64, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Gemma 4 26B A4B, UD-IQ2_M | gemma-4-26B-A4B-it-UD-IQ2_M.gguf | -c 32768 | 9,536 | 484 | 11,556 | {"enable_thinking": false} | temperature 1, top_k 64, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Ornith-1.5-9B, Q4_K_M | Ornith-1.5-9B-Q4_K_M.gguf | -c 32768 | 4,812 | 546 | 6,350 | {"enable_thinking": false} | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Qwen4-35B-A3B, UD-IQ2_XXS | Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf | -c 32768 -ncmoe 4 | 10,219 | 12,115 | 11,774 | {"enable_thinking": false} | temperature 1, top_k 20, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Qwen3.5-9B, Q4_K_M | Qwen3.5-9B-Q4_K_M.gguf | -c 32768 | 4,861 | 546 | 6,400 | {"enable_thinking": false} | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Inkling 2 Mini, UD-Q2_K_XL | Inkling-2-Mini-UD-Q2_K_XL.gguf | -c 32768 | 8,469 | 235 | 10,812 | {"reasoning_effort": 0.0} | temperature 1, top_k 0, top_p 1, min_p 0, repeat_penalty 1, presence_penalty 0 |
+| Qwen3-VL-8B, Q4_K_M | Qwen3VL-8B-Instruct-Q4_K_M.gguf | -c 32768 | 4,455 | 334 | 9,484 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Ministral 3 8B, Q4_K_M | Ministral-3-8B-Instruct-2512-Q4_K_M.gguf | -c 32768 | 4,662 | 288 | 9,324 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Qwen2.5-14B, Q4_K_M | Qwen2.5-14B-Instruct-Q4_K_M.gguf | -c 32768 -np 1 -ctk q8_0 -ctv q8_0 | 8,148 | 418 | 11,832 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Qwen3-14B, Q4_K_M | Qwen3-14B-Q4_K_M.gguf | -c 32768 -np 1 -ctk q8_0 -ctv q8_0 | 8,162 | 417 | 11,278 | {"enable_thinking": false} | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| LFM2.5-24B-A2B, UD-Q3_K_XL | LFM2.5-24B-A2B-UD-Q3_K_XL.gguf | -c 32768 | 10,432 | 266 | 11,462 | none | temperature 0.1, top_k 50, top_p 0.95, min_p 0.05, repeat_penalty 1.05, presence_penalty 0 |
+| GigaChat 3.1 10B, Q4_K_M | GigaChat3.1-10B-A1.8B-q4_K_M.gguf | -c 32768 | 6,063 | 106 | 7,422 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Llama 3.1 8B, Q4_K_M | Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf | -c 32768 | 4,403 | 282 | 8,812 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| gpt-oss-20b, MXFP4 | gpt-oss-20b-MXFP4.gguf | -c 32768 -ncmoe 1 | 10,545 | 991 | 11,822 | {"reasoning_effort": "low"} | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| T-lite 2.1, Q4_K_M | T-lite-it-2.1-Q4_K_M.gguf | -c 32768 | 4,455 | 333 | 9,366 | {"enable_thinking": false} | temperature 0.7, top_k 20, top_p 0.8, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| GLM-4-9B-0414, Q4_K_M | THUDM_GLM-4-9B-0414-Q4_K_M.gguf | -c 32768 | 5,539 | 333 | 7,154 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Qwen2.5-7B, Q4_K_M | Qwen2.5-7B-Instruct-Q4_K_M.gguf | -c 32768 | 4,168 | 292 | 6,292 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| Qwen3-4B, Q4_K_M | Qwen3-4B-Q4_K_M.gguf | -c 32768 | 2,376 | 304 | 7,266 | {"enable_thinking": false} | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+
+## Five more models made for Russian or trained further for it
+
+The same documents, tasks and texts as in the tables above, everything as there. They were run a day later and proofread last, with 30 other texts of the main folder in the same packs (`extra/control-russian.txt`).
+
+| model | errors per 1,000 words (lowest and highest of the seeds) | word that does not exist or is misspelt | wrong form | wrong meaning | foreign word | texts without an error | right passage first, of 84 | among the three | tokens in the prompt | conditions met of 192 | those of the 14 tasks without tools, of 132 | whole tasks of 60 | tool calls of 18 | first answer on the longest document, s | slowest of the eight first answers, s | next question, s (median) | a task, s (median) | writing the texts, tok/s | peak on the card, MiB |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YandexGPT 5 Lite 8B, Q4_K_M | 1.3 (0.4 to 2.2) | 1 | 6 | 2 | 0 | 21 of 30 | 37 | 59 | 4,015 to 14,336 | 113 | 113 | 26 | 0 | 4.5 | 4.5 | 0.2 | 0.3 | 105.4 | 8,812 |
+| Saiga Gemma3 12B, Q4_K_M | 5.1 (2.9 to 6.4) | 0 | 24 | 14 | 0 | 7 of 30 | 45 | 62 | 5,106 to 18,908 | 103 | 103 | 23 | 0 | 8.1 | 8.1 | 0.4 | 0.7 | 63.8 | 10,768 |
+| Vistral 24B, IQ3_XXS | 5.4 (4.0 to 6.8) | 6 | 13 | 7 | 3 | 6 of 27 | 47 | 66 | 6,128 to 23,872 | 97 | 97 | 21 | 0 | 19.8 | 19.8 | 0.4 | 1.3 | 42.7 | 11,710 |
+| QVikhr-3 8B, Q4_K_M | 9.1 (7.5 to 11.0) | 5 | 34 | 26 | 0 | 2 of 30 | 31 | 61 | 6,324 to 23,653 | 166 | 109 | 41 | 18 | 8.7 | 8.7 | 0.2 | 0.5 | 102.2 | 9,370 |
+| Vikhr-Nemo 12B, Q4_K_M | 9.8 (7.0 to 14.0) | 14 | 53 | 12 | 1 | 7 of 30 | 19 | 26 | 6,128 to 23,872 | 105 | 105 | 26 | 0 | 12.6 | 12.6 | 0.3 | 0.7 | 66.9 | 9,874 |
+
+## If a mark of one reading were enough
+
+The proofreader misses errors: some of its marks stand in one reading only and do not count. With them added every model makes more errors, but the first 5 places and the last 3 of the 26 are the same.
+
+| model | errors on the list | per 1,000 words | place | more marks that only one reading made | per 1,000 words with them | place |
+|---|---|---|---|---|---|---|
+| YandexGPT 5 Lite 8B, Q4_K_M | 9 | 1.3 | 1 | 7 | 2.4 | 1 |
+| Gemma 4 12B QAT, Q4_0 | 23 | 2.9 | 2 | 8 | 3.9 | 2 |
+| Gemma 4 12B, Q4_K_M | 24 | 3.1 | 3 | 9 | 4.2 | 3 |
+| GigaChat 3.1 10B, Q4_K_M | 37 | 3.6 | 4 | 10 | 4.6 | 4 |
+| Gemma 4 26B A4B, UD-IQ2_M | 30 | 3.9 | 5 | 7 | 4.8 | 5 |
+| Saiga Gemma3 12B, Q4_K_M | 38 | 5.1 | 6 | 18 | 7.5 | 8 |
+| Vistral 24B, IQ3_XXS | 29 | 5.4 | 7 | 9 | 7.1 | 6 |
+| Muse Glimmer 1.5 30B, IQ3_XXS | 41 | 5.8 | 8 | 10 | 7.2 | 7 |
+| Qwen2.5-14B, Q4_K_M | 49 | 6.2 | 9 | 12 | 7.8 | 9 |
+| Qwen3-14B, Q4_K_M | 47 | 6.8 | 10 | 16 | 9.1 | 11 |
+| T-lite 2.1, Q4_K_M | 53 | 6.8 | 11 | 13 | 8.5 | 10 |
+| Qwen3.5-9B, Q4_K_M | 64 | 7.8 | 12 | 27 | 11.0 | 14 |
+| Qwen3-VL-8B, Q4_K_M | 67 | 8.6 | 13 | 22 | 11.4 | 16 |
+| Qwen3.8-27B, UD-IQ3_XXS | 77 | 8.6 | 14 | 12 | 10.0 | 12 |
+| Ministral 3 8B, Q4_K_M | 74 | 8.6 | 15 | 16 | 10.5 | 13 |
+| Ornith-1.5-9B, Q4_K_M | 62 | 9.1 | 16 | 16 | 11.4 | 15 |
+| QVikhr-3 8B, Q4_K_M | 65 | 9.1 | 17 | 17 | 11.5 | 17 |
+| Vikhr-Nemo 12B, Q4_K_M | 80 | 9.8 | 18 | 15 | 11.6 | 18 |
+| Qwen2.5-7B, Q4_K_M | 89 | 11.9 | 19 | 13 | 13.6 | 19 |
+| Llama 3.1 8B, Q4_K_M | 107 | 14.6 | 20 | 21 | 17.5 | 21 |
+| LFM2.5-24B-A2B, UD-Q3_K_XL | 117 | 14.6 | 21 | 18 | 16.9 | 20 |
+| gpt-oss-20b, MXFP4 | 148 | 16.3 | 22 | 28 | 19.4 | 23 |
+| Qwen3-4B, Q4_K_M | 106 | 17.3 | 23 | 12 | 19.2 | 22 |
+| GLM-4-9B-0414, Q4_K_M | 105 | 18.0 | 24 | 23 | 21.9 | 24 |
+| Qwen4-35B-A3B, UD-IQ2_XXS | 159 | 22.8 | 25 | 20 | 25.6 | 25 |
+| Inkling 2 Mini, UD-Q2_K_XL | 350 | 34.9 | 26 | 69 | 41.7 | 26 |
+
+## Vikhr-Nemo 12B loses the thread in long documents
+
+The same 84 questions in two other ways, to see whether our settings are to blame: `documents_check.py`, answers in `extra/documents-check/`.
+
+| document | tokens with the question | questions | right passage among the three: as in the table above | right passage among the three: cache not compressed (f16), window of 24,576 | right passage among the three: document and question in one user message, no system message | right passage among the three: Gemma 4 12B |
+|---|---|---|---|---|---|---|
+| Netflix | 6,133 | 9 | 7 | 7 | 6 | 9 |
+| ChatGPT | 8,444 | 16 | 13 | 13 | 11 | 16 |
+| Google | 9,306 | 9 | 4 | 4 | 5 | 9 |
+| TikTok | 12,470 | 9 | 1 | 1 | 1 | 8 |
+| Spotify | 13,221 | 12 | 1 | 0 | 1 | 11 |
+| WhatsApp | 14,593 | 10 | 0 | 0 | 0 | 10 |
+| Steam | 18,427 | 9 | 0 | 0 | 0 | 9 |
+| Apple | 23,872 | 10 | 0 | 0 | 0 | 9 |
+| the documents of less than 9,000 tokens |  | 25 | 20 | 20 | 17 | 25 |
+| the longer ones |  | 59 | 6 | 5 | 7 | 56 |
+| all |  | 84 | 26 | 25 | 24 | 81 |
+
+## The seven Russian models against two of the cleanest
+
+Gemma 4 12B as in the tables above: 3.1; GigaChat 3.1 10B at 0.1: 1.5. A range above zero: the model makes more errors than the one it is compared with. Below zero: fewer. With a minus and a plus in either of the two ranges the texts do not decide it. The ranges are made as in the next table.
+
+| model | temperature | errors per 1,000 words | Gemma 4 12B as in the tables above: the difference may lie between, texts drawn again | Gemma 4 12B as in the tables above: the difference may lie between, whole tasks drawn | GigaChat 3.1 10B at 0.1: the difference may lie between, texts drawn again | GigaChat 3.1 10B at 0.1: the difference may lie between, whole tasks drawn |
+|---|---|---|---|---|---|---|
+| YandexGPT 5 Lite 8B, Q4_K_M | 0.8 | 1.3 | -3.0 and -0.5 | -3.3 and -0.4 | -1.4 and +0.8 | -1.5 and +0.8 |
+| YandexGPT 5 Lite 8B, Q4_K_M | 0.1 | 0.8 | -3.9 and -0.6 | -4.0 and -0.5 | -1.9 and +0.5 | -2.3 and +0.7 |
+| QVikhr-3 8B, Q4_K_M | 0.8 | 9.1 | +4.1 and +8.1 | +4.3 and +7.8 | +5.8 and +9.5 | +6.2 and +9.0 |
+| QVikhr-3 8B, Q4_K_M | 0.1 | 6.3 | +1.1 and +5.3 | +1.8 and +4.5 | +3.0 and +6.6 | +3.3 and +6.4 |
+| Vikhr-Nemo 12B, Q4_K_M | 0.8 | 9.8 | +2.1 and +13.2 | +2.0 and +14.0 | +3.4 and +15.0 | +2.5 and +16.6 |
+| Vikhr-Nemo 12B, Q4_K_M | 0.1 | 4.9 | -0.3 and +3.9 | -0.9 and +4.4 | +1.4 and +5.3 | +0.7 and +5.9 |
+| Saiga Gemma3 12B, Q4_K_M | 0.8 | 5.1 | +0.1 and +3.8 | -0.1 and +3.9 | +2.2 and +5.0 | +2.3 and +4.8 |
+| Saiga Gemma3 12B, Q4_K_M | 0.1 | 2.8 | -2.2 and +1.5 | -2.6 and +2.2 | -0.1 and +2.7 | -0.2 and +3.0 |
+| Vistral 24B, IQ3_XXS | 0.8 | 5.4 | +0.1 and +3.9 | +0.8 and +3.3 | +2.4 and +5.6 | +2.7 and +5.0 |
+| Vistral 24B, IQ3_XXS | 0.1 | 5.0 | -0.1 and +3.9 | +0.7 and +3.3 | +1.8 and +5.1 | +2.2 and +4.8 |
+| T-lite 2.1, Q4_K_M | 0.7 | 6.8 | +1.8 and +5.8 | +1.8 and +5.5 | +3.4 and +7.3 | +3.2 and +7.4 |
+| T-lite 2.1, Q4_K_M | 0.1 | 3.7 | -1.0 and +2.5 | -0.8 and +2.4 | +0.3 and +4.1 | +0.3 and +4.1 |
+| GigaChat 3.1 10B, Q4_K_M | 0.8 | 3.6 | -0.8 and +1.8 | -0.3 and +1.2 | +0.7 and +3.4 | +0.8 and +3.2 |
+| GigaChat 3.1 10B, Q4_K_M | 0.1 | 1.5 | -3.0 and -0.1 | -3.0 and -0.2 | the same run | the same run |
+
+## The settings that the makers advise
+
+The same 30 texts and 60 tasks, started with the sampling that the page of the maker names for answers without thinking or for ordinary tasks; the flags are in the last table. The rates are over all texts of each run. The two ranges take only the texts that arrived in both, thirty or a few less: the first is made by drawing them again at random 4,000 times, the second by drawing the ten tasks, each with all of its texts. A range with a minus and a plus in it means that the texts do not decide it. The last two columns: how many of all the word triples of two texts stand in both.
+
+| model | errors per 1,000 words (lowest and highest of the seeds): as in the tables above | maker | the difference may lie between, texts drawn again | the same, whole tasks drawn | foreign words among them: above | maker | texts without an error: above | maker | conditions met of 192: above | maker | words in common of two texts on one task, %: above | maker |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-14B, Q4_K_M | 6.8 (5.1 to 9.5) | 5.1 (3.1 to 7.5) | -4.1 and +1.0 | -3.9 and +0.8 | 1 | 2 | 7 of 30 | 8 of 30 | 170 | 169 | 4 | 5 |
+| T-lite 2.1, Q4_K_M | 6.8 (3.8 to 10.0) | 7.4 (5.8 to 9.3) | -1.4 and +2.4 | -1.1 and +2.1 | 1 | 0 | 5 of 30 | 4 of 30 | 177 | 177 | 2 | 2 |
+| Qwen3.5-9B, Q4_K_M | 7.8 (6.1 to 8.8) | 9.3 (7.8 to 10.0) | -1.2 and +4.3 | -0.9 and +3.5 | 1 | 4 | 8 of 30 | 1 of 30 | 170 | 171 | 2 | 2 |
+| Qwen3-VL-8B, Q4_K_M | 8.6 (6.4 to 10.1) | 21.4 (18.9 to 23.3) | +8.9 and +16.4 | +8.0 and +18.2 | 0 | 1 | 3 of 29 | 0 of 29 | 173 | 170 | 3 | 1 |
+| Qwen3.8-27B, UD-IQ3_XXS | 8.6 (8.0 to 9.0) | 5.2 (5.0 to 5.4) | -5.1 and -1.8 | -4.7 and -2.1 | 2 | 0 | 0 of 30 | 4 of 30 | 163 | 167 | 1 | 2 |
+| Ministral 3 8B, Q4_K_M | 8.6 (7.2 to 10.6) | 3.3 (2.2 to 4.2) | -7.3 and -3.6 | -6.8 and -4.0 | 3 | 1 | 1 of 30 | 11 of 30 | 156 | 149 | 2 | 8 |
+| Ornith-1.5-9B, Q4_K_M | 9.1 (6.5 to 10.7) | 14.5 (12.8 to 16.1) | +1.7 and +9.2 | +2.1 and +8.6 | 5 | 18 | 4 of 30 | 2 of 30 | 156 | 153 | 2 | 1 |
+| Qwen4-35B-A3B, UD-Q4_K_XL | 17.2 (12.3 to 20.6) | 17.8 (16.8 to 19.1) | -3.6 and +4.8 | -4.0 and +4.7 | 62 | 58 | 1 of 30 | 2 of 30 | 171 | 166 | 3 | 3 |
+| Qwen3-4B, Q4_K_M | 17.3 (15.2 to 20.1) | 13.5 (10.0 to 15.9) | -7.7 and +0.1 | -9.3 and +0.4 | 10 | 6 | 1 of 30 | 2 of 30 | 156 | 163 | 3 | 3 |
+| Qwen4-35B-A3B, UD-IQ2_XXS | 22.8 (20.9 to 25.1) | 17.9 (16.4 to 19.0) | -9.2 and -0.4 | -8.4 and -0.9 | 60 | 49 | 0 of 30 | 0 of 30 | 164 | 164 | 2 | 3 |
+
+## A temperature of 0.1
+
+The same 30 texts and 60 tasks, everything as in the tables above except `--temp 0.1`. The rates are over all texts of each run. The two ranges take only the texts that arrived in both, thirty or a few less: the first is made by drawing them again at random 4,000 times, the second by drawing the ten tasks, each with all of its texts. A range with a minus and a plus in it means that the texts do not decide it. The last two columns: how many of all the word triples of two texts stand in both. The 7 models with both ranges below zero made 1.46 to 2.39 times fewer errors, by the rates before rounding.
+
+| model | errors per 1,000 words (lowest and highest of the seeds): as in the tables above | 0.1 | the difference may lie between, texts drawn again | the same, whole tasks drawn | foreign words among them: above | 0.1 | texts without an error: above | 0.1 | conditions met of 192: above | 0.1 | words in common of two texts on one task, %: above | 0.1 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| YandexGPT 5 Lite 8B, Q4_K_M | 1.3 (0.4 to 2.2) | 0.8 (0.0 to 1.9) | -1.7 and +0.7 | -1.6 and +0.5 | 0 | 0 | 21 of 30 | 26 of 30 | 113 | 108 | 5 | 20 |
+| Gemma 4 12B, Q4_K_M | 3.1 (1.6 to 4.2) | 3.4 (2.7 to 4.3) | -0.9 and +1.5 | -0.6 and +1.1 | 0 | 0 | 14 of 30 | 12 of 30 | 186 | 189 | 6 | 18 |
+| GigaChat 3.1 10B, Q4_K_M | 3.6 (2.3 to 5.2) | 1.5 (0.9 to 2.0) | -3.4 and -0.7 | -3.2 and -0.8 | 0 | 0 | 9 of 30 | 18 of 30 | 164 | 161 | 2 | 8 |
+| Gemma 4 26B A4B, UD-IQ2_M | 3.9 (2.4 to 5.4) | 3.2 (1.6 to 4.4) | -2.2 and +0.7 | -2.5 and +0.9 | 0 | 1 | 11 of 30 | 13 of 30 | 184 | 184 | 5 | 17 |
+| Saiga Gemma3 12B, Q4_K_M | 5.1 (2.9 to 6.4) | 2.8 (2.3 to 3.4) | -3.7 and -1.0 | -3.5 and -1.2 | 0 | 0 | 7 of 30 | 17 of 30 | 103 | 117 | 2 | 13 |
+| Vistral 24B, IQ3_XXS | 5.4 (4.0 to 6.8) | 5.0 (4.0 to 6.0) | -2.8 and +1.6 | -2.2 and +0.7 | 3 | 2 | 6 of 27 | 9 of 30 | 97 | 107 | 2 | 13 |
+| Muse Glimmer 1.5 30B, IQ3_XXS | 5.8 (4.8 to 7.7) | 2.6 (2.3 to 3.1) | -4.8 and -1.7 | -4.4 and -1.9 | 0 | 0 | 5 of 30 | 12 of 29 | 190 | 190 | 2 | 6 |
+| T-lite 2.1, Q4_K_M | 6.8 (3.8 to 10.0) | 3.7 (3.1 to 4.2) | -5.7 and -0.6 | -5.7 and -0.4 | 1 | 0 | 5 of 30 | 15 of 30 | 177 | 174 | 2 | 8 |
+| Qwen3.5-9B, Q4_K_M | 7.8 (6.1 to 8.8) | 4.9 (2.7 to 6.3) | -5.8 and -0.0 | -4.3 and -1.5 | 1 | 0 | 8 of 30 | 10 of 30 | 170 | 181 | 2 | 8 |
+| Ornith-1.5-9B, Q4_K_M | 9.1 (6.5 to 10.7) | 4.1 (3.2 to 5.7) | -7.4 and -2.7 | -7.1 and -3.0 | 5 | 3 | 4 of 30 | 9 of 30 | 156 | 163 | 2 | 9 |
+| QVikhr-3 8B, Q4_K_M | 9.1 (7.5 to 11.0) | 6.3 (3.7 to 8.5) | -5.7 and -0.1 | -4.9 and -1.0 | 0 | 0 | 2 of 30 | 5 of 30 | 166 | 165 | 2 | 8 |
+| Vikhr-Nemo 12B, Q4_K_M | 9.8 (7.0 to 14.0) | 4.9 (3.7 to 6.2) | -11.6 and +0.1 | -12.6 and +0.5 | 1 | 0 | 7 of 30 | 10 of 30 | 105 | 98 | 2 | 13 |
+
+## Thinking on and a temperature of 0.1 together
+
+The same 60 tasks, everything as in the table with thinking on except `--temp 0.1`. An answer that never came: the thinking went on until the limit of 16,000 tokens.
+
+| model | conditions met of 192: usual temperature | conditions met of 192: 0.1 | whole tasks of 60: usual temperature | whole tasks of 60: 0.1 | answers that never came, of 60: usual temperature | answers that never came, of 60: 0.1 | answer, s (median): usual temperature | answer, s (median): 0.1 | all 60 tasks, s: usual temperature | all 60 tasks, s: 0.1 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Gemma 4 12B, Q4_K_M | 192 | 164 | 60 | 52 | 0 | 8 | 7.3 | 9.2 | 1,173 | 2,634 |
+| Gemma 4 26B A4B, UD-IQ2_M | 192 | 150 | 60 | 47 | 0 | 12 | 4.8 | 4.5 | 675 | 1,597 |
+| Muse Glimmer 1.5 30B, IQ3_XXS | 192 | 192 | 60 | 60 | 0 | 0 | 18.4 | 19.3 | 1,150 | 1,249 |
+| Qwen3.5-9B, Q4_K_M | 184 | 157 | 56 | 48 | 2 | 11 | 24.5 | 22.4 | 1,992 | 2,981 |
+| Ornith-1.5-9B, Q4_K_M | 178 | 174 | 50 | 48 | 1 | 1 | 2.4 | 2.2 | 423 | 376 |
+| all together | 938 | 837 | 286 | 255 | 3 | 32 |  |  | 5,413 | 8,837 |
+
+## Qwen4-35B-A3B in two bits and in four
+
+Both with the sampling written in the file. The four-bit file was started with `-c 32768` alone: llama.cpp itself splits it between the card and the memory of the computer.
+
+| file | errors per 1,000 words (lowest and highest of the seeds) | foreign words among them | texts without an error | right passage first, of 84 | among the three | conditions met of 192 | whole tasks of 60 | tool calls of 18 | first answer on the longest document, s | slowest of the eight first answers, s | next question, s (median) | a task, s (median) | writing the texts, tok/s | weights on the card, MiB | weights in system memory, MiB | peak on the card, MiB |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| UD-IQ2_XXS, 23.9 GB with its table of word pieces | 22.8 (20.9 to 25.1) | 60 | 0 of 30 | 62 | 76 | 164 | 40 | 16 | 7.5 | 7.5 | 0.2 | 0.6 | 118.2 | 10,219 | 12,115 | 11,774 |
+| UD-Q4_K_XL, 36.6 GB with the same table | 17.2 (12.3 to 20.6) | 62 | 1 of 30 | 70 | 81 | 171 | 49 | 18 | 23.9 | 23.9 | 0.6 | 1.6 | 61.7 | 9,225 | 25,119 | 11,030 |
+
+## How the runs in extra/ were started
+
+The peak is the highest of the runs with the documents, the tasks and the texts.
+
+| run | file | flags without -ngl 99 -fit off | weights on the card, MiB | weights in system memory, MiB | peak on the card, MiB | thinking switch | sampling |
+|---|---|---|---|---|---|---|---|
+| gemma-4-12b-cold | gemma-4-12b-it-Q4_K_M.gguf | -c 32768 --temp 0.1 | 6,777 | 540 | 9,050 | {"enable_thinking": false} | temperature 0.1, top_k 64, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| gemma-4-26b-a4b-cold | gemma-4-26B-A4B-it-UD-IQ2_M.gguf | -c 32768 --temp 0.1 | 9,536 | 484 | 11,554 | {"enable_thinking": false} | temperature 0.1, top_k 64, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| gigachat3.1-10b-cold | GigaChat3.1-10B-A1.8B-q4_K_M.gguf | -c 32768 --temp 0.1 | 6,063 | 106 | 7,422 | none | temperature 0.1, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| ministral-3-8b-advised | Ministral-3-8B-Instruct-2512-Q4_K_M.gguf | -c 32768 --temp 0.05 --min-p 0 | 4,662 | 288 | 9,324 | none | temperature 0.05, top_k 40, top_p 0.95, min_p 0, repeat_penalty 1, presence_penalty 0 |
+| muse-cold | Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf | -c 32768 --temp 0.1 | 9,465 | 2,565 | 10,950 | {"reasoning_effort": "low"} | temperature 0.1, top_k 64, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| ornith-1.5-9b-advised | Ornith-1.5-9B-Q4_K_M.gguf | -c 32768 --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0 --presence-penalty 1.5 | 4,812 | 546 | 6,350 | {"enable_thinking": false} | temperature 1, top_k 20, top_p 0.95, min_p 0, repeat_penalty 1, presence_penalty 1.5 |
+| ornith-1.5-9b-cold | Ornith-1.5-9B-Q4_K_M.gguf | -c 32768 --temp 0.1 | 4,812 | 546 | 6,350 | {"enable_thinking": false} | temperature 0.1, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| qvikhr-3-8b | QVikhr-3-8B-Instruction-Q4_K_M.gguf | -c 32768 | 4,455 | 334 | 9,370 | {"enable_thinking": false} | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| qvikhr-3-8b-cold | QVikhr-3-8B-Instruction-Q4_K_M.gguf | -c 32768 --temp 0.1 | 4,455 | 334 | 9,364 | {"enable_thinking": false} | temperature 0.1, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| qwen3-14b-advised | Qwen3-14B-Q4_K_M.gguf | -c 32768 -np 1 -ctk q8_0 -ctv q8_0 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 | 8,162 | 417 | 11,278 | {"enable_thinking": false} | temperature 0.7, top_k 20, top_p 0.8, min_p 0, repeat_penalty 1, presence_penalty 0 |
+| qwen3-4b-advised | Qwen3-4B-Q4_K_M.gguf | -c 32768 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 | 2,376 | 304 | 7,266 | {"enable_thinking": false} | temperature 0.7, top_k 20, top_p 0.8, min_p 0, repeat_penalty 1, presence_penalty 0 |
+| qwen3-vl-8b-advised | Qwen3VL-8B-Instruct-Q4_K_M.gguf | -c 32768 --temp 1.0 --top-p 1.0 --top-k 40 --min-p 0 --presence-penalty 2.0 | 4,455 | 334 | 9,484 | none | temperature 1, top_k 40, top_p 1, min_p 0, repeat_penalty 1, presence_penalty 2 |
+| qwen3.5-9b-advised | Qwen3.5-9B-Q4_K_M.gguf | -c 32768 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 --presence-penalty 1.5 | 4,861 | 546 | 6,400 | {"enable_thinking": false} | temperature 0.7, top_k 20, top_p 0.8, min_p 0, repeat_penalty 1, presence_penalty 1.5 |
+| qwen3.5-9b-cold | Qwen3.5-9B-Q4_K_M.gguf | -c 32768 --temp 0.1 | 4,861 | 546 | 6,400 | {"enable_thinking": false} | temperature 0.1, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| qwen3.8-27b-advised | Qwen3.8-27B-UD-IQ3_XXS.gguf | -c 32768 -np 1 -ctk q8_0 -ctv q8_0 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 --presence-penalty 1.5 | 9,685 | 398 | 11,674 | {"enable_thinking": false} | temperature 0.7, top_k 20, top_p 0.8, min_p 0, repeat_penalty 1, presence_penalty 1.5 |
+| qwen4-35b-a3b-4bit | Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf | -c 32768 | 9,225 | 25,119 | 11,030 | {"enable_thinking": false} | temperature 1, top_k 20, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| qwen4-35b-a3b-4bit-advised | Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf | -c 32768 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 --presence-penalty 1.5 | 9,225 | 25,119 | 11,030 | {"enable_thinking": false} | temperature 0.7, top_k 20, top_p 0.8, min_p 0, repeat_penalty 1, presence_penalty 1.5 |
+| qwen4-35b-a3b-advised | Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf | -c 32768 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 --presence-penalty 1.5 -ncmoe 4 | 10,219 | 12,115 | 11,774 | {"enable_thinking": false} | temperature 0.7, top_k 20, top_p 0.8, min_p 0, repeat_penalty 1, presence_penalty 1.5 |
+| saiga-gemma3-12b | saiga_gemma3_12b.Q4_K_M.gguf | -c 32768 | 6,956 | 788 | 10,768 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| saiga-gemma3-12b-cold | saiga_gemma3_12b.Q4_K_M.gguf | -c 32768 --temp 0.1 | 6,956 | 788 | 10,760 | none | temperature 0.1, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| t-lite-2.1-advised | T-lite-it-2.1-Q4_K_M.gguf | -c 32768 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 --presence-penalty 1.0 | 4,455 | 333 | 9,364 | {"enable_thinking": false} | temperature 0.7, top_k 20, top_p 0.8, min_p 0, repeat_penalty 1, presence_penalty 1 |
+| t-lite-2.1-cold | T-lite-it-2.1-Q4_K_M.gguf | -c 32768 --temp 0.1 | 4,455 | 333 | 9,364 | {"enable_thinking": false} | temperature 0.1, top_k 20, top_p 0.8, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| vikhr-nemo-12b | Vikhr-Nemo-12B-Instruct-R-21-09-24-Q4_K_M.gguf | -c 32768 -np 1 -ctk q8_0 -ctv q8_0 | 6,763 | 360 | 9,874 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| vikhr-nemo-12b-cold | Vikhr-Nemo-12B-Instruct-R-21-09-24-Q4_K_M.gguf | -c 32768 -np 1 -ctk q8_0 -ctv q8_0 --temp 0.1 | 6,763 | 360 | 9,868 | none | temperature 0.1, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| vistral-24b | Vistral-24B-Instruct-IQ3_XXS.gguf | -c 32768 -np 1 -ctk q8_0 -ctv q8_0 | 8,568 | 275 | 11,710 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| vistral-24b-cold | Vistral-24B-Instruct-IQ3_XXS.gguf | -c 32768 -np 1 -ctk q8_0 -ctv q8_0 --temp 0.1 | 8,568 | 275 | 11,696 | none | temperature 0.1, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| yandexgpt-5-lite-8b | YandexGPT-5-Lite-8B-instruct-Q4_K_M.gguf | -c 32768 | 4,406 | 284 | 8,812 | none | temperature 0.8, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |
+| yandexgpt-5-lite-8b-cold | YandexGPT-5-Lite-8B-instruct-Q4_K_M.gguf | -c 32768 --temp 0.1 | 4,406 | 284 | 8,806 | none | temperature 0.1, top_k 40, top_p 0.95, min_p 0.05, repeat_penalty 1, presence_penalty 0 |

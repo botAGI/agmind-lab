@@ -1,0 +1,11 @@
+{
+ "seconds_for_five_questions": {
+  "auto": 147.5,
+  "cache": 177.1
+ },
+ "faster": "auto",
+ "flags": [
+  "-c",
+  "32768"
+ ]
+}

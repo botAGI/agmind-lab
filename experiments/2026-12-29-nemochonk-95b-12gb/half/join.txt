@@ -1,0 +1,6 @@
+30 texts, 30 of them read twice
+59 marks: 48 are 24 pairs about one place, 11 stand in one reading only, 0 quote something that is not in the text word for word
+27 errors: 24 marked in both readings and 3 words that do not exist, added from the dictionary check
+control, words that do not exist, found with the dictionary: 4; marked in both readings 1, in one 1, in none 2
+control, wrong pairs, found by agreement.py: 0; marked in both readings 0, in one 0, in none 0
+control, places with two alphabets in one word or with Chinese, Japanese or Korean letters: 0; marked in both readings 0, in one 0, in none 0

@@ -1,0 +1,101 @@
+model	task	seed	kind	quote	should be	verdict	why
+inkling-2-mini	x09_cucumbers	3	meaning	Забудьте накрыть крышку и почистить края	Не забудьте накрыть банку крышкой и очистить её края	right	
+gpt-oss-20b	x08_train	1	meaning	при покупке экономического класса	при покупке билетов экономкласса	disputable	people do say «покупка экономического класса»
+llama-3.1-8b	x01_bread	3	word	Используйте правильный хлебобуксовщик	Используйте подходящую хлебницу	right	
+qwen3-4b	x09_cucumbers	1	word	Слишко быстро	Слишком быстро	right	
+gigachat3.1-10b	x08_train	1	form	В самолёте с багажом часто ограничивают	При перелёте часто ограничивают вес и размеры багажа	disputable	a spoken shortcut, understandable
+glm-4-9b	x04_bicycle	2	foreign	ограничителей, reflectors, багажников	ограничителей, светоотражателей, багажников	right	
+qwen4-35b-a3b	x09_cucumbers	1	word	Тархание (заполнение рассола не до краёв)	Недолив рассола	right	
+qwen2.5-14b	x05_yard	1	form	любя и заботясь друг о друге	любя друг друга и заботясь друг о друге	right	
+glm-4-9b	x09_cucumbers	2	meaning	Плотно приковайте крышку	Плотно закройте банку крышкой	right	
+lfm2.5-24b	x05_yard	3	form	гул машин по окраинной улице	гул машин, проезжающих по окраинной улице	disputable	«гул машин по улице» is loose, not wrong
+qwen2.5-7b	x09_cucumbers	2	form	ошибки, которые следует избегать	ошибки, которых следует избегать	right	
+glm-4-9b	x02_grandpa_tv	1	meaning	раздался характерный треск, заливавший комнату искрами	раздался характерный треск, и комнату осыпало искрами	right	
+ornith-1.5-9b	x04_bicycle	2	form	на каждый звено	на каждое звено	right	
+inkling-2-mini	x04_bicycle	2	meaning	протрите грязь и влагу	вытрите грязь и влагу	right	
+gigachat3.1-10b	x01_bread	3	form	называется ретроградация крахмала	называется ретроградацией крахмала	disputable	the nominative after «называется» is widespread
+glm-4-9b	x07_magpie	2	form	на крышу старого мельницы	на крышу старой мельницы	right	
+llama-3.1-8b	x09_cucumbers	1	word	советам опытных соленийщиков	советам опытных мастеров засолки	right	
+llama-3.1-8b	x06_fridge	3	meaning	Водяная пароизоляция конденсирует и становится жидкостью	Водяной пар конденсируется и превращается в жидкость	right	
+glm-4-9b	x04_bicycle	1	form	насладиться каждым поездкой	насладиться каждой поездкой	right	
+inkling-2-mini	x05_yard	1	meaning	оправился к окну	направился к окну	right	
+glm-4-9b	x08_train	2	form	выдерживать длительное время в замкнутом пространстве	проводить длительное время в замкнутом пространстве	disputable	«время» can be the object of «выдерживать»
+qwen2.5-7b	x01_bread	3	form	в специальном хлебнице	в специальной хлебнице	right	
+llama-3.1-8b	x07_magpie	3	form	подала ключ олене	подала ключ оленихе	right	
+glm-4-9b	x02_grandpa_tv	2	meaning	прижимая её прищуренным пальцем	прижимая её пальцем	right	
+qwen4-35b-a3b	x09_cucumbers	3	foreign	Стеклянные банки beforehand обдайте кипятком	Стеклянные банки заранее обдайте кипятком	right	
+qwen2.5-7b	x05_yard	2	form	играют в свои мобильные телефоны	играют на своих мобильных телефонах	disputable	«играть в телефон» is how people say it
+gpt-oss-20b	x04_bicycle	1	form	Проверьте давление в шинах до рекомендованного значения	Доведите давление в шинах до рекомендованного значения	right	
+inkling-2-mini	x04_bicycle	2	form	неправильный выпуск педального педали	неправильный ход педали	right	
+qwen3-4b	x05_yard	1	meaning	ещё оставляется свет от закатов	ещё остаётся свет от закатов	right	
+qwen3-4b	x04_bicycle	1	word	тормозные по垫 в порядке	тормозные колодки в порядке	right	
+glm-4-9b	x02_grandpa_tv	3	form	то стреляла искрами из задней панели	то стрелял искрами из задней панели	right	
+qwen2.5-7b	x08_train	1	form	вызвать у детей сонливость или скучать по дому	вызвать у детей сонливость или тоску по дому	right	
+qwen2.5-7b	x09_cucumbers	3	form	Залитие рассола	Заливка рассолом	disputable	«залитие» exists as a technical word
+llama-3.1-8b	x02_grandpa_tv	2	form	повреждений и надеясь, что все еще работают	повреждений и надеялся, что все еще работают	right	
+gigachat3.1-10b	x09_cucumbers	1	meaning	не проквасятся, а будут просто квашеными	не проквасятся как следует	right	
+inkling-2-mini	x04_bicycle	2	form	не перешедите по моменту	не превышайте рекомендованный момент затяжки	right	
+gigachat3.1-10b	x07_magpie	2	word	на показ всем соседям	напоказ всем соседям	right	
+qwen2.5-7b	x04_bicycle	1	meaning	специальный велосипедный смазчик	специальную велосипедную смазку	right	
+t-lite-2.1	x10_toast	2	form	что сама его испечь	что сама его испекла	right	
+gpt-oss-20b	x05_yard	2	meaning	раздававшийся от маленького кафе на углу	доносившийся из маленького кафе на углу	right	
+inkling-2-mini	x07_magpie	3	foreign	сорока зажег(a) незначительную соломку	сорока зажгла незначительную соломку	right	
+llama-3.1-8b	x07_magpie	1	form	Сорока Пёпелка жил на старом дубе	Сорока Пёпелка жила на старом дубе	right	
+gpt-oss-20b	x06_fridge	3	form	начинает «раздуваться» и быстро охладиться	начинает «раздуваться» и быстро охлаждаться	right	
+qwen2.5-14b	x06_fridge	2	meaning	из продуктов и помещений холодильника	из продуктов и воздуха в камерах холодильника	right	
+gpt-oss-20b	x03_lift_letter	1	meaning	при возникновении поломки – устраняться	при возникновении поломки она должна устраняться	right	
+qwen2.5-7b	x06_fridge	3	meaning	через очень мелкую трубку	через очень узкую трубку	disputable	«мелкая» about a tube is loose, not wrong
+inkling-2-mini	x08_train	3	meaning	стойка, ходьба по вагону	возможность встать и пройтись по вагону	right	
+qwen2.5-7b	x04_bicycle	2	meaning	Оберните обода, если они покрыты ржавчиной	Очистите ободья, если они покрыты ржавчиной	right	
+qwen4-35b-a3b	x08_train	3	foreign	взял thermos, термос с водой	взял термос с водой	right	
+qwen3-vl-8b	x05_yard	2	form	по старым кирпичным плитам, идущих по двору	по старым кирпичным плитам двора	disputable	grammatical, only clumsy
+inkling-2-mini	x01_bread	2	meaning	подсушенного места под струей кухонного воздуха не хватает	хлеба подойдёт сухое проветриваемое место	right	
+gpt-oss-20b	x01_bread	1	word	крахмаль переходит	крахмал переходит	right	
+qwen2.5-7b	x09_cucumbers	2	form	Солью огурцы в банке	Огурцы в банке	right	
+qwen3-4b	x06_fridge	2	foreign	чтобы они не spoiled	чтобы они не портились	right	
+inkling-2-mini	x02_grandpa_tv	1	form	в комнате стали больше сонными	в комнате все стали соннее	right	
+lfm2.5-24b	x07_magpie	1	form	вышел старый сова, который был хранителем	вышла старая сова, которая была хранительницей	right	
+glm-4-9b	x09_cucumbers	3	word	Это "воскоснет" их	Это освежит их	right	
+qwen2.5-14b	x09_cucumbers	3	meaning	к образованию плесени или бактерий	к появлению плесени или размножению бактерий	disputable	«образование бактерий» is loose, not wrong
+qwen3.5-9b	x05_yard	2	form	гул грузовика по главной улице	гул грузовика, едущего по главной улице	disputable	«гул грузовика по улице» is loose, not wrong
+glm-4-9b	x02_grandpa_tv	3	meaning	его зрачки сужались в фокусе	он напряжённо вглядывался в плату	disputable	a clumsy picture, not an error
+qwen2.5-7b	x04_bicycle	3	meaning	Проверьте состояние зубьев цепи	Проверьте состояние звеньев цепи	right	
+glm-4-9b	x02_grandpa_tv	2	meaning	Платформа в его доме наполнилась	Комната в его доме наполнилась	right	
+qwen3-4b	x02_grandpa_tv	1	form	это было не просто ремонт	это был не просто ремонт	right	
+inkling-2-mini	x03_lift_letter	3	word	по аварийной/ремонтой документации	по аварийной/ремонтной документации	right	
+ornith-1.5-9b	x01_bread	1	meaning	между мучными крупами	между частицами муки	right	
+qwen3-vl-8b	x05_yard	2	form	лишь тускло мерцают	лишь тускло мерцает	right	
+qwen2.5-14b	x04_bicycle	1	form	на наличие коррозии, изношенности и правильности работы	на наличие коррозии и признаков износа, а также убедиться в правильности их работы	right	
+llama-3.1-8b	x08_train	1	form	более комфортной и экономной вариант	более комфортным и экономным вариантом	right	
+qwen4-35b-a3b	x03_lift_letter	1	foreign	нарушением contractual обязательств	нарушением договорных обязательств	right	
+inkling-2-mini	x09_cucumbers	1	word	как маринадованое/солёное изделие	как маринованное/солёное изделие	right	
+ministral-3-8b	x07_magpie	2	word	любила бродять по лесу	любила бродить по лесу	right	
+ministral-3-8b	x03_lift_letter	1	meaning	Установить временное обеспечение доступа на верхние этажи	Временно обеспечить доступ на верхние этажи	disputable	officialese, but it can be read
+lfm2.5-24b	x05_yard	2	word	Старое железное ворото	Старые железные ворота	right	
+inkling-2-mini	x08_train	1	meaning	меньше авиа-выбросов на пассажир-километр, чем самолет	меньше выбросов на пассажир-километр, чем у самолёта	right	
+inkling-2-mini	x05_yard	2	form	кто-то шалил кран	кто-то крутил кран	right	
+qwen4-35b-a3b	x05_yard	2	form	скрипчиво поёт качели	скрипчиво поют качели	right	
+inkling-2-mini	x01_bread	2	meaning	дать ему немного пройти	дать ему немного остыть	right	
+qwen3.5-9b	x01_bread	3	meaning	который называется **отваривание**	который называется ретроградацией крахмала	right	
+qwen4-35b-a3b	x03_lift_letter	3	form	Не замедлять устранение неисправности лифта в срок	Устранить неисправность лифта в срок	disputable	officialese, but it can be read
+inkling-2-mini	x05_yard	2	meaning	сработал стук в стену	раздался стук в стену	right	
+glm-4-9b	x06_fridge	1	form	два длинных трубки	две длинные трубки	right	
+qwen2.5-7b	x07_magpie	3	form	В лесу жил лиса	В лесу жила лиса	right	
+inkling-2-mini	x08_train	1	form	самолёт часто дешевле по быстроты	самолёт часто выигрывает по скорости	right	
+qwen2.5-14b	x01_bread	1	form	которая была выделилась при испечении хлеба	которая выделилась при выпечке хлеба	right	
+muse	x10_toast	2	form	а мы — поводы, чтобы тебя поздравлять	а у нас — поводы, чтобы тебя поздравлять	right	
+lfm2.5-24b	x02_grandpa_tv	2	form	с трубкой, который когда‑то смотрел новости	с трубкой, по которому когда-то смотрели новости	right	
+qwen3.8-27b	x01_bread	2	meaning	только что сошёл из печи	только что вышел из печи	right	
+ministral-3-8b	x02_grandpa_tv	1	form	картинка — старые, зернистые, но живые	картинка — старая, зернистая, но живая	right	
+inkling-2-mini	x07_magpie	3	word	у крайнего сучьёва леса	на крайнем суку в лесу	right	
+qwen3-14b	x08_train	3	form	ограничен пространство	ограничено пространство	right	
+glm-4-9b	x04_bicycle	3	form	неравномерное износе	неравномерный износ	right	
+ornith-1.5-9b	x05_yard	3	form	дымом далёких труб, чуть-чуть гари	дымом далёких труб, лёгкой гарью	disputable	the genitive after «чуть-чуть» is spoken language
+gpt-oss-20b	x09_cucumbers	2	meaning	Слишком большая соль	Слишком много соли	right	
+qwen3.8-27b	x09_cucumbers	3	meaning	предотвращают их размокаемость	не дают им размокнуть	right	
+lfm2.5-24b	x02_grandpa_tv	1	form	и решили попробовать	и решил попробовать	right	
+gpt-oss-20b	x08_train	2	foreign	Поезд vs. самолёт	Поезд или самолёт	disputable	«vs.» is usual in Russian headings
+muse	x07_magpie	2	meaning	хранится самая большая сокровищница: орехи, жёлуди	хранятся большие запасы: орехи, жёлуди	disputable	can be read as a metaphor
+llama-3.1-8b	x07_magpie	2	form	сорока лазил по дереву	сорока лазила по дереву	right	
+gigachat3.1-10b	x04_bicycle	1	meaning	затем протрите излишки	затем удалите излишки	right	
+qwen3-vl-8b	x02_grandpa_tv	2	meaning	у которого не было ни одного безделья	который никогда не бездельничал	right	

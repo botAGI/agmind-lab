@@ -1,0 +1,23 @@
+{
+ "model": "qwen4-35b-a3b-advised",
+ "file": "Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+ "command": "llama-server -m Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf -ngl 99 -fit off -c 32768 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 --presence-penalty 1.5 -ncmoe 3",
+ "template": {
+  "enable_thinking": false
+ },
+ "started": "2026-12-29 11:51:19",
+ "cooled": {
+  "before_c": 54.59,
+  "after_c": 54.59,
+  "waited_s": 0.0
+ },
+ "ready": {
+  "ok": false,
+  "why": "server exited with code -6",
+  "log_lines": [
+   "~/muse-stand/src/llama.cpp-b13747/ggml/src/ggml-cuda/ggml-cuda.cu:115: CUDA error",
+   "0.01.562.520 E CUDA error: out of memory",
+   "#4  0x00007f07fb2e4cd1 in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from ~/muse-stand/src/llama.cpp-b13747/build-cuda/bin/libggml-cuda.so.1"
+  ]
+ }
+}

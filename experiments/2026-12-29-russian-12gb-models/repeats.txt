@@ -1,0 +1,18 @@
+repeat | stage | run | the same, letter for letter | ids of calls left out, and how many of them agree | the same start command
+quick | tasks | gemma-4-12b | 60 of 60 | 18, 0 | yes
+quick | texts | gemma-4-12b | 10 of 10 | 0, 0 | yes
+together 70 of 70
+quick has 2 of our 219 files of answers, not repeated are:
+    extra/documents-check, all 2
+    extra/tasks, all 28
+    extra/terms, all 6
+    extra/texts, all 28
+    extra/texts2, all 28
+    extra/think, all 5
+    raw/caps, all 21
+    raw/first-try, all 5
+    raw/tasks, 20 of 21: gemma-4-12b-qat, gemma-4-26b-a4b, gigachat3.1-10b, glm-4-9b, gpt-oss-20b, inkling-2-mini, lfm2.5-24b, llama-3.1-8b, ministral-3-8b, muse, ornith-1.5-9b, qwen2.5-14b, qwen2.5-7b, qwen3-14b, qwen3-4b, qwen3-vl-8b, qwen3.5-9b, qwen3.8-27b, qwen4-35b-a3b, t-lite-2.1
+    raw/terms, all 21
+    raw/texts, 20 of 21: gemma-4-12b-qat, gemma-4-26b-a4b, gigachat3.1-10b, glm-4-9b, gpt-oss-20b, inkling-2-mini, lfm2.5-24b, llama-3.1-8b, ministral-3-8b, muse, ornith-1.5-9b, qwen2.5-14b, qwen2.5-7b, qwen3-14b, qwen3-4b, qwen3-vl-8b, qwen3.5-9b, qwen3.8-27b, qwen4-35b-a3b, t-lite-2.1
+    raw/texts2, all 21
+    raw/think, all 12

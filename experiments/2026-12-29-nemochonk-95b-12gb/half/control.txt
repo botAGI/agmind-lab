@@ -1,0 +1,33 @@
+model	task	seed	Russian words	errors then	errors now	the same place
+gemma-4-12b	x06_fridge	3	235	0	0	0
+gemma-4-12b-qat	x03_lift_letter	3	360	0	0	0
+gemma-4-12b-qat	x04_bicycle	1	280	1	1	1
+gemma-4-12b-qat	x07_magpie	1	287	2	1	1
+gemma-4-26b-a4b	x07_magpie	3	258	2	2	2
+gigachat3.1-10b	x05_yard	1	259	0	0	0
+glm-4-9b	x03_lift_letter	1	172	1	1	1
+inkling-2-mini	x07_magpie	3	447	9	9	7
+inkling-2-mini	x10_toast	1	277	7	7	6
+lfm2.5-24b	x05_yard	1	319	7	7	7
+lfm2.5-24b	x10_toast	1	253	3	3	3
+llama-3.1-8b	x01_bread	2	238	2	2	2
+llama-3.1-8b	x06_fridge	2	219	2	2	1
+llama-3.1-8b	x08_train	3	296	1	1	1
+ministral-3-8b	x03_lift_letter	3	320	2	3	2
+muse	x05_yard	2	296	2	2	2
+ornith-1.5-9b	x01_bread	3	237	3	4	3
+ornith-1.5-9b	x07_magpie	1	232	3	3	3
+qwen2.5-14b	x10_toast	2	208	0	0	0
+qwen2.5-7b	x01_bread	1	227	1	1	1
+qwen2.5-7b	x08_train	2	303	3	0	0
+qwen3-4b	x01_bread	1	241	2	2	2
+qwen3-4b	x03_lift_letter	3	143	2	2	2
+qwen3-4b	x09_cucumbers	2	179	4	4	4
+qwen3-4b	x09_cucumbers	3	213	5	5	5
+qwen3-vl-8b	x07_magpie	2	346	3	3	3
+qwen3.5-9b	x07_magpie	1	338	2	2	1
+qwen3.8-27b	x09_cucumbers	3	298	3	4	3
+qwen4-35b-a3b	x06_fridge	2	207	4	4	4
+t-lite-2.1	x09_cucumbers	2	223	2	2	2
+
+30 texts of 19 models, 7,911 Russian words: 78 errors then (9.9 per 1,000 words), 77 now (9.7), 69 of the first ones marked again

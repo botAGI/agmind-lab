@@ -1,0 +1,50 @@
+{
+ "model": "qwen3.8-27b",
+ "file": "Qwen3.8-27B-UD-IQ3_XXS.gguf",
+ "command": "llama-server -m Qwen3.8-27B-UD-IQ3_XXS.gguf -ngl 99 -fit off -c 32768 -np 1 -ctk q8_0 -ctv q8_0",
+ "template": {
+  "enable_thinking": true
+ },
+ "started": "2026-12-29 15:48:13",
+ "cooled": {
+  "before_c": 56.62,
+  "after_c": 54.31,
+  "waited_s": 4.1
+ },
+ "ready": {
+  "ok": true,
+  "load_s": 4.0,
+  "vram_mib": 11370
+ },
+ "window": 32768,
+ "sampling": {
+  "temperature": 1.0,
+  "top_k": 20,
+  "top_p": 0.95,
+  "min_p": 0.05,
+  "repeat_penalty": 1.0,
+  "presence_penalty": 0.0
+ },
+ "log": [
+  "print_info: n_swa                 = 0",
+  "print_info: is_swa_any            = 0",
+  "load_tensors: offloaded 66/66 layers to GPU",
+  "load_tensors:   CPU_Mapped model buffer size =   397.85 MiB",
+  "load_tensors:        CUDA0 model buffer size =  9685.21 MiB",
+  "llama_init_from_model: enabling flash_attn since it is required for quantized V cache",
+  "llama_context: n_ctx                 = 32768",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: flash_attn            = enabled",
+  "llama_kv_cache:      CUDA0 KV buffer size =  1088.00 MiB",
+  "sched_reserve:      CUDA0 compute buffer size =   250.06 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =    82.02 MiB",
+  "srv    load_model: initializing, n_slots = 1, n_ctx_slot = 32768, kv_unified = 'false'",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 32768"
+ ],
+ "card": {
+  "mean_w": 136.9,
+  "peak_w": 140.36,
+  "peak_vram_mib": 11672,
+  "peak_temp_c": 78.78
+ }
+}

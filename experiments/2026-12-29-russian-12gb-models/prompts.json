@@ -1,0 +1,84 @@
+{
+ "yandexgpt-5-lite-8b": {
+  "file": "YandexGPT-5-Lite-8B-instruct-Q4_K_M.gguf",
+  "chat_template_kwargs": {},
+  "task": {
+   "id": "t01_shopping",
+   "the system message is in the prompt": true,
+   "prompt": " Пользователь: Ты помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.\nСоставь список покупок для салата оливье на 4 человек: ровно 7 пунктов, каждый с новой строки в формате «название — цена драм», по алфавиту, общая сумма меньше 10 000 драм. Ничего, кроме списка, не пиши.\n\n Ассистент:[SEP]"
+  },
+  "tool call": {
+   "id": "t15_alarm",
+   "the system message is in the prompt": true,
+   "tools named in the prompt": 0,
+   "tools in the request": 6,
+   "prompt": " Пользователь: Ты помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.\nПоставь будильник на 7:15 по будням.\n\n Ассистент:[SEP]"
+  }
+ },
+ "qvikhr-3-8b": {
+  "file": "QVikhr-3-8B-Instruction-Q4_K_M.gguf",
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "task": {
+   "id": "t01_shopping",
+   "the system message is in the prompt": true,
+   "prompt": "<|im_start|>system\nТы помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.<|im_end|>\n<|im_start|>user\nСоставь список покупок для салата оливье на 4 человек: ровно 7 пунктов, каждый с новой строки в формате «название — цена драм», по алфавиту, общая сумма меньше 10 000 драм. Ничего, кроме списка, не пиши.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  "tool call": {
+   "id": "t15_alarm",
+   "the system message is in the prompt": true,
+   "tools named in the prompt": 6,
+   "tools in the request": 6,
+   "prompt": "<|im_start|>system\nТы помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"set_alarm\", \"description\": \"Поставить будильник\", \"parameters\": {\"type\": \"object\", \"properties\": {\"time\": {\"type\": \"string\", \"description\": \"Время в 24-часовом формате HH:MM\"}, \"days\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"enum\": [\"mon\", \"tue\", \"wed\", \"thu\", \"fri\", \"sat\", \"sun\"]}, \"description\": \"Дни недели, по которым звонит будильник\"}}, \"required\": [\"time\", \"days\"]}}}\n{\"type\": \"function\", \"function\": {\"name\": \"send_sms\", \"description\": \"Отправить СМС контакту из телефонной книги\", \"parameters\": {\"type\": \"object\", \"properties\": {\"contact\": {\"type\": \"string\", \"description\": \"Имя контакта\"}, \"text\": {\"type\": \"string\", \"description\": \"Текст сообщения\"}}, \"required\": [\"contact\", \"text\"]}}}\n{\"type\": \"function\", \"function\": {\"name\": \"add_calendar_event\", \"description\": \"Добавить событие в календарь\", \"parameters\": {\"type\": \"object\", \"properties\": {\"title\": {\"type\": \"string\"}, \"date\": {\"type\": \"string\", \"description\": \"Дата в формате YYYY-MM-DD\"}, \"start\": {\"type\": \"string\", \"description\": \"Время начала HH:MM\"}, \"duration_min\": {\"type\": \"integer\", \"description\": \"Длительность в минутах\"}}, \"required\": [\"title\", \"date\", \"start\", \"duration_min\"]}}}\n{\"type\": \"function\", \"function\": {\"name\": \"convert_currency\", \"description\": \"Перевести сумму из одной валюты в другую по текущему курсу\", \"parameters\": {\"type\": \"object\", \"properties\": {\"amount\": {\"type\": \"number\"}, \"from\": {\"type\": \"string\", \"description\": \"Код валюты ISO 4217, например USD\"}, \"to\": {\"type\": \"string\", \"description\": \"Код валюты ISO 4217, например AMD\"}}, \"required\": [\"amount\", \"from\", \"to\"]}}}\n{\"type\": \"function\", \"function\": {\"name\": \"create_reminder\", \"description\": \"Создать напоминание\", \"parameters\": {\"type\": \"object\", \"properties\": {\"text\": {\"type\": \"string\"}, \"date\": {\"type\": \"string\", \"description\": \"Дата в формате YYYY-MM-DD\"}, \"time\": {\"type\": \"string\", \"description\": \"Время HH:MM\"}}, \"required\": [\"text\", \"date\", \"time\"]}}}\n{\"type\": \"function\", \"function\": {\"name\": \"add_to_shopping_list\", \"description\": \"Добавить товары в список покупок\", \"parameters\": {\"type\": \"object\", \"properties\": {\"items\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}, \"description\": \"Товары, по одному на элемент\"}}, \"required\": [\"items\"]}}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call><|im_end|>\n<|im_start|>user\nПоставь будильник на 7:15 по будням.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  }
+ },
+ "vikhr-nemo-12b": {
+  "file": "Vikhr-Nemo-12B-Instruct-R-21-09-24-Q4_K_M.gguf",
+  "chat_template_kwargs": {},
+  "task": {
+   "id": "t01_shopping",
+   "the system message is in the prompt": true,
+   "prompt": "<|start_header_id|>system<|end_header_id|>\n\nТы помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.</s><|start_header_id|>user<|end_header_id|>\n\nСоставь список покупок для салата оливье на 4 человек: ровно 7 пунктов, каждый с новой строки в формате «название — цена драм», по алфавиту, общая сумма меньше 10 000 драм. Ничего, кроме списка, не пиши.</s><|start_header_id|>assistant<|end_header_id|>\n\n"
+  },
+  "tool call": {
+   "id": "t15_alarm",
+   "the system message is in the prompt": true,
+   "tools named in the prompt": 0,
+   "tools in the request": 6,
+   "prompt": "<|start_header_id|>system<|end_header_id|>\n\nТы помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.</s><|start_header_id|>user<|end_header_id|>\n\nПоставь будильник на 7:15 по будням.</s><|start_header_id|>assistant<|end_header_id|>\n\n"
+  }
+ },
+ "saiga-gemma3-12b": {
+  "file": "saiga_gemma3_12b.Q4_K_M.gguf",
+  "chat_template_kwargs": {},
+  "task": {
+   "id": "t01_shopping",
+   "the system message is in the prompt": true,
+   "prompt": "<start_of_turn>system\nТы помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.<end_of_turn>\n<start_of_turn>user\nСоставь список покупок для салата оливье на 4 человек: ровно 7 пунктов, каждый с новой строки в формате «название — цена драм», по алфавиту, общая сумма меньше 10 000 драм. Ничего, кроме списка, не пиши.<end_of_turn>\n<start_of_turn>model\n"
+  },
+  "tool call": {
+   "id": "t15_alarm",
+   "the system message is in the prompt": true,
+   "tools named in the prompt": 0,
+   "tools in the request": 6,
+   "prompt": "<start_of_turn>system\nТы помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.<end_of_turn>\n<start_of_turn>user\nПоставь будильник на 7:15 по будням.<end_of_turn>\n<start_of_turn>model\n"
+  }
+ },
+ "vistral-24b": {
+  "file": "Vistral-24B-Instruct-IQ3_XXS.gguf",
+  "chat_template_kwargs": {},
+  "task": {
+   "id": "t01_shopping",
+   "the system message is in the prompt": true,
+   "prompt": "<|start_header_id|>system<|end_header_id|>\n\nТы помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.</s><|start_header_id|>user<|end_header_id|>\n\nСоставь список покупок для салата оливье на 4 человек: ровно 7 пунктов, каждый с новой строки в формате «название — цена драм», по алфавиту, общая сумма меньше 10 000 драм. Ничего, кроме списка, не пиши.</s><|start_header_id|>assistant<|end_header_id|>\n\n"
+  },
+  "tool call": {
+   "id": "t15_alarm",
+   "the system message is in the prompt": true,
+   "tools named in the prompt": 0,
+   "tools in the request": 6,
+   "prompt": "<|start_header_id|>system<|end_header_id|>\n\nТы помощник в телефоне. Сегодня четверг, 17 декабря 2026 года.</s><|start_header_id|>user<|end_header_id|>\n\nПоставь будильник на 7:15 по будням.</s><|start_header_id|>assistant<|end_header_id|>\n\n"
+  }
+ }
+}

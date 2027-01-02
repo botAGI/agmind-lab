@@ -1,0 +1,84 @@
+{
+ "recorded": "2026-12-30 07:56:58 +0200",
+ "laptop": {
+  "processor": "AMD Ryzen 9 9955HX 16-Core Processor",
+  "memory_mib": 31237,
+  "card, driver, memory": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 620.85.02, 12227 MiB",
+  "drive with the model files": [
+   {
+    "model": "Samsung SSD 990 PRO 1TB",
+    "connected by": "nvme"
+   }
+  ],
+  "file system": "btrfs"
+ },
+ "source": {
+  "archive": "llama-b13747.tar.gz",
+  "sha256": "8ed7e691a501c86212b72bd25eae2064328d73f72c5a2bf5da731b976e58fc9e",
+  "commit named in the archive": "6a1e889f728c662bff50916d71152465b059c69f",
+  "files equal to the source folder": 5349,
+  "files that differ": []
+ },
+ "libraries of llama.cpp that llama-server loads": {
+  "libllama-server-impl.so": {
+   "from the build folder": true,
+   "built": "2026-12-28 13:31:13 +0200",
+   "source files named inside": 17,
+   "of them in the source folder": 17
+  },
+  "libllama-common.so.1": {
+   "from the build folder": true,
+   "built": "2026-12-28 13:30:59 +0200",
+   "source files named inside": 15,
+   "of them in the source folder": 15
+  },
+  "libmtmd.so.1": {
+   "from the build folder": true,
+   "built": "2026-12-28 13:31:07 +0200",
+   "source files named inside": 65,
+   "of them in the source folder": 65
+  },
+  "libllama.so.1": {
+   "from the build folder": true,
+   "built": "2026-12-28 13:30:51 +0200",
+   "source files named inside": 192,
+   "of them in the source folder": 192
+  },
+  "libggml.so.1": {
+   "from the build folder": true,
+   "built": "2026-12-28 13:30:51 +0200",
+   "source files named inside": 1,
+   "of them in the source folder": 1
+  },
+  "libggml-cpu.so.1": {
+   "from the build folder": true,
+   "built": "2026-12-28 13:30:26 +0200",
+   "source files named inside": 8,
+   "of them in the source folder": 8
+  },
+  "libggml-cuda.so.1": {
+   "from the build folder": true,
+   "built": "2026-12-28 13:30:51 +0200",
+   "source files named inside": 100,
+   "of them in the source folder": 100
+  },
+  "libggml-base.so.1": {
+   "from the build folder": true,
+   "built": "2026-12-28 13:28:55 +0200",
+   "source files named inside": 9,
+   "of them in the source folder": 9
+  }
+ },
+ "screen": {
+  "connected": [
+   "eDP-2, amdgpu"
+  ],
+  "connectors of the NVIDIA card, all not connected": [
+   "DP-1",
+   "DP-2",
+   "HDMI-A-1",
+   "eDP-1"
+  ],
+  "nvidia-smi, display_attached": "No"
+ }
+}

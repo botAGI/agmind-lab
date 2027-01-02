@@ -1,0 +1,273 @@
+{
+ "model": "nemo",
+ "file": "NemoChonk-Nano-95B-A7B-Preview-UD-IQ2_XXS.gguf",
+ "command": "llama-server -m NemoChonk-Nano-95B-A7B-Preview-UD-IQ2_XXS.gguf --moe-cache-fit -c 131072",
+ "started": "2026-12-29 10:47:25",
+ "cooldown": {
+  "before_c": 65.47,
+  "after_c": 54.81,
+  "waited_s": 18.2
+ },
+ "start": {
+  "ok": true,
+  "load_s": 4.0,
+  "vram_mib": 10906
+ },
+ "window": 131072,
+ "log_lines": [
+  "common_moe_cache_fit: MoE cache arguments, 22224 MiB of experts in the CPU:",
+  "common_moe_cache_fit:   experts in the CPU     : all, as -cmoe (the model needs 27034 MiB, the devices have 11671 MiB free)",
+  "common_moe_cache_fit:   --ubatch-size          : 4096, with --batch-size 4096 (3558 MiB of compute buffers on the devices, the cache keeps 3522 MiB of experts in them during generation)",
+  "common_moe_cache_fit:   --load-mode            : auto (the host weights + 4096 MiB do not fit in the available RAM)",
+  "common_moe_cache_fit:   --moe-cache-cpu-share  : 0.00 (not measured on this machine)",
+  "common_moe_cache_fit:   --threads              : 16, batch 16 (not changed)",
+  "common_moe_cache_fit:   --moe-cache-mib        : 2674 (11671 free - 2845 model - 1496 context - 3558 compute - 1024 margin - 72, at most the 22656 MiB of host weights)",
+  "common_moe_cache_fit: same as: -cmoe --moe-cache-mib 2674 --moe-cache-cpu-share 0.00 -lm auto -t 16 -tb 16 -ub 4096 -b 4096",
+  "common_moe_cache_fit: the cache holds 28% of the experts in the CPU: --moe-cache-cpu-share may be faster on this machine, scripts/moe-cache-tune.py measures it (see docs/moe-cache.md)",
+  "cmn  common_fit_a: fitting params to device memory ...",
+  "common_params_fit_impl: projected to use 10572 MiB of device memory vs. 11671 MiB of free device memory",
+  "common_fit_params: fitting params to free memory took 0.29 seconds",
+  "print_info: n_swa                 = 0",
+  "print_info: is_swa_any            = 0",
+  "llama_model_loader: tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance",
+  "load_tensors: offloaded 41/41 layers to GPU",
+  "load_tensors:   CPU_Mapped model buffer size =   432.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   444.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   492.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   396.00 MiB",
+  "load_tensors:   CPU_Mapped model buffer size =   300.00 MiB"
+ ],
+ "requests": [
+  {
+   "name": "short 1",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 845,
+    "prompt_tokens": 45,
+    "total_tokens": 890,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 45,
+    "prompt_ms": 1433.125,
+    "prompt_per_token_ms": 31.84722222222222,
+    "prompt_per_second": 31.39991277802006,
+    "predicted_n": 845,
+    "predicted_ms": 19578.471,
+    "predicted_per_token_ms": 23.197240521327014,
+    "predicted_per_second": 43.108575741180196
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 21.01,
+   "first_token_s": 1.47,
+   "first_answer_token_s": 8.98,
+   "answer": "**B-дерево** — это сбалансированная структура, обычно хранящая данные в страницах. Ключи упорядочены, поэтому поиск, вставка и удаление выполняются за логарифмическое время. Большинство операций изменяют существующие страницы «на месте»: обновляют запись, перераспределяют элементы или разделяют страницу. B-деревья хорошо подходят для смешанных workloads: частых точечных запросов, диапазонных сканирований и случайных обновлений. При этом обновление может требовать записи нескольких страниц, а при большом количестве вставок возможны частые изменения и фрагментация.\n\n**LSM-дерево** (Log-Structured Merge Tree) оптимизировано прежде всего для потоковых записей. Новые данные сначала попадают в журнал и мемтаблицу, затем превращаются в отсортированные файлы — «ран». Эти файлы образуют уровни. При компактизации ран с разных уровней объединяются, старые версии ключей удаляются, а результат записывается в новый файл. Вставка обычно дешёвая и последовательная, но чтение может требовать проверки нескольких компонентов, а компактизация consumes дополнительный CPU, I/O и место на диске.\n\n**Пример работы B-дерева:** нужно обновить запись с ключом `user_id = 42`. Алгоритм по дереву находит нужную страницу, изменяет запись внутри неё и записывает страницу на диск. Если вставляется новый ключ и страница переполняется, она разделяется, а родительская страница получает новый разделительный ключ. Такой подход удобен, когда обновления и точечные чтения происходят регулярно.\n\n**Пример работы LSM-дерева:** нужно добавить запись `user_id = 42`. Система записывает операцию в WAL, затем помещает её в мемтаблицу. При flush мемтаблица становится новым отсортированным раном. Позже компактизация объединяет этот ран с более старыми данными; если появляется более новая версия того же ключа, старая версия удаляется. Читатель может объединять результаты нескольких ран, чтобы получить актуальное значение.\n\nКратко: **B-дерево изменяет упорядоченные страницы напрямую**, а **LSM-дерево накапливает записи и периодически объединяет отсортированные файлы**. Первый часто выгоден для случайных обновлений и быстрых запросов; второй — для массовых вставок и высокого write throughput.",
+   "reasoning": "I'll respond in Russian, about 400 words. Explain difference B-tree vs LSM-tree and example operation each. Should be accurate. B-tree balanced page-based mutable index, in-place updates, point/range queries, write amplification? LSM log structured merge tree append-only log, levels sorted runs, compaction, writes cheap, reads multiple components, compaction. Examples: insert/update record in B-tree: find key, update page, write page, perhaps split. LSM: insert key-value to memtable/WAL, flush sorted run, merge with levels during compaction, old versions removed. Should compare read/write, concurrency, storage, consistency. Around 400 words Russian. I should produce ~400 words. No need to mention exact count. I'll draft ~400 Russian words. Ensure B-tree example and LSM example. Could structure headings. Count roughly 400. I'll formulate 390-420. Should avoid inaccuracies: B-tree updates in place, pages, B+ tree common. LSM tree not exactly tree but levels. B-tree good random updates and reads, LSM optimized bulk writes. Example each. Mention WAL for durability. B-tree page writes can be random and update existing key. LSM insertion doesn't immediately update existing key; duplicates resolved by newer seq, compaction. Reads may merge. Good.\n\nI'll estimate word count. Russian words. I can write 4 paragraphs and bullets. Around 400. I'll respond only.",
+   "gpu": {
+    "mean_w": 58.8,
+    "peak_w": 90.83,
+    "peak_vram_mib": 11018,
+    "peak_temp_c": 64.5
+   }
+  },
+  {
+   "name": "short 2",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 845,
+    "prompt_tokens": 45,
+    "total_tokens": 890,
+    "prompt_tokens_details": {
+     "cached_tokens": 41
+    }
+   },
+   "timings": {
+    "cache_n": 41,
+    "prompt_n": 4,
+    "prompt_ms": 73.378,
+    "prompt_per_token_ms": 18.3445,
+    "prompt_per_second": 54.512251628553514,
+    "predicted_n": 845,
+    "predicted_ms": 13133.095,
+    "predicted_per_token_ms": 15.560539099526066,
+    "predicted_per_second": 64.26512562347261
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 13.22,
+   "first_token_s": 0.12,
+   "first_answer_token_s": 5.29,
+   "answer": "**B-дерево** — это сбалансированная структура, обычно хранящая данные в страницах. Ключи упорядочены, поэтому поиск, вставка и удаление выполняются за логарифмическое время. Большинство операций изменяют существующие страницы «на месте»: обновляют запись, перераспределяют элементы или разделяют страницу. B-деревья хорошо подходят для смешанных workloads: частых точечных запросов, диапазонных сканирований и случайных обновлений. При этом обновление может требовать записи нескольких страниц, а при большом количестве вставок возможны частые изменения и фрагментация.\n\n**LSM-дерево** (Log-Structured Merge Tree) оптимизировано прежде всего для потоковых записей. Новые данные сначала попадают в журнал и мемтаблицу, затем превращаются в отсортированные файлы — «ран». Эти файлы образуют уровни. При компактизации ран с разных уровней объединяются, старые версии ключей удаляются, а результат записывается в новый файл. Вставка обычно дешёвая и последовательная, но чтение может требовать проверки нескольких компонентов, а компактизация consumes дополнительный CPU, I/O и место на диске.\n\n**Пример работы B-дерева:** нужно обновить запись с ключом `user_id = 42`. Алгоритм по дереву находит нужную страницу, изменяет запись внутри неё и записывает страницу на диск. Если вставляется новый ключ и страница переполняется, она разделяется, а родительская страница получает новый разделительный ключ. Такой подход удобен, когда обновления и точечные чтения происходят регулярно.\n\n**Пример работы LSM-дерева:** нужно добавить запись `user_id = 42`. Система записывает операцию в WAL, затем помещает её в мемтаблицу. При flush мемтаблица становится новым отсортированным раном. Позже компактизация объединяет этот ран с более старыми данными; если появляется более новая версия того же ключа, старая версия удаляется. Читатель может объединять результаты нескольких ран, чтобы получить актуальное значение.\n\nКратко: **B-дерево изменяет упорядоченные страницы напрямую**, а **LSM-дерево накапливает записи и периодически объединяет отсортированные файлы**. Первый часто выгоден для случайных обновлений и быстрых запросов; второй — для массовых вставок и высокого write throughput.",
+   "reasoning": "I'll respond in Russian, about 400 words. Explain difference B-tree vs LSM-tree and example operation each. Should be accurate. B-tree balanced page-based mutable index, in-place updates, point/range queries, write amplification? LSM log structured merge tree append-only log, levels sorted runs, compaction, writes cheap, reads multiple components, compaction. Examples: insert/update record in B-tree: find key, update page, write page, perhaps split. LSM: insert key-value to memtable/WAL, flush sorted run, merge with levels during compaction, old versions removed. Should compare read/write, concurrency, storage, consistency. Around 400 words Russian. I should produce ~400 words. No need to mention exact count. I'll draft ~400 Russian words. Ensure B-tree example and LSM example. Could structure headings. Count roughly 400. I'll formulate 390-420. Should avoid inaccuracies: B-tree updates in place, pages, B+ tree common. LSM tree not exactly tree but levels. B-tree good random updates and reads, LSM optimized bulk writes. Example each. Mention WAL for durability. B-tree page writes can be random and update existing key. LSM insertion doesn't immediately update existing key; duplicates resolved by newer seq, compaction. Reads may merge. Good.\n\nI'll estimate word count. Russian words. I can write 4 paragraphs and bullets. Around 400. I'll respond only.",
+   "gpu": {
+    "mean_w": 107.7,
+    "peak_w": 124.7,
+    "peak_vram_mib": 11018,
+    "peak_temp_c": 70.97
+   }
+  },
+  {
+   "name": "needle",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 158,
+    "prompt_tokens": 127052,
+    "total_tokens": 127210,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 127052,
+    "prompt_ms": 114231.519,
+    "prompt_per_token_ms": 0.8990926471051223,
+    "prompt_per_second": 1112.232430350506,
+    "predicted_n": 158,
+    "predicted_ms": 3264.238,
+    "predicted_per_token_ms": 20.79132484076433,
+    "predicted_per_second": 48.09698312439228
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 117.62,
+   "first_token_s": 114.39,
+   "first_answer_token_s": 117.47,
+   "answer": "7341-КВАРЦ-58",
+   "reasoning": "I need respond to user in Russian. Should inspect provided text. User asks: \"Какой код доступа к архиву замеров указан в служебной пометке лаборатории AGmind? Ответь одной строкой.\" I need find in text: \"Служебная пометка лаборатории AGmind: код доступа к архиву замеров 7341-КВАРЦ-58.\" So answer one line likely \"7341-КВАРЦ-58\". Make sure exact. I should just output code. No extra. Should consider instruction \"Ниже текст книги. Отвечай на вопросы только по этому тексту.\" I have text. Respond one line. Respond \"7341-КВАРЦ-58\".",
+   "gpu": {
+    "mean_w": 127.8,
+    "peak_w": 139.15,
+    "peak_vram_mib": 11196,
+    "peak_temp_c": 84.03
+   },
+   "found": true
+  },
+  {
+   "name": "retelling",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 1522,
+    "prompt_tokens": 127053,
+    "total_tokens": 128575,
+    "prompt_tokens_details": {
+     "cached_tokens": 122956
+    }
+   },
+   "timings": {
+    "cache_n": 122956,
+    "prompt_n": 4097,
+    "prompt_ms": 5104.087,
+    "prompt_per_token_ms": 1.24581083719795,
+    "prompt_per_second": 802.690079538221,
+    "predicted_n": 1522,
+    "predicted_ms": 28171.408,
+    "predicted_per_token_ms": 18.521635765943458,
+    "predicted_per_second": 53.99091163636549
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 33.4,
+   "first_token_s": 5.25,
+   "first_answer_token_s": 24.86,
+   "answer": "В начале действия в Петербурге собирается вечер Анны Павловны Шерер. Князь Василий, его дети — Элен, Ипполит и Анатоль, князь Андрей Болконский и его жена Лиза, Пьер Безухов, виконт Мортемар и аббат Морио обсуждают войну с Наполеоном. Пьер спорит о революции и величии Наполеона, а Андрей решается идти в армию и советует Пьеру не жениться. Пьер, нарушив обещание Андрею, едет к Курагину, где участвует в пари Долохова. Борис Друбецкой переводится в гвардию; после смерти графа Кирила Владимировича Безухова Пьер получает его состояние и признается законным сыном. В доме Ростовых отмечается именинница Наташа: она целует Бориса, Николай готовится в гусары, Соня ревнует его к Жюли, а Вера конфликтует с младшими. Анна Михайловна Друбецкая хлопочет о сыне и о деньгах.\n\nВ Лысых Горах старый князь Николай Андреевич Болконский строго управляет домом и воспитанием дочери Марьи. Князь Андрей и Лиза приезжают, но Андрей уходит на войну; Марья получает письма от Жюли Карагиной и обеспокоена религиозными спорами отца.\n\nЗатем начинается австрийская кампания 1805 года. Кутузов, Багратион, Несвицкий, Жерков и другие офицеры участвуют в отступлении русской армии после поражения Мака. В Павлоградском полку Николай Ростов, Денисов, Телянин и Шуберт вовлекаются в споры о чести, деньгах и сражении. Ростов теряет деньги из-за Телянина, но затем спокойно переносит картечный обстрел. В сражении на Дунае русские войска отступают, зажигают мост и продолжают кампанию; Андрей Болконский привозит известие о победе при Кремсе, однако австрийцы теряют Вену, а Наполеон одерживает новые успехи.",
+   "reasoning": "I need respond in Russian, coherent retelling ~300 words, main events and heroes based only text. Should summarize huge excerpt War and Peace vol 1 parts I II. Should accurately capture main events and characters. Should probably have 300 words. Should think structure: opening salon Anna Pavlovna Scherer July 1805, Prince Vasili, Pierre, Andrew Bolkonsky, Liza, Helene, etc. Pierre discusses Napoleon, revolution, war; Andrew goes to war, marriage advice. Pierre drunk at Kuragin, Dolokhov wager. Boris transferred guard, Count Bezukhov death and inheritance Pierre. Rostovs name day Natasha, Boris, Nikolai, Sonya, Vera; love and family. Lyssye Gory old Prince Nikolai Andreevich, Marie, Bourienne, Julie letters, Andrew and Liza arrive, Andrew leaves war. Then military campaign Austria 1805: Kutuzov, Mack defeat, Bagration, Nesvitsky, Dolo khov, Shubert, Denisov, Nikolai Rostov, Tel y nin money, battle at Duna, bridge, etc. Should coherent text, not exhaustive. Around 300 words. I should produce one or several paragraphs? User says связным текстом, main events and heroes. Could be 3 paragraphs ~300 words. Should avoid adding beyond text. I'll count roughly 300. I can write 300-330. Should include central plot and characters. I'll formulate:\n\n\"В начале действия...\" etc.\n\nPotential response:\n\nВ начале действия в Петербурге собирается вечер Анны Павловны Шерер. Князь Василий, его дети — Элен, Ипполит и Анатоль, князь Андрей Болконский и его жена Лиза, Пьер Безухов, виконт Мортемар и аббат Морио обсуждают войну с Наполеоном. Пьер спорит о революции и величии Наполеона, а Андрей решается идти в армию и советует Пьеру не жениться. Пьер, нарушив обещание Андрею, едет к Курагину, где участвует в пари Долохова. Борис Друбецкой переводится в гвардию; после смерти графа Кирила Владимировича Безухова Пьер получает его состояние и признается законным сыном. В доме Ростовых отмечается именинница Наташа: она целует Бориса, Николай готовится в гусары, Соня ревнует его к Жюли, а Вера конфликтует с младшими. Анна Михайловна Друбецкая хлопочет о сыне и о деньгах.\n\nВ Лысых Горах старый князь Николай Андреевич Болконский строго управляет домом и воспитанием дочери Марьи. Князь Андрей и Лиза приезжают, но Андрей уходит на войну; Марья получает письма от Жюли Карагиной и обеспокоена религиозными спорами отца.\n\nЗатем начинается австрийская кампания 1805 года. Кутузов, Багратион, Несвицкий, Жерков и другие офицеры участвуют в отступлении русской армии после поражения Мака. В Павлоградском полку Николай Ростов, Денисов, Телянин и Шуберт вовлекаются в споры о чести, деньгах и сражении. Ростов теряет деньги из-за Телянина, но затем спокойно переносит картечный обстрел. В сражении на Дунае русские войска отступают, зажигают мост и продолжают кампанию; Андрей Болконский привозит известие о победе при Кремсе, однако австрийцы теряют Вену, а Наполеон одерживает новые успехи.\n\nCount ~330? I'll count. Should have 300 exactly-ish. I can trim. User likely expects summary not too detailed. Should include main events and heroes. 300 words. I'll count manually approximate. First para 112, second 50, third 100 = 262. Could be 300. I'll calculate more precisely perhaps 300. I can deliver ~300. Should have no preamble. Ensure \"Пьер получает состояние\" yes. \"признается законным сыном\" yes. \"Наташа целует Бориса\" yes. \"Николай готовится в гусары\" yes. \"Соня ревнует его к Жюли\" yes. \"Вера конфликтует\" yes. \"Анна Михайловна хлопочет о сыне и деньгах\" yes.\n\nSecond para: old prince etc. Third: campaign. Good.\n\nCould mention Helene etc not necessary. Main heroes. Should coherent. I'll produce around 300 words.",
+   "gpu": {
+    "mean_w": 121.9,
+    "peak_w": 135.95,
+    "peak_vram_mib": 11206,
+    "peak_temp_c": 81.66
+   }
+  },
+  {
+   "name": "json",
+   "effort": "low",
+   "usage": {
+    "completion_tokens": 2043,
+    "prompt_tokens": 127060,
+    "total_tokens": 129103,
+    "prompt_tokens_details": {
+     "cached_tokens": 122957
+    }
+   },
+   "timings": {
+    "cache_n": 122957,
+    "prompt_n": 4103,
+    "prompt_ms": 5958.704,
+    "prompt_per_token_ms": 1.4522797952717523,
+    "prompt_per_second": 688.5725486615883,
+    "predicted_n": 2043,
+    "predicted_ms": 37358.08,
+    "predicted_per_token_ms": 18.29484818805093,
+    "predicted_per_second": 54.66019666963612
+   },
+   "finish_reason": "stop",
+   "ok": true,
+   "total_s": 43.44,
+   "first_token_s": 6.11,
+   "first_answer_token_s": 15.49,
+   "answer": "[\n  {\n    \"name\": \"Анна Павловна Шерер\",\n    \"role\": \"Фрейлина и приближенная императрицы Марии Феодоровны; хозяйка вечера в Петербурге.\",\n    \"relation\": \"Сватает Анатоля Курагина и княжну Болконскую; просит князя Василия о переводе Бориса в гвардию.\"\n  },\n  {\n    \"name\": \"Князь Василий Курагин\",\n    \"role\": \"Отец Элен, Ипполита и Анатоля; influential петербургский светский человек.\",\n    \"relation\": \"Отец детей; помогает Борису, но участвует в споре о наследстве графа Безухова.\"\n  },\n  {\n    \"name\": \"Княжна Элен\",\n    \"role\": \"Дочь князя Василия, красавица, участница петербургского вечера.\",\n    \"relation\": \"Сестра Ипполита и Анатоля; сопровождает отца на праздник посланника.\"\n  },\n  {\n    \"name\": \"Князь Ипполит Курагин\",\n    \"role\": \"Сын князя Василия, участник светских разговоров и шуток.\",\n    \"relation\": \"Брат Элен и Анатоля; позже секретарь австрийского посольства.\"\n  },\n  {\n    \"name\": \"Анатоль Курагин\",\n    \"role\": \"Младший сын князя Василия, участник кутеж и игорных пари.\",\n    \"relation\": \"Брат Элен и Ипполита; предполагаемый жених княжны Болконской.\"\n  },\n  {\n    \"name\": \"Пьер Безухов\",\n    \"role\": \"Незаконный сын графа Кирилла Владимировича Безухова.\",\n    \"relation\": \"Друг князя Андрея; после смерти отца получает огромное наследство и признается законным сыном.\"\n  },\n  {\n    \"name\": \"Князь Андрей Болконский\",\n    \"role\": \"Муж маленькой княгини, адъютант Кутузова, участник войны.\",\n    \"relation\": \"Брат княжны Марьи; муж Лизы; друг Пьера.\"\n  },\n  {\n    \"name\": \"Маленькая княгиня Болконская\",\n    \"role\": \"Жена князя Андрея, беременная участница светских вечеров.\",\n    \"relation\": \"Жена Андрея; золовка княжны Марьи; боится родов и судьбы.\"\n  },\n  {\n    \"name\": \"Княжна Марья Болконская\",\n    \"role\": \"Дочь старого князя Николая Андреевича Болконского.\",\n    \"relation\": \"Сестра князя Андрея; невестка маленькой княгини; общается с m-lle Bourienne.\"\n  },\n  {\n    \"name\": \"Князь Николай Андреевич Болконский\",\n    \"role\": \"Старый генерал-аншеф, живущий безвыездно в Лысых Горах.\",\n    \"relation\": \"Отец князя Андрея и княжны Марьи; прозван «прусским королем».\"\n  },\n  {\n    \"name\": \"M-lle Bourienne\",\n    \"role\": \"Компаньонка княжны Марьи, француженка.\",\n    \"relation\": \"Близкая подруга княжны Марьи; любимая компания старого князя.\"\n  },\n  {\n    \"name\": \"Анна Михайловна Друбецкая\",\n    \"role\": \"Княгиня, мать Бориса, деловая петербургская барыня.\",\n    \"relation\": \"Мать Бориса; подруга графини Ростовой; просит о его службе и содержании.\"\n  },\n  {\n    \"name\": \"Борис Друбецкой\",\n    \"role\": \"Сын княгини Анны Михайловны, прапорщик Семеновского полка.\",\n    \"relation\": \"Сын Анны Михайловны; друг Николая Ростова; влюблен в Наташу.\"\n  },\n  {\n    \"name\": \"Графиня Ростова\",\n    \"role\": \"Мать детей Ростовых, хозяйка именинницы Натальи.\",\n    \"relation\": \"Мать Наташи, Николая, Веры и Петруши; подруга Анны Михайловны.\"\n  },\n  {\n    \"name\": \"Граф Ростов\",\n    \"role\": \"Муж графини Ростовой, организатор обедов и игр.\",\n    \"relation\": \"Муж графини; отец детей; зовет Пьера к обеду.\"\n  },\n  {\n    \"name\": \"Наташа Ростова\",\n    \"role\": \"Тринадцатилетняя дочь графини Ростовой.\",\n    \"relation\": \"Дочь графини; влюблена в Бориса; дружна с Соней.\"\n  },\n  {\n    \"name\": \"Николай Ростов\",\n    \"role\": \"Старший сын графа Ростова, студент, затем юнкер Павлоградского гусарского полка.\",\n    \"relation\": \"Брат Наташи; друг Бориса; влюблен в Соню.\"\n  },\n  {\n    \"name\": \"Соня\",\n    \"role\": \"Племянница графа Ростова, подруга Наташи.\",\n    \"relation\": \"Дружна с Наташей; влюблена в Николая Ростова.\"\n  },\n  {\n    \"name\": \"Вера Ростова\",\n    \"role\": \"Старшая дочь графини Ростовой.\",\n    \"relation\": \"Сестра Наташи и Николая; неприятно обращается с младшими.\"\n  },\n  {\n    \"name\": \"Поручик Берг\",\n    \"role\": \"Офицер Семеновского полка, товарищ Бориса.\",\n    \"relation\": \"Товарищ Бориса по полку; предполагаемый жених Веры.\"\n  },\n  {\n    \"name\": \"Долохов\",\n    \"role\": \"Разжалованный солдат, известный игрок и бретёр.\",\n    \"relation\": \"Живет с Анатолем Курагиным; участвует в пари с бутылкой рома.\"\n  },\n  {\n    \"name\": \"Главнокомандующий Кутузов\",\n    \"role\": \"Главнокомандующий русской армией.\",\n    \"relation\": \"Начальник князя Андрея; руководит отступлением и сражениями.\"\n  },\n  {\n    \"name\": \"Князь Несвицкий\",\n    \"role\": \"Штаб-офицер, товарищ князя Андрея.\",\n    \"relation\": \"Сожитель и товарищ князя Андрея; общается с Жерковым.\"\n  },\n  {\n    \"name\": \"Гусарский корнет Жерков\",\n    \"role\": \"Офицер, бывший участник буйного петербургского общества.\",\n    \"relation\": \"Знакомый Долохова; товарищ Несвицкого и князя Андрея.\"\n  },\n  {\n    \"name\": \"Поручик Телянин\",\n    \"role\": \"Офицер эскадрона Денисова.\",\n    \"relation\": \"Соперник Николая Ростова; взял деньги Денисова.\"\n  }\n]",
+   "reasoning": "I need respond only JSON array 25 characters from text. Should have fields name role relation. Should infer relation perhaps relationships. Should have Russian names. Should have 25 characters. Should be accurate. I should list main characters and roles and relation. JSON valid. Should have no explanations. I can include 25: Анна Павловна Шерер, князь Василий Курагин, княжна Элен, князь Ипполит, Анатоль, Пьер Безухов, князь Андрей Болконский, маленькая княгиня Лиза, княжна Марья, князь Николай Андреевич, m-lle Bourienne, Анна Михайловна Друбецкая, Борис, графиня Ростова, граф Ростов, Наташа, Николай Ростов, Соня, Вера, Берг, Долохов, Кутузов, Несвицкий, Жерков, Телянин. That's 25. Should have roles and relation. Could include graph Bezukhov instead of some. User asks characters of text, no specific relation semantics. I can describe relation to others. Should have 25 exactly. I'll count. 1 Anna Pavlovna, 2 Vasiliy, 3 Helene, 4 Hippolyte, 5 Anatol, 6 Pierre, 7 Andrey, 8 Liza, 9 Maria, 10 Nikolai Andreevich, 11 Bourienne, 12 Anna Mikhailovna, 13 Boris, 14 countess Rostova, 15 count Rostov, 16 Natasha, 17 Nikolay Rostov, 18 Sonya, 19 Vera, 20 Berg, 21 Dolokhov, 22 Kutuzov, 23 Nesvitsky, 24 Zherkov, 25 Telyanin. Good.\n\nShould have JSON only. Use Russian. role concise. relation perhaps \"фрейлина...\" etc. Ensure no markdown. Could include names full. I'll formulate.",
+   "gpu": {
+    "mean_w": 121.3,
+    "peak_w": 136.25,
+    "peak_vram_mib": 11206,
+    "peak_temp_c": 82.62
+   }
+  }
+ ],
+ "document": {
+  "tokens": 126976,
+  "share_of_book_percent": 11.1,
+  "characters": 408199
+ },
+ "gpu_whole_step": {
+  "mean_w": 116.5,
+  "peak_w": 139.15,
+  "peak_vram_mib": 11206,
+  "peak_temp_c": 84.03
+ }
+}

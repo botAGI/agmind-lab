@@ -1,0 +1,26 @@
+model	task	seed	kind	quote	should be	verdict	why
+nemochonk	x01_bread	1	foreign	плотным и harder на ощупь	плотным и более твёрдым на ощупь	right	
+nemochonk	x01_bread	1	word	черстеть	черстветь	right	
+nemochonk	x02_grandpa_tv	2	meaning	окно, где светилось одно окно домика	домик, в котором светилось одно окно	right	
+nemochonk	x02_grandpa_tv	3	form	хотя уже поздно	хотя было уже поздно	right	
+nemochonk	x03_lift_letter	1	form	принять меры по неисправности лифта	принять меры по устранению неисправности лифта	right	
+nemochonk	x04_bicycle	1	meaning	Осмотрите хранение	Осмотрите велосипед	right	
+nemochonk	x04_bicycle	1	meaning	Осмотрите протектор, боковины и наличие трещин	Осмотрите протектор и боковины, проверьте, нет ли трещин	right	
+nemochonk	x04_bicycle	1	word	безопасностные	фразой: детали безопасности	right	
+nemochonk	x04_bicycle	2	word	цепь, троссы и замки	цепь, тросы и замки	right	
+nemochonk	x04_bicycle	2	meaning	или плохой тормоз	или ухудшилось торможение	disputable	said of a bicycle in speech one may hear it
+nemochonk	x04_bicycle	3	foreign	Для bearings и тормозов	Для подшипников и тормозов	right	
+nemochonk	x04_bicycle	3	form	устойчивость велосипед	устойчивость велосипеда	right	
+nemochonk	x05_yard	2	word	он бледно жёлтый	он бледно-жёлтый	right	
+nemochonk	x06_fridge	2	form	в внутреннюю часть холодильника	во внутреннюю часть холодильника	right	
+nemochonk	x06_fridge	2	form	холодильник пришлось бы работать	холодильнику пришлось бы работать	right	
+nemochonk	x06_fridge	3	form	чтобы циркулировать хладагент	чтобы обеспечивать циркуляцию хладагента	right	
+nemochonk	x07_magpie	2	form	В одной старой липе жил сорока	В одной старой липе жила сорока	right	
+nemochonk	x07_magpie	2	form	к старому лису, который раздавал вещи	к старой лисе, которая раздавала вещи	right	
+nemochonk	x07_magpie	3	form	Я нашёл ключ!	Я нашла ключ!	right	
+nemochonk	x08_train	1	word	дешёле	дешевле	right	
+nemochonk	x08_train	2	meaning	запланировать перелёт вокруг сна	запланировать перелёт с учётом режима сна детей	right	
+nemochonk	x08_train	3	form	выгоднее, чем несколько билетов на поезд	выгоднее, чем общая цена нескольких билетов на поезд	disputable	a price is compared with tickets, loose but understood
+nemochonk	x09_cucumbers	1	form	без погружения рассолом	без погружения в рассол	right	
+nemochonk	x10_toast	3	form	собрались не просто за праздничным столом, а чтобы	собрались за праздничным столом не просто так, а чтобы	disputable	possible in a spoken toast
+nemochonk	x10_toast	3	meaning	Будем за вас!	Выпьем за вас!	disputable	short for a toast, but not the usual form

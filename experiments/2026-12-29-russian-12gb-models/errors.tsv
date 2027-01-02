@@ -1,0 +1,1830 @@
+model	task	seed	kind	found by	quote	should be
+gemma-4-12b	x01_bread	1	word	both readings	ретробратификацией крахмала	ретроградацией крахмала
+gemma-4-12b	x01_bread	1	meaning	both readings	превращается в «гелеобразное» состояние	переходит в гелеобразное состояние
+gemma-4-12b	x01_bread	1	form	both readings	станет влажным и покрывается плесенью	станет влажным и покроется плесенью
+gemma-4-12b	x01_bread	2	form	both readings	испаряться из мякишки наружу	испаряться из мякиша наружу
+gemma-4-12b	x02_grandpa_tv	1	form	both readings	в этом телевизоре они с внуком смотрели	по этому телевизору они с внуком смотрели
+gemma-4-12b	x02_grandpa_tv	2	form	both readings	катушки с ме мелкими винтами	катушки с мелкими винтами
+gemma-4-12b	x03_lift_letter	1	meaning	both readings	Особую остроту проблемы представляет тот факт	Особую остроту проблеме придаёт тот факт
+gemma-4-12b	x04_bicycle	1	meaning	both readings	переднему дросселевому механизму	переднему переключателю передач
+gemma-4-12b	x04_bicycle	2	meaning	both readings	старой грязи и масляной олифы	старой грязи и остатков смазки
+gemma-4-12b	x04_bicycle	2	form	both readings	не «схлопнулись» ли седло	не «схлопнулось» ли седло
+gemma-4-12b	x04_bicycle	2	form	both readings	не спустил ли воздух из амортизационной вилки	не вышел ли воздух из амортизационной вилки
+gemma-4-12b	x04_bicycle	3	word	both readings	специальным дегрязиватором	специальным обезжиривателем
+gemma-4-12b	x05_yard	2	form	both readings	едва уловимым, острым духом мокрого бетона	едва уловимого, острого духа мокрого бетона
+gemma-4-12b	x05_yard	2	form	both readings	Из окна третьего этажа на мгновение загорелся	В окне третьего этажа на мгновение загорелся
+gemma-4-12b	x05_yard	3	form	both readings	от него источает сырость старого бетона	в нём смешались сырость старого бетона
+gemma-4-12b	x06_fridge	2	meaning	both readings	Ты выливаешь тепло из кружки	Тепло уходит из кружки
+gemma-4-12b	x07_magpie	1	word	both readings	с блестящим оперешком	с блестящим оперением
+gemma-4-12b	x07_magpie	1	form	both readings	тревожишься над куском железа	тревожишься из-за куска железа
+gemma-4-12b	x07_magpie	3	word	both readings	прокликнула Клюша	воскликнула Клюша
+gemma-4-12b	x07_magpie	3	form	both readings	К вечер к гнезду	К вечеру к гнезду
+gemma-4-12b	x09_cucumbers	1	form	both readings	листья хрена, вишневые или черной смородины	листья хрена, вишни или черной смородины
+gemma-4-12b	x09_cucumbers	2	form	both readings	Листья хрена и коры дуба	Листья хрена и кора дуба
+gemma-4-12b	x10_toast	2	form	both readings	Только ты умеешь так, что	Только ты умеешь сделать так, что
+gemma-4-12b	x10_toast	2	form	both readings	«бабушкино» прямолинейные	по-бабушки прямолинейные
+gemma-4-12b-qat	x01_bread	1	word	dictionary	крахмаловые	крахмальные
+gemma-4-12b-qat	x01_bread	3	foreign	both readings	и 넣ьте в духовку	и поставьте в духовку
+gemma-4-12b-qat	x02_grandpa_tv	2	form	both readings	это был просто груда хлама	это была просто груда хлама
+gemma-4-12b-qat	x03_lift_letter	2	form	both readings	На основании вышеизложенного и руководствуясь	Исходя из вышеизложенного и руководствуясь
+gemma-4-12b-qat	x03_lift_letter	3	word	dictionary	нюанты	нюансы
+gemma-4-12b-qat	x04_bicycle	1	meaning	both readings	проверьте работу всех болтов	проверьте затяжку всех болтов
+gemma-4-12b-qat	x04_bicycle	3	foreign	both readings	издавать異щящие звуки	издавать посторонние звуки
+gemma-4-12b-qat	x04_bicycle	3	form	both readings	кассету и в подвижные узлы	кассету и подвижные узлы
+gemma-4-12b-qat	x05_yard	1	word	both readings	что-то навелевающее тоску	что-то навевающее тоску
+gemma-4-12b-qat	x05_yard	1	form	both readings	далекое, приглушенное лаем соседских собак	далекий шум, приглушенный лаем соседских собак
+gemma-4-12b-qat	x05_yard	2	form	both readings	отдаленное, приглушенное лай соседской собаки	отдаленный, приглушенный лай соседской собаки
+gemma-4-12b-qat	x05_yard	3	form	both readings	К этому смешивается едва уловимый дымный запах	С этим смешивается едва уловимый дымный запах
+gemma-4-12b-qat	x06_fridge	2	form	both readings	когда они накачивают	когда их накачивают
+gemma-4-12b-qat	x07_magpie	1	form	both readings	К вечер к дубу	К вечеру к дубу
+gemma-4-12b-qat	x07_magpie	1	form	both readings	уронила его прямо к его порогу	уронила его прямо на порог
+gemma-4-12b-qat	x07_magpie	2	foreign	both readings	вскрикнул от surprise	вскрикнул от удивления
+gemma-4-12b-qat	x07_magpie	3	foreign	both readings	грустным и何度も заглядывал в дом	грустным и то и дело заглядывал в дом
+gemma-4-12b-qat	x08_train	1	meaning	both readings	проходить многоэтапные проверки безопасности и очереди на регистрацию	проходить многоэтапные проверки безопасности и стоять в очередях на регистрацию
+gemma-4-12b-qat	x09_cucumbers	1	word	both readings	домашнего заготового производства	домашнего заготовочного производства
+gemma-4-12b-qat	x09_cucumbers	2	form	both readings	держа 1–2 минуты, затем сливают и заливают маринадом	выдерживают 1–2 минуты, затем сливают воду и заливают маринадом
+gemma-4-12b-qat	x09_cucumbers	2	word	both readings	Пересоль или недосол	Пересол или недосол
+gemma-4-12b-qat	x09_cucumbers	3	meaning	both readings	50–70 г соли (кашицу)	50–70 г соли
+gemma-4-12b-qat	x10_toast	2	meaning	both readings	было таким же крепким, как твои фирменные десерты	всегда было крепким
+gemma-4-26b-a4b	x01_bread	2	form	both readings	превращения крахмала в твердый	перехода крахмала в твердое состояние
+gemma-4-26b-a4b	x01_bread	2	word	both readings	Хлоропанные пакеты	Полиэтиленовые пакеты
+gemma-4-26b-a4b	x01_bread	3	form	both readings	в **специальном хлебнице**	в специальной хлебнице
+gemma-4-26b-a4b	x02_grandpa_tv	3	word	dictionary	потрошной	потрошёной
+gemma-4-26b-a4b	x03_lift_letter	1	word	both readings	Ваше ФИХ	Ваше ФИО
+gemma-4-26b-a4b	x03_lift_letter	3	word	both readings	от [Ваше ФИФО / ФИО]	от [ФИО]
+gemma-4-26b-a4b	x04_bicycle	1	meaning	both readings	Цепь — главный потребитель износа	Цепь — одна из деталей, наиболее подверженных износу
+gemma-4-26b-a4b	x04_bicycle	1	word	both readings	или «зализаными»	или «зализанными»
+gemma-4-26b-a4b	x04_bicycle	2	meaning	both readings	вывод руля	вынос руля
+gemma-4-26b-a4b	x04_bicycle	3	form	both readings	(дегрейзером) и помощью щетки	(дегрейзером) и щеткой
+gemma-4-26b-a4b	x04_bicycle	3	form	both readings	на выносе руля, подседел, педалях	на выносе руля, подседельном штыре, педалях
+gemma-4-26b-a4b	x04_bicycle	3	form	both readings	надежно собран, но не перетянутым	надежно собран, но болты не должны быть перетянуты
+gemma-4-26b-a4b	x05_yard	2	word	both readings	Звуковая палистра двора	Звуковая палитра двора
+gemma-4-26b-a4b	x05_yard	3	word	both readings	подвохнистые листья клена	пожухлые листья клена
+gemma-4-26b-a4b	x05_yard	3	form	both readings	этот специфический аромат осени, напоминающий	и этот специфический аромат осени напоминает
+gemma-4-26b-a4b	x05_yard	3	word	both readings	Они кажущены	Они едва различимы
+gemma-4-26b-a4b	x06_fridge	2	form	both readings	становится очень горячим и под высоким давлением	нагревается и оказывается под высоким давлением
+gemma-4-26b-a4b	x07_magpie	2	form	both readings	Он явно чьё-то потерян	Его явно кто-то потерял
+gemma-4-26b-a4b	x07_magpie	3	word	both readings	ветви ветшивых дубов	ветви старых дубов
+gemma-4-26b-a4b	x07_magpie	3	meaning	both readings	инструментом для чужого горя	способом помочь девочке
+gemma-4-26b-a4b	x08_train	1	meaning	both readings	очередями на безопасность	очередями на досмотр
+gemma-4-26b-a4b	x08_train	2	word	both readings	закапричает или устанет	закапризничает или устанет
+gemma-4-26b-a4b	x08_train	2	meaning	both readings	усталость может накопить эффект	усталость может накопиться
+gemma-4-26b-a4b	x08_train	3	word	both readings	В современных ваголях	В современных вагонах
+gemma-4-26b-a4b	x08_train	3	meaning	both readings	контакт с персонажем (проводником)	общение с проводником
+gemma-4-26b-a4b	x09_cucumbers	1	form	both readings	превращают сахар в огурцы в молочную кислоту	превращают сахар, содержащийся в огурцах, в молочную кислоту
+gemma-4-26b-a4b	x09_cucumbers	1	meaning	both readings	Выбирайте бодящие (не слишком крупные) огурцы	Выбирайте свежие (не слишком крупные) огурцы
+gemma-4-26b-a4b	x09_cucumbers	2	meaning	both readings	не будут пустовать внутри	внутри не образуются пустоты
+gemma-4-26b-a4b	x09_cucumbers	2	form	both readings	зонтики коровячьего или укропа	зонтики укропа
+gemma-4-26b-a4b	x09_cucumbers	3	meaning	both readings	банки завязывают плотной крышкой	банки закрывают плотной крышкой
+gigachat3.1-10b	x01_bread	2	form	both readings	Когда хлеб только испечённый	Когда хлеб только что испечён
+gigachat3.1-10b	x01_bread	2	meaning	both readings	Холодильник в морозилке	Заморозка хлеба
+gigachat3.1-10b	x01_bread	3	form	both readings	называется ретроградация крахмала	называется ретроградацией крахмала
+gigachat3.1-10b	x02_grandpa_tv	1	form	both readings	Старенький «Радуга» стоял	Старенький телевизор «Радуга» стоял
+gigachat3.1-10b	x02_grandpa_tv	2	form	both readings	телевизор чиняю	телевизор чиню
+gigachat3.1-10b	x02_grandpa_tv	2	word	dictionary	Пионёра	Пионера
+gigachat3.1-10b	x03_lift_letter	1	meaning	both readings	служебный автомобиль для доставки на верхние этажи	подъёмное устройство для доставки на верхние этажи
+gigachat3.1-10b	x04_bicycle	1	meaning	both readings	затем протрите излишки	затем удалите излишки
+gigachat3.1-10b	x04_bicycle	1	form	both readings	2.5–3.5 атмосфер для горных велосипедов	2,5–3,5 атмосферы для горных велосипедов
+gigachat3.1-10b	x04_bicycle	2	form	both readings	используйте механическую очиститель цепи	используйте механический очиститель цепи
+gigachat3.1-10b	x04_bicycle	2	meaning	both readings	Перекачайте шины до рекомендуемого давления	Накачайте шины до рекомендуемого давления
+gigachat3.1-10b	x04_bicycle	2	form	both readings	Осмотрите обода на наличие	Осмотрите ободья на наличие
+gigachat3.1-10b	x04_bicycle	2	word	dictionary	восьвёрок	восьмёрок
+gigachat3.1-10b	x04_bicycle	3	meaning	both readings	натяжение подседельного штыря	надёжность крепления подседельного штыря
+gigachat3.1-10b	x05_yard	2	word	both readings	из под ног	из-под ног
+gigachat3.1-10b	x05_yard	2	form	both readings	ждут ужина и пересуды бабушек на лавочке	а на лавочке бабушки ведут пересуды
+gigachat3.1-10b	x05_yard	3	form	both readings	в тишину двор вплеталось	в тишину двора вплеталось
+gigachat3.1-10b	x06_fridge	3	form	both readings	а потом снова газ	а потом снова становится газом
+gigachat3.1-10b	x07_magpie	1	meaning	both readings	Среди медных, железных и латунных клювов	Среди медных, железных и латунных ключей
+gigachat3.1-10b	x07_magpie	1	meaning	both readings	её взгляд заметил один	она заметила один
+gigachat3.1-10b	x07_magpie	2	meaning	both readings	я могу его открыть	я могу им что-нибудь открыть
+gigachat3.1-10b	x07_magpie	2	meaning	both readings	Но ключа не было	Но замка не было
+gigachat3.1-10b	x07_magpie	2	form	both readings	тебе отдала его белке	отдала его белке
+gigachat3.1-10b	x07_magpie	2	word	both readings	на показ всем соседям	напоказ всем соседям
+gigachat3.1-10b	x07_magpie	3	form	both readings	Ты меня очень выручил	Ты меня очень выручила
+gigachat3.1-10b	x07_magpie	3	word	both readings	в золотой фантичке	в золотом фантике
+gigachat3.1-10b	x08_train	1	form	both readings	В самолёте с багажом часто ограничивают	При перелёте часто ограничивают вес и размеры багажа
+gigachat3.1-10b	x08_train	1	form	both readings	билеты со скидкой или акциями	билеты со скидкой или по акции
+gigachat3.1-10b	x08_train	2	form	both readings	если им меньше 10–12 лет	даже если детям меньше 10–12 лет
+gigachat3.1-10b	x09_cucumbers	1	meaning	both readings	не проквасятся, а будут просто квашеными	не проквасятся как следует
+gigachat3.1-10b	x09_cucumbers	2	meaning	both readings	Если огурцы находятся в банке не полностью	Если рассол не полностью покрывает огурцы
+gigachat3.1-10b	x09_cucumbers	2	form	both readings	сделать огурцы мягкими и потерять хрусткость	сделать огурцы мягкими и лишить их хрусткости
+gigachat3.1-10b	x09_cucumbers	2	word	both readings	не замоченные огурцы	незамоченные огурцы
+gigachat3.1-10b	x09_cucumbers	3	form	both readings	соли (каменная, крупная, не йодированная)	соли (каменной, крупной, нейодированной)
+gigachat3.1-10b	x10_toast	1	form	both readings	а то она подумает, что я ей льщу	а то ты подумаешь, что я тебе льщу
+gigachat3.1-10b	x10_toast	1	form	both readings	шеф-повар с элитного ресторана	шеф-повар из элитного ресторана
+gigachat3.1-10b	x10_toast	3	meaning	both readings	Твоя бабушка — это настоящее сокровище	Наша бабушка — это настоящее сокровище
+glm-4-9b	x01_bread	1	form	both readings	Не храни на открытом воздухе	Не храните на открытом воздухе
+glm-4-9b	x01_bread	2	word	both readings	он начинает черствесть	он начинает черстветь
+glm-4-9b	x01_bread	2	form	both readings	на плиту или рядом с духовкой	на плите или рядом с духовкой
+glm-4-9b	x01_bread	3	form	both readings	как можно меньше дать ему "потерять" влагу	сделать так, чтобы он потерял как можно меньше влаги
+glm-4-9b	x01_bread	3	meaning	both readings	Храни в тяге	Храните в бумажных пакетах
+glm-4-9b	x01_bread	3	form	both readings	пакеты из пергамента бумаги	пакеты из пергаментной бумаги
+glm-4-9b	x01_bread	3	word	both readings	Часто брошайте	Освежайте черствый хлеб
+glm-4-9b	x02_grandpa_tv	1	meaning	both readings	выглядел из-за занавеса	выглядывал из-за занавеса
+glm-4-9b	x02_grandpa_tv	1	meaning	both readings	разверзлись пучки проводов	виднелись пучки проводов
+glm-4-9b	x02_grandpa_tv	1	meaning	both readings	раздался характерный треск, заливавший комнату искрами	раздался характерный треск, и комнату осыпало искрами
+glm-4-9b	x02_grandpa_tv	2	form	both readings	как будто дедушка заглянул бы	как будто дедушка заглянул
+glm-4-9b	x02_grandpa_tv	2	meaning	both readings	подколоть провод от громкости	подсоединить провод регулятора громкости
+glm-4-9b	x02_grandpa_tv	2	meaning	both readings	прижимая её прищуренным пальцем	прижимая её пальцем
+glm-4-9b	x02_grandpa_tv	2	meaning	both readings	Платформа в его доме наполнилась	Комната в его доме наполнилась
+glm-4-9b	x02_grandpa_tv	2	meaning	both readings	дедушка замонтировал телевизор	дедушка собрал телевизор
+glm-4-9b	x02_grandpa_tv	3	form	both readings	обожал своего старенького телевизора	обожал свой старенький телевизор
+glm-4-9b	x02_grandpa_tv	3	form	both readings	Это был чудо из чудес	Это было чудо из чудес
+glm-4-9b	x02_grandpa_tv	3	form	both readings	то стреляла искрами из задней панели	то стрелял искрами из задней панели
+glm-4-9b	x02_grandpa_tv	3	meaning	both readings	заменял прозвонки	заменял неисправные детали
+glm-4-9b	x02_grandpa_tv	3	meaning	both readings	его зрачки сужались в фокусе	он напряжённо вглядывался в плату
+glm-4-9b	x02_grandpa_tv	3	form	both readings	в руках него	у него в руках
+glm-4-9b	x02_grandpa_tv	3	meaning	both readings	протянул дедушка гордый паяльник	дедушка с гордостью протянул паяльник
+glm-4-9b	x02_grandpa_tv	3	word	both readings	на чиненный телевизор	на чинёный телевизор
+glm-4-9b	x02_grandpa_tv	3	form	both readings	Старым и не сломай	Береги старые вещи
+glm-4-9b	x02_grandpa_tv	3	form	both readings	и пользуй будешь	и пользоваться будешь
+glm-4-9b	x03_lift_letter	1	foreign	both readings	Ваш Email	Ваш адрес электронной почты
+glm-4-9b	x03_lift_letter	2	meaning	both readings	Напряжение в лифте существует уже третий месяц	Лифт не работает уже третий месяц
+glm-4-9b	x03_lift_letter	3	meaning	both readings	Нижняя площадка лифта работает	На нижнем этаже лифт работает
+glm-4-9b	x03_lift_letter	3	form	both readings	спуститься или подняться им стало	подняться или спуститься с них им стало
+glm-4-9b	x03_lift_letter	3	form	both readings	например, в консьержку, к диспетчеру	например, к консьержке, к диспетчеру
+glm-4-9b	x04_bicycle	1	form	both readings	Снимите велосипед с стенда	Снимите велосипед со стенда
+glm-4-9b	x04_bicycle	1	form	both readings	например, влажной или сухой	например, для влажной или сухой погоды
+glm-4-9b	x04_bicycle	1	meaning	both readings	давление в шинах и при необходимости восполните	давление в шинах и при необходимости подкачайте их
+glm-4-9b	x04_bicycle	1	meaning	both readings	машинка не едет на все передачи	не удаётся включить некоторые передачи
+glm-4-9b	x04_bicycle	1	form	both readings	насладиться каждым поездкой	насладиться каждой поездкой
+glm-4-9b	x04_bicycle	2	meaning	both readings	на компонентах кузова, руля, подседельной трубы	на раме, руле и подседельной трубе
+glm-4-9b	x04_bicycle	2	form	both readings	Замените старое смазку	Замените старую смазку
+glm-4-9b	x04_bicycle	2	form	both readings	смазать цепь специальным смазкой	смазать цепь специальной смазкой
+glm-4-9b	x04_bicycle	2	meaning	both readings	Проклассифицируйте все подвижные части велосипеда	Смажьте все подвижные части велосипеда
+glm-4-9b	x04_bicycle	2	foreign	both readings	ограничителей, reflectors, багажников	ограничителей, светоотражателей, багажников
+glm-4-9b	x04_bicycle	3	form	both readings	неравномерное износе	неравномерный износ
+glm-4-9b	x04_bicycle	3	word	both readings	Менйте смазку	Меняйте смазку
+glm-4-9b	x04_bicycle	3	meaning	both readings	протрите цепь и велосипедное масло	протрите цепь и смажьте её велосипедным маслом
+glm-4-9b	x04_bicycle	3	foreign	both readings	в кассette	в кассете
+glm-4-9b	x04_bicycle	3	foreign	both readings	shifting (переключателе)	переключателе
+glm-4-9b	x04_bicycle	3	meaning	both readings	тормозные колодцы и диски	тормозные колодки и диски
+glm-4-9b	x05_yard	1	form	both readings	окутал старый двор в мягкой, золотистой дымке	окутал старый двор мягкой, золотистой дымкой
+glm-4-9b	x05_yard	1	word	both readings	теряя свою кронос листву	теряя свою листву
+glm-4-9b	x05_yard	1	form	both readings	от редкого топота босой ноги или стуку сапог	редким топотом босой ноги или стуком сапог
+glm-4-9b	x05_yard	1	form	both readings	ворвавшись в двор	ворвавшись во двор
+glm-4-9b	x05_yard	1	word	dictionary	пепелки	no such word
+glm-4-9b	x05_yard	1	foreign	both readings	лай警觉的 пса	лай бдительного пса
+glm-4-9b	x05_yard	2	form	both readings	Ему подхватывали тоненькие колокольчики	Ему вторили тоненькие колокольчики
+glm-4-9b	x05_yard	2	word	dictionary	дворниковской	дворницкой
+glm-4-9b	x05_yard	2	meaning	both readings	дымка от редкого пожара в чулане	запах дыма от редкого пожара в чулане
+glm-4-9b	x05_yard	3	form	both readings	пестрый, рябины цвета меда и охры ковер	пестрый ковер цвета меда и охры
+glm-4-9b	x05_yard	3	word	both readings	Протрескивал старый водопровод	Потрескивал старый водопровод
+glm-4-9b	x05_yard	3	form	both readings	пах полным влажной земли	пах влажной землей
+glm-4-9b	x05_yard	3	word	dictionary	дымковое	дымное
+glm-4-9b	x05_yard	3	meaning	both readings	встречались у забора в редких, быстрых словах	встречались у забора и обменивались парой слов
+glm-4-9b	x06_fridge	1	foreign	both readings	Когда compressed газ идет	Когда сжатый газ идет
+glm-4-9b	x06_fridge	1	form	both readings	два длинных трубки	две длинные трубки
+glm-4-9b	x06_fridge	1	foreign	both readings	поддерживая внутри低温	поддерживая внутри низкую температуру
+glm-4-9b	x06_fridge	1	form	both readings	для работы компрессору	для работы компрессора
+glm-4-9b	x06_fridge	2	meaning	both readings	которая мешает еде остывать	которая не даёт еде нагреваться
+glm-4-9b	x06_fridge	3	word	both readings	наружним трубкам	наружным трубкам
+glm-4-9b	x06_fridge	3	form	both readings	На них он расширяется	В них он расширяется
+glm-4-9b	x07_magpie	1	form	both readings	И чьей он?	И чей он?
+glm-4-9b	x07_magpie	1	form	both readings	полетела к своим гнезду	полетела к своему гнезду
+glm-4-9b	x07_magpie	2	form	both readings	В одной густой лесу	В одном густом лесу
+glm-4-9b	x07_magpie	2	form	both readings	на крышу старого мельницы	на крышу старой мельницы
+glm-4-9b	x07_magpie	2	meaning	both readings	Сорока и Лиса устроили подвиги	Сорока и Лиса устроили потасовку
+glm-4-9b	x07_magpie	3	foreign	both readings	Сорока ринулась к宝藏	Сорока ринулась к находке
+glm-4-9b	x07_magpie	3	form	both readings	на ней не было ни лап	у неё не было ни лап
+glm-4-9b	x07_magpie	3	meaning	both readings	взбила в воздух	подбросила в воздух
+glm-4-9b	x07_magpie	3	meaning	both readings	у подножия её дупла	у подножия дерева, в котором было её дупло
+glm-4-9b	x07_magpie	3	form	both readings	проявлять заботу к другим	проявлять заботу о других
+glm-4-9b	x08_train	1	meaning	both readings	но **контролируемый пространством**	но зависит от того, сколько места отведено пассажиру
+glm-4-9b	x08_train	1	form	both readings	или покормить во время полета	или поесть во время полета
+glm-4-9b	x08_train	2	form	both readings	выдерживать длительное время в замкнутом пространстве	проводить длительное время в замкнутом пространстве
+glm-4-9b	x08_train	3	form	both readings	Поезды ходят по расписанию	Поезда ходят по расписанию
+glm-4-9b	x09_cucumbers	1	foreign	both readings	Процесс看似 сложный	Процесс кажется сложным
+glm-4-9b	x09_cucumbers	1	meaning	both readings	в кипящую сольную воду	в кипящий солевой раствор
+glm-4-9b	x09_cucumbers	1	form	both readings	они будут жесткими и горчить	они станут жёсткими и будут горчить
+glm-4-9b	x09_cucumbers	2	meaning	both readings	не переколите слишком глубоко	не прокалывайте слишком глубоко
+glm-4-9b	x09_cucumbers	2	foreign	both readings	Лids (крышку) тоже стерилизуйте	Крышку тоже стерилизуйте
+glm-4-9b	x09_cucumbers	2	meaning	both readings	Плотно приковайте крышку	Плотно закройте банку крышкой
+glm-4-9b	x09_cucumbers	2	meaning	both readings	Стойкость:** Оставьте банку	Выдержка:** Оставьте банку
+glm-4-9b	x09_cucumbers	2	form	both readings	повышается температуру	повышается температура
+glm-4-9b	x09_cucumbers	2	form	both readings	Недостаточная или чрезмерная вода	Недостаточное или чрезмерное количество воды
+glm-4-9b	x09_cucumbers	2	meaning	both readings	они могут не доесть	они могут не просолиться
+glm-4-9b	x09_cucumbers	3	form	both readings	на нужный размер: брусочками, кружочками или целыми	брусочками или кружочками либо оставьте целыми
+glm-4-9b	x09_cucumbers	3	meaning	both readings	обдайте огурцы холодной водой на 5-10 минут	залейте огурцы холодной водой на 5–10 минут
+glm-4-9b	x09_cucumbers	3	word	both readings	Это "воскоснет" их	Это освежит их
+glm-4-9b	x09_cucumbers	3	word	both readings	Обдевание холодной водой	Замачивание в холодной воде
+glm-4-9b	x09_cucumbers	3	word	both readings	Не выдерживание рекомендованных	Невыдерживание рекомендованных
+glm-4-9b	x10_toast	1	meaning	both readings	которые улетают с палочкой	которые разлетаются вмиг
+glm-4-9b	x10_toast	1	form	both readings	за каждый объятие	за каждое объятие
+glm-4-9b	x10_toast	2	word	both readings	С Днем Рождения	С днём рождения
+glm-4-9b	x10_toast	2	form	both readings	ты радуете нас	ты радуешь нас
+glm-4-9b	x10_toast	2	form	both readings	различать настоящее печенье от волшебного	отличать настоящее печенье от волшебного
+glm-4-9b	x10_toast	3	form	both readings	и сам создал(а)	и сама создала
+glm-4-9b	x10_toast	3	form	both readings	ты нам что-то научишь	ты нас чему-нибудь научишь
+glm-4-9b	x10_toast	3	foreign	both readings	самое интересное кейк	самый интересный торт
+glm-4-9b	x10_toast	3	foreign	both readings	как говорится, «веселых老年 (лаоин)» – веселых лет!	весёлых лет!
+gpt-oss-20b	x01_bread	1	word	dictionary	черствует	черствеет
+gpt-oss-20b	x01_bread	1	word	both readings	крахмаль переходит	крахмал переходит
+gpt-oss-20b	x01_bread	1	word	both readings	твердий вид	твердый вид
+gpt-oss-20b	x01_bread	1	form	both readings	в влажном месте	во влажном месте
+gpt-oss-20b	x01_bread	1	form	both readings	чтобы пару было выходить	чтобы пар мог выходить
+gpt-oss-20b	x01_bread	2	word	dictionary	червеет	черствеет
+gpt-oss-20b	x01_bread	2	form	both readings	тем быстрее он «сух»	тем быстрее он высыхает
+gpt-oss-20b	x01_bread	2	meaning	both readings	образуются «покрытые» корки	образуется сухая корка
+gpt-oss-20b	x01_bread	2	form	both readings	Используйте коровий молоко	Используйте коровье молоко
+gpt-oss-20b	x01_bread	2	word	both readings	прост и не дорогой	прост и недорог
+gpt-oss-20b	x01_bread	2	form	both readings	может сделать хлеб твердой	может сделать хлеб твёрдым
+gpt-oss-20b	x01_bread	2	form	both readings	при разморозке может потерять структуру	при разморозке хлеб может потерять структуру
+gpt-oss-20b	x01_bread	2	form	both readings	без неприятных «пят» на корке	без неприятных пятен на корке
+gpt-oss-20b	x01_bread	3	word	dictionary	черствует	черствеет
+gpt-oss-20b	x01_bread	3	meaning	both readings	Снимайте воздух при помощи вакуумного пакета	Удаляйте воздух из пакета с помощью вакууматора
+gpt-oss-20b	x01_bread	3	meaning	both readings	Снеговый пакет (сухой пакет)	Сухой пакет
+gpt-oss-20b	x01_bread	3	form	both readings	пакет с силикагельом	пакет с силикагелем
+gpt-oss-20b	x01_bread	3	form	both readings	или на тостере	или в тостере
+gpt-oss-20b	x01_bread	3	word	both readings	Тостер/деклар** | Подогревает хлеб	Тостер** | Подогревает хлеб
+gpt-oss-20b	x02_grandpa_tv	1	form	both readings	фотографии с прошедших лет	фотографии прошлых лет
+gpt-oss-20b	x02_grandpa_tv	1	form	both readings	когда что‑то сломалось	когда что‑то ломалось
+gpt-oss-20b	x02_grandpa_tv	2	form	both readings	жил дедушка Игорь, в котором	жил дедушка Игорь. В доме
+gpt-oss-20b	x02_grandpa_tv	2	meaning	both readings	звучал запах свежего хлеба	стоял запах свежего хлеба
+gpt-oss-20b	x02_grandpa_tv	2	meaning	both readings	покрыта слоем паутины и временем	покрылась паутиной
+gpt-oss-20b	x02_grandpa_tv	2	form	both readings	которые давал ему в школе	которые ему давали в школе
+gpt-oss-20b	x02_grandpa_tv	2	form	both readings	повернул в старомодный рычаг регулировки	повернул старомодный рычаг регулировки
+gpt-oss-20b	x02_grandpa_tv	2	meaning	both readings	картинка на экране разошлась в яркие цвета	картинка на экране заиграла яркими цветами
+gpt-oss-20b	x02_grandpa_tv	3	meaning	both readings	кнопки будто бы забыли, как крутить	кнопки будто бы забыли, как работать
+gpt-oss-20b	x02_grandpa_tv	3	form	both readings	в гостиной собирались вся семья	в гостиной собиралась вся семья
+gpt-oss-20b	x02_grandpa_tv	3	form	both readings	вернуть телевизор в жизнь	вернуть телевизор к жизни
+gpt-oss-20b	x02_grandpa_tv	3	meaning	both readings	подставил в чашу	опустил в чашу
+gpt-oss-20b	x02_grandpa_tv	3	meaning	both readings	изношенный кран питания	изношенный шнур питания
+gpt-oss-20b	x02_grandpa_tv	3	meaning	both readings	Но корпус разрядился	Но конденсатор разрядился
+gpt-oss-20b	x03_lift_letter	1	meaning	both readings	при возникновении поломки – устраняться	при возникновении поломки она должна устраняться
+gpt-oss-20b	x03_lift_letter	1	form	both readings	Одна из пожилых соседей	Одна из пожилых соседок
+gpt-oss-20b	x03_lift_letter	2	form	both readings	На протяжении **три месяца**	На протяжении **трёх месяцев**
+gpt-oss-20b	x03_lift_letter	2	word	both readings	по нескольким поверхам	через несколько этажей
+gpt-oss-20b	x03_lift_letter	3	form	both readings	которым крайне затруднено и опасно подниматься	которым крайне трудно и опасно подниматься
+gpt-oss-20b	x03_lift_letter	3	form	both readings	а также с пунктов договора	а также с пунктами договора
+gpt-oss-20b	x03_lift_letter	3	form	both readings	два рабочих дня	двух рабочих дней
+gpt-oss-20b	x03_lift_letter	3	form	both readings	или организация транспорта	или организацию транспорта
+gpt-oss-20b	x03_lift_letter	3	word	both readings	в **Суд**	в суд
+gpt-oss-20b	x04_bicycle	1	meaning	both readings	Тормозной механизм (диски, линейные) проверьте	Дисковые или ободные тормоза проверьте
+gpt-oss-20b	x04_bicycle	1	word	dictionary	смазайте	смажьте
+gpt-oss-20b	x04_bicycle	1	meaning	both readings	При отсутствии цепи замените на новую	Если цепи нет, установите новую
+gpt-oss-20b	x04_bicycle	1	meaning	both readings	Включите каждое переднее и заднее переключение	Поочерёдно переключите передачи спереди и сзади
+gpt-oss-20b	x04_bicycle	1	form	both readings	Проверьте давление в шинах до рекомендованного значения	Доведите давление в шинах до рекомендованного значения
+gpt-oss-20b	x04_bicycle	1	form	both readings	Следуя этим шагам, ваш велосипед будет готов	Выполнив эти шаги, вы подготовите велосипед
+gpt-oss-20b	x04_bicycle	2	word	both readings	Осмотрите протектуру	Осмотрите протектор
+gpt-oss-20b	x04_bicycle	2	meaning	both readings	ищите проколы, изломы и утрамбовку	ищите проколы, трещины и порезы
+gpt-oss-20b	x04_bicycle	2	meaning	both readings	Пересчитайте давление в шинах	Проверьте давление в шинах
+gpt-oss-20b	x04_bicycle	2	meaning	both readings	летняя езда требует хорошей сцепки	летняя езда требует хорошего сцепления с дорогой
+gpt-oss-20b	x04_bicycle	2	meaning	both readings	Поклейте или замените цепь	Очистите или замените цепь
+gpt-oss-20b	x04_bicycle	2	meaning	both readings	Если цепь просрочена	Если цепь изношена
+gpt-oss-20b	x04_bicycle	2	form	both readings	смазайте её качественной смазкой	смажьте её качественной смазкой
+gpt-oss-20b	x04_bicycle	2	meaning	both readings	чтобы переключения швыряли ровно	чтобы передачи переключались плавно
+gpt-oss-20b	x04_bicycle	2	meaning	both readings	и без задоров	и без рывков
+gpt-oss-20b	x04_bicycle	2	word	dictionary	колёсе	колесе
+gpt-oss-20b	x04_bicycle	3	meaning	both readings	После высушите её спиртом или маслом для цепей	После промывки высушите цепь и смажьте её маслом для цепей
+gpt-oss-20b	x04_bicycle	3	form	both readings	Сверьте, что все болты и гайки	Проверьте, что все болты и гайки
+gpt-oss-20b	x04_bicycle	3	form	both readings	Цепь и передаточное	Цепь и трансмиссия
+gpt-oss-20b	x04_bicycle	3	word	both readings	прополейте её смазкой для цепей	нанесите на неё смазку для цепей
+gpt-oss-20b	x04_bicycle	3	meaning	both readings	Скачайте переключатели и цепь	Переключите несколько передач
+gpt-oss-20b	x04_bicycle	3	word	both readings	без «засторов» и «провалов»	без заеданий и пропусков
+gpt-oss-20b	x05_yard	1	meaning	both readings	покрыты мхом и вьюгой	покрыты мхом и вьющимися растениями
+gpt-oss-20b	x05_yard	1	word	both readings	постепенно мерчает	постепенно меркнет
+gpt-oss-20b	x05_yard	2	meaning	both readings	раздававшийся от маленького кафе на углу	доносившийся из маленького кафе на углу
+gpt-oss-20b	x05_yard	2	meaning	both readings	с капелями, прячающими лица в тени	с капюшонами, прячущими лица в тени
+gpt-oss-20b	x05_yard	2	form	both readings	на старом каменном скамеечном	на старой каменной скамейке
+gpt-oss-20b	x05_yard	2	form	both readings	пока не заметили прохожих	пока не заметила прохожих
+gpt-oss-20b	x05_yard	2	form	both readings	а прохожие — живыми персонажами	а прохожие стали живыми персонажами
+gpt-oss-20b	x05_yard	3	form	both readings	не такие яркие, как в летние	не такие яркие, как летом
+gpt-oss-20b	x05_yard	3	word	both readings	растёт кувшин‑молодой клен	растёт молодой клён
+gpt-oss-20b	x05_yard	3	meaning	both readings	раздаётся тонкий запах	чувствуется тонкий запах
+gpt-oss-20b	x05_yard	3	form	both readings	тонкий запах сера	тонкий запах серы
+gpt-oss-20b	x05_yard	3	form	both readings	огромный, живой шкатулка	огромная, живая шкатулка
+gpt-oss-20b	x06_fridge	1	meaning	both readings	жидкая хладагент‑система идёт	жидкий хладагент поступает
+gpt-oss-20b	x06_fridge	1	form	both readings	жидкость начинает испарять	жидкость начинает испаряться
+gpt-oss-20b	x06_fridge	1	meaning	both readings	газ снова испаряется	хладагент превращается в газ
+gpt-oss-20b	x06_fridge	1	form	both readings	компрессор работает на него	компрессор работает от электричества
+gpt-oss-20b	x06_fridge	1	meaning	both readings	если они не закрываются плотно	если они неплотно прилегают
+gpt-oss-20b	x06_fridge	1	word	dictionary	захотишь	захочешь
+gpt-oss-20b	x06_fridge	1	form	both readings	из бутылки, пена и керамической плитки	из бутылки, пены и керамической плитки
+gpt-oss-20b	x06_fridge	2	meaning	both readings	в специальном круглом пути	в замкнутом контуре
+gpt-oss-20b	x06_fridge	2	meaning	both readings	жидкость «падает» и начинает испаряться	жидкость охлаждается и начинает испаряться
+gpt-oss-20b	x06_fridge	2	meaning	both readings	она «потягивает» тепло из окружающей среды	она поглощает тепло из окружающей среды
+gpt-oss-20b	x06_fridge	2	meaning	both readings	Тепло, которое хладагент поглощает, происходит в испарителе	Хладагент поглощает тепло в испарителе
+gpt-oss-20b	x06_fridge	2	meaning	both readings	Когда газ испаряется	Когда жидкий хладагент испаряется
+gpt-oss-20b	x06_fridge	3	form	both readings	вы делаете по нему усилия	вы прикладываете к нему усилие
+gpt-oss-20b	x06_fridge	3	meaning	both readings	Конденсатор – «рассохание»	Конденсатор — «конденсация»
+gpt-oss-20b	x06_fridge	3	form	both readings	начинает «раздуваться» и быстро охладиться	начинает «раздуваться» и быстро охлаждаться
+gpt-oss-20b	x06_fridge	3	word	both readings	постоянно «выдымает» тепло	постоянно отводит тепло
+gpt-oss-20b	x06_fridge	3	meaning	both readings	внутренний датчик температуры достигает нужного значения	температура внутри достигает нужного значения
+gpt-oss-20b	x07_magpie	1	form	both readings	собирая шишки и помогала другим зверям	собирала шишки и помогала другим зверям
+gpt-oss-20b	x07_magpie	1	form	both readings	если бы крошка заблудилась, она указывала путь	если крошка терялась, она указывала путь
+gpt-oss-20b	x07_magpie	1	form	both readings	искала блестящий шишку	искала блестящую шишку
+gpt-oss-20b	x07_magpie	1	meaning	both readings	заметила в крошке тёмный блеск	заметила в траве тёмный блеск
+gpt-oss-20b	x07_magpie	1	form	both readings	с крохотным усмешком	с крохотной усмешкой
+gpt-oss-20b	x07_magpie	2	meaning	both readings	жил-был мудрый синий сорок	жила-была мудрая синяя сорока
+gpt-oss-20b	x07_magpie	2	form	both readings	и плачу её пронесла ветра	а её плач разносился по ветру
+gpt-oss-20b	x07_magpie	3	form	both readings	в крошечной пучке	в крошечном пучке
+gpt-oss-20b	x07_magpie	3	meaning	both readings	помочь великим вещам	помочь в великих делах
+gpt-oss-20b	x08_train	1	foreign	both readings	Поезд vs. самолет	Поезд или самолет
+gpt-oss-20b	x08_train	1	meaning	both readings	при покупке экономического класса	при покупке билетов экономкласса
+gpt-oss-20b	x08_train	1	meaning	both readings	вероятность столкновения с авиакатастрофой	вероятность попасть в авиакатастрофу
+gpt-oss-20b	x08_train	1	form	both readings	и более гибкий тариф на детей	и действуют более гибкие тарифы для детей
+gpt-oss-20b	x08_train	2	foreign	both readings	Поезд vs. самолёт	Поезд или самолёт
+gpt-oss-20b	x08_train	2	form	both readings	семейный взгляд с двумя маленькими детьми	взгляд семьи с двумя маленькими детьми
+gpt-oss-20b	x08_train	2	form	both readings	преимущество часто отдает поезд	преимущество часто оказывается у поезда
+gpt-oss-20b	x08_train	2	meaning	both readings	кормить и менять младенцев	кормить младенцев и менять им подгузники
+gpt-oss-20b	x08_train	2	form	both readings	В отличие от самолёта, где в полёте есть	В самолёте во время полёта действуют
+gpt-oss-20b	x08_train	2	word	dictionary	вылёте	вылете
+gpt-oss-20b	x08_train	2	form	both readings	остановки в крупных станциях	остановки на крупных станциях
+gpt-oss-20b	x08_train	2	form	both readings	на время посадки, прохождения контроля безопасности	на посадку, прохождение контроля безопасности
+gpt-oss-20b	x08_train	2	form	both readings	кроме специально разрешённой	если только это не разрешено отдельно
+gpt-oss-20b	x08_train	2	form	both readings	на дополнительные услуги – багаж, питание, развлечения	за дополнительные услуги – багаж, питание, развлечения
+gpt-oss-20b	x08_train	3	form	both readings	если маршрут – несколько часов	если поездка занимает несколько часов
+gpt-oss-20b	x08_train	3	meaning	both readings	Время в пути обычно ровно	Время в пути обычно предсказуемо
+gpt-oss-20b	x08_train	3	foreign	both readings	чувство claustrophobia	чувство клаустрофобии
+gpt-oss-20b	x08_train	3	form	both readings	места обычно теснее, особенно эконом	места обычно теснее, особенно в экономклассе
+gpt-oss-20b	x08_train	3	form	both readings	дополнительных услуг, как питание и развлечения	таких дополнительных услуг, как питание и развлечения
+gpt-oss-20b	x09_cucumbers	1	meaning	both readings	Формирование банки	Наполнение банки
+gpt-oss-20b	x09_cucumbers	1	meaning	both readings	Нерегулярный рассол	Неверные пропорции рассола
+gpt-oss-20b	x09_cucumbers	1	meaning	both readings	огурцы растекутся	огурцы размякнут
+gpt-oss-20b	x09_cucumbers	1	meaning	both readings	Оставляйте свободный слой в 1–2 см	Оставляйте 1–2 см свободного пространства
+gpt-oss-20b	x09_cucumbers	1	meaning	both readings	Ставьте 5 % уксус	Используйте 5%-й уксус
+gpt-oss-20b	x09_cucumbers	1	meaning	both readings	перец в виде хлопков	перец в виде хлопьев
+gpt-oss-20b	x09_cucumbers	2	meaning	both readings	2 столбика укропа, 1 столбик петрушки	2 веточки укропа, 1 веточка петрушки
+gpt-oss-20b	x09_cucumbers	2	form	both readings	1 ст. ложки	1 ст. ложка
+gpt-oss-20b	x09_cucumbers	2	meaning	both readings	1 столбик чеснока	1 зубчик чеснока
+gpt-oss-20b	x09_cucumbers	2	form	both readings	Сольная рассол	Приготовление рассола
+gpt-oss-20b	x09_cucumbers	2	meaning	both readings	чтобы огурцы не пережарились	чтобы огурцы не размякли
+gpt-oss-20b	x09_cucumbers	2	form	both readings	пока огурцы полностью не покрыты жидкостью	пока жидкость полностью не покроет огурцы
+gpt-oss-20b	x09_cucumbers	2	meaning	both readings	Слишком большая соль	Слишком много соли
+gpt-oss-20b	x09_cucumbers	2	form	both readings	становятся слишком солёными, потеря текстуры	становятся слишком солёными и теряют первоначальную текстуру
+gpt-oss-20b	x09_cucumbers	2	word	both readings	Не плотно закрытая банка	Неплотно закрытая банка
+gpt-oss-20b	x09_cucumbers	3	form	both readings	плотной мякотью и без жёлтой кожи	с плотной мякотью и без жёлтой кожи
+gpt-oss-20b	x09_cucumbers	3	form	both readings	но не кипите более	но не кипятите более
+gpt-oss-20b	x09_cucumbers	3	meaning	both readings	чтобы не пережарить огурцы	чтобы не перегреть огурцы
+gpt-oss-20b	x09_cucumbers	3	word	both readings	воздушные карманки	воздушные карманы
+gpt-oss-20b	x09_cucumbers	3	meaning	both readings	**Утюжить**: можно	**Прогрев**: можно
+gpt-oss-20b	x09_cucumbers	3	word	both readings	слегка потёпать банку	слегка прогреть банку
+gpt-oss-20b	x09_cucumbers	3	word	both readings	но не пережёгайте	но не перегревайте банку
+gpt-oss-20b	x09_cucumbers	3	form	both readings	остывать до 60 °C	дать рассолу остыть до 60 °C
+gpt-oss-20b	x10_toast	1	form	both readings	а под кулинарными советами — мудрость	а в кулинарных советах делишься мудростью
+gpt-oss-20b	x10_toast	1	form	both readings	превратить из простых ингредиентов настоящую роскошь	создать из простых ингредиентов
+gpt-oss-20b	x10_toast	2	form	both readings	как хороший вино	как хорошее вино
+gpt-oss-20b	x10_toast	3	form	both readings	секретный ингредиент к жизни	секретный ингредиент счастливой жизни
+inkling-2-mini	x01_bread	1	meaning	both readings	или тканевая укладка	или тканевый мешочек
+inkling-2-mini	x01_bread	1	meaning	both readings	влага не падает слишком быстро	влага не уходит слишком быстро
+inkling-2-mini	x01_bread	1	meaning	both readings	Мороженое противостоит черствению лучше всего	Замораживание лучше всего замедляет черствение
+inkling-2-mini	x01_bread	1	form	both readings	хлеб в него часто «дышит» и сохнет	хлеб в нём часто «дышит» и сохнет
+inkling-2-mini	x01_bread	1	meaning	both readings	влажный воздух ускоряет плесень	влажный воздух ускоряет рост плесени
+inkling-2-mini	x01_bread	1	form	both readings	или нарезанный глубокого хранения	или нарезанный ломтиками хлеб
+inkling-2-mini	x01_bread	1	form	both readings	в духовке, тост‑грили	в духовке или тостере
+inkling-2-mini	x01_bread	1	form	both readings	Не «оживить» хлеб нужно чрезмерно старательно	Не нужно слишком старательно «оживлять» хлеб
+inkling-2-mini	x01_bread	1	meaning	both readings	холодильная камера и пакт	холодильная камера и пакет
+inkling-2-mini	x01_bread	2	meaning	both readings	у него всё-таки меньше пахающие ощущений	его аромат слабеет
+inkling-2-mini	x01_bread	2	form	both readings	У некоторых видов хлеб черствеет быстрее	Некоторые виды хлеба черствеют быстрее
+inkling-2-mini	x01_bread	2	meaning	both readings	у ржаного и заварного может быть гуще	у ржаного и заварного хлеба мякиш может быть плотнее
+inkling-2-mini	x01_bread	2	form	both readings	у булочек и булок — больше влаги и быстрее высыхает	в булочках и булках больше влаги, но они быстрее высыхают
+inkling-2-mini	x01_bread	2	word	both readings	Кисломыслие излишеств	Ещё один момент
+inkling-2-mini	x01_bread	2	form	both readings	в горячем стоит полиэтилен или плотный пакет	для горячего хлеба полиэтиленовый или другой плотный пакет
+inkling-2-mini	x01_bread	2	form	both readings	стена насквозь влага	в пакете скапливается влага
+inkling-2-mini	x01_bread	2	meaning	both readings	дать ему немного пройти	дать ему немного остыть
+inkling-2-mini	x01_bread	2	form	both readings	завернуть: бумажный пакет, полотенце или тканевая сумка	завернуть в полотенце или положить в бумажный пакет либо тканевую сумку
+inkling-2-mini	x01_bread	2	meaning	both readings	подсушенного места под струей кухонного воздуха не хватает	хлеба подойдёт сухое проветриваемое место
+inkling-2-mini	x01_bread	2	word	both readings	чадоы в тёплой кладовой не приветствуются	хранить хлеб в тёплой кладовой не стоит
+inkling-2-mini	x01_bread	2	meaning	both readings	сушь превращается в хрустящую приятную вещь	из черствого хлеба получаются хрустящие тосты
+inkling-2-mini	x01_bread	3	meaning	both readings	шипит менее хорошо	хуже пружинит
+inkling-2-mini	x01_bread	3	form	both readings	при теплой влажной хранении	при теплом влажном хранении
+inkling-2-mini	x01_bread	3	form	both readings	добавлением немного воды/молока	добавлением небольшого количества воды или молока
+inkling-2-mini	x02_grandpa_tv	1	word	both readings	с окураткой и пылью	с обрезками и пылью
+inkling-2-mini	x02_grandpa_tv	1	word	both readings	старый чёрнобелый телевизор	старый чёрно-белый телевизор
+inkling-2-mini	x02_grandpa_tv	1	form	both readings	Какая пресс-папье у тебя	Какое пресс-папье у тебя
+inkling-2-mini	x02_grandpa_tv	1	meaning	both readings	когда заходили кавычки в разговоре о цвете	когда разговор заходил о цвете
+inkling-2-mini	x02_grandpa_tv	1	form	both readings	в этом привычном шум инструментов	в этом привычном шуме инструментов
+inkling-2-mini	x02_grandpa_tv	1	meaning	both readings	дедушка хватал терпение	дедушка набирался терпения
+inkling-2-mini	x02_grandpa_tv	1	foreign	both readings	где продают проводa	где продают провода
+inkling-2-mini	x02_grandpa_tv	1	form	both readings	детские часы и лампа	детские часы и лампы
+inkling-2-mini	x02_grandpa_tv	1	word	dictionary	потрепованный	потрёпанный
+inkling-2-mini	x02_grandpa_tv	1	form	both readings	в комнате стали больше сонными	в комнате все стали соннее
+inkling-2-mini	x02_grandpa_tv	1	meaning	both readings	Он не упрашивался усилием	Он не стал говорить о том, сколько усилий это потребовало
+inkling-2-mini	x02_grandpa_tv	1	form	both readings	единственная часы старины	единственные старинные часы
+inkling-2-mini	x02_grandpa_tv	1	word	both readings	помолчал, вернея одному	помолчал, радуясь одному
+inkling-2-mini	x02_grandpa_tv	2	meaning	both readings	экран трескал, как льдина	экран трещал, как льдина
+inkling-2-mini	x02_grandpa_tv	2	form	both readings	Соседка Людмила принёс пирожок	Соседка Людмила принесла пирожок
+inkling-2-mini	x02_grandpa_tv	2	meaning	both readings	он ещё верно тушится	он ещё наверняка заработает
+inkling-2-mini	x02_grandpa_tv	2	meaning	both readings	не допускал автопатии	не допускал неосторожности
+inkling-2-mini	x02_grandpa_tv	2	meaning	both readings	провёл волокно в кармане	пошарил в кармане
+inkling-2-mini	x02_grandpa_tv	2	meaning	both readings	извлек маленький дрожательный шлёп	извлёк маленький тестер
+inkling-2-mini	x02_grandpa_tv	2	form	both readings	начал по краю раковины	начал поддевать крышку корпуса по краю
+inkling-2-mini	x02_grandpa_tv	2	word	both readings	от лампы-лаяка	от настольной лампы
+inkling-2-mini	x02_grandpa_tv	2	meaning	both readings	выключил штепсель, затем снова включил	вынул вилку из розетки, затем снова вставил
+inkling-2-mini	x02_grandpa_tv	2	word	both readings	Пыль оселила его мысль	Пыль навела его на мысль
+inkling-2-mini	x02_grandpa_tv	2	meaning	both readings	Когда всё распаялось слабее	Когда он закончил паять
+inkling-2-mini	x02_grandpa_tv	2	meaning	both readings	старый ещё больше на борту	старик ещё в строю
+inkling-2-mini	x02_grandpa_tv	2	meaning	both readings	иногда потекла струбцина	иногда барахлили детали
+inkling-2-mini	x02_grandpa_tv	2	form	both readings	по дому, раздраженное и горделивое чувство	по дому с раздражённым и горделивым чувством
+inkling-2-mini	x02_grandpa_tv	3	meaning	both readings	звук попадал в ритме прогулки	звук то пропадал, то возвращался
+inkling-2-mini	x02_grandpa_tv	3	meaning	both readings	Не трогай сразу громко	Не трогай сразу
+inkling-2-mini	x02_grandpa_tv	3	meaning	both readings	вертел руль на задней панели	крутил регулятор на задней панели
+inkling-2-mini	x02_grandpa_tv	3	form	both readings	чинил не только телевизор, а замечали	не только чинил телевизор, но и замечал
+inkling-2-mini	x03_lift_letter	1	word	dictionary	безопасностной	no such word
+inkling-2-mini	x03_lift_letter	1	word	both readings	даты восстановления лифона	даты восстановления работы лифта
+inkling-2-mini	x03_lift_letter	1	form	both readings	Просить вас	Прошу вас
+inkling-2-mini	x03_lift_letter	1	meaning	both readings	составить и сообщить назначение ответственного исполнителя	назначить ответственного исполнителя и сообщить, кто назначен
+inkling-2-mini	x03_lift_letter	1	meaning	both readings	выноску временной информации для жильцов	размещение временного объявления для жильцов
+inkling-2-mini	x03_lift_letter	1	foreign	both readings	проблема не решенa	проблема не решена
+inkling-2-mini	x03_lift_letter	2	meaning	both readings	В список ограничений попадают и те	С этими ограничениями сталкиваются и те
+inkling-2-mini	x03_lift_letter	2	meaning	both readings	к возможности уехать за скоромцей/болью	а также обращаться за неотложной медицинской помощью
+inkling-2-mini	x03_lift_letter	2	word	both readings	за скоромцей/болью	за скорой помощью
+inkling-2-mini	x03_lift_letter	2	form	both readings	какие этапы работ выполняя зафиксированы	какие этапы работ запланированы
+inkling-2-mini	x03_lift_letter	2	form	both readings	к управляющей компании с жалобой в надзорные органы	в надзорные органы с жалобой на управляющую компанию
+inkling-2-mini	x03_lift_letter	3	meaning	both readings	В квартирах выше расположены пожилые люди	В квартирах на верхних этажах живут пожилые люди
+inkling-2-mini	x03_lift_letter	3	meaning	both readings	с пересадками и забором тяжелых сумок, покупок, вещей	с тяжёлыми сумками, покупками и вещами
+inkling-2-mini	x03_lift_letter	3	meaning	both readings	нагрузку на их здоровье	нагрузку на их организм
+inkling-2-mini	x03_lift_letter	3	form	both readings	За прошедший месяц, второй и третий месяцы	На протяжении всех трёх месяцев
+inkling-2-mini	x03_lift_letter	3	meaning	both readings	сообщить адресность и график проведения ремонта	сообщить место и график проведения ремонта
+inkling-2-mini	x03_lift_letter	3	word	both readings	по аварийной/ремонтой документации	по аварийной/ремонтной документации
+inkling-2-mini	x03_lift_letter	3	meaning	both readings	участник общих условий проживания	житель этого дома
+inkling-2-mini	x03_lift_letter	3	meaning	both readings	какие действия уже приняты	какие меры уже приняты
+inkling-2-mini	x04_bicycle	1	form	both readings	Сначала осмотри весь велосипед	Сначала осмотрите весь велосипед
+inkling-2-mini	x04_bicycle	1	word	dictionary	потёкла	потекла
+inkling-2-mini	x04_bicycle	1	form	both readings	коррозия, трещины в раме, биение колёс, ослабились болты	есть ли коррозия, трещины в раме или биение колёс, не ослабли ли болты
+inkling-2-mini	x04_bicycle	1	form	both readings	или слегка положите под колесо	или положите под колесо подкладку
+inkling-2-mini	x04_bicycle	1	meaning	both readings	износ покрышек, снятие, порезы и трещины	износ покрышек, отслоения, порезы и трещины
+inkling-2-mini	x04_bicycle	1	meaning	both readings	У ободных велосипедов	У велосипедов с ободными тормозами
+inkling-2-mini	x04_bicycle	1	meaning	both readings	состояние тормозных лент	состояние тормозных колодок
+inkling-2-mini	x04_bicycle	1	meaning	both readings	снова прокатайте педаль назад	снова прокрутите педали назад
+inkling-2-mini	x04_bicycle	1	meaning	both readings	пазы «бегают» чётко	передачи переключаются чётко
+inkling-2-mini	x04_bicycle	1	meaning	both readings	После сбора выполните	После сборки выполните
+inkling-2-mini	x04_bicycle	1	meaning	both readings	проверьте педаль по кругу	прокрутите педали
+inkling-2-mini	x04_bicycle	1	meaning	both readings	продвиньте передачу вниз и вверх	переключите передачи вниз и вверх
+inkling-2-mini	x04_bicycle	1	form	both readings	работу скоростей, рулежу	переключение передач и работу руля
+inkling-2-mini	x04_bicycle	1	word	both readings	или слегка закокти	или слегка ослабьте крепление седла
+inkling-2-mini	x04_bicycle	1	form	both readings	поддержке ставку колёс защитите от пыли и влаги	защитите колёса на подставке от пыли и влаги
+inkling-2-mini	x04_bicycle	2	form	both readings	Достаньте его на ровную площадку	Вынесите его на ровную площадку
+inkling-2-mini	x04_bicycle	2	meaning	both readings	протрите грязь и влагу	вытрите грязь и влагу
+inkling-2-mini	x04_bicycle	2	meaning	both readings	надломы под питание	надломы
+inkling-2-mini	x04_bicycle	2	meaning	both readings	по протектору и ветровым порезам	на износ протектора и наличие порезов
+inkling-2-mini	x04_bicycle	2	form	both readings	Колеса обычно проверяют через биение	Колёса обычно проверяют на биение
+inkling-2-mini	x04_bicycle	2	meaning	both readings	следите за волной на часах/спице	следите за отклонениями обода при вращении
+inkling-2-mini	x04_bicycle	2	form	both readings	колесные крюк/эксцентрик	колёсный крюк или эксцентрик
+inkling-2-mini	x04_bicycle	2	meaning	both readings	не перегрызая резьбу	не срывая резьбу
+inkling-2-mini	x04_bicycle	2	meaning	both readings	просто расчертите щелевой стороной	равномерно распределите смазку
+inkling-2-mini	x04_bicycle	2	meaning	both readings	растяжение цепным толщиномером	растяжение калибром для проверки износа цепи
+inkling-2-mini	x04_bicycle	2	meaning	both readings	более 1–2 мм по темпу	износ более чем на 1–2 мм
+inkling-2-mini	x04_bicycle	2	form	both readings	Если на дисках — дело с колодками	Если тормоза дисковые, проверьте колодки
+inkling-2-mini	x04_bicycle	2	form	both readings	Проверьте тормозные ручки/рычаги ход	Проверьте ход тормозных рычагов
+inkling-2-mini	x04_bicycle	2	form	both readings	если колпачков разбиты	если колпачки разбиты
+inkling-2-mini	x04_bicycle	2	word	dictionary	перетёкания	перетекания
+inkling-2-mini	x04_bicycle	2	form	both readings	не перешедите по моменту	не превышайте рекомендованный момент затяжки
+inkling-2-mini	x04_bicycle	2	word	both readings	Уридометрические насечки, седло и руль	Крепления седла и руля
+inkling-2-mini	x04_bicycle	2	meaning	both readings	сиденье — кувыркайте, плавно	сиденье — плавно покачайте
+inkling-2-mini	x04_bicycle	2	form	both readings	ничего лязга и стуков	не должно быть ни лязга, ни стуков
+inkling-2-mini	x04_bicycle	2	form	both readings	на поворотах и тормозах	на поворотах и при торможении
+inkling-2-mini	x04_bicycle	2	form	both readings	неправильный выпуск педального педали	неправильный ход педали
+inkling-2-mini	x04_bicycle	2	form	both readings	вернуть их на постоянное давление	доведите давление в них до нормы
+inkling-2-mini	x04_bicycle	2	meaning	both readings	Сущие работы, как замена колодок	Такие работы, как замена колодок
+inkling-2-mini	x04_bicycle	2	form	both readings	настройка хода подвеска	настройка хода подвески
+inkling-2-mini	x04_bicycle	3	form	both readings	Снимай с грязи и конденсата тряпкой	Удали грязь и конденсат тряпкой
+inkling-2-mini	x04_bicycle	3	form	both readings	или нейтральных средства	или нейтральным моющим средством
+inkling-2-mini	x04_bicycle	3	form	both readings	избегаю сильного напора	избегай сильного напора
+inkling-2-mini	x04_bicycle	3	meaning	both readings	порезов и судорог	порезов и вздутий
+inkling-2-mini	x04_bicycle	3	form	both readings	небольшой обод вроде по горизонту	небольшое боковое биение обода
+inkling-2-mini	x04_bicycle	3	word	both readings	в заво тревожный погнутый не гоняй	с погнутым ободом не катайся
+inkling-2-mini	x04_bicycle	3	meaning	both readings	Редукцию камеры	Герметичность камеры
+inkling-2-mini	x04_bicycle	3	meaning	both readings	надеть свежий насос	установить новую камеру
+inkling-2-mini	x04_bicycle	3	meaning	both readings	производителя по баффу	производителя шин
+inkling-2-mini	x04_bicycle	3	word	both readings	Рулетесь заправить тормозные башмаки	Проверь установку тормозных колодок
+inkling-2-mini	x04_bicycle	3	meaning	both readings	ход руля и грифика	ход руля и тормозных рычагов
+inkling-2-mini	x04_bicycle	3	word	both readings	Разгрузка и быстроостранение включатся	Быстросъёмные механизмы должны срабатывать
+inkling-2-mini	x04_bicycle	3	meaning	both readings	но не бояться только «на глаз»	но не оценивай их работу только на глаз
+inkling-2-mini	x04_bicycle	3	meaning	both readings	Прочти цепь на остатки коррозии	Осмотри цепь на предмет следов коррозии
+inkling-2-mini	x04_bicycle	3	meaning	both readings	реши в манере, нет ли глубоких изломов	проверь, нет ли глубоких повреждений
+inkling-2-mini	x04_bicycle	3	meaning	both readings	без рывков, без цепей	без рывков и перескакивания цепи
+inkling-2-mini	x04_bicycle	3	word	both readings	провода не депрютировать	провода должны быть без повреждений
+inkling-2-mini	x04_bicycle	3	word	both readings	проверь тормозную скачику	проверь работу тормозов
+inkling-2-mini	x04_bicycle	3	form	both readings	не пытаться ремонтировать	не пытайтесь ремонтировать
+inkling-2-mini	x05_yard	1	form	both readings	полоса неба, пепельно-голубое	пепельно-голубая полоса неба
+inkling-2-mini	x05_yard	1	meaning	both readings	дымка от забытой спицы	дымка от погасшей свечи
+inkling-2-mini	x05_yard	1	word	both readings	протяжно запелан свисток	протяжно запел свисток
+inkling-2-mini	x05_yard	1	word	both readings	звук отдаваался в стенах	звук отдавался в стенах
+inkling-2-mini	x05_yard	1	word	both readings	писк осеннего перна	писк осенней птицы
+inkling-2-mini	x05_yard	1	word	dictionary	дворовского	дворового
+inkling-2-mini	x05_yard	1	word	both readings	в близи гастронома	вблизи гастронома
+inkling-2-mini	x05_yard	1	meaning	both readings	пахло капустой и свежей пряжкой	пахло капустой и свежей выпечкой
+inkling-2-mini	x05_yard	1	form	both readings	чувствовалось запах мокрого асфальта	чувствовался запах мокрого асфальта
+inkling-2-mini	x05_yard	1	meaning	both readings	сначала в газах, потом в окнах	сначала в подъездах, потом в окнах
+inkling-2-mini	x05_yard	1	form	both readings	На ступенях падала длинная тень	На ступени падала длинная тень
+inkling-2-mini	x05_yard	1	word	dictionary	огонёшками	огоньками
+inkling-2-mini	x05_yard	1	meaning	both readings	старушка с сумкой подоконников	старушка с сумкой покупок
+inkling-2-mini	x05_yard	1	word	dictionary	поднявшаясь	поднявшаяся
+inkling-2-mini	x05_yard	1	word	both readings	с клаткой	с клатчем
+inkling-2-mini	x05_yard	1	meaning	both readings	оправился к окну	направился к окну
+inkling-2-mini	x05_yard	1	word	both readings	кто-то пробув клубок дыма	кто-то выпустил клубок дыма
+inkling-2-mini	x05_yard	1	word	both readings	за окнами блитали лампы	за окнами светились лампы
+inkling-2-mini	x05_yard	2	form	both readings	линия домов стала синеватий	линия домов стала синеватой
+inkling-2-mini	x05_yard	2	form	both readings	с плоского крыша	с плоской крыши
+inkling-2-mini	x05_yard	2	form	both readings	решётки душных карниз	решётки душных карнизов
+inkling-2-mini	x05_yard	2	meaning	both readings	скрип петуха в соседнем сарае	крик петуха в соседнем сарае
+inkling-2-mini	x05_yard	2	word	dictionary	сыплый	сыпучий
+inkling-2-mini	x05_yard	2	meaning	both readings	сработал стук в стену	раздался стук в стену
+inkling-2-mini	x05_yard	2	word	both readings	гулевый гул	глухой гул
+inkling-2-mini	x05_yard	2	word	both readings	ветер поднял крохоблистья	ветер поднял мелкие листья
+inkling-2-mini	x05_yard	2	form	both readings	на сухом карте	на сухой карте
+inkling-2-mini	x05_yard	2	word	both readings	в стараой стоке	в старом стоке
+inkling-2-mini	x05_yard	2	form	both readings	Кучей под окном явно пахло	От кучи под окном явно пахло
+inkling-2-mini	x05_yard	2	word	both readings	в тени — Промышленным дымом	в тени — промышленным дымом
+inkling-2-mini	x05_yard	2	form	both readings	снимала с воротник	снимала воротник
+inkling-2-mini	x05_yard	2	meaning	both readings	выстирывала лоток кисточек	промывала кисточки в лотке
+inkling-2-mini	x05_yard	2	form	both readings	кто-то шалил кран	кто-то крутил кран
+inkling-2-mini	x05_yard	2	word	both readings	почти клуп­коватым светом	почти мутным светом
+inkling-2-mini	x05_yard	3	form	both readings	шторы к чёрной проеме окна	шторы в чёрном проёме окна
+inkling-2-mini	x05_yard	3	meaning	both readings	тонкая вода в бачке	тихое журчание воды в бачке
+inkling-2-mini	x05_yard	3	word	both readings	плёшня капли с крыши	плеск капли с крыши
+inkling-2-mini	x05_yard	3	meaning	both readings	дальнобойное раскачивание велосипеда	отдалённое поскрипывание велосипеда
+inkling-2-mini	x05_yard	3	foreign	both readings	ананасной кислeчкой дуба	ананасной кислинкой дуба
+inkling-2-mini	x05_yard	3	word	both readings	На углахстоял горький след	На углах стоял горький след
+inkling-2-mini	x05_yard	3	form	both readings	земля постепенно менялась к запахам	земля постепенно пропитывалась запахами
+inkling-2-mini	x05_yard	3	foreign	both readings	трепетали над страницeй	трепетали над страницей
+inkling-2-mini	x05_yard	3	foreign	both readings	рассеивалась над фразeй	рассеивалась над фразой
+inkling-2-mini	x05_yard	3	word	both readings	стучал гравиус в кармане	стучал ключом в кармане
+inkling-2-mini	x05_yard	3	form	both readings	стукнул камнем по коры липы	стукнул камнем по коре липы
+inkling-2-mini	x05_yard	3	form	both readings	прислушался к беглыми звуками вечера	прислушался к беглым звукам вечера
+inkling-2-mini	x05_yard	3	word	both readings	Женшина в новом шарфе	Женщина в новом шарфе
+inkling-2-mini	x05_yard	3	word	both readings	как сонста загибающий жизнь	как сон, загибающий жизнь
+inkling-2-mini	x05_yard	3	foreign	both readings	цвета, наполненeе грустью и терпением	цвета, наполненные грустью и терпением
+inkling-2-mini	x06_fridge	1	meaning	both readings	постоянно “буксует” этот круговорот	постоянно поддерживает циркуляцию хладагента
+inkling-2-mini	x06_fridge	1	meaning	both readings	Эти “заморозки” приходят в испаритель	Эта смесь поступает в испаритель
+inkling-2-mini	x06_fridge	1	foreign	both readings	Door seal: резинка	Уплотнитель двери: резинка
+inkling-2-mini	x06_fridge	1	foreign	both readings	Insulation: между внутренними стенками	Теплоизоляция: между внутренними стенками
+inkling-2-mini	x06_fridge	1	foreign	both readings	Trays/shelves distribute cold; air fan circulates cold air	Лотки и полки распределяют холод, а вентилятор обеспечивает циркуляцию холодного воздуха
+inkling-2-mini	x06_fridge	1	foreign	both readings	so it doesn't stay только в одной точке	чтобы он не застаивался в одном месте
+inkling-2-mini	x06_fridge	1	foreign	both readings	Thermostat внутри отслеживает температуру	Термостат внутри отслеживает температуру
+inkling-2-mini	x06_fridge	1	form	both readings	когда достигло нужной отметки	когда температура достигает нужной отметки
+inkling-2-mini	x06_fridge	1	word	both readings	холод из ниотранскрипции	холод из ничего
+inkling-2-mini	x06_fridge	1	form	both readings	невидимый “антитепло”	невидимое «антитепло»
+inkling-2-mini	x06_fridge	1	foreign	both readings	перемещaет тепло	перемещает тепло
+inkling-2-mini	x06_fridge	1	form	both readings	или теплоте мало в комнате	или в комнате слишком тепло
+inkling-2-mini	x06_fridge	1	form	both readings	дольше сжатый газ, больше включений компрессора	дольше сжимать газ и чаще включать компрессор
+inkling-2-mini	x06_fridge	1	meaning	both readings	у плиты или у солнца	у плиты или под прямыми солнечными лучами
+inkling-2-mini	x06_fridge	1	meaning	both readings	держать воздух вокруг него	оставлять вокруг него пространство для циркуляции воздуха
+inkling-2-mini	x06_fridge	1	meaning	both readings	не толкать продукты у стенки с маленькими отверстиями	не ставить продукты вплотную к стенке с вентиляционными отверстиями
+inkling-2-mini	x06_fridge	2	form	both readings	Теперь это тёплый, «горячий» воздух/газ отправляется	Теперь горячий газ отправляется
+inkling-2-mini	x06_fridge	2	form	both readings	из горячей пары в жидкость	из горячего пара в жидкость
+inkling-2-mini	x06_fridge	2	meaning	both readings	хладагент более холодным образом проходит через испаритель	через испаритель проходит более холодный хладагент
+inkling-2-mini	x06_fridge	2	meaning	both readings	не создает «холодный источник» как миф	не создаёт холод, а переносит тепло
+inkling-2-mini	x06_fridge	3	form	both readings	Главные задача	Главная задача
+inkling-2-mini	x06_fridge	3	form	both readings	довести в жидко-парообразное состояние	довести до жидкопарообразного состояния
+inkling-2-mini	x06_fridge	3	meaning	both readings	к которым воздух внутри помещения прижимается снаружи	которые обтекает воздух из помещения
+inkling-2-mini	x06_fridge	3	form	both readings	становится холодным жидко-газовым смесью	становится холодной смесью жидкости и газа
+inkling-2-mini	x06_fridge	3	form	both readings	Температурный режим управляет термостат/датчик	Температурным режимом управляет термостат
+inkling-2-mini	x07_magpie	1	form	both readings	Жил-был сорока	Жила-была сорока
+inkling-2-mini	x07_magpie	1	word	both readings	купанил клён	перелетал на клён
+inkling-2-mini	x07_magpie	1	form	both readings	о пригожий ключ	о пригожем ключе
+inkling-2-mini	x07_magpie	1	form	both readings	ключ грело душу	ключ грел душу
+inkling-2-mini	x07_magpie	1	form	both readings	рядом с свои перьями	рядом со своими перьями
+inkling-2-mini	x07_magpie	1	word	dictionary	фонарка	фонарик
+inkling-2-mini	x07_magpie	1	form	both readings	на свой длинный перышек	на своё длинное пёрышко
+inkling-2-mini	x07_magpie	1	form	both readings	привязал ключ вокруг шейного убора	привязал ключ к шейному убору
+inkling-2-mini	x07_magpie	1	form	both readings	не выдаст секрет, не просыпать и не красть	не выдаст секрет и не станет ничего красть
+inkling-2-mini	x07_magpie	1	meaning	both readings	отворил лапкой стену	отворил лапкой дверь
+inkling-2-mini	x07_magpie	1	meaning	both readings	через щель вникнул в запах	через щель уловил запах
+inkling-2-mini	x07_magpie	1	word	dictionary	опешившись	опешив
+inkling-2-mini	x07_magpie	1	form	both readings	старик погладил перышка	старик погладил пёрышко
+inkling-2-mini	x07_magpie	2	meaning	both readings	выронил что-нибудь маленькое блестящее	выронил что-то маленькое и блестящее
+inkling-2-mini	x07_magpie	2	meaning	both readings	Ноточка вильнула на него	Ноточка метнулась к нему
+inkling-2-mini	x07_magpie	2	meaning	both readings	Влагали луг	Луг был влажным
+inkling-2-mini	x07_magpie	2	form	both readings	у ключ... ей привычно даёт власть	ключ даёт ей власть
+inkling-2-mini	x07_magpie	2	form	both readings	но у ключ есть хозяина	но у ключа есть хозяин
+inkling-2-mini	x07_magpie	2	form	both readings	сорока сапог воротился к ягодке	сорока воротилась к ягодке
+inkling-2-mini	x07_magpie	2	word	both readings	и зашепела в кладовке	и зашептала в кладовке
+inkling-2-mini	x07_magpie	2	foreign	both readings	осинке? No.	осинке? Нет.
+inkling-2-mini	x07_magpie	2	foreign	both readings	Let's continue: Сорока	Продолжим: Сорока
+inkling-2-mini	x07_magpie	2	meaning	both readings	Сорока выглядела: ключ висел	Сорока выглянула: ключ висел
+inkling-2-mini	x07_magpie	2	meaning	both readings	взять его к книжной полке	отнести его к книжной полке
+inkling-2-mini	x07_magpie	2	form	both readings	заставлял всех напугать	заставлял всех пугаться
+inkling-2-mini	x07_magpie	2	form	both readings	с началом лесное письмо	с началом лесного письма
+inkling-2-mini	x07_magpie	2	form	both readings	от софой лианы	от сухой лианы
+inkling-2-mini	x07_magpie	2	word	both readings	маленький человечестный подлак	маленький человечек
+inkling-2-mini	x07_magpie	2	foreign	both readings	Need produce proper story now; enough.	Теперь нужно написать связный рассказ. Хватит.
+inkling-2-mini	x07_magpie	2	foreign	both readings	no nonsense	без бессмыслицы
+inkling-2-mini	x07_magpie	2	foreign	both readings	Final now. Need ensure about 300 words	Теперь итоговый текст. Нужно, чтобы в нём было около 300 слов
+inkling-2-mini	x07_magpie	2	meaning	both readings	все знают её сильнее	все знают её лучше
+inkling-2-mini	x07_magpie	2	meaning	both readings	прогремел тихий шорох	раздался тихий шорох
+inkling-2-mini	x07_magpie	2	form	both readings	не стала его украсть	не стала его красть
+inkling-2-mini	x07_magpie	2	meaning	both readings	лицо её родной клюки	очертания её клюва
+inkling-2-mini	x07_magpie	2	meaning	both readings	смущённого в ниточке лесного письма	смутно различимые в ряби
+inkling-2-mini	x07_magpie	2	word	dictionary	поучный	поучительный
+inkling-2-mini	x07_magpie	2	word	dictionary	тропницу	тропинку
+inkling-2-mini	x07_magpie	2	word	both readings	покажилась мимо грибов и теней	прошла мимо грибов и теней
+inkling-2-mini	x07_magpie	2	word	both readings	из под каменной плиты	из-под каменной плиты
+inkling-2-mini	x07_magpie	2	form	both readings	Какой ключ тебе нужно	Какой ключ тебе нужен
+inkling-2-mini	x07_magpie	2	word	both readings	открыл зелёную крышину	открыл зелёную крышку
+inkling-2-mini	x07_magpie	2	foreign	both readings	Нет. Need proper.	Нет. Нужен связный текст.
+inkling-2-mini	x07_magpie	3	word	both readings	у крайнего сучьёва леса	на крайнем суку в лесу
+inkling-2-mini	x07_magpie	3	form	both readings	медную крыльцу под листьями	медное крыльцо под листьями
+inkling-2-mini	x07_magpie	3	meaning	both readings	с ключом как с живым веществом	с ключом как с живым существом
+inkling-2-mini	x07_magpie	3	word	both readings	стали считать полёс	стали считать звёзды
+inkling-2-mini	x07_magpie	3	foreign	both readings	сорока зажег(a) незначительную соломку	сорока зажгла незначительную соломку
+inkling-2-mini	x07_magpie	3	form	both readings	Сорока вернулась хозяину	Сорока вернулась к хозяину
+inkling-2-mini	x07_magpie	3	form	both readings	а весенним ветру	а к весеннему ветру
+inkling-2-mini	x07_magpie	3	form	both readings	его силу сильнее чувства	его сила сильнее чувства
+inkling-2-mini	x07_magpie	3	form	both readings	о находке без смыслом	о находке без смысла
+inkling-2-mini	x08_train	1	form	both readings	Поездка поездом и на самолёте	Поездки поездом и на самолёте
+inkling-2-mini	x08_train	1	form	both readings	отличается почти всем	отличаются почти всем
+inkling-2-mini	x08_train	1	word	both readings	«наполизуплексной» цепочки от регистрации до посадки	длинной цепочки процедур от регистрации до посадки
+inkling-2-mini	x08_train	1	form	both readings	Минус — длительное сидение, шум вагонов, перегрузку в салоне	Минусы — длительное сидение, шум вагонов, теснота в салоне
+inkling-2-mini	x08_train	1	form	both readings	ограниченные еду и движение	ограниченный выбор еды и ограниченная свобода передвижения
+inkling-2-mini	x08_train	1	word	both readings	или припугливых детей	или пугливых детей
+inkling-2-mini	x08_train	1	meaning	both readings	переодевание в общий зал	переход в зал ожидания
+inkling-2-mini	x08_train	1	meaning	both readings	давление в наушниках	перепады давления
+inkling-2-mini	x08_train	1	form	both readings	без поездок по аэропорту дольше	
+inkling-2-mini	x08_train	1	meaning	both readings	попытки «добежать к лотку»	попытки добежать до туалета
+inkling-2-mini	x08_train	1	meaning	both readings	Для младшей семьи	Для семьи
+inkling-2-mini	x08_train	1	word	both readings	часто поездачку планировать	часто планировать поездку
+inkling-2-mini	x08_train	1	form	both readings	Для дальних перелётов самолётом выгоднее то	Для дальних поездок преимущество самолёта в том
+inkling-2-mini	x08_train	1	meaning	both readings	важное время и расстояния сокращаются	сокращается время в пути
+inkling-2-mini	x08_train	1	form	both readings	нужно запас свободной энергии	нужен запас сил
+inkling-2-mini	x08_train	1	meaning	both readings	меньше авиа-выбросов на пассажир-километр, чем самолет	меньше выбросов на пассажир-километр, чем у самолёта
+inkling-2-mini	x08_train	1	form	both readings	самолёт часто дешевле по быстроты	самолёт часто выигрывает по скорости
+inkling-2-mini	x08_train	1	form	both readings	1–3 года и младенцы чувствуют поезд более уверенно	младенцы и дети от года до трёх чувствуют себя в поезде увереннее
+inkling-2-mini	x08_train	1	form	both readings	3–6 лет, когда шум и движение не переносят	для детей 3–6 лет, которые плохо переносят шум и движение
+inkling-2-mini	x08_train	1	form	both readings	7+ лет, когда семья привыкла	если ребёнку семь лет или больше и семья привыкла
+inkling-2-mini	x08_train	1	meaning	both readings	к большим парам перемещений	к дальним поездкам
+inkling-2-mini	x08_train	1	meaning	both readings	терпение и предвкушательная подготовка	терпение и заблаговременная подготовка
+inkling-2-mini	x08_train	2	form	both readings	Поездка на поезде и на самолёте	Поездки на поезде и на самолёте
+inkling-2-mini	x08_train	2	form	both readings	На самолёте путешественникам часто кажется быстрее	Путешественникам часто кажется, что лететь на самолёте быстрее
+inkling-2-mini	x08_train	2	meaning	both readings	Но для семьи маленькие дети тратят энергию	Но для семьи с маленькими детьми перелёт может быть утомительным
+inkling-2-mini	x08_train	2	meaning	both readings	еда, стекло, бутылка воды	еда и бутылка воды
+inkling-2-mini	x08_train	2	meaning	both readings	поиск пограничного столба или карты	поиск стойки паспортного контроля или карты аэропорта
+inkling-2-mini	x08_train	2	meaning	both readings	шумка колес	шум колёс
+inkling-2-mini	x08_train	2	form	both readings	пейзажей самим ребёнком воспринимается спокойнее	пейзажей самим ребёнком воспринимаются спокойнее
+inkling-2-mini	x08_train	2	meaning	both readings	самолёт за 1 билет может стоить дороже	билет на самолёт может стоить дороже
+inkling-2-mini	x08_train	2	form	both readings	Путешествие на поезде проще подготовить багаж	Для путешествия на поезде проще подготовить багаж
+inkling-2-mini	x08_train	2	meaning	both readings	рюкзаки и колёса легче передать сквозь вагон	рюкзаки и чемоданы на колёсах легче перемещать по вагону
+inkling-2-mini	x08_train	2	meaning	both readings	короткие, но полезные вещи	компактные, но полезные вещи
+inkling-2-mini	x08_train	3	meaning	both readings	стойка, ходьба по вагону	возможность встать и пройтись по вагону
+inkling-2-mini	x08_train	3	meaning	both readings	аэропортовых происшествий маршрута	сложностей с перемещением по аэропорту
+inkling-2-mini	x08_train	3	form	both readings	посмотреть окна	посмотреть в окна
+inkling-2-mini	x08_train	3	form	both readings	договориться о места с туалетом	договориться о местах рядом с туалетом
+inkling-2-mini	x08_train	3	meaning	both readings	для дальних стран или курса за 5–10 часов	при поездках в дальние страны или по маршрутам, на которых перелёт занимает 5–10 часов
+inkling-2-mini	x08_train	3	word	both readings	Приранжированные билеты	Заранее забронированные билеты
+inkling-2-mini	x08_train	3	meaning	both readings	рейс с оплатой сверх багажа	рейс с возможностью доплатить за дополнительный багаж
+inkling-2-mini	x08_train	3	meaning	both readings	запись детских игрушек	детские игрушки в ручной клади
+inkling-2-mini	x08_train	3	meaning	both readings	дистанция до 6–8 часов	поездка занимает не больше 6–8 часов
+inkling-2-mini	x08_train	3	form	both readings	далекий перелёт, тише, быстрее и заканчивается раньше	поездка на большое расстояние
+inkling-2-mini	x08_train	3	meaning	both readings	экономии общего размера времени	экономии времени в пути
+inkling-2-mini	x09_cucumbers	1	form	both readings	не как консервирование «на полку»	не для длительного хранения на полке
+inkling-2-mini	x09_cucumbers	1	word	both readings	как маринадованое/солёное изделие	как маринованное/солёное изделие
+inkling-2-mini	x09_cucumbers	1	meaning	both readings	сильный сольной раствор	крепкий солевой раствор
+inkling-2-mini	x09_cucumbers	1	word	both readings	Лактовые/оцинкованные поверхности	Лакированные/оцинкованные поверхности
+inkling-2-mini	x09_cucumbers	1	form	both readings	чтобы жидкость вокруг их проникала	чтобы жидкость проникала между огурцами
+inkling-2-mini	x09_cucumbers	1	form	both readings	Крышку не закручивают герметично, а слегка накрывают	Банку лишь прикрывают крышкой, не закручивая её герметично
+inkling-2-mini	x09_cucumbers	1	foreign	both readings	встряхивают вверх‑down	встряхивают движениями вверх-вниз
+inkling-2-mini	x09_cucumbers	1	word	both readings	пару гвоздичек/чесноча	пару бутонов гвоздики или зубчиков чеснока
+inkling-2-mini	x09_cucumbers	1	meaning	both readings	комфортная работа через 3–4 дня	огурцы будут готовы через 3–4 дня
+inkling-2-mini	x09_cucumbers	1	form	both readings	глубокий помутнение/сколы	сильное помутнение или сколы
+inkling-2-mini	x09_cucumbers	1	meaning	both readings	мякнут и делаются «выдержками»	мякнут и теряют хруст
+inkling-2-mini	x09_cucumbers	1	word	both readings	перемащивание и сквозняк	слишком плотная укладка и сквозняк
+inkling-2-mini	x09_cucumbers	1	form	both readings	накладывание слишком много ароматных ингредиентов	добавление слишком большого количества ароматных ингредиентов
+inkling-2-mini	x09_cucumbers	1	word	both readings	для свежего использывани	для употребления в свежем виде
+inkling-2-mini	x09_cucumbers	1	form	both readings	3–4% раствора	3–4%-ный раствор соли
+inkling-2-mini	x09_cucumbers	3	form	both readings	у верхушки можно слегка отрезать	можно слегка подрезать верхушку
+inkling-2-mini	x09_cucumbers	3	form	both readings	сушим вверх дном	сушите вверх дном
+inkling-2-mini	x09_cucumbers	3	meaning	both readings	чтобы спирт остался не слишком выдавшимся	чтобы уксус не слишком выветрился
+inkling-2-mini	x09_cucumbers	3	form	both readings	Залейте в банки горячим	Залейте огурцы в банках горячим маринадом
+inkling-2-mini	x09_cucumbers	3	meaning	both readings	центральная крышка не должна прогнуться	центр крышки не должен прогибаться
+inkling-2-mini	x09_cucumbers	3	meaning	both readings	давать нестабильную секрецию	выделять жидкость неравномерно
+inkling-2-mini	x09_cucumbers	3	meaning	both readings	Забудьте накрыть крышку и почистить края	Не забудьте накрыть банку крышкой и очистить её края
+inkling-2-mini	x09_cucumbers	3	meaning	both readings	головку объёма воздуха	свободное пространство под крышкой
+inkling-2-mini	x09_cucumbers	3	form	both readings	консервную технологию с кислотой/банке	технологию консервирования с контролем кислотности содержимого банки
+inkling-2-mini	x09_cucumbers	3	meaning	both readings	огурцы с коротким терпением и сомнительным сохранением	огурцы быстрого приготовления, не предназначенные для долгого хранения
+inkling-2-mini	x10_toast	1	word	both readings	фотографии сияют Яснее	фотографии сияют яснее
+inkling-2-mini	x10_toast	1	word	both readings	С годами выюмалось даже не возраст, а стиль	С годами на первый план вышел не возраст, а стиль
+inkling-2-mini	x10_toast	1	meaning	both readings	ни в праздники, ни в неприятности	ни в праздники, ни в трудные дни
+inkling-2-mini	x10_toast	1	foreign	both readings	а фитнес-программa	а фитнес-программа
+inkling-2-mini	x10_toast	1	form	both readings	за хорошие настроение и улыбки	за хорошее настроение и улыбки
+inkling-2-mini	x10_toast	1	form	both readings	Ваш бабушка!	Дорогая бабушка!
+inkling-2-mini	x10_toast	1	form	both readings	хорош для тоста	подходящий объём для тоста
+inkling-2-mini	x10_toast	2	meaning	both readings	чай со стаканом	чай в стакане
+inkling-2-mini	x10_toast	2	form	both readings	Это юбилей не гастрономический календарь	Этот юбилей — не гастрономический календарь
+inkling-2-mini	x10_toast	2	form	both readings	а тому — список того	а напоминание о том
+inkling-2-mini	x10_toast	2	form	both readings	захотелось о старом	захотелось поговорить о старом
+inkling-2-mini	x10_toast	2	form	both readings	чтобы кому-то подольститься	чтобы к кому-то подольститься
+inkling-2-mini	x10_toast	2	form	both readings	у которой можно прилететь	к которой можно прилететь
+inkling-2-mini	x10_toast	2	form	both readings	звучат нам знаком	звучат для нас знакомо
+inkling-2-mini	x10_toast	2	form	both readings	пусть у неё есть	пусть у неё будет
+inkling-2-mini	x10_toast	2	form	both readings	которые к ней тянуться	которые к ней тянутся
+inkling-2-mini	x10_toast	3	meaning	both readings	Вам уже почти куча	Вам уже немало лет
+inkling-2-mini	x10_toast	3	form	both readings	с реальностью: людей, времени и улыбки	с реальностью: узнаёте людей, ориентируетесь во времени и улыбаетесь
+inkling-2-mini	x10_toast	3	word	both readings	все ваши домучки	все ваши домашние
+inkling-2-mini	x10_toast	3	form	both readings	с вопросом, смешном или серьёзным	с вопросом, смешным или серьёзным
+inkling-2-mini	x10_toast	3	word	both readings	к салато́кам — терпение	к салатам — терпение
+inkling-2-mini	x10_toast	3	form	both readings	душевная спокойствие и сто приключений	душевное спокойствие и сто приключений
+inkling-2-mini	x10_toast	3	word	both readings	закажем общий рюмский/стаканчивый рог	вместе поднимем бокалы
+lfm2.5-24b	x01_bread	1	meaning	both readings	крошка становится сухой	мякиш становится сухим
+lfm2.5-24b	x01_bread	1	word	both readings	это называется ретриградация	это называется ретроградацией
+lfm2.5-24b	x01_bread	1	meaning	both readings	начнётся плесень	появится плесень
+lfm2.5-24b	x01_bread	1	meaning	both readings	Для короткой памяти	Для кратковременного хранения
+lfm2.5-24b	x01_bread	1	word	dictionary	портивают	портят
+lfm2.5-24b	x01_bread	2	meaning	both readings	влажность из него постепенно уходит в воздух	влага из него постепенно испаряется
+lfm2.5-24b	x01_bread	2	meaning	both readings	могут развиваться плесень или неприятные запахи	может развиться плесень или появиться неприятный запах
+lfm2.5-24b	x01_bread	2	form	both readings	Обмотайте кусок хлеба в пищевую плёнку	Заверните кусок хлеба в пищевую плёнку
+lfm2.5-24b	x01_bread	2	meaning	both readings	может «замерзать» по вкусу	может терять вкус
+lfm2.5-24b	x01_bread	2	form	both readings	Правильный выпечки	Правильная выпечка
+lfm2.5-24b	x02_grandpa_tv	1	form	both readings	в простой адаптере	в простом адаптере
+lfm2.5-24b	x02_grandpa_tv	1	form	both readings	и решили попробовать	и решил попробовать
+lfm2.5-24b	x02_grandpa_tv	1	form	both readings	часть семейного истории	часть семейной истории
+lfm2.5-24b	x02_grandpa_tv	2	word	both readings	ящик с деталими	ящик с деталями
+lfm2.5-24b	x02_grandpa_tv	2	form	both readings	с трубкой, который когда‑то смотрел новости	с трубкой, по которому когда-то смотрели новости
+lfm2.5-24b	x02_grandpa_tv	2	form	both readings	Петр, шестьдесят два года, всё ещё помнил	Петр, которому было шестьдесят два года, всё ещё помнил
+lfm2.5-24b	x02_grandpa_tv	2	form	both readings	кусок провода, который заменил	кусок провода, которым он заменил старый провод
+lfm2.5-24b	x02_grandpa_tv	2	meaning	both readings	зазвонил статический шум	послышался статический шум
+lfm2.5-24b	x02_grandpa_tv	2	form	both readings	настроил её к местным частотам	настроил её на местные частоты
+lfm2.5-24b	x02_grandpa_tv	2	form	both readings	переплетались в один кадр	переплетались в одном кадре
+lfm2.5-24b	x02_grandpa_tv	3	form	both readings	вернуть жизнь старой коробки	вернуть жизнь старой коробке
+lfm2.5-24b	x02_grandpa_tv	3	form	both readings	уже светило луна	уже светила луна
+lfm2.5-24b	x03_lift_letter	1	form	both readings	Особенно остро эта проблема	Особенно остра эта проблема
+lfm2.5-24b	x03_lift_letter	2	word	both readings	данный подъездский лифт	лифт в этом подъезде
+lfm2.5-24b	x03_lift_letter	2	meaning	both readings	конкретных действий не получено	конкретных мер не принято
+lfm2.5-24b	x03_lift_letter	3	form	both readings	подниматься по нескольким этажам	подниматься на несколько этажей
+lfm2.5-24b	x03_lift_letter	3	meaning	both readings	Установить временные меры	Принять временные меры
+lfm2.5-24b	x03_lift_letter	3	form	both readings	нести расходы за ремонт	нести расходы на ремонт
+lfm2.5-24b	x04_bicycle	1	meaning	both readings	переключатели и кнопки тормозов	переключатели и тормозные ручки
+lfm2.5-24b	x04_bicycle	1	form	both readings	осмотрите шины на трещины, прорывы и давление воздуха	осмотрите шины на предмет трещин и разрывов и проверьте давление воздуха
+lfm2.5-24b	x04_bicycle	1	form	both readings	болты на рулевых, стойке, педалях и плечах	болты крепления руля, стойки, педалей и шатунов
+lfm2.5-24b	x04_bicycle	1	form	both readings	на звёздочки и цепной шестерне	на звёздочки и цепную шестерню
+lfm2.5-24b	x04_bicycle	1	word	both readings	все порионы (кабели)	все тросы
+lfm2.5-24b	x04_bicycle	2	meaning	both readings	замажьте ее антикоррозийным спреем	обработайте поражённый участок антикоррозийным спреем
+lfm2.5-24b	x04_bicycle	2	form	both readings	или протерете маслом	или протрите маслом
+lfm2.5-24b	x04_bicycle	2	meaning	both readings	перемножьте педали для равномерного распределения	прокрутите педали для равномерного распределения
+lfm2.5-24b	x04_bicycle	2	form	both readings	Следуя этим рекомендациям, ваш велосипед	Если вы последуете этим рекомендациям, ваш велосипед
+lfm2.5-24b	x04_bicycle	2	meaning	both readings	сложить велосипед в вертикальное положение	поставить велосипед вертикально
+lfm2.5-24b	x04_bicycle	3	meaning	both readings	манетки или дисковые тормоза работают плавно	ободные или дисковые тормоза работают плавно
+lfm2.5-24b	x04_bicycle	3	meaning	both readings	сместите их в положение по таймерам	проверьте их положение на каждой передаче
+lfm2.5-24b	x04_bicycle	3	meaning	both readings	Команды и крепления	Болты и крепления
+lfm2.5-24b	x05_yard	1	form	both readings	словно старый хозяин, хранит время	словно старый хозяин, хранят время
+lfm2.5-24b	x05_yard	1	meaning	both readings	старый деревянный воротник, когда его кто‑то открывает	старая деревянная калитка, когда её кто‑то открывает
+lfm2.5-24b	x05_yard	1	form	both readings	На старой фоне	На старом фоне
+lfm2.5-24b	x05_yard	1	meaning	both readings	сквозь толпу тумана	сквозь пелену тумана
+lfm2.5-24b	x05_yard	1	form	both readings	сдувает старого пса, тихо скуля, наблюдая за прохожими	сдувает старого пса, который тихо скулит и наблюдает за прохожими
+lfm2.5-24b	x05_yard	1	meaning	both readings	как давно уже здесь стояли эти места	как давно существуют эти места
+lfm2.5-24b	x05_yard	1	form	both readings	в этом тишине	в этой тишине
+lfm2.5-24b	x05_yard	2	word	dictionary	обветшелого	обветшалого
+lfm2.5-24b	x05_yard	2	meaning	both readings	среди разбитого фонтана	у разбитого фонтана
+lfm2.5-24b	x05_yard	2	form	both readings	гулом машин по окраинной дороге	гулом машин, едущих по окраинной дороге
+lfm2.5-24b	x05_yard	2	form	both readings	над крышей тихо крик вороны	над крышей тихо раздаётся крик вороны
+lfm2.5-24b	x05_yard	2	word	both readings	Старое железное ворото	Старые железные ворота
+lfm2.5-24b	x05_yard	2	word	both readings	аромат разложающейся листвы	аромат разлагающейся листвы
+lfm2.5-24b	x05_yard	2	form	both readings	кожи старого скамьи	кожи старой скамьи
+lfm2.5-24b	x05_yard	2	meaning	both readings	Последнее солнце обжигает краем горизонта	Солнце садится за горизонт
+lfm2.5-24b	x05_yard	2	form	both readings	брызжа воды звучит тихо	брызги воды звучат тихо
+lfm2.5-24b	x05_yard	2	word	both readings	кошка, мурлыкаясь, и исчезает	кошка, мурлыкая, и исчезает
+lfm2.5-24b	x05_yard	3	form	both readings	сквозь желтый дымку	сквозь желтую дымку
+lfm2.5-24b	x05_yard	3	form	both readings	тихое хрустящее шелестя	тихий хрустящий шелест
+lfm2.5-24b	x05_yard	3	form	both readings	гул машин по окраинной улице	гул машин, проезжающих по окраинной улице
+lfm2.5-24b	x05_yard	3	form	both readings	старой железной ворота, которое то и дело	старых железных ворот, которые то и дело
+lfm2.5-24b	x05_yard	3	word	dictionary	прогулывается	прогуливается
+lfm2.5-24b	x05_yard	3	meaning	both readings	прижав к груди клумбу с чайным цветком	прижав к груди горшок с цветком
+lfm2.5-24b	x05_yard	3	word	dictionary	плывающую	плавающую
+lfm2.5-24b	x05_yard	3	meaning	both readings	лампы-уличники начинают мигать	уличные фонари начинают мигать
+lfm2.5-24b	x06_fridge	1	form	both readings	сохраняет еду в низкой температуре	сохраняет еду при низкой температуре
+lfm2.5-24b	x06_fridge	1	meaning	both readings	специальная жидкость — холодильник (холодонасос)	специальное вещество — хладагент
+lfm2.5-24b	x06_fridge	1	form	both readings	и оно становится горячим	и газ становится горячим
+lfm2.5-24b	x06_fridge	1	form	both readings	расширительную клапан	расширительный клапан
+lfm2.5-24b	x06_fridge	1	form	both readings	тратить лишнюю электричество	тратить лишнее электричество
+lfm2.5-24b	x06_fridge	2	form	both readings	горячий высоко давления газ	горячий газ под высоким давлением
+lfm2.5-24b	x06_fridge	2	word	both readings	к конденсатуру	к конденсатору
+lfm2.5-24b	x06_fridge	2	word	dictionary	испаритор	испаритель
+lfm2.5-24b	x06_fridge	3	word	dictionary	Испаритор	испаритель
+lfm2.5-24b	x06_fridge	3	meaning	both readings	режим без выветривания	систему «без инея»
+lfm2.5-24b	x07_magpie	1	form	both readings	Я не искал ключи	Я не искала ключи
+lfm2.5-24b	x07_magpie	1	form	both readings	они мои не нужны	они мне не нужны
+lfm2.5-24b	x07_magpie	1	form	both readings	вышел старый сова, который был хранителем	вышла старая сова, которая была хранительницей
+lfm2.5-24b	x07_magpie	1	word	both readings	свитящимся пером	светящимся пером
+lfm2.5-24b	x07_magpie	2	form	both readings	и, казалось, приглашала к тайнам	и, казалось, приглашал к тайнам
+lfm2.5-24b	x07_magpie	2	form	both readings	Она подняла его клюв	Она подняла его клювом
+lfm2.5-24b	x07_magpie	2	meaning	both readings	в щелчок замочной скважины	в замочную скважину
+lfm2.5-24b	x07_magpie	2	form	both readings	Дарующий мне этот ключ	Что до этого ключа
+lfm2.5-24b	x07_magpie	2	meaning	both readings	я хранил его от того	я получил его от того
+lfm2.5-24b	x07_magpie	2	form	both readings	ведущую в нора	ведущую в нору
+lfm2.5-24b	x07_magpie	2	meaning	both readings	где жила воронка	где жила ворона
+lfm2.5-24b	x07_magpie	3	form	both readings	попросить одну свою просьбу	загадать одно желание
+lfm2.5-24b	x07_magpie	3	meaning	both readings	звери стали дружескими	звери стали дружелюбными
+lfm2.5-24b	x07_magpie	3	form	both readings	Животные учила	Она учила животных
+lfm2.5-24b	x08_train	1	form	both readings	а также возможность свободно перемещаться по купе	и можно свободно перемещаться по купе
+lfm2.5-24b	x08_train	1	word	both readings	по весу ручной клады	по весу ручной клади
+lfm2.5-24b	x08_train	1	meaning	both readings	Сидения в эконом‑классе	Сиденья в эконом‑классе
+lfm2.5-24b	x08_train	2	form	both readings	Стоимость билетов в размере среднем	Стоимость билетов средняя
+lfm2.5-24b	x08_train	2	form	both readings	задержки на аэропорту	задержки в аэропорту
+lfm2.5-24b	x08_train	2	form	both readings	особенно в семейный пакет	особенно при покупке семейного пакета
+lfm2.5-24b	x08_train	2	form	both readings	и готовы к ограничениям в пространстве	и готовности к ограничениям в пространстве
+lfm2.5-24b	x08_train	2	meaning	both readings	подготовить развлечения и комфорт в кабине	подготовить развлечения и позаботиться о комфорте в салоне
+lfm2.5-24b	x08_train	3	form	both readings	пользоваться вагон‑кафе	пользоваться вагоном-кафе
+lfm2.5-24b	x08_train	3	meaning	both readings	проход через безопасность	прохождение предполётного досмотра
+lfm2.5-24b	x09_cucumbers	1	form	both readings	Начните с свежих огурцов	Начните со свежих огурцов
+lfm2.5-24b	x09_cucumbers	1	form	both readings	перец горошком или травами по вкусу	перец горошком или травы по вкусу
+lfm2.5-24b	x09_cucumbers	1	word	both readings	Огурецы укладывайте	Огурцы укладывайте
+lfm2.5-24b	x09_cucumbers	1	word	both readings	испорят вкус	испортят вкус
+lfm2.5-24b	x09_cucumbers	2	word	both readings	или хмели-салата для аромата	или хрена для аромата
+lfm2.5-24b	x09_cucumbers	2	form	both readings	вода и соль	воду и соль
+lfm2.5-24b	x09_cucumbers	2	meaning	both readings	Табличная соль подходит лучше	Поваренная соль подходит лучше
+lfm2.5-24b	x09_cucumbers	2	word	both readings	остатки старой замараживающей жидкости	остатки старого рассола
+lfm2.5-24b	x09_cucumbers	2	form	both readings	Неправильный закрытие	Неправильное закрытие
+lfm2.5-24b	x09_cucumbers	3	form	both readings	один из самых популярных домашних консервов	один из самых популярных видов домашних консервов
+lfm2.5-24b	x09_cucumbers	3	form	both readings	Чем меньше кусочек, тем быстрее они замариновались	Чем мельче нарезаны огурцы, тем быстрее они замаринуются
+lfm2.5-24b	x09_cucumbers	3	meaning	both readings	листья дуба или макать перец	листья дуба или перец горошком
+lfm2.5-24b	x09_cucumbers	3	form	both readings	испортит вкус, а также делает огурцы жёсткими	портит вкус, а также делает огурцы жёсткими
+lfm2.5-24b	x10_toast	1	form	both readings	пришёл в слезы от скучности	расплакался от скуки
+lfm2.5-24b	x10_toast	1	form	both readings	как ты за три дня испечь	как ты за три дня испекла
+lfm2.5-24b	x10_toast	1	form	both readings	о твоём «бабушкином чутьё»	о твоём «бабушкином чутье»
+lfm2.5-24b	x10_toast	2	form	both readings	А тот, как вы	А то, как вы
+llama-3.1-8b	x01_bread	1	word	both readings	из воды и хлебной мигдаль	из воды и сухих веществ
+llama-3.1-8b	x01_bread	1	form	both readings	амилаза и протеолитическая фермента	амилаза и протеолитические ферменты
+llama-3.1-8b	x01_bread	1	form	both readings	ингредиентов, которые помогающие сохранить свежесть	ингредиентов, которые помогают сохранить свежесть
+llama-3.1-8b	x01_bread	1	word	dictionary	черстеть	черстветь
+llama-3.1-8b	x01_bread	2	word	both readings	корочка подсохает и становится	корочка подсыхает и становится
+llama-3.1-8b	x01_bread	2	word	both readings	с античувствующей пропиткой	с противогрибковой пропиткой
+llama-3.1-8b	x01_bread	3	form	both readings	разбивать крахмалы в простые сахара и кислоты	расщеплять крахмалы на простые сахара и кислоты
+llama-3.1-8b	x01_bread	3	form	both readings	Упаковывайте хлеб в герметичной упаковке	Упаковывайте хлеб в герметичную упаковку
+llama-3.1-8b	x01_bread	3	word	both readings	Используйте правильный хлебобуксовщик	Используйте подходящую хлебницу
+llama-3.1-8b	x02_grandpa_tv	1	form	both readings	длинное плоское отвертку	длинную плоскую отвертку
+llama-3.1-8b	x02_grandpa_tv	1	foreign	both readings	и began замену старого	и начал замену старого
+llama-3.1-8b	x02_grandpa_tv	1	meaning	both readings	он затянул шнур	он подключил шнур
+llama-3.1-8b	x02_grandpa_tv	2	form	both readings	повреждений и надеясь, что все еще работают	повреждений и надеялся, что все еще работают
+llama-3.1-8b	x02_grandpa_tv	2	form	both readings	четкий и яркий изображение	четкое и яркое изображение
+llama-3.1-8b	x02_grandpa_tv	3	meaning	both readings	его руки таращились в отверстия	он просовывал руки в отверстия
+llama-3.1-8b	x02_grandpa_tv	3	meaning	both readings	Чаю телевизор, дорогая	Чиню телевизор, дорогая
+llama-3.1-8b	x02_grandpa_tv	3	form	both readings	Он стоит не за деньги	Его ценность не в деньгах
+llama-3.1-8b	x02_grandpa_tv	3	form	both readings	она действительно такую	она действительно такая
+llama-3.1-8b	x03_lift_letter	1	form	both readings	Г-ну (г-же) Администрации домоуправления	Руководителю домоуправления
+llama-3.1-8b	x03_lift_letter	1	meaning	both readings	имеют проблемы с подъемными грузами	испытывают трудности при переноске тяжестей
+llama-3.1-8b	x03_lift_letter	1	meaning	both readings	не справиться с подъемом на лифте	не справиться с подъёмом по лестнице
+llama-3.1-8b	x03_lift_letter	1	meaning	both readings	в случае его прихода в рабочее состояние	пока лифт не работает
+llama-3.1-8b	x03_lift_letter	2	form	both readings	Написавшее это письмо обеспокоенное житель подъезда	Это письмо написал обеспокоенный житель подъезда
+llama-3.1-8b	x03_lift_letter	2	form	both readings	в [адресе вашего жилья]	по [адресу вашего жилья]
+llama-3.1-8b	x03_lift_letter	2	meaning	both readings	Неприкосновенность здоровья и комфорт проживания	Сохранение здоровья и комфорт проживания
+llama-3.1-8b	x03_lift_letter	2	form	both readings	[Ваше подпись]	[Ваша подпись]
+llama-3.1-8b	x03_lift_letter	3	foreign	both readings	которая persists в нашем доме	которая сохраняется в нашем доме
+llama-3.1-8b	x03_lift_letter	3	form	both readings	сталкиваются с трудностями, чтобы подняться	с трудом поднимаются
+llama-3.1-8b	x03_lift_letter	3	word	both readings	на верхние этажы	на верхние этажи
+llama-3.1-8b	x03_lift_letter	3	form	both readings	и примите меры	и примете меры
+llama-3.1-8b	x03_lift_letter	3	form	both readings	когда ожидается его возобновление работы	когда ожидается возобновление работы лифта
+llama-3.1-8b	x04_bicycle	1	meaning	both readings	шины имеют необходимый воздух	давление в шинах соответствует норме
+llama-3.1-8b	x04_bicycle	2	form	both readings	на работе механизмов и лакокрасочную поверхность	на работе механизмов и состоянии лакокрасочной поверхности
+llama-3.1-8b	x04_bicycle	2	meaning	both readings	мыльное решение	мыльный раствор
+llama-3.1-8b	x04_bicycle	2	form	both readings	тормозам и других частям	тормозам и другим частям
+llama-3.1-8b	x04_bicycle	2	meaning	both readings	Стереть колеса и шины	Протрите колеса и шины
+llama-3.1-8b	x04_bicycle	2	word	both readings	шины неинфляционированы	шины недостаточно накачаны
+llama-3.1-8b	x04_bicycle	3	foreign	both readings	велосипед был stored в вертикальном положении	велосипед хранился в вертикальном положении
+llama-3.1-8b	x04_bicycle	3	meaning	both readings	его ось может загустеть	смазка в его втулке может загустеть
+llama-3.1-8b	x04_bicycle	3	form	both readings	Проверьте велосипед на дорогу	Проверьте готовность велосипеда к поездке
+llama-3.1-8b	x04_bicycle	3	meaning	both readings	Доложите велосипед на горизонтальной поверхности	Поставьте велосипед на горизонтальную поверхность
+llama-3.1-8b	x05_yard	1	form	both readings	нес к старины мохнатую тень	нёс к старому дворцу мохнатую тень
+llama-3.1-8b	x05_yard	1	form	both readings	шумя листья	шурша листьями
+llama-3.1-8b	x05_yard	1	form	both readings	и старины, и люди	и старина, и люди
+llama-3.1-8b	x05_yard	1	meaning	both readings	а свет закатается и затмится ночью	а солнце закатится и наступит ночь
+llama-3.1-8b	x05_yard	2	form	both readings	здесь жили королей и великие люди	здесь жили короли и великие люди
+llama-3.1-8b	x05_yard	2	meaning	both readings	ощутить его величество и величественность	ощутить его величие
+llama-3.1-8b	x05_yard	3	form	both readings	рычащего и плача	рычащего и плачущего
+llama-3.1-8b	x05_yard	3	word	both readings	подчеркнувая мрачную красоту	подчеркивая мрачную красоту
+llama-3.1-8b	x05_yard	3	form	both readings	на этой тихой и спокойной ночи	в эту тихую и спокойную ночь
+llama-3.1-8b	x05_yard	3	form	both readings	чувствует себя в этом вечере	чувствует себя уютно в этот вечер
+llama-3.1-8b	x05_yard	3	form	both readings	на свои территорию	на свою территорию
+llama-3.1-8b	x06_fridge	1	form	both readings	сохраняет его на нужной температуре	поддерживает его температуру на нужном уровне
+llama-3.1-8b	x06_fridge	2	meaning	both readings	холодильной и кондиционированной	холодильной системы и системы кондиционирования
+llama-3.1-8b	x06_fridge	2	form	both readings	Пара - это вода	Пар — это вода
+llama-3.1-8b	x06_fridge	3	form	both readings	отводить тепло из холодильника на внешнюю среду	отводить тепло из холодильника во внешнюю среду
+llama-3.1-8b	x06_fridge	3	meaning	both readings	Водяная пароизоляция конденсирует и становится жидкостью	Водяной пар конденсируется и превращается в жидкость
+llama-3.1-8b	x06_fridge	3	meaning	both readings	называется холодильным порошком	называется хладагентом
+llama-3.1-8b	x07_magpie	1	form	both readings	Сорока Пёпелка жил на старом дубе	Сорока Пёпелка жила на старом дубе
+llama-3.1-8b	x07_magpie	1	form	both readings	Пёпелка любил петь и каждый день вставал рано	Пёпелка любила петь и каждый день вставала рано
+llama-3.1-8b	x07_magpie	1	form	both readings	чтобы поют	чтобы петь
+llama-3.1-8b	x07_magpie	1	form	both readings	Вскоре в лесе появились люди	Вскоре в лесу появились люди
+llama-3.1-8b	x07_magpie	1	form	both readings	Пёпелка продолжал петь и жить	Пёпелка продолжала петь и жить
+llama-3.1-8b	x07_magpie	2	form	both readings	сорока лазил по дереву	сорока лазила по дереву
+llama-3.1-8b	x07_magpie	2	form	both readings	На ключе было надпись	На ключе была надпись
+llama-3.1-8b	x07_magpie	2	meaning	both readings	маленький входной порог с замком	маленькую входную дверь с замком
+llama-3.1-8b	x07_magpie	3	meaning	both readings	жил небольшой полет	жила сорока
+llama-3.1-8b	x07_magpie	3	form	both readings	ключ принадлежит самке-олену	ключ принадлежит оленихе
+llama-3.1-8b	x07_magpie	3	form	both readings	оленя, который был в отчаянии и не мог	олениху, которая была в отчаянии и не могла
+llama-3.1-8b	x07_magpie	3	form	both readings	подала ключ олене	подала ключ оленихе
+llama-3.1-8b	x07_magpie	3	form	both readings	и олень подарила ей	и олениха подарила ей
+llama-3.1-8b	x07_magpie	3	form	both readings	гордой того, что она нашла	гордой тем, что она нашла
+llama-3.1-8b	x08_train	1	meaning	both readings	Дорогая стоимость	Высокая стоимость
+llama-3.1-8b	x08_train	1	meaning	both readings	Требовательная проверка багажа	Тщательная проверка багажа
+llama-3.1-8b	x08_train	1	meaning	both readings	Громкая аэродинамика	Шум от потока воздуха
+llama-3.1-8b	x08_train	1	form	both readings	более комфортной и экономной вариант	более комфортным и экономным вариантом
+llama-3.1-8b	x08_train	2	form	both readings	Когда решать, как добраться	Когда нужно решить, как добраться
+llama-3.1-8b	x08_train	2	form	both readings	более удобен и комфортный	более удобен и комфортен
+llama-3.1-8b	x08_train	2	word	dictionary	Конфорт	комфорт
+llama-3.1-8b	x08_train	2	form	both readings	и замкнутый пространство	и замкнутое пространство
+llama-3.1-8b	x08_train	2	form	both readings	В заключении, выбор	В заключение выбор
+llama-3.1-8b	x08_train	3	word	both readings	путешествие с многоимением	путешествие с большим количеством багажа
+llama-3.1-8b	x09_cucumbers	1	word	both readings	Сол - это соль	Соль для засолки — это соль
+llama-3.1-8b	x09_cucumbers	1	word	both readings	Сварите сол	Приготовьте рассол
+llama-3.1-8b	x09_cucumbers	1	form	both readings	смешав 1 столовую ложку соли на 1 литр	растворив 1 столовую ложку соли в 1 литре
+llama-3.1-8b	x09_cucumbers	1	form	both readings	залейте их слоем солы	залейте их рассолом
+llama-3.1-8b	x09_cucumbers	1	form	both readings	Использование низкосолевого соли, который	Использование рассола с низким содержанием соли, который
+llama-3.1-8b	x09_cucumbers	1	form	both readings	Использование высокосолевого соли, который	Использование рассола с высоким содержанием соли, который
+llama-3.1-8b	x09_cucumbers	1	meaning	both readings	к слишком густой соли	к слишком концентрированному рассолу
+llama-3.1-8b	x09_cucumbers	1	word	both readings	советам опытных соленийщиков	советам опытных мастеров засолки
+llama-3.1-8b	x09_cucumbers	2	meaning	both readings	способ консервирования, который можно приготовить дома	способ консервирования, которым можно воспользоваться дома
+llama-3.1-8b	x09_cucumbers	2	meaning	both readings	содержит пастеризацию и консервант, которые помогут	содержит консервант, который поможет
+llama-3.1-8b	x09_cucumbers	2	meaning	both readings	Дождитесь, пока банки не затвердеют	Убедитесь, что банки плотно закрыты
+llama-3.1-8b	x09_cucumbers	2	meaning	both readings	Неправильная чистота банок	Плохо вымытые банки
+llama-3.1-8b	x09_cucumbers	3	form	both readings	соотношение воды и соли не соответствует	соотношение воды и соли не соответствует рецепту
+llama-3.1-8b	x09_cucumbers	3	meaning	both readings	к развитию плесени и испорченности	к появлению плесени и порче содержимого
+llama-3.1-8b	x09_cucumbers	3	meaning	both readings	может не хранить огурцы долго	может сократить срок хранения огурцов
+llama-3.1-8b	x10_toast	1	form	both readings	о их жизни	об их жизни
+llama-3.1-8b	x10_toast	1	meaning	both readings	они всегда учитывали нас	они всегда трогали нас
+llama-3.1-8b	x10_toast	2	foreign	both readings	могут быть grey	могут быть седыми
+llama-3.1-8b	x10_toast	2	form	both readings	любви и радости к твоему присутствию	любви к тебе и радости от твоего присутствия
+llama-3.1-8b	x10_toast	2	form	both readings	в нашем жизни	в нашей жизни
+llama-3.1-8b	x10_toast	2	form	both readings	сделали наш мир лучшим и ярче	сделали наш мир лучше и ярче
+llama-3.1-8b	x10_toast	2	form	both readings	с нашей первой любви	с нашей первой любовью
+llama-3.1-8b	x10_toast	2	form	both readings	наше благодарность, наше любовь	нашу благодарность, нашу любовь
+llama-3.1-8b	x10_toast	3	form	both readings	ищу твоих оладьев	ищу твои оладьи
+llama-3.1-8b	x10_toast	3	form	both readings	больше, чем торта и кофе	больше, чем торт и кофе
+ministral-3-8b	x01_bread	1	form	both readings	меняя его текстурой	меняя его текстуру
+ministral-3-8b	x01_bread	1	meaning	both readings	древесную коробку	деревянную коробку
+ministral-3-8b	x01_bread	1	form	both readings	посыпьте его немного муки	посыпьте его небольшим количеством муки
+ministral-3-8b	x01_bread	1	meaning	both readings	Закручивайте хлеб в рулет	Заворачивайте хлеб в бумагу
+ministral-3-8b	x01_bread	2	meaning	both readings	крошка становится сухой и твёрдой	мякиш становится сухим и твёрдым
+ministral-3-8b	x01_bread	2	meaning	both readings	со временем он «переваривается» и твердеет	со временем он меняет структуру и твердеет
+ministral-3-8b	x01_bread	2	word	dictionary	крахмаловые	крахмальные
+ministral-3-8b	x01_bread	2	form	both readings	В некоторых магазинных хлебах добавляют	В некоторые виды магазинного хлеба добавляют
+ministral-3-8b	x01_bread	3	meaning	both readings	крошка становится плотнее и теряет мягкость	мякиш становится плотнее и теряет мягкость
+ministral-3-8b	x01_bread	3	form	both readings	для домашних пекарней	для домашних пекарен
+ministral-3-8b	x01_bread	3	meaning	both readings	**Парка**: положите ломтики	**Пара**: положите ломтики
+ministral-3-8b	x02_grandpa_tv	1	foreign	both readings	чем-то metallic	чем-то металлическим
+ministral-3-8b	x02_grandpa_tv	1	meaning	both readings	Надоел, как муха в зубной боли	Надоел, как назойливая муха
+ministral-3-8b	x02_grandpa_tv	1	meaning	both readings	потянул рукой по экрану	провёл рукой по экрану
+ministral-3-8b	x02_grandpa_tv	1	form	both readings	картинка — старые, зернистые, но живые	картинка — старая, зернистая, но живая
+ministral-3-8b	x02_grandpa_tv	2	form	both readings	над стареньким телевизору	над стареньким телевизором
+ministral-3-8b	x02_grandpa_tv	2	meaning	both readings	а потом развернулся в мутное	а потом показал мутное
+ministral-3-8b	x02_grandpa_tv	2	form	both readings	как проверяя пульс	словно проверяя пульс
+ministral-3-8b	x02_grandpa_tv	3	form	both readings	сказал она	сказала она
+ministral-3-8b	x02_grandpa_tv	3	form	both readings	в этом ещё помнит	этот ещё помнит
+ministral-3-8b	x03_lift_letter	1	form	both readings	Претензия на бездействие	Претензия в связи с бездействием
+ministral-3-8b	x03_lift_letter	1	form	both readings	Главная из них	Эта проблема
+ministral-3-8b	x03_lift_letter	1	word	both readings	но и опасено	но и опасно
+ministral-3-8b	x03_lift_letter	1	meaning	both readings	Установить временное обеспечение доступа на верхние этажи	Временно обеспечить доступ на верхние этажи
+ministral-3-8b	x03_lift_letter	2	meaning	both readings	а необходимой социальной инфраструктурой, без которой жизнь	а необходимостью: без лифта жизнь
+ministral-3-8b	x03_lift_letter	3	meaning	both readings	лифт так и не был устранён	лифт так и не был отремонтирован
+ministral-3-8b	x03_lift_letter	3	form	both readings	вы незамедлительно примите меры	вы незамедлительно примете меры
+ministral-3-8b	x04_bicycle	1	meaning	both readings	Снимите велосипед и тщательно промойте его	Тщательно промойте велосипед
+ministral-3-8b	x04_bicycle	1	form	both readings	особенно руль, седло и вилку	особенно крепления руля, седла и вилки
+ministral-3-8b	x04_bicycle	1	form	both readings	Следуя этим шагам, ваш велосипед будет готов	Выполнив эти шаги, вы подготовите велосипед
+ministral-3-8b	x04_bicycle	3	form	both readings	проверьте состояние зубцов звездочек на износ	проверьте, не изношены ли зубцы звездочек
+ministral-3-8b	x05_yard	1	form	both readings	деревьями — берёзы, ивы, старые тополя	деревьями — берёзами, ивами, старыми тополями
+ministral-3-8b	x05_yard	1	meaning	both readings	тиканье старого колодца	скрип старого колодца
+ministral-3-8b	x05_yard	1	form	both readings	с запахом деревенского печи	с запахом деревенской печи
+ministral-3-8b	x05_yard	1	meaning	both readings	где-то топится огонь	где-то горит огонь
+ministral-3-8b	x05_yard	1	meaning	both readings	в ржавом ведре и шароварах	в шароварах и с ржавым ведром
+ministral-3-8b	x05_yard	2	form	both readings	запахи пролитой воды — от слегка застоявшейся в луже	запах слегка застоявшейся в луже воды
+ministral-3-8b	x05_yard	2	form	both readings	с далёкого соснового бору	с далёкого соснового бора
+ministral-3-8b	x05_yard	2	meaning	both readings	спрятала за плечи вязаный платок	накинула на плечи вязаный платок
+ministral-3-8b	x05_yard	2	word	dictionary	тёмнеющий	темнеющий
+ministral-3-8b	x05_yard	3	form	both readings	прелый листьями влажный воздух	влажный воздух с запахом прелых листьев
+ministral-3-8b	x05_yard	3	form	both readings	нотка гарью	нотка гари
+ministral-3-8b	x05_yard	3	meaning	both readings	Дверь старых деревянных заборов	Калитка в старом деревянном заборе
+ministral-3-8b	x06_fridge	1	form	both readings	делая его горячим и под высоким давлением	повышая его температуру и давление
+ministral-3-8b	x06_fridge	2	form	both readings	становится горячим и под высоким давлением	становится горячим и оказывается под высоким давлением
+ministral-3-8b	x06_fridge	3	form	both readings	отдаёт тепло окружающей воздух	отдаёт тепло окружающему воздуху
+ministral-3-8b	x07_magpie	1	word	both readings	под пнёшком	под пеньком
+ministral-3-8b	x07_magpie	1	form	both readings	от старой кормушки в лесничества	от старой кормушки в лесничестве
+ministral-3-8b	x07_magpie	1	word	both readings	ключ не брошеный	ключ не брошенный
+ministral-3-8b	x07_magpie	2	word	both readings	любила бродять по лесу	любила бродить по лесу
+ministral-3-8b	x07_magpie	3	form	both readings	пошалить над другими птицами	подшутить над другими птицами
+ministral-3-8b	x07_magpie	3	meaning	both readings	переливал радугу на солнце	переливался всеми цветами радуги на солнце
+ministral-3-8b	x07_magpie	3	meaning	both readings	засунула ключ в ключницу	вставила ключ в замочную скважину
+ministral-3-8b	x08_train	1	form	both readings	В отличие от самолёта, дети могут	В поезде, в отличие от самолёта, дети могут
+ministral-3-8b	x08_train	1	form	both readings	особенно в ночные рейсы	особенно на ночных рейсах
+ministral-3-8b	x08_train	2	form	both readings	играть на проходах	играть в проходах
+ministral-3-8b	x08_train	2	meaning	both readings	Перелетные авиакомпании	Авиакомпании
+ministral-3-8b	x08_train	2	form	both readings	цена билетов на самолёте	цена билетов на самолёт
+ministral-3-8b	x08_train	3	meaning	both readings	в обществе, терпением и умением ждать	в обществе и научиться терпеливо ждать
+ministral-3-8b	x08_train	3	form	both readings	Регулярный график рейсов и отсутствие непредвиденных задержек может	Регулярный график рейсов и отсутствие непредвиденных задержек могут
+ministral-3-8b	x09_cucumbers	1	foreign	both readings	снижает shelf-life	сокращает срок хранения
+ministral-3-8b	x09_cucumbers	2	meaning	both readings	Горошины дубровника	Горошины душистого перца
+ministral-3-8b	x09_cucumbers	2	form	both readings	огурцы с специями	огурцы со специями
+ministral-3-8b	x09_cucumbers	2	form	both readings	После открывайте только в чистую посуду	После открытия банки перекладывайте огурцы только в чистую посуду
+ministral-3-8b	x09_cucumbers	3	form	both readings	ошибки, которые стоит избежать	ошибки, которых стоит избежать
+ministral-3-8b	x09_cucumbers	3	form	both readings	банки не вымыты или не обдать кипятком	банки не вымыть или не обдать кипятком
+ministral-3-8b	x10_toast	1	form	both readings	быть такими же терпеливые и мудрые	быть такими же терпеливыми и мудрыми
+ministral-3-8b	x10_toast	1	meaning	both readings	началом нового юбилея	началом нового десятилетия
+ministral-3-8b	x10_toast	1	foreign	both readings	и теплых hugs	и теплых объятий
+ministral-3-8b	x10_toast	2	meaning	both readings	компот из-под мороженого	компот с мороженым
+ministral-3-8b	x10_toast	2	form	both readings	не потеряют слух к смеху	не потеряют слух
+ministral-3-8b	x10_toast	2	form	both readings	за вашу терпение	за ваше терпение
+ministral-3-8b	x10_toast	3	meaning	both readings	умножается как сахар в компот	увеличивается с каждым годом
+ministral-3-8b	x10_toast	3	form	both readings	в Ваши годы был "самый лучший"	в Ваши годы всё было "самым лучшим"
+muse	x01_bread	1	form	both readings	при минус 18 градусов	при минус 18 градусах
+muse	x01_bread	2	word	both readings	В холодильке процесс	В холодильнике процесс
+muse	x01_bread	2	word	both readings	Червствый хлеб	Чёрствый хлеб
+muse	x01_bread	3	word	dictionary	ретроградцией	ретроградацией
+muse	x01_bread	3	word	dictionary	ретроградцию	ретроградацию
+muse	x02_grandpa_tv	1	meaning	both readings	тёмную полосу и еле слышный треск	тёмную полосу, а из динамика доносился еле слышный треск
+muse	x02_grandpa_tv	1	form	both readings	иногда гудил и скрипел	иногда гудел и скрипел
+muse	x02_grandpa_tv	2	form	both readings	которые он называл «запчасти»	которые он называл запчастями
+muse	x02_grandpa_tv	3	form	both readings	мультики про Винни-Пух	мультики про Винни-Пуха
+muse	x03_lift_letter	2	form	both readings	9, 10 и 12 этажах	девятом, десятом и двенадцатом этажах
+muse	x03_lift_letter	3	meaning	both readings	предоставить временные меры	принять временные меры
+muse	x04_bicycle	1	form	both readings	могли потрескаться или спущены	могли потрескаться или спустить
+muse	x04_bicycle	1	meaning	both readings	Если слышен скрежет или люфт	Если слышен скрежет или заметен люфт
+muse	x04_bicycle	2	meaning	both readings	Проверьте давление, порезы и износ протектора	Проверьте давление в шинах и осмотрите шины на наличие порезов и признаков износа протектора
+muse	x04_bicycle	3	meaning	both readings	в бензине или растворите	в бензине или растворителе
+muse	x04_bicycle	3	form	both readings	и, если они есть, замок	и замок, если он есть
+muse	x05_yard	1	meaning	both readings	тёплый, домашний — печёный хлеб	тёплый, домашний запах печёного хлеба
+muse	x05_yard	2	form	both readings	ветер шуршал сухие листья	ветер шуршал сухими листьями
+muse	x05_yard	2	form	both readings	Люди были в двор	Люди были во дворе
+muse	x05_yard	3	word	dictionary	облыдели	облетели
+muse	x06_fridge	2	form	both readings	становится горячим и под давлением	нагревается и оказывается под давлением
+muse	x06_fridge	2	form	both readings	это не поломка, а нормально	это не поломка, а нормальное явление
+muse	x06_fridge	3	form	both readings	Как если сжать пружину — она нагревается	То же происходит с пружиной: если её сжать, она нагревается
+muse	x07_magpie	1	form	both readings	К кому он принадлежит?	Кому он принадлежит?
+muse	x07_magpie	1	form	both readings	Куда он открывает?	Что он открывает?
+muse	x07_magpie	2	form	both readings	В своей гнёздышке она	В своём гнёздышке она
+muse	x07_magpie	2	meaning	both readings	хранится самая большая сокровищница: орехи, жёлуди	хранятся большие запасы: орехи, жёлуди
+muse	x07_magpie	2	meaning	both readings	и целая гордость за то, что она помогла	и она гордилась тем, что помогла
+muse	x08_train	1	form	both readings	в аэропорту нужно приезжать заранее	в аэропорт нужно приезжать заранее
+muse	x08_train	1	form	both readings	игрушки и достаточно места для прогулок	игрушки, а в вагоне достаточно места для прогулок
+muse	x08_train	2	form	both readings	в дальних маршрутах	на дальних маршрутах
+muse	x08_train	2	meaning	both readings	контроль, посадку и ожидание в аэропорту	контроль и дождаться посадки в аэропорту
+muse	x08_train	3	meaning	both readings	свободно гулять по вагону	свободно гулять по салону
+muse	x08_train	3	meaning	both readings	поезд длиной в 10–12 часов	поездка на поезде длительностью 10–12 часов
+muse	x09_cucumbers	2	word	both readings	Рассол становится пересоленым	Рассол становится пересоленным
+muse	x09_cucumbers	2	word	both readings	Не вымытые огурцы	Невымытые огурцы
+muse	x10_toast	1	form	both readings	а что жизнь	и что жизнь
+muse	x10_toast	2	form	both readings	это было не просто слова	это были не просто слова
+muse	x10_toast	2	form	both readings	а мы — поводы, чтобы тебя поздравлять	а у нас — поводы, чтобы тебя поздравлять
+muse	x10_toast	3	form	both readings	не просто поздравить, а чтобы официально признать	не просто поздравить, а официально признать
+muse	x10_toast	3	form	both readings	если мы куда-то заплутали	если мы заплутали
+ornith-1.5-9b	x01_bread	1	meaning	both readings	между мучными крупами	между частицами муки
+ornith-1.5-9b	x01_bread	1	word	dictionary	ускорляет	ускоряет
+ornith-1.5-9b	x01_bread	2	form	both readings	**влага испаряется** из хлеба, а не та	испарение влаги из хлеба, а не действие той
+ornith-1.5-9b	x01_bread	2	meaning	both readings	Чем больше влажность уходит	Чем больше влаги уходит
+ornith-1.5-9b	x01_bread	2	meaning	both readings	Тепло снова активирует влагу внутри	При нагревании хлеб снова становится мягче
+ornith-1.5-9b	x01_bread	3	meaning	both readings	отсрочка, а не порча	высыхание, а не порча
+ornith-1.5-9b	x01_bread	3	form	both readings	тем дольше свежим	тем дольше он остаётся свежим
+ornith-1.5-9b	x01_bread	3	meaning	both readings	**Пережарьте.** Если хлеб	**Поджарьте.** Если хлеб
+ornith-1.5-9b	x01_bread	3	word	dictionary	затвёрдел	затвердел
+ornith-1.5-9b	x02_grandpa_tv	1	foreign	both readings	Мама уже第五次 раз говорила	Мама уже пятый раз говорила
+ornith-1.5-9b	x02_grandpa_tv	1	form	both readings	с инструментами — многолетние, отполированные временем	с инструментами — старыми, отполированными временем
+ornith-1.5-9b	x02_grandpa_tv	1	form	both readings	Старый, зернистый, но настоящий	Старое, зернистое, но настоящее
+ornith-1.5-9b	x02_grandpa_tv	2	form	both readings	что деда занята полезным делом	что дед занят полезным делом
+ornith-1.5-9b	x02_grandpa_tv	3	form	both readings	огромный «Электроника»	огромный телевизор «Электроника»
+ornith-1.5-9b	x02_grandpa_tv	3	form	both readings	за которым годами отпечаталось изображение	на котором со временем отпечаталось изображение
+ornith-1.5-9b	x02_grandpa_tv	3	word	both readings	морщины склались в сосредоточенную линию	морщины сложились в сосредоточенную линию
+ornith-1.5-9b	x02_grandpa_tv	3	meaning	both readings	раздвигая крышку	отодвигая крышку
+ornith-1.5-9b	x02_grandpa_tv	3	word	dictionary	припоём	припоем
+ornith-1.5-9b	x02_grandpa_tv	3	word	both readings	искры от фена вспыхивали	Искры от фена вспыхивали
+ornith-1.5-9b	x02_grandpa_tv	3	form	both readings	В этом экране я смотрел	На этом экране я смотрел
+ornith-1.5-9b	x03_lift_letter	1	form	both readings	Спустя уже три месяца не функционирует лифт	Вот уже три месяца не функционирует лифт
+ornith-1.5-9b	x03_lift_letter	2	meaning	both readings	установить временную меру	принять временную меру
+ornith-1.5-9b	x03_lift_letter	3	meaning	both readings	всё более остроконечный характер	всё более острый характер
+ornith-1.5-9b	x03_lift_letter	3	meaning	both readings	не способны восполнить отсутствующий подъёмник	не способны подняться по лестнице
+ornith-1.5-9b	x04_bicycle	1	meaning	both readings	Прокрутите педали, руль и тормозные ручки	Прокрутите педали, поверните руль и нажмите на тормозные ручки
+ornith-1.5-9b	x04_bicycle	2	meaning	both readings	обновить масло в карбине	обновить смазку в узлах трансмиссии
+ornith-1.5-9b	x04_bicycle	2	form	both readings	на каждый звено	на каждое звено
+ornith-1.5-9b	x04_bicycle	2	form	both readings	Прокатитесь на коротком расстоянии	Прокатитесь на короткое расстояние
+ornith-1.5-9b	x04_bicycle	2	meaning	both readings	приработаться к велосипеду	привыкнуть к велосипеду
+ornith-1.5-9b	x04_bicycle	3	meaning	both readings	Заправьте шины до рекомендованного давления	Накачайте шины до рекомендованного давления
+ornith-1.5-9b	x05_yard	1	form	both readings	осенним запахом — смесь гниющих листьев	осенним запахом — смесью гниющих листьев
+ornith-1.5-9b	x05_yard	2	form	both readings	на стены старые дома	на стены старых домов
+ornith-1.5-9b	x05_yard	2	form	both readings	воркуют на последних лучах	воркуют в последних лучах
+ornith-1.5-9b	x05_yard	3	form	both readings	мягкий серый покрывал	мягкое серое покрывало
+ornith-1.5-9b	x05_yard	3	meaning	both readings	когда их наводили на ночь	когда их закрывали на ночь
+ornith-1.5-9b	x05_yard	3	form	both readings	дымом далёких труб, чуть-чуть гари	дымом далёких труб, лёгкой гарью
+ornith-1.5-9b	x05_yard	3	word	both readings	укутавшись в паланти	укутавшись в палантины
+ornith-1.5-9b	x06_fridge	2	form	both readings	дует тёплое воздух	дует тёплый воздух
+ornith-1.5-9b	x06_fridge	3	form	both readings	а за спиной устройства — тёплым	а воздух за холодильником остаётся тёплым
+ornith-1.5-9b	x07_magpie	1	form	both readings	в свою гнёздышко	в своё гнёздышко
+ornith-1.5-9b	x07_magpie	1	form	both readings	стал светиться и тихо прошептать	стал светиться и тихо прошептал
+ornith-1.5-9b	x07_magpie	1	foreign	both readings	комната полна歌声ом и смехом	комната, наполненная пением и смехом
+ornith-1.5-9b	x07_magpie	2	form	both readings	Не чужое не бери	Чужое не бери
+ornith-1.5-9b	x07_magpie	2	form	both readings	возвращается своё хозяину	возвращается своему хозяину
+ornith-1.5-9b	x07_magpie	2	foreign	both readings	где все его都能看到	где все могли его увидеть
+ornith-1.5-9b	x07_magpie	2	meaning	both readings	а своё нужно вернуть тому	а найденное нужно вернуть тому
+ornith-1.5-9b	x07_magpie	3	form	both readings	знала больше всех слухов	знала больше слухов, чем кто-либо другой
+ornith-1.5-9b	x07_magpie	3	form	both readings	его стучала о перо	стучала им о перо
+ornith-1.5-9b	x08_train	2	foreign	both readings	Поезд vs Самолёт	Поезд или самолёт
+ornith-1.5-9b	x08_train	2	form	both readings	а родители спокойно укачать их	а родители могут спокойно укачать их
+ornith-1.5-9b	x08_train	2	form	both readings	особенно на дальние расстояния	особенно при перелётах на дальние расстояния
+ornith-1.5-9b	x08_train	2	meaning	both readings	досмотр багажа и безопасность	досмотр багажа и проверки службы безопасности
+ornith-1.5-9b	x08_train	3	foreign	both readings	Поезд vs Самолёт	Поезд или самолёт
+ornith-1.5-9b	x08_train	3	meaning	both readings	могут наблюдать за окном	могут смотреть в окно
+ornith-1.5-9b	x09_cucumbers	2	form	both readings	рассол будет мутнею	рассол будет мутнеть
+ornith-1.5-9b	x09_cucumbers	2	meaning	both readings	Протрите банку кипятком изнутри	Обдайте банку кипятком изнутри
+ornith-1.5-9b	x10_toast	1	form	both readings	которые мы всё равно верили	в которые мы всё равно верили
+ornith-1.5-9b	x10_toast	1	form	both readings	но и чтобы вы продолжали нас любить	но и того, чтобы вы продолжали нас любить
+ornith-1.5-9b	x10_toast	1	meaning	both readings	такой же долгой, как ваши внуки	такой же долгой, как жизнь ваших внуков
+ornith-1.5-9b	x10_toast	1	form	both readings	которых ещё очень ждёт впереди	которых ещё многое ждёт впереди
+ornith-1.5-9b	x10_toast	2	form	both readings	накапливается, как сбережения в копилку	накапливается, как сбережения в копилке
+ornith-1.5-9b	x10_toast	3	form	both readings	мы вами восхищаемся и любим	мы вами восхищаемся и любим вас
+qwen2.5-14b	x01_bread	1	form	both readings	которая была выделилась при испечении хлеба	которая выделилась при выпечке хлеба
+qwen2.5-14b	x01_bread	2	meaning	both readings	часть этой влаги постепенно высыхает	часть этой влаги постепенно испаряется
+qwen2.5-14b	x01_bread	2	meaning	both readings	для хлеба с встроенной влажностью	для хлеба с функцией поддержания влажности
+qwen2.5-14b	x01_bread	2	form	both readings	может быть эффективен на разное время	может оставаться эффективным в течение разного времени
+qwen2.5-14b	x02_grandpa_tv	1	form	both readings	неисправный деталь	неисправную деталь
+qwen2.5-14b	x02_grandpa_tv	1	form	both readings	Маша заметила, как устав дедушка	Маша заметила, как устал дедушка
+qwen2.5-14b	x02_grandpa_tv	2	form	both readings	как проверку подключения к электросети и замену батареек	как проверка подключения к электросети и замена батареек
+qwen2.5-14b	x02_grandpa_tv	2	form	both readings	над каким-то деталью	над какой-то деталью
+qwen2.5-14b	x02_grandpa_tv	3	word	both readings	как у юного шармакхана	как у юного мастера
+qwen2.5-14b	x02_grandpa_tv	3	form	both readings	вернуть этот старый друг в строй	вернуть этого старого друга в строй
+qwen2.5-14b	x03_lift_letter	2	meaning	both readings	Делаю вам это письмо	Пишу вам
+qwen2.5-14b	x03_lift_letter	2	form	both readings	людей с ограниченными возможностями и тем	людей с ограниченными возможностями и тех
+qwen2.5-14b	x04_bicycle	1	form	both readings	что зимний период велосипед может	что в зимний период велосипед может
+qwen2.5-14b	x04_bicycle	1	form	both readings	на наличие коррозии, изношенности и правильности работы	на наличие коррозии и признаков износа, а также убедиться в правильности их работы
+qwen2.5-14b	x04_bicycle	2	form	both readings	Осмотра внешних повреждений	Осмотр на наличие внешних повреждений
+qwen2.5-14b	x04_bicycle	2	meaning	both readings	обода, выхлопные колодки	обода, тормозные колодки
+qwen2.5-14b	x04_bicycle	2	form	both readings	прикреплен седло и руль	прикреплены седло и руль
+qwen2.5-14b	x04_bicycle	3	form	both readings	без повреждений и надлежащего давления	без повреждений и с надлежащим давлением
+qwen2.5-14b	x04_bicycle	3	meaning	both readings	Прокладка цепи	Смазка цепи
+qwen2.5-14b	x04_bicycle	3	meaning	both readings	Проклейте цепь смазкой	Обработайте цепь смазкой
+qwen2.5-14b	x05_yard	1	form	both readings	Блики от окон домов, светившиеся изнутри	Блики от окон домов, светившихся изнутри
+qwen2.5-14b	x05_yard	1	meaning	both readings	перетягиваясь через забор кружками и лакомствами	передавая через забор кружки и лакомства
+qwen2.5-14b	x05_yard	1	form	both readings	любя и заботясь друг о друге	любя друг друга и заботясь друг о друге
+qwen2.5-14b	x05_yard	2	form	both readings	остановить людей от прогулок и встреч	удержать людей от прогулок и встреч
+qwen2.5-14b	x05_yard	3	form	both readings	пронизывающие сквозь густую листву деревьев	проникающие сквозь густую листву деревьев
+qwen2.5-14b	x05_yard	3	form	both readings	игру света и тени на землю	игру света и тени на земле
+qwen2.5-14b	x05_yard	3	form	both readings	Тихий шуршание листьев	Тихое шуршание листьев
+qwen2.5-14b	x05_yard	3	form	both readings	играющих в подобие догонялки	играющих в подобие догонялок
+qwen2.5-14b	x05_yard	3	form	both readings	в старом духовой печи	в старой духовой печи
+qwen2.5-14b	x05_yard	3	form	both readings	или свежую выпечку	или запах свежей выпечки
+qwen2.5-14b	x06_fridge	1	form	both readings	делая его очень горячим и под большим давлением	повышая его температуру и давление
+qwen2.5-14b	x06_fridge	1	meaning	both readings	холодильник работает, как цикл	холодильник работает циклически
+qwen2.5-14b	x06_fridge	2	meaning	both readings	из продуктов и помещений холодильника	из продуктов и воздуха в камерах холодильника
+qwen2.5-14b	x06_fridge	2	form	both readings	делая его горячим и под давлением	повышая его температуру и давление
+qwen2.5-14b	x06_fridge	2	foreign	both readings	Эвaporator (испаритель)	Испаритель
+qwen2.5-14b	x07_magpie	1	form	both readings	у своего друга, лисичку	у своей подруги лисички
+qwen2.5-14b	x07_magpie	1	form	both readings	она решила быть добрым	она решила быть доброй
+qwen2.5-14b	x07_magpie	2	form	both readings	была известна всей лесной местностью	была известна во всей лесной местности
+qwen2.5-14b	x07_magpie	3	form	both readings	Кто же может его потерять?	Кто же мог его потерять?
+qwen2.5-14b	x07_magpie	3	meaning	both readings	устраивал себе запасы на зиму	делал запасы на зиму
+qwen2.5-14b	x08_train	1	meaning	both readings	на длительные расстояния	на дальние расстояния
+qwen2.5-14b	x08_train	2	form	both readings	короче, чем поездка на поезде	меньше длительности поездки на поезде
+qwen2.5-14b	x08_train	2	meaning	both readings	провести время за окном	провести время у окна
+qwen2.5-14b	x09_cucumbers	1	meaning	both readings	Это не только вкусное, но и полезное лакомство	Солёные огурцы — не только вкусное, но и полезное лакомство
+qwen2.5-14b	x09_cucumbers	1	meaning	both readings	После заливки огурцами	После заливки огурцов рассолом
+qwen2.5-14b	x09_cucumbers	1	meaning	both readings	которые прослужат вам весь год	которые можно хранить весь год
+qwen2.5-14b	x09_cucumbers	3	meaning	both readings	к образованию плесени или бактерий	к появлению плесени или размножению бактерий
+qwen2.5-14b	x10_toast	1	form	both readings	по особенному поводу — юбилей нашей любимой бабушки	по случаю юбилея нашей любимой бабушки
+qwen2.5-14b	x10_toast	3	form	both readings	всегда оставаться оптимистом	всегда оставаться оптимистами
+qwen2.5-7b	x01_bread	1	word	both readings	Когда хлеб остыает	Когда хлеб остывает
+qwen2.5-7b	x01_bread	2	form	both readings	натереть нарезанный лук или чеснок нарезанный хлеб	натереть нарезанный хлеб луком или чесноком
+qwen2.5-7b	x01_bread	3	meaning	both readings	в которой запекается вода	которая удерживает воду
+qwen2.5-7b	x01_bread	3	meaning	both readings	процесс укрепления хлеба	процесс черствения хлеба
+qwen2.5-7b	x01_bread	3	form	both readings	в специальном хлебнице	в специальной хлебнице
+qwen2.5-7b	x01_bread	3	meaning	both readings	Хранение с бутербродами	Хранение в виде бутербродов
+qwen2.5-7b	x01_bread	3	form	both readings	будет свежим и мягкий	будет свежим и мягким
+qwen2.5-7b	x01_bread	3	form	both readings	делая его более мягкий	делая его более мягким
+qwen2.5-7b	x02_grandpa_tv	1	form	both readings	а Тётушка – настоящим магом	а Тётушку — настоящим магом
+qwen2.5-7b	x02_grandpa_tv	1	form	both readings	на часах было уже полночь	на часах уже была полночь
+qwen2.5-7b	x02_grandpa_tv	1	form	both readings	Все заполнился радостными криками	Всё заполнилось радостными криками
+qwen2.5-7b	x02_grandpa_tv	1	meaning	both readings	они оставались вдвоем с ним	они оставались с ним
+qwen2.5-7b	x02_grandpa_tv	2	form	both readings	Вот и сейчас, осенний вечер	Вот и сейчас, в этот осенний вечер
+qwen2.5-7b	x02_grandpa_tv	2	meaning	both readings	на которую он уже много лет не забывался	в котором он уже много лет любил сидеть
+qwen2.5-7b	x02_grandpa_tv	3	meaning	both readings	его славу никто не мог упрекнуть	его мастерство никто не мог оспорить
+qwen2.5-7b	x02_grandpa_tv	3	meaning	both readings	подключил все провода и крепления	подключил все провода и проверил крепления
+qwen2.5-7b	x04_bicycle	1	meaning	both readings	специальный велосипедный смазчик	специальную велосипедную смазку
+qwen2.5-7b	x04_bicycle	1	meaning	both readings	Проверка сидения и обивки	Проверка сиденья и обивки
+qwen2.5-7b	x04_bicycle	2	meaning	both readings	и не заплелись	и не погнулись
+qwen2.5-7b	x04_bicycle	2	meaning	both readings	что шины надежно зажаты	что шины достаточно накачаны
+qwen2.5-7b	x04_bicycle	2	meaning	both readings	Поддайте тросик тормозов	Подвигайте тормозной тросик
+qwen2.5-7b	x04_bicycle	2	meaning	both readings	легко ли они скользят по подшипникам	легко ли он скользит в оболочке
+qwen2.5-7b	x04_bicycle	2	meaning	both readings	ручки тормозов и проводки	тормозные ручки и тросики
+qwen2.5-7b	x04_bicycle	2	meaning	both readings	Оберните обода, если они покрыты ржавчиной	Очистите ободья, если они покрыты ржавчиной
+qwen2.5-7b	x04_bicycle	2	meaning	both readings	на наличие коррозии или затяжки	на наличие коррозии и проверьте затяжку
+qwen2.5-7b	x04_bicycle	2	form	both readings	Используйте мягкий тряпку	Используйте мягкую тряпку
+qwen2.5-7b	x04_bicycle	2	form	both readings	Тестовый велосипедный прогулок	Пробная поездка на велосипеде
+qwen2.5-7b	x04_bicycle	2	form	both readings	на новом сезоне	в новом сезоне
+qwen2.5-7b	x04_bicycle	3	form	both readings	важно провести ряд мер	важно принять ряд мер
+qwen2.5-7b	x04_bicycle	3	meaning	both readings	или содержат проколы	или проколоты
+qwen2.5-7b	x04_bicycle	3	meaning	both readings	цепь правильно прижата к гребням ведущего вала	цепь правильно ложится на зубья ведущей звёздочки
+qwen2.5-7b	x04_bicycle	3	meaning	both readings	Проверьте состояние зубьев цепи	Проверьте состояние звеньев цепи
+qwen2.5-7b	x05_yard	1	meaning	both readings	копотью от пригоревших костров	дымом от костров
+qwen2.5-7b	x05_yard	1	form	both readings	где разожжена костер	где разожжён костёр
+qwen2.5-7b	x05_yard	2	form	both readings	играют в свои мобильные телефоны	играют на своих мобильных телефонах
+qwen2.5-7b	x05_yard	2	form	both readings	Следы прошлого осенние вечера	Следы прошлого в осенние вечера
+qwen2.5-7b	x05_yard	3	form	both readings	и слегка затянутые пылью	и слегка затянуты пылью
+qwen2.5-7b	x05_yard	3	meaning	both readings	прогуливаются под лавочками	прогуливаются рядом с лавочками
+qwen2.5-7b	x05_yard	3	form	both readings	слышны их радостные смехи	слышен их радостный смех
+qwen2.5-7b	x05_yard	3	form	both readings	звуки игрушечных синей птицы	звуки игрушечной синей птицы
+qwen2.5-7b	x05_yard	3	word	dictionary	грилле	гриле
+qwen2.5-7b	x06_fridge	1	foreign	both readings	называется расширительной valve (клапан)	называется расширительным клапаном
+qwen2.5-7b	x06_fridge	2	meaning	both readings	жидкость, которая быстро тает	жидкость, которая быстро испаряется
+qwen2.5-7b	x06_fridge	2	foreign	both readings	и под давлением送回中文翻译：	и под давлением возвращает его в систему; китайский фрагмент далее удалить
+qwen2.5-7b	x06_fridge	3	meaning	both readings	а потом разжимает газ	а затем газ расширяется
+qwen2.5-7b	x06_fridge	3	form	both readings	газ охлаждается и меняется в жидкость	газ охлаждается и превращается в жидкость
+qwen2.5-7b	x06_fridge	3	meaning	both readings	через очень мелкую трубку	через очень узкую трубку
+qwen2.5-7b	x06_fridge	3	form	both readings	который называется куб, или камера хранения	который называется кубом, или камерой хранения
+qwen2.5-7b	x07_magpie	1	form	both readings	ты нашла его, а не украли	ты нашла его, а не украла
+qwen2.5-7b	x07_magpie	1	form	both readings	разместила там бутерброды и воды	разместила там бутерброды и воду
+qwen2.5-7b	x07_magpie	2	form	both readings	Жил-был в глухом лесу сорока	Жила-была в глухом лесу сорока
+qwen2.5-7b	x07_magpie	2	form	both readings	клюнула на кусочек мяса	клюнула кусочек мяса
+qwen2.5-7b	x07_magpie	3	form	both readings	Жил-был в лесу сорока	Жила-была в лесу сорока
+qwen2.5-7b	x07_magpie	3	form	both readings	В лесу жил лиса	В лесу жила лиса
+qwen2.5-7b	x07_magpie	3	form	both readings	любила легкие добычи	любила лёгкую добычу
+qwen2.5-7b	x07_magpie	3	word	dictionary	укралить	украсть
+qwen2.5-7b	x07_magpie	3	form	both readings	Замок вела на большую поляну	Дверь вела на большую поляну
+qwen2.5-7b	x07_magpie	3	form	both readings	научил всех зверей, что	научил всех зверей тому, что
+qwen2.5-7b	x08_train	1	form	both readings	поездка на самолет из Москвы	поездка на самолете из Москвы
+qwen2.5-7b	x08_train	1	form	both readings	вызвать у детей сонливость или скучать по дому	вызвать у детей сонливость или тоску по дому
+qwen2.5-7b	x08_train	1	form	both readings	выбор между поездкой на самолете или поезде	выбор между поездкой на самолете и поездкой на поезде
+qwen2.5-7b	x08_train	2	meaning	both readings	более длительной по сравнению с самолетом	дольше перелёта
+qwen2.5-7b	x08_train	2	meaning	both readings	более доступной по сравнению с авиаперевозкой	ниже цены авиабилетов
+qwen2.5-7b	x08_train	2	form	both readings	между поездкой на поезде и самолете	между поездкой на поезде и перелётом
+qwen2.5-7b	x08_train	3	meaning	both readings	где можно расположить мебель для детей	на которых можно удобно устроить детей
+qwen2.5-7b	x08_train	3	form	both readings	напитки в борту	напитки на борту
+qwen2.5-7b	x09_cucumbers	1	meaning	both readings	звёздчатого черного перца	чёрного перца
+qwen2.5-7b	x09_cucumbers	1	meaning	both readings	косточек черного перца	горошин чёрного перца
+qwen2.5-7b	x09_cucumbers	1	meaning	both readings	Неудобные или нечистые огурцы	Плохо вымытые огурцы
+qwen2.5-7b	x09_cucumbers	2	form	both readings	Солью огурцы в банке	Огурцы в банке
+qwen2.5-7b	x09_cucumbers	2	word	both readings	как простым солеванием	как простым засолом
+qwen2.5-7b	x09_cucumbers	2	form	both readings	ошибки, которые следует избегать	ошибки, которых следует избегать
+qwen2.5-7b	x09_cucumbers	2	meaning	both readings	для подмачивания огурцов	для замачивания огурцов
+qwen2.5-7b	x09_cucumbers	2	form	both readings	Подготовка солевой маринад	Подготовка солевого маринада
+qwen2.5-7b	x09_cucumbers	2	form	both readings	Недостаточная подмачивание	Недостаточное замачивание
+qwen2.5-7b	x09_cucumbers	2	foreign	both readings	лучше. Не省略	лучше. Не пропускайте этот этап.
+qwen2.5-7b	x09_cucumbers	3	meaning	both readings	Гвоздь или душистый перец	Гвоздика или душистый перец
+qwen2.5-7b	x09_cucumbers	3	form	both readings	Залитие рассола	Заливка рассолом
+qwen2.5-7b	x09_cucumbers	3	meaning	both readings	Сложите на банку губку или ткань	Положите на банку губку или ткань
+qwen2.5-7b	x09_cucumbers	3	meaning	both readings	Переместите банку в предварительно поджаренный на сковороде пергамент	Оберните банку пергаментом
+qwen2.5-7b	x09_cucumbers	3	meaning	both readings	в однородном месте	в месте с постоянной температурой
+qwen2.5-7b	x10_toast	1	form	both readings	более уникальной и ценный	более уникальной и ценной
+qwen2.5-7b	x10_toast	2	form	both readings	лучшее повод для пиршества	лучший повод для пиршества
+qwen2.5-7b	x10_toast	2	form	both readings	наша друг	наш друг
+qwen2.5-7b	x10_toast	2	form	both readings	до 100, но и за 100 лет	до 100 лет, но и дольше
+qwen2.5-7b	x10_toast	3	word	both readings	наша верная маячка	наш верный маяк
+qwen2.5-7b	x10_toast	3	meaning	both readings	подвиги, которыми мы, конечно, не пользуемся	подвиги, которые мы, конечно, не повторяем
+qwen2.5-7b	x10_toast	3	form	both readings	окружающих, будь то пирожное из духовки	окружающих. Нас радует всё, будь то пирожное из духовки
+qwen2.5-7b	x10_toast	3	form	both readings	когда ты пытаясь научить нас кулинарии	когда ты пытаешься научить нас кулинарии
+qwen3-14b	x01_bread	1	meaning	both readings	Папирус хорошо впитывает лишнюю влагу	Бумага хорошо впитывает лишнюю влагу
+qwen3-14b	x01_bread	2	form	both readings	постепенно в нём уходит влага	постепенно из него уходит влага
+qwen3-14b	x01_bread	2	meaning	both readings	и поможет сохранить хрупкость	и поможет сохранить мягкость
+qwen3-14b	x01_bread	2	word	dictionary	черствееть	черстветь
+qwen3-14b	x01_bread	3	form	both readings	можно положить в контейнер с	можно положить хлеб в контейнер с
+qwen3-14b	x02_grandpa_tv	1	form	both readings	смотря на первые телевизионные передачи	смотря первые телевизионные передачи
+qwen3-14b	x02_grandpa_tv	2	form	both readings	В детстве он был первым телевизором	Когда дедушка был ребёнком, этот телевизор был первым
+qwen3-14b	x02_grandpa_tv	3	form	both readings	в нём начали выходить сбоя	в нём начались сбои
+qwen3-14b	x02_grandpa_tv	3	form	both readings	всё, что мог понадобиться	всё, что могло понадобиться
+qwen3-14b	x02_grandpa_tv	3	form	both readings	он показало любимый сериал	он показал любимый сериал
+qwen3-14b	x02_grandpa_tv	3	meaning	both readings	включил громкость чуть выше	немного прибавил громкость
+qwen3-14b	x02_grandpa_tv	3	form	both readings	В комнате снова стало жить	Комната снова ожила
+qwen3-14b	x03_lift_letter	3	form	both readings	ухудшения здоровья, а иногда — и жизни	ухудшения здоровья, а иногда — и потери жизни
+qwen3-14b	x03_lift_letter	3	meaning	both readings	подвоза пожилых людей на первые этажи	помощи пожилым людям при спуске на первые этажи
+qwen3-14b	x04_bicycle	1	form	both readings	хранился в влажном месте	хранился во влажном месте
+qwen3-14b	x04_bicycle	2	meaning	both readings	Сначала проверьте визуальный осмотр	Сначала проведите визуальный осмотр
+qwen3-14b	x04_bicycle	2	meaning	both readings	Переключатели скоростей могут нарушить работу после зимы	После зимы переключатели скоростей могут работать со сбоями
+qwen3-14b	x05_yard	1	word	both readings	Птицы вспевают свои первые песни	Птицы запевают свои первые песни
+qwen3-14b	x05_yard	2	meaning	both readings	доносится тихое мерцание света	видно слабое мерцание света
+qwen3-14b	x05_yard	2	form	both readings	звуками: хруст листьев под ногами, тиканье старых часов	звуками: хрустом листьев под ногами, тиканьем старых часов
+qwen3-14b	x05_yard	3	meaning	both readings	отбиваются шаги	слышатся шаги
+qwen3-14b	x05_yard	3	word	both readings	собирайя опавшие листья	собирая опавшие листья
+qwen3-14b	x06_fridge	1	word	both readings	тепло отнутри наружу	тепло изнутри наружу
+qwen3-14b	x06_fridge	2	form	both readings	Эта жидкость называется фреон	Эта жидкость называется фреоном
+qwen3-14b	x06_fridge	3	form	both readings	став его в холодильник	поставив его в холодильник
+qwen3-14b	x06_fridge	3	form	both readings	называется фреон (или другими названиями,	называется фреоном (или имеет другое название,
+qwen3-14b	x06_fridge	3	form	both readings	охлаждённая жидкая фреон проходит	охлаждённый жидкий фреон проходит
+qwen3-14b	x07_magpie	1	form	both readings	с выгравированным рунами	с выгравированными рунами
+qwen3-14b	x07_magpie	1	meaning	both readings	Лина услышала слёзы	Лина услышала плач
+qwen3-14b	x07_magpie	1	form	both readings	на корточках и плакущего	на корточках и плачущего
+qwen3-14b	x07_magpie	3	word	dictionary	клювала	клевала
+qwen3-14b	x08_train	1	foreign	both readings	Поездка на поезде и на самолёте各有	У поездки на поезде и у полёта на самолёте есть
+qwen3-14b	x08_train	1	form	both readings	не опасаясь за их безопасность	не опасаясь за свою безопасность
+qwen3-14b	x08_train	2	meaning	both readings	на использование шума	на громкие разговоры и игры
+qwen3-14b	x08_train	3	form	both readings	передвигаться по вагону, не ограниченным креслами	передвигаться по вагону, не оставаясь в креслах
+qwen3-14b	x08_train	3	form	both readings	сделать остановки, прогулки и перекусить	сделать остановки, прогуляться и перекусить
+qwen3-14b	x08_train	3	form	both readings	при дальних расстояниях	на больших расстояниях
+qwen3-14b	x08_train	3	form	both readings	посадка и высадка из самолёта	посадка в самолёт и высадка из него
+qwen3-14b	x08_train	3	form	both readings	ограничен пространство	ограничено пространство
+qwen3-14b	x08_train	3	form	both readings	на аэропорту	в аэропорту
+qwen3-14b	x09_cucumbers	1	word	both readings	Не стерилизованные банки	Нестерилизованные банки
+qwen3-14b	x09_cucumbers	1	meaning	both readings	из бутылок, а не из разливов	из бутылок, а не на розлив
+qwen3-14b	x09_cucumbers	1	meaning	both readings	и теряет их вкус	и портит их вкус
+qwen3-14b	x09_cucumbers	2	word	both readings	не перезревшие плоды	неперезревшие плоды
+qwen3-14b	x09_cucumbers	2	meaning	both readings	неполный раствор соли	неполное растворение соли
+qwen3-14b	x09_cucumbers	3	form	both readings	перец, душистые и горчицу	душистый перец и горчицу
+qwen3-14b	x09_cucumbers	3	word	both readings	Не стерилизация банок и крышек	Отсутствие стерилизации банок и крышек
+qwen3-4b	x01_bread	1	word	both readings	начать черствеять	начать черстветь
+qwen3-4b	x01_bread	1	meaning	both readings	и начинанию черствения	и началу черствения
+qwen3-4b	x01_bread	2	form	both readings	с высокой влажностью или солнечном свете	с высокой влажностью или на солнечном свету
+qwen3-4b	x01_bread	2	meaning	both readings	в холодильник или в ткань, скрученную в рулет	в холодильник; можно также завернуть хлеб в ткань
+qwen3-4b	x01_bread	2	meaning	both readings	можно использовать метод «засахаривания»	можно замочить хлеб
+qwen3-4b	x01_bread	2	form	both readings	может начать «черствея»	может начать черстветь
+qwen3-4b	x01_bread	3	word	both readings	делает хлеб горчавым	делает хлеб горьким
+qwen3-4b	x01_bread	3	form	both readings	в прохладном клетке	в прохладной клетке
+qwen3-4b	x01_bread	3	word	both readings	начал черствееть	начал черстветь
+qwen3-4b	x02_grandpa_tv	1	meaning	both readings	с увешанным на плечах костюмом и воротником	в накинутом на плечи костюме с воротником
+qwen3-4b	x02_grandpa_tv	1	form	both readings	какая-то таинственная молчание	какое-то таинственное молчание
+qwen3-4b	x02_grandpa_tv	1	word	dictionary	паяльку	паяльник
+qwen3-4b	x02_grandpa_tv	1	form	both readings	это было не просто ремонт	это был не просто ремонт
+qwen3-4b	x02_grandpa_tv	1	foreign	both readings	появился телесignal	появился телесигнал
+qwen3-4b	x02_grandpa_tv	2	meaning	both readings	из его самых ценных дарований	из его самых ценных вещей
+qwen3-4b	x02_grandpa_tv	2	form	both readings	Он не был тех, кто	Он не был из тех, кто
+qwen3-4b	x02_grandpa_tv	2	form	both readings	Это был как-то сигнал	Это был какой-то сигнал
+qwen3-4b	x02_grandpa_tv	2	form	both readings	это был его душа	это была его душа
+qwen3-4b	x02_grandpa_tv	3	form	both readings	в квартире ни за один год	в квартире ни разу за все эти годы
+qwen3-4b	x02_grandpa_tv	3	form	both readings	когда солнце начало просыпаться	когда солнце начинало просыпаться
+qwen3-4b	x02_grandpa_tv	3	meaning	both readings	были в дымах и саже	были в копоти и саже
+qwen3-4b	x02_grandpa_tv	3	form	both readings	был не просто техника — это был часть	была не просто техника — это была часть
+qwen3-4b	x03_lift_letter	1	form	both readings	Уважаемые управляющая компания	Уважаемая управляющая компания
+qwen3-4b	x03_lift_letter	1	form	both readings	ремонт или восстановление лифта началось	начался ремонт лифта или началось его восстановление
+qwen3-4b	x03_lift_letter	2	form	both readings	Уважаемые управляющая компания	Уважаемые сотрудники управляющей компании
+qwen3-4b	x03_lift_letter	2	form	both readings	В третий месяц текущего года лифт не работает	Лифт не работает уже третий месяц
+qwen3-4b	x03_lift_letter	2	meaning	both readings	в подъезде уже прошло три месяца	лифт в подъезде не работает уже три месяца
+qwen3-4b	x03_lift_letter	3	form	both readings	Уважаемые управляющая компания	Уважаемая управляющая компания
+qwen3-4b	x03_lift_letter	3	meaning	both readings	пожар или медицинская экстренная помощь	пожар или необходимость экстренной медицинской помощи
+qwen3-4b	x04_bicycle	1	word	both readings	тормозные по垫 в порядке	тормозные колодки в порядке
+qwen3-4b	x04_bicycle	2	word	both readings	и морозивого накипи	и наледи
+qwen3-4b	x04_bicycle	2	foreign	both readings	чтобы не было с拥堵	чтобы не скапливалась грязь
+qwen3-4b	x04_bicycle	2	meaning	both readings	обновление дисплея и шиномонтера, если они не работают	ремонт неисправного дисплея и замену изношенных шин
+qwen3-4b	x04_bicycle	3	meaning	both readings	тормозные шинки не изношены	тормозные колодки не изношены
+qwen3-4b	x04_bicycle	3	meaning	both readings	Проверьте спины	Проверьте спицы
+qwen3-4b	x05_yard	1	form	both readings	сухих листьев, раздавшимися внизу, под ногами	сухих листьев, лежащих внизу, под ногами
+qwen3-4b	x05_yard	1	meaning	both readings	ещё оставляется свет от закатов	ещё остаётся свет от закатов
+qwen3-4b	x05_yard	1	word	both readings	в тусклое огнёвко	в тусклый огонёк
+qwen3-4b	x05_yard	1	foreign	both readings	Дistantно, вдали, слышится	Вдали слышится
+qwen3-4b	x05_yard	1	meaning	both readings	стук колбаски, выносимой из сарая	стук ведра, выносимого из сарая
+qwen3-4b	x05_yard	1	meaning	both readings	стоит старый человек, сидя на скамье	старый человек сидит на скамье
+qwen3-4b	x05_yard	2	meaning	both readings	Сквозь тусклое солнце	От тусклого солнца
+qwen3-4b	x05_yard	2	meaning	both readings	шаги, приводящие в движение кого-то	шаги кого-то
+qwen3-4b	x05_yard	2	form	both readings	как тихо и красиво осень	как тихо и красиво осенью
+qwen3-4b	x05_yard	2	form	both readings	время выглядело как будто остановилось	время как будто остановилось
+qwen3-4b	x05_yard	3	foreign	both readings	сухой травой, с落叶	сухой травой, опавшими листьями
+qwen3-4b	x05_yard	3	word	both readings	стучат по тротуканам	стучат по тротуарам
+qwen3-4b	x05_yard	3	form	both readings	старые, усталые, но с уважением	старые, усталые, но относятся друг к другу с уважением
+qwen3-4b	x05_yard	3	form	both readings	Мальчики играют, кричат, шумится	Мальчики играют, кричат, шумят
+qwen3-4b	x05_yard	3	form	both readings	готовятся к покое	готовятся к покою
+qwen3-4b	x06_fridge	1	foreign	both readings	чтобы они не spoiled	чтобы они не испортились
+qwen3-4b	x06_fridge	1	form	both readings	меняться между жидким и газообразным состоянием	переходить из жидкого состояния в газообразное и обратно
+qwen3-4b	x06_fridge	1	foreign	both readings	через **капillary tubes**	через **капиллярные трубки**
+qwen3-4b	x06_fridge	2	foreign	both readings	чтобы они не spoiled	чтобы они не портились
+qwen3-4b	x06_fridge	2	word	both readings	внутри есть **самохранилище**	внутри работает **система охлаждения**
+qwen3-4b	x06_fridge	2	meaning	both readings	вентилятор, который вращает ветер	вентилятор, который гонит воздух
+qwen3-4b	x06_fridge	2	form	both readings	изнутри и отдаёт его в окружающую среду	изнутри и отдавая его в окружающую среду
+qwen3-4b	x06_fridge	3	foreign	both readings	чтобы они не spoiled	чтобы они не портились
+qwen3-4b	x06_fridge	3	form	both readings	Это процесс называется	Этот процесс называется
+qwen3-4b	x06_fridge	3	meaning	both readings	есть **ледниковые камеры**	есть **морозильные камеры**
+qwen3-4b	x06_fridge	3	meaning	both readings	сохранить холода внутри	сохранить холод внутри
+qwen3-4b	x07_magpie	1	meaning	both readings	Он не мог поступить в одиночку	Он не мог вернуть ключ в одиночку
+qwen3-4b	x07_magpie	1	word	both readings	Ты настоящий сорок	Ты настоящий сорочонок
+qwen3-4b	x07_magpie	2	form	both readings	был порядочным пташкой	был порядочной пташкой
+qwen3-4b	x07_magpie	2	word	both readings	был остросечён	был заострён
+qwen3-4b	x07_magpie	2	form	both readings	я его вернём	я его верну
+qwen3-4b	x07_magpie	2	meaning	both readings	сорока не убиралась от ключа	сорока не отходила от ключа
+qwen3-4b	x07_magpie	2	form	both readings	Я не чужой	Я не чужая
+qwen3-4b	x07_magpie	3	form	both readings	в одном из деревней	в одной из деревень
+qwen3-4b	x07_magpie	3	meaning	both readings	маленький сорок	маленькая сорока
+qwen3-4b	x07_magpie	3	meaning	both readings	несмотря на свою маленькую форму	несмотря на свои небольшие размеры
+qwen3-4b	x08_train	2	foreign	both readings	для семей с маленькими孩	для семей с маленькими детьми
+qwen3-4b	x08_train	3	meaning	both readings	с хорошей панорамировкой	с хорошим видом из окон
+qwen3-4b	x09_cucumbers	1	meaning	both readings	пропустить через соковыжималку или просто протереть	дать воде стечь или просто протереть огурцы
+qwen3-4b	x09_cucumbers	1	foreign	both readings	привести к坏 spoilage	привести к порче
+qwen3-4b	x09_cucumbers	1	meaning	both readings	огурцы могут застыть	огурцы могут подсохнуть
+qwen3-4b	x09_cucumbers	1	word	both readings	Не стерилизованная посуда	Нестерилизованная посуда
+qwen3-4b	x09_cucumbers	1	word	both readings	Слишок соли	Избыток соли
+qwen3-4b	x09_cucumbers	1	word	both readings	Слишко быстро	Слишком быстро
+qwen3-4b	x09_cucumbers	1	form	both readings	быстро закатка	быстрая закатка
+qwen3-4b	x09_cucumbers	2	form	both readings	Ими должны быть тщательно мытые	Они должны быть тщательно вымыты
+qwen3-4b	x09_cucumbers	2	meaning	both readings	огурцы в банке лучше разлагаются	нарезанные огурцы в банке лучше просаливаются
+qwen3-4b	x09_cucumbers	2	word	both readings	кислоту или пере	кислоту или перец
+qwen3-4b	x09_cucumbers	2	meaning	both readings	чтобы выйти соли	чтобы выпустить скопившийся газ
+qwen3-4b	x09_cucumbers	3	meaning	both readings	промариновать в холодной воде	замочить в холодной воде
+qwen3-4b	x09_cucumbers	3	word	both readings	огурцы нужно высушенить	огурцы нужно высушить
+qwen3-4b	x09_cucumbers	3	meaning	both readings	Некоторые рецепты добавляют лавровые ветки	В некоторых рецептах предлагают добавить лавровые ветки
+qwen3-4b	x09_cucumbers	3	form	both readings	Если соль слишком много	Если соли слишком много
+qwen3-4b	x09_cucumbers	3	meaning	both readings	избежать пересадки бактерий	избежать переноса бактерий
+qwen3-4b	x10_toast	1	form	both readings	как ты красивая и сильная	как ты красива и сильна
+qwen3-4b	x10_toast	1	form	both readings	за всё, что ты для нас	за всё, что ты для нас сделала
+qwen3-4b	x10_toast	1	form	both readings	ты всегда будет с нами, как был раньше	ты всегда будешь с нами, как была раньше
+qwen3-4b	x10_toast	2	form	both readings	за нашей бабушке	за нашу бабушку
+qwen3-4b	x10_toast	2	form	both readings	за тем, кто с нами	за ту, кто с нами
+qwen3-4b	x10_toast	2	form	both readings	жизнь сложилась с ней несправедливо	жизнь обошлась с ней несправедливо
+qwen3-4b	x10_toast	2	form	both readings	За тем, кто не ждал	За ту, которая не ждала
+qwen3-4b	x10_toast	2	form	both readings	на нашем коленке	на нашей коленке
+qwen3-4b	x10_toast	2	word	dictionary	платьём	платьем
+qwen3-4b	x10_toast	2	form	both readings	что важно — не в том	что главное — не в том
+qwen3-4b	x10_toast	2	form	both readings	не боязнь, что кто-то её оценит	не боится, что кто-то её оценит
+qwen3-4b	x10_toast	2	word	both readings	мы праздкуем её юбилей	мы празднуем её юбилей
+qwen3-4b	x10_toast	2	form	both readings	наша вдохновение	наше вдохновение
+qwen3-4b	x10_toast	3	form	both readings	поднимем бокалы за нашей любимой бабушке	поднимем бокалы за нашу любимую бабушку
+qwen3-4b	x10_toast	3	form	both readings	приготовить самый вкусный кашу	приготовить самую вкусную кашу
+qwen3-4b	x10_toast	3	form	both readings	полна света, а сердце — любовью	полна света, а сердце — любви
+qwen3-4b	x10_toast	3	meaning	both readings	мама, дедушка и вдохновение для всех нас	мама, бабушка и вдохновение для всех нас
+qwen3-vl-8b	x01_bread	1	meaning	both readings	особенно в тепле и влажности	особенно в тёплом и влажном месте
+qwen3-vl-8b	x01_bread	1	meaning	both readings	разморозить (если хранился в холодильнике)	разморозить (если хранился в морозильнике)
+qwen3-vl-8b	x01_bread	2	form	both readings	хранится в тепле или влажности	хранится в тепле или при высокой влажности
+qwen3-vl-8b	x01_bread	2	form	both readings	в сухой мешок с силикагелем	в сухом мешке с силикагелем
+qwen3-vl-8b	x01_bread	2	meaning	both readings	Если хлеб уже подошёл	Если хлеб уже остыл
+qwen3-vl-8b	x01_bread	3	meaning	both readings	Придерживаться прохладного и сухого места	Хранить хлеб в прохладном и сухом месте
+qwen3-vl-8b	x02_grandpa_tv	1	word	both readings	с шариком на верху	с шариком наверху
+qwen3-vl-8b	x02_grandpa_tv	1	word	dictionary	вырвёт	вырвет
+qwen3-vl-8b	x02_grandpa_tv	1	meaning	both readings	как с молчаливым заданием	молча
+qwen3-vl-8b	x02_grandpa_tv	2	meaning	both readings	у которого не было ни одного безделья	который никогда не бездельничал
+qwen3-vl-8b	x02_grandpa_tv	2	form	both readings	который смотрел с дедом ещё в 60-е	который дед смотрел ещё в 60-е
+qwen3-vl-8b	x02_grandpa_tv	2	form	both readings	как был в 1959 году	как жил в 1959 году
+qwen3-vl-8b	x02_grandpa_tv	3	meaning	both readings	как разбирает мозг пошагово	действуя шаг за шагом
+qwen3-vl-8b	x03_lift_letter	1	form	both readings	ответа нет — либо откладывается, либо просто не реагируют	ответ либо откладывают, либо вовсе не дают
+qwen3-vl-8b	x03_lift_letter	1	form	both readings	но есть лифт — это не просто удобство	но наличие лифта — это не просто удобство
+qwen3-vl-8b	x03_lift_letter	1	form	both readings	или организация помощи для пожилых жителей	или организацию помощи для пожилых жителей
+qwen3-vl-8b	x03_lift_letter	2	meaning	both readings	сроки отсрочки не определены	сроки ремонта не определены
+qwen3-vl-8b	x03_lift_letter	2	form	both readings	мы не оставляемся без ответа	мы не останемся без ответа
+qwen3-vl-8b	x03_lift_letter	3	meaning	both readings	и зависимость от подъёма на нужный этаж	и нуждающихся в лифте
+qwen3-vl-8b	x03_lift_letter	3	word	both readings	на кресле-катилке	в кресле-коляске
+qwen3-vl-8b	x04_bicycle	1	form	both readings	промойте и заправьте тормозную жидкостью	промойте систему и заправьте её тормозной жидкостью
+qwen3-vl-8b	x04_bicycle	1	meaning	both readings	Если цепь застала	Если цепь заржавела
+qwen3-vl-8b	x04_bicycle	1	meaning	both readings	запустите велосипед и проверьте его на ходу	прокатитесь на велосипеде и проверьте его на ходу
+qwen3-vl-8b	x04_bicycle	2	form	both readings	Проверьте руль и седло на регулировку	Проверьте, правильно ли отрегулированы руль и седло
+qwen3-vl-8b	x04_bicycle	2	word	both readings	велосипед хранился в саре	велосипед хранился в сарае
+qwen3-vl-8b	x04_bicycle	2	form	both readings	Прокатитесь на небольшом расстоянии	Прокатитесь на небольшое расстояние
+qwen3-vl-8b	x04_bicycle	3	meaning	both readings	они изношены или протекают	они изношены или пропускают воздух
+qwen3-vl-8b	x04_bicycle	3	meaning	both readings	подшипники колёс, рулевой резьбы и оси	подшипники колёс и рулевой колонки, а также оси
+qwen3-vl-8b	x04_bicycle	3	meaning	both readings	работоспособность фар, хвостовика и звонка	работоспособность фар, заднего фонаря и звонка
+qwen3-vl-8b	x05_yard	1	form	both readings	сладковато-горький, как старый чай	сладковато-горьким, как старый чай
+qwen3-vl-8b	x05_yard	1	form	both readings	были гладкими, но теперь треснутыми	были гладкими, но теперь потрескались
+qwen3-vl-8b	x05_yard	1	form	both readings	как старый запись	как старая запись
+qwen3-vl-8b	x05_yard	2	word	both readings	Свет улицевых фонарей	Свет уличных фонарей
+qwen3-vl-8b	x05_yard	2	form	both readings	не включённых в полную яркость	не включённых на полную яркость
+qwen3-vl-8b	x05_yard	2	form	both readings	лишь тускло мерцают	лишь тускло мерцает
+qwen3-vl-8b	x05_yard	2	meaning	both readings	мелкий аромат сырого кирпича	слабый аромат сырого кирпича
+qwen3-vl-8b	x05_yard	2	form	both readings	треск сухого ветка	треск сухой ветки
+qwen3-vl-8b	x05_yard	2	form	both readings	по старым кирпичным плитам, идущих по двору	по старым кирпичным плитам двора
+qwen3-vl-8b	x05_yard	2	form	both readings	Вокруг — люди, не спеша	Вокруг неспешно ходят люди
+qwen3-vl-8b	x05_yard	3	form	both readings	Девушка с корзиной, которая несёт на ней листья	Девушка несёт в корзине листья
+qwen3-vl-8b	x05_yard	3	word	both readings	не смотря на холод	несмотря на холод
+qwen3-vl-8b	x06_fridge	1	form	both readings	меняться от жидкости к газу и обратно	переходить из жидкого состояния в газообразное и обратно
+qwen3-vl-8b	x06_fridge	1	form	both readings	Когда фреон сжатый	Когда фреон сжат
+qwen3-vl-8b	x06_fridge	2	meaning	both readings	вставляешь мороженое в холодильник	кладёшь мороженое в холодильник
+qwen3-vl-8b	x07_magpie	2	form	both readings	Жил-был в лесу сорок	Жила-была в лесу сорока
+qwen3-vl-8b	x07_magpie	2	form	both readings	не стала дать ключ	не стала отдавать ключ
+qwen3-vl-8b	x07_magpie	2	meaning	both readings	где они были безопасны	где они были в безопасности
+qwen3-vl-8b	x07_magpie	3	word	both readings	в лесу сорок	в лесу самец сороки
+qwen3-vl-8b	x07_magpie	3	meaning	both readings	но ключ не смылся	но пыль не смылась
+qwen3-vl-8b	x08_train	1	form	both readings	регистрация, прохождение безопасности	регистрация, прохождение контроля безопасности
+qwen3-vl-8b	x08_train	1	form	both readings	лучше поездка на поезде	лучше поехать на поезде
+qwen3-vl-8b	x08_train	1	meaning	both readings	у вас есть срочное назначение	вам нужно срочно добраться до места назначения
+qwen3-vl-8b	x08_train	2	meaning	both readings	в дорогу можно привезти больше вещей	в дорогу можно взять больше вещей
+qwen3-vl-8b	x08_train	2	meaning	both readings	если это пересадка через несколько станций	если предстоит поездка с пересадками
+qwen3-vl-8b	x08_train	2	form	both readings	предлагают детские сопровождающие	предлагают услуги сопровождающих для детей
+qwen3-vl-8b	x08_train	2	form	both readings	приносить всё в ручной багаж	брать всё с собой в ручной клади
+qwen3-vl-8b	x08_train	3	form	both readings	особенно на борту малолетних пассажиров	особенно если на борту есть малолетние пассажиры
+qwen3-vl-8b	x08_train	3	meaning	both readings	едете на длительное расстояние	едете на большое расстояние
+qwen3-vl-8b	x09_cucumbers	1	form	both readings	кусочки (если хотите — целыми, но не слишком большими)	кусочки (если хотите оставить огурцы целыми, выбирайте некрупные)
+qwen3-vl-8b	x09_cucumbers	1	meaning	both readings	чтобы они не были слишком пустыми	чтобы между огурцами не оставалось больших промежутков
+qwen3-vl-8b	x09_cucumbers	1	meaning	both readings	но не перетягивайте	но не прижимайте их слишком сильно
+qwen3-vl-8b	x09_cucumbers	2	meaning	both readings	Можно использовать квашеную соль	Можно использовать соль для засолки
+qwen3-vl-8b	x09_cucumbers	2	form	both readings	Недостаточная соль	Недостаточное количество соли
+qwen3-vl-8b	x09_cucumbers	3	meaning	both readings	Если вы используете солонку	Если вы используете рассол
+qwen3-vl-8b	x09_cucumbers	3	meaning	both readings	насыпьте солевой раствор	налейте солевой раствор
+qwen3-vl-8b	x10_toast	3	form	both readings	как тут было снега	сколько тут было снега
+qwen3-vl-8b	x10_toast	3	form	both readings	ещё одним «не так уж много» чая	ещё одной чашкой чая
+qwen3.5-9b	x01_bread	1	form	both readings	его можно легко размокнуть	его можно легко размочить
+qwen3.5-9b	x01_bread	1	meaning	both readings	из общей бухты	из общей буханки
+qwen3.5-9b	x01_bread	1	word	both readings	для приготовления хлебафритюра	для приготовления хлеба во фритюре
+qwen3.5-9b	x01_bread	2	form	both readings	завернуть в алюминиевую фольгу или герметичный пластиковый контейнер	завернуть в алюминиевую фольгу или положить в герметичный пластиковый контейнер
+qwen3.5-9b	x01_bread	2	meaning	both readings	сделать хлеб жевательным и жестким	сделать хлеб тягучим и жестким
+qwen3.5-9b	x01_bread	3	meaning	both readings	который называется **отваривание**	который называется ретроградацией крахмала
+qwen3.5-9b	x01_bread	3	meaning	both readings	в подостром виде	в замороженном виде
+qwen3.5-9b	x02_grandpa_tv	1	meaning	both readings	деда Егора окружал его старый верный друг	рядом с дедом Егором стоял его старый верный друг
+qwen3.5-9b	x02_grandpa_tv	1	meaning	both readings	деда Егора перестала трясти рука	у деда Егора перестала дрожать рука
+qwen3.5-9b	x02_grandpa_tv	1	meaning	both readings	зазвучало чистое, знакомое изображение	появилось чёткое, знакомое изображение
+qwen3.5-9b	x02_grandpa_tv	1	form	both readings	который деда помнил с самого детства	который дед помнил с самого детства
+qwen3.5-9b	x02_grandpa_tv	3	meaning	both readings	вложил лупу в глаз	поднёс лупу к глазу
+qwen3.5-9b	x02_grandpa_tv	3	form	both readings	чувствовал каждую деталь, как будто знал их судьбу	чувствовал каждую деталь, как будто знал её судьбу
+qwen3.5-9b	x02_grandpa_tv	3	form	both readings	обнимая плечо внучку	обнимая внучку за плечо
+qwen3.5-9b	x03_lift_letter	3	meaning	both readings	то же самое происходит с полной остановкой работы	то полностью прекращает работать
+qwen3.5-9b	x03_lift_letter	3	form	both readings	Назначить полную диагностику лифта независимой экспертизой	Поручить полную диагностику лифта независимым экспертам
+qwen3.5-9b	x03_lift_letter	3	meaning	both readings	Ожидания относительно того, что лифт починят	Обещания, что лифт починят
+qwen3.5-9b	x03_lift_letter	3	form	both readings	Ваш бездействие	Ваше бездействие
+qwen3.5-9b	x04_bicycle	1	word	both readings	в сарайе	в сарае
+qwen3.5-9b	x04_bicycle	1	meaning	both readings	Проведите их вручную, чтобы убедиться в ровности	Проведите пальцем по колодкам, чтобы убедиться, что их поверхность ровная
+qwen3.5-9b	x04_bicycle	1	meaning	both readings	но не перетягивайте	но не превышайте рекомендованное давление
+qwen3.5-9b	x04_bicycle	1	word	dictionary	езбу	езду
+qwen3.5-9b	x04_bicycle	3	word	dictionary	антиржавечный	антикоррозийный
+qwen3.5-9b	x04_bicycle	3	foreign	both readings	Не забудьте Inflate шины	Не забудьте накачать шины
+qwen3.5-9b	x04_bicycle	3	meaning	both readings	превратив сарайное хранение в безопасный запуск в сезон	обеспечив безопасное начало сезона после хранения в сарае
+qwen3.5-9b	x05_yard	1	form	both readings	окутался в ту самую атмосферу	окутался той самой атмосферой
+qwen3.5-9b	x05_yard	1	meaning	both readings	устаревающие по краям	тускнеющие по краям
+qwen3.5-9b	x05_yard	1	form	both readings	и тихое шуршание ветвей, задевая друг друга	и тихое шуршание ветвей, задевающих друг друга
+qwen3.5-9b	x05_yard	2	form	both readings	в старом дворе окутывает тихой	в старом дворе окутывает всё тихой
+qwen3.5-9b	x05_yard	2	form	both readings	ветви старого яблоня	ветви старой яблони
+qwen3.5-9b	x05_yard	2	word	both readings	мужчин в ветренках	мужчин в ветровках
+qwen3.5-9b	x05_yard	2	form	both readings	затянутых в куртках	затянутых в куртки
+qwen3.5-9b	x05_yard	2	form	both readings	медленно перебирают ноги	медленно перебирают ногами
+qwen3.5-9b	x05_yard	2	form	both readings	глуховато, перекрываемыми шумом	глуховато, перекрываемые шумом
+qwen3.5-9b	x05_yard	2	form	both readings	гул грузовика по главной улице	гул грузовика, едущего по главной улице
+qwen3.5-9b	x05_yard	3	form	both readings	перебирает старыми монетами	перебирает старые монеты
+qwen3.5-9b	x05_yard	3	form	both readings	Из-под ставень	Из-под ставней
+qwen3.5-9b	x06_fridge	1	form	both readings	холодильник умеет забирают тепло	холодильник умеет забирать тепло
+qwen3.5-9b	x06_fridge	1	form	both readings	любой вещью нужно поглотить	любому веществу нужно поглотить
+qwen3.5-9b	x06_fridge	1	form	both readings	этот цикл прервался	этот цикл прервался бы
+qwen3.5-9b	x06_fridge	2	word	both readings	Холодагент течет	Хладагент течет
+qwen3.5-9b	x06_fridge	2	form	both readings	где же это тепло ушло	куда же это тепло ушло
+qwen3.5-9b	x06_fridge	2	form	both readings	резко сжимается в объем	резко сжимается в объеме
+qwen3.5-9b	x07_magpie	1	form	both readings	Сорока решила исследовать	Сорока решила исследовать ключ
+qwen3.5-9b	x07_magpie	1	word	both readings	Стуч-стук-стук. Старик выглянул	Стук-стук-стук. Старик выглянул
+qwen3.5-9b	x07_magpie	3	word	both readings	прокарекнула Карен	прокаркала Карен
+qwen3.5-9b	x07_magpie	3	form	both readings	хвасталась своими уловом	хвасталась своим уловом
+qwen3.5-9b	x07_magpie	3	form	both readings	возвращалась в свой дупло	возвращалась в своё дупло
+qwen3.5-9b	x07_magpie	3	form	both readings	научилась новому важному уроку	усвоила важный урок
+qwen3.5-9b	x08_train	1	meaning	both readings	дети наблюдают за окном	дети смотрят в окно
+qwen3.5-9b	x08_train	3	form	both readings	Поезд, особенно на скоростные магистрали	Поезд, особенно на скоростной магистрали
+qwen3.5-9b	x08_train	3	meaning	both readings	смотреть в иллюминатор	смотреть в окно
+qwen3.5-9b	x08_train	3	form	both readings	со спящего ребенка	со спящим ребёнком
+qwen3.5-9b	x08_train	3	meaning	both readings	надевать обувь поверх подгузников	снова надевать обувь после досмотра
+qwen3.5-9b	x09_cucumbers	1	meaning	both readings	Правильное соотношение соли	Неверное количество соли
+qwen3.5-9b	x09_cucumbers	1	form	both readings	зубочисткой или не режьте их	зубочисткой и не режьте их
+qwen3.5-9b	x09_cucumbers	1	form	both readings	огурцы не промариновались должным образом	огурцы не просаливаются должным образом
+qwen3.5-9b	x09_cucumbers	2	word	dictionary	брождении	брожении
+qwen3.5-9b	x09_cucumbers	3	meaning	both readings	одна молекула плесени может испортить	одна спора плесени может испортить
+qwen3.5-9b	x10_toast	1	form	both readings	позволяло нам еще много лет Вам	позволяло Вам ещё много лет
+qwen3.5-9b	x10_toast	1	form	both readings	живите долго, будь счастлива и знай: мы гордимся тобой	живите долго, будьте счастливы и знайте: мы гордимся Вами
+qwen3.5-9b	x10_toast	2	form	both readings	поесть ещё один кусок пирога	съесть ещё один кусок пирога
+qwen3.5-9b	x10_toast	2	meaning	both readings	руки, хотя и иногда путаются с пультами	руки, хотя бабушка и не всегда справляется с пультами
+qwen3.5-9b	x10_toast	2	meaning	both readings	обнимать, целовать и создавать уют	обнимать и создавать уют
+qwen3.8-27b	x01_bread	1	word	both readings	не «портча» в привычном смысле	не «порча» в привычном смысле
+qwen3.8-27b	x01_bread	1	form	both readings	в несколько раз быстрее, чем комнатная температура	в несколько раз по сравнению с комнатной температурой
+qwen3.8-27b	x01_bread	1	form	both readings	не съедете буханку за пару дней	не съедите буханку за пару дней
+qwen3.8-27b	x01_bread	2	word	both readings	ретродградация крахмала	ретроградация крахмала
+qwen3.8-27b	x01_bread	2	form	both readings	двумя белками — глютен и глиадином	двумя белками — глютеном и глиадином
+qwen3.8-27b	x01_bread	2	form	both readings	Когда вам нужно кусочек	Когда вам нужен кусочек
+qwen3.8-27b	x01_bread	2	meaning	both readings	только что сошёл из печи	только что вышел из печи
+qwen3.8-27b	x01_bread	3	meaning	both readings	Влага снова набухнет	Мякиш снова впитает влагу
+qwen3.8-27b	x01_bread	3	form	both readings	делать отличный хала	делать отличную халу
+qwen3.8-27b	x02_grandpa_tv	1	meaning	both readings	с запахом перегретого электрона	с запахом перегретой электроники
+qwen3.8-27b	x02_grandpa_tv	1	form	both readings	тонкую паяльник	тонкий паяльник
+qwen3.8-27b	x02_grandpa_tv	1	form	both readings	запах озонов	запах озона
+qwen3.8-27b	x02_grandpa_tv	2	meaning	both readings	перед разобранным телескопом	перед разобранным телевизором
+qwen3.8-27b	x02_grandpa_tv	2	form	both readings	и каждой конденсаторе	и в каждом конденсаторе
+qwen3.8-27b	x02_grandpa_tv	2	form	both readings	громче любого эфирного шума, полным смысла и тепла	громче любого эфирного шума, полной смысла и тепла
+qwen3.8-27b	x02_grandpa_tv	3	form	both readings	лежал «Заря»	лежал телевизор «Заря»
+qwen3.8-27b	x03_lift_letter	1	foreign	both readings	длительной невозможности正常使用a жилого помещения	длительной невозможности нормально пользоваться жилым помещением
+qwen3.8-27b	x03_lift_letter	1	form	both readings	или почтовым адресом	или по почтовому адресу
+qwen3.8-27b	x03_lift_letter	2	foreign	both readings	об urgentном решении проблемы	о срочном решении проблемы
+qwen3.8-27b	x03_lift_letter	2	form	both readings	на пятый и выше этажи	на пятый этаж и выше
+qwen3.8-27b	x03_lift_letter	3	form	both readings	Затянувшаяся на три месяца простоя лифта	Затянувшийся на три месяца простой лифта
+qwen3.8-27b	x03_lift_letter	3	form	both readings	на системное недооценка проблем жильцов	на системную недооценку проблем жильцов
+qwen3.8-27b	x03_lift_letter	3	form	both readings	Ответственные лица, контролирующие процесс	Имена ответственных лиц, контролирующих процесс
+qwen3.8-27b	x04_bicycle	1	form	both readings	на каждый звено	на каждое звено
+qwen3.8-27b	x04_bicycle	2	meaning	both readings	Достаньте байк на свежий воздух	Вынесите велосипед на свежий воздух
+qwen3.8-27b	x04_bicycle	2	form	both readings	до рекомендованного давления, указанном на боковой стенке	до рекомендованного давления, указанного на боковой стенке
+qwen3.8-27b	x04_bicycle	3	meaning	both readings	чтобы не проткнуть подшипники	чтобы вода не попала в подшипники
+qwen3.8-27b	x04_bicycle	3	form	both readings	Втулки цепи, звездам и цепным звеньям	Втулкам цепи, звездам и цепным звеньям
+qwen3.8-27b	x04_bicycle	3	word	both readings	обработайте всю трансмизию	обработайте всю трансмиссию
+qwen3.8-27b	x04_bicycle	3	meaning	both readings	Прокачайте шины до нужного давления	Накачайте шины до нужного давления
+qwen3.8-27b	x05_yard	1	word	both readings	уловимый привок дымка	уловимый запах дымка
+qwen3.8-27b	x05_yard	1	word	dictionary	далекых	далёких
+qwen3.8-27b	x05_yard	1	word	both readings	под нодами редких прохожих	под ногами редких прохожих
+qwen3.8-27b	x05_yard	1	form	both readings	старой, провисшей электрической провода	старого, провисшего электрического провода
+qwen3.8-27b	x05_yard	2	form	both readings	он был насыщенными звуками	он был насыщен звуками
+qwen3.8-27b	x05_yard	3	form	both readings	сплетаются запах протухшего мха	сплетаются запахи протухшего мха
+qwen3.8-27b	x05_yard	3	form	both readings	скрипнет дверь подъезда, переносимый ветром	скрипнет дверь подъезда, и ветер разнесёт этот скрип
+qwen3.8-27b	x05_yard	3	word	both readings	усталым лайем дворового пса	усталым лаем дворового пса
+qwen3.8-27b	x05_yard	3	form	both readings	прячется за ржавой будку	прячется за ржавой будкой
+qwen3.8-27b	x05_yard	3	meaning	both readings	Колонка с уличным фонарём только что зажглась	Уличный фонарь только что зажёгся
+qwen3.8-27b	x06_fridge	1	form	both readings	как ведро воды из одного ведра в другое	как переливают воду из одного ведра в другое
+qwen3.8-27b	x06_fridge	1	word	both readings	Этой горяче-напряжённой смеси	Этому горячему газу под давлением
+qwen3.8-27b	x06_fridge	1	form	both readings	делает её свежей и вкусной дольше	помогает ей дольше оставаться свежей и вкусной
+qwen3.8-27b	x06_fridge	2	word	both readings	называется **хладоагентом**	называется **хладагентом**
+qwen3.8-27b	x06_fridge	2	meaning	both readings	ручки на задней стенке внутри	трубки на задней стенке внутри
+qwen3.8-27b	x06_fridge	2	form	both readings	в конденсатор (спинки холодильника)	в конденсатор (на спинке холодильника)
+qwen3.8-27b	x06_fridge	2	form	both readings	отнимает много энергии (тепла) из окружающей среды	отнимает много энергии (тепла) у окружающей среды
+qwen3.8-27b	x06_fridge	2	form	both readings	Так что следующий раз	Так что в следующий раз
+qwen3.8-27b	x06_fridge	3	meaning	both readings	умеет «переезжать» тепло	умеет переносить тепло
+qwen3.8-27b	x06_fridge	3	form	both readings	заставляя его молекулы теснее друг к другу	заставляя его молекулы теснее прижаться друг к другу
+qwen3.8-27b	x06_fridge	3	word	dictionary	заберённое	забранное
+qwen3.8-27b	x07_magpie	1	meaning	both readings	ей на клюв попался блестящий предмет	ей на глаза попался блестящий предмет
+qwen3.8-27b	x07_magpie	1	word	dictionary	зовшаяся	звавшаяся
+qwen3.8-27b	x07_magpie	2	form	both readings	черна, как смоляная	черна, как смоль
+qwen3.8-27b	x07_magpie	2	meaning	both readings	на ветке старой скамейки	на старой скамейке
+qwen3.8-27b	x07_magpie	2	word	both readings	букет увяданных роз	букет увядших роз
+qwen3.8-27b	x07_magpie	2	form	both readings	Я нашел его	Я нашла его
+qwen3.8-27b	x07_magpie	3	form	both readings	и каждый трещинку в заборе	и каждую трещинку в заборе
+qwen3.8-27b	x07_magpie	3	form	both readings	под порогом чего-то блестящего	под порогом что-то блестящее
+qwen3.8-27b	x07_magpie	3	word	dictionary	зажгся	зажёгся
+qwen3.8-27b	x08_train	1	form	both readings	является главной развлечением	является главным развлечением
+qwen3.8-27b	x08_train	1	form	both readings	сесть с ним на колени	сесть и взять его на колени
+qwen3.8-27b	x08_train	1	form	both readings	шуметь в закрытом вагоне будет слышно всем	шум в закрытом вагоне будет слышен всем
+qwen3.8-27b	x08_train	2	form	both readings	через строгие досмотров	через строгие досмотры
+qwen3.8-27b	x08_train	2	form	both readings	терпения, которого у родителей на исходе	терпения, которое у родителей на исходе
+qwen3.8-27b	x08_train	3	form	both readings	играть в игрушек	играть с игрушками
+qwen3.8-27b	x09_cucumbers	1	meaning	both readings	портят вкус или срок хранения	портят вкус или сокращают срок хранения
+qwen3.8-27b	x09_cucumbers	2	word	dictionary	крыжника	крыжовника
+qwen3.8-27b	x09_cucumbers	3	meaning	both readings	предотвращают их размокаемость	не дают им размокнуть
+qwen3.8-27b	x09_cucumbers	3	word	both readings	Сверху положите гнетёж	Сверху положите гнёт
+qwen3.8-27b	x09_cucumbers	3	word	dictionary	пересолёными	пересоленными
+qwen3.8-27b	x09_cucumbers	3	form	both readings	риск испортится	есть риск, что огурцы испортятся
+qwen3.8-27b	x10_toast	1	form	both readings	где лежит ключи	где лежат ключи
+qwen3.8-27b	x10_toast	2	form	both readings	мои любимые бабушка	моя любимая бабушка
+qwen3.8-27b	x10_toast	2	form	both readings	но и тому, как сохранять достоинство	но и сохранять достоинство
+qwen3.8-27b	x10_toast	3	form	both readings	как профессиональная реставратор	как профессиональный реставратор
+qwen3.8-27b	x10_toast	3	form	both readings	как твой фирменный варенье	как твоё фирменное варенье
+qwen4-35b-a3b	x01_bread	1	word	dictionary	покупаём	покупаем
+qwen4-35b-a3b	x01_bread	1	foreign	both readings	крахмал в муке Contains воду	крахмал в муке содержит воду
+qwen4-35b-a3b	x01_bread	1	foreign	both readings	находится в Gelatinized (желатинизированном) состоянии	находится в желатинизированном состоянии
+qwen4-35b-a3b	x01_bread	1	word	both readings	в частности, амилопектоз	в частности, амилопектин
+qwen4-35b-a3b	x01_bread	1	foreign	both readings	заново crystallizes — кристаллизуется	заново кристаллизуется
+qwen4-35b-a3b	x01_bread	1	foreign	both readings	есть или подtoastить	есть или поджарить в тостере
+qwen4-35b-a3b	x01_bread	1	foreign	both readings	bread в холодильнике черствеет	Хлеб в холодильнике черствеет
+qwen4-35b-a3b	x01_bread	1	foreign	both readings	Отогрев (регре SSC)	Отогрев
+qwen4-35b-a3b	x01_bread	1	word	both readings	Черствёный хлеб	Чёрствый хлеб
+qwen4-35b-a3b	x01_bread	1	word	both readings	панировочных крошек, гаме и хлебных пудингов	панировочных крошек и хлебных пудингов
+qwen4-35b-a3b	x01_bread	2	meaning	both readings	Дело идёт изнутри	Процесс начинается внутри хлеба
+qwen4-35b-a3b	x01_bread	2	form	both readings	называется « кристаллическая » структура	называется кристаллической структурой
+qwen4-35b-a3b	x01_bread	2	word	both readings	крашмал в холоде	крахмал в холоде
+qwen4-35b-a3b	x01_bread	2	meaning	both readings	«замерцает» ещё быстрее	кристаллизуется ещё быстрее
+qwen4-35b-a3b	x01_bread	2	meaning	both readings	Бланшировка / запекание	Подсушивание или запекание
+qwen4-35b-a3b	x01_bread	2	form	both readings	восстановиться в кристаллическую форму	вернуться к кристаллической форме
+qwen4-35b-a3b	x01_bread	3	meaning	both readings	процесс остановки не идёт	процесс черствения останавливается
+qwen4-35b-a3b	x02_grandpa_tv	1	form	both readings	в мастерской на цоколе	в мастерской на цокольном этаже
+qwen4-35b-a3b	x02_grandpa_tv	1	form	both readings	инструментами с заезженных ручек	инструментами с заезженными ручками
+qwen4-35b-a3b	x02_grandpa_tv	1	meaning	both readings	стоял на версту	стоял на верстаке
+qwen4-35b-a3b	x02_grandpa_tv	1	foreign	both readings	от времени и solder fatigue	от времени и усталости паяного соединения
+qwen4-35b-a3b	x02_grandpa_tv	2	foreign	both readings	с nineteen eighty-seven года	с 1987 года
+qwen4-35b-a3b	x02_grandpa_tv	2	form	both readings	кнопка включения болтался	кнопка включения болталась
+qwen4-35b-a3b	x02_grandpa_tv	2	foreign	both readings	he молчал	Он молчал
+qwen4-35b-a3b	x02_grandpa_tv	2	foreign	both readings	Он教我 держал паяльник	Он держал паяльник
+qwen4-35b-a3b	x02_grandpa_tv	3	form	both readings	доставшийся ещё отцу, а тому — деду	доставшийся Ивану от отца, а отцу — от деда
+qwen4-35b-a3b	x02_grandpa_tv	3	form	both readings	на старого знакомую	на старую знакомую
+qwen4-35b-a3b	x02_grandpa_tv	3	word	both readings	Это трасер, сынок	Это трассер, сынок
+qwen4-35b-a3b	x02_grandpa_tv	3	meaning	both readings	протёр ножки резцом	зачистил ножки резцом
+qwen4-35b-a3b	x02_grandpa_tv	3	form	both readings	чёрно-белую картинку с помехами, но живую	чёрно-белая картинка с помехами, но живая
+qwen4-35b-a3b	x03_lift_letter	1	foreign	both readings	ул. Цветanova, д. 12	ул. Цветанова, д. 12
+qwen4-35b-a3b	x03_lift_letter	1	foreign	both readings	содержании liftового оборудования	содержании лифтового оборудования
+qwen4-35b-a3b	x03_lift_letter	1	foreign	both readings	до настоящего времени维修ные работы	до настоящего времени ремонтные работы
+qwen4-35b-a3b	x03_lift_letter	1	foreign	both readings	Отсутствие working лифта	Отсутствие работающего лифта
+qwen4-35b-a3b	x03_lift_letter	1	foreign	both readings	нарушением contractual обязательств	нарушением договорных обязательств
+qwen4-35b-a3b	x03_lift_letter	2	form	both readings	обращаясь к вам в порядке	обращаюсь к вам, чтобы в порядке
+qwen4-35b-a3b	x03_lift_letter	2	form	both readings	полностью неисправен лифтовое оборудование	полностью неисправно лифтовое оборудование
+qwen4-35b-a3b	x03_lift_letter	2	form	both readings	женщины в позднем сроке беременности	женщины на поздних сроках беременности
+qwen4-35b-a3b	x03_lift_letter	3	word	both readings	поломка была зафиксирована	Поломка была зафиксирована
+qwen4-35b-a3b	x03_lift_letter	3	foreign	both readings	Отсутствие functioning лифта	Отсутствие работающего лифта
+qwen4-35b-a3b	x03_lift_letter	3	form	both readings	Не замедлять устранение неисправности лифта в срок	Устранить неисправность лифта в срок
+qwen4-35b-a3b	x04_bicycle	1	form	both readings	Тормоза — одно из самых важных элементов	Тормоза — один из самых важных элементов
+qwen4-35b-a3b	x04_bicycle	1	word	both readings	задубеть или окородироваться	задубеть или корродировать
+qwen4-35b-a3b	x04_bicycle	1	form	both readings	Для гидравлических тормозов убедишься	Для гидравлических тормозов убедись
+qwen4-35b-a3b	x04_bicycle	1	form	both readings	Люфт цепь	Люфт цепи
+qwen4-35b-a3b	x04_bicycle	1	foreign	both readings	подтяни spoke	подтяни спицы
+qwen4-35b-a3b	x04_bicycle	2	meaning	both readings	которую стоит удалить и обработать антикоррозийным составом	которую стоит удалить, а раму обработать антикоррозийным составом
+qwen4-35b-a3b	x04_bicycle	2	word	dictionary	оценьте	оцените
+qwen4-35b-a3b	x04_bicycle	2	form	both readings	После установки новой цепи или если она	Если вы установили новую цепь или старая
+qwen4-35b-a3b	x04_bicycle	2	foreign	both readings	очистив еёspecializированной жидкостью	очистив её специализированной жидкостью
+qwen4-35b-a3b	x04_bicycle	2	meaning	both readings	износ кассеты и переднего звена	износ кассеты и передней звезды
+qwen4-35b-a3b	x04_bicycle	2	meaning	both readings	Переводчики и тросы	Переключатели и тросы
+qwen4-35b-a3b	x04_bicycle	2	word	both readings	могокиснуть и растянуться	могли закиснуть и растянуться
+qwen4-35b-a3b	x04_bicycle	2	foreign	both readings	износа и contamинации	износа и загрязнения
+qwen4-35b-a3b	x04_bicycle	2	form	both readings	ротор поддан шлифовки или замены	ротор нужно отшлифовать или заменить
+qwen4-35b-a3b	x04_bicycle	2	foreign	both readings	затяжку spokes	натяжение спиц
+qwen4-35b-a3b	x04_bicycle	2	foreign	both readings	стоит considerably дешевле	стоит значительно дешевле
+qwen4-35b-a3b	x04_bicycle	2	meaning	both readings	доездить все тросы	проверить натяжение всех тросов
+qwen4-35b-a3b	x04_bicycle	3	form	both readings	одно из самых важных элементов	один из самых важных элементов
+qwen4-35b-a3b	x04_bicycle	3	meaning	both readings	Насосай до рабочего давления	Накачай до рабочего давления
+qwen4-35b-a3b	x04_bicycle	3	form	both readings	Смажи цепь специально для велосипеда	Смажи цепь специальной смазкой для велосипеда
+qwen4-35b-a3b	x04_bicycle	3	form	both readings	после чего протёрли лишнее	после чего вытри излишки
+qwen4-35b-a3b	x05_yard	1	form	both readings	стучали — быстро, прерывисто, похожие на стиральную машинку	стучали — быстро, прерывисто, как стиральная машинка
+qwen4-35b-a3b	x05_yard	1	meaning	both readings	трещал первый нормальный морозный иней	потрескивали ветки
+qwen4-35b-a3b	x05_yard	1	meaning	both readings	пар шёл ровно, без ветки	пар поднимался ровной струйкой
+qwen4-35b-a3b	x05_yard	1	form	both readings	Вечер был ещё не кончился	Вечер ещё не кончился
+qwen4-35b-a3b	x05_yard	2	word	both readings	почти ручкае́нье	почти взмах рукой
+qwen4-35b-a3b	x05_yard	2	form	both readings	Лужи отражали его перевёрнутыми	Лужи отражали их перевёрнутыми
+qwen4-35b-a3b	x05_yard	2	foreign	both readings	Primero — сырость	Сначала — сырость
+qwen4-35b-a3b	x05_yard	2	foreign	both readings	за забором —苹果, сладкая перезрелая кислица	за забором — яблоко, сладкая перезрелая кислица
+qwen4-35b-a3b	x05_yard	2	form	both readings	скрипчиво поёт качели	скрипчиво поют качели
+qwen4-35b-a3b	x05_yard	2	word	both readings	телевизор, бурачащий на низких частотах	телевизор, бормочущий на низких частотах
+qwen4-35b-a3b	x05_yard	3	foreign	both readings	раньше, чем usual	раньше, чем обычно
+qwen4-35b-a3b	x05_yard	3	form	both readings	темнота уже накрывает между домами	темнота уже накрывает пространство между домами
+qwen4-35b-a3b	x05_yard	3	form	both readings	немного гарь от вчерашнего костра	немного гари от вчерашнего костра
+qwen4-35b-a3b	x05_yard	3	foreign	both readings	на燃气 колонке	на газовой колонке
+qwen4-35b-a3b	x05_yard	3	form	both readings	рыжий, сидит ужался	рыжий, сидит съёжившись
+qwen4-35b-a3b	x05_yard	3	word	dictionary	лязок	лязг
+qwen4-35b-a3b	x06_fridge	1	foreign	both readings	этого endlessly крутящегося газа	этого бесконечно крутящегося газа
+qwen4-35b-a3b	x06_fridge	2	meaning	both readings	тепло перешло от холодного к холодному	тепло перешло от холодного к тёплому
+qwen4-35b-a3b	x06_fridge	2	foreign	both readings	Внутри холодильникаcircулирует особое вещество	Внутри холодильника циркулирует особое вещество
+qwen4-35b-a3b	x06_fridge	2	foreign	both readings	вещество called **хладагент**	вещество, которое называется **хладагентом**
+qwen4-35b-a3b	x06_fridge	2	form	both readings	становится горячим и под давлением	нагревается и оказывается под давлением
+qwen4-35b-a3b	x06_fridge	3	foreign	both readings	specialная жидкость	особая жидкость
+qwen4-35b-a3b	x06_fridge	3	form	both readings	Газ становится горячим и под давлением	Газ нагревается и остаётся под давлением
+qwen4-35b-a3b	x06_fridge	3	foreign	both readings	Конденсор ( radiator )	Конденсор (радиатор)
+qwen4-35b-a3b	x06_fridge	3	form	both readings	**остывается**, снова превращаясь в жидкость	**остывает**, снова превращаясь в жидкость
+qwen4-35b-a3b	x06_fridge	3	foreign	both readings	возвращается в Tubes внутри холодильника	возвращается в трубки внутри холодильника
+qwen4-35b-a3b	x07_magpie	1	form	both readings	Сорок и чужой ключ	Сорока и чужой ключ
+qwen4-35b-a3b	x07_magpie	1	form	both readings	и оказалась в лапах золотой ключ	и у неё в лапах оказался золотой ключ
+qwen4-35b-a3b	x07_magpie	1	foreign	both readings	Сорока Known	Сорока — знаток
+qwen4-35b-a3b	x07_magpie	1	meaning	both readings	Подряд сидела на скамейке	Рядом сидела на скамейке
+qwen4-35b-a3b	x07_magpie	1	meaning	both readings	ключ от сарафана на даче	ключ от сарая на даче
+qwen4-35b-a3b	x07_magpie	1	word	dictionary	гнёзде	гнезде
+qwen4-35b-a3b	x07_magpie	2	foreign	both readings	самая любопытная Ptица	самая любопытная птица
+qwen4-35b-a3b	x07_magpie	2	form	both readings	а взглядом — как сыщиком	а смотрела, как сыщик
+qwen4-35b-a3b	x07_magpie	2	meaning	both readings	взмахнула Шароварка над крышами	пролетела Шароварка над крышами
+qwen4-35b-a3b	x07_magpie	2	foreign	both readings	с жёлтой plasticкой на кольце	с жёлтой пластиковой биркой на кольце
+qwen4-35b-a3b	x07_magpie	3	word	dictionary	склюла	склевала
+qwen4-35b-a3b	x07_magpie	3	form	both readings	с зубцами, и на конце повязанная вытертая верёвочка	с зубцами и с вытертой верёвочкой, привязанной к концу
+qwen4-35b-a3b	x07_magpie	3	form	both readings	ни на кого ключ не показала	никому ключ не показала
+qwen4-35b-a3b	x08_train	1	meaning	both readings	облегчение для маленьких ножек и темперамента	облегчение для детей, которым трудно долго сидеть на месте
+qwen4-35b-a3b	x08_train	1	meaning	both readings	Ребёнок может freely сменить подгузник	Взрослый может свободно сменить ребёнку подгузник
+qwen4-35b-a3b	x08_train	1	foreign	both readings	freely сменить подгузник	свободно сменить подгузник
+qwen4-35b-a3b	x08_train	1	form	both readings	уложить спать на руки	уложить спать или взять на руки
+qwen4-35b-a3b	x08_train	1	meaning	both readings	может выдать нервы родителей	может потрепать нервы родителям
+qwen4-35b-a3b	x08_train	1	word	both readings	ограниленное пространство купе	ограниченное пространство купе
+qwen4-35b-a3b	x08_train	1	foreign	both readings	especially на дальние расстояния	особенно на дальних расстояниях
+qwen4-35b-a3b	x08_train	1	meaning	both readings	во время досмотра и безопасности	во время досмотра
+qwen4-35b-a3b	x08_train	2	foreign	both readings	Поездка на поезде vs. самолёт	Поездка на поезде или на самолёте
+qwen4-35b-a3b	x08_train	2	foreign	both readings	час-flight time	час полёта
+qwen4-35b-a3b	x08_train	2	foreign	both readings	Total время в пути	общее время в пути
+qwen4-35b-a3b	x08_train	2	form	both readings	Не нужны отдельные багажи на каждого	Не нужно отдельное место багажа для каждого
+qwen4-35b-a3b	x08_train	2	foreign	both readings	отдельной baggage на каждого ребёнка	отдельного багажа для каждого ребёнка
+qwen4-35b-a3b	x08_train	2	form	both readings	выйдет на 30–50 % меньше	обойдётся на 30–50 % дешевле
+qwen4-35b-a3b	x08_train	2	foreign	both readings	есть своя toilet-комната	есть свой туалет
+qwen4-35b-a3b	x08_train	3	foreign	both readings	поезде vs. на самолёте	поезде или на самолёте
+qwen4-35b-a3b	x08_train	3	form	both readings	выйти на перроне подышать	выйти на перрон подышать
+qwen4-35b-a3b	x08_train	3	foreign	both readings	взял thermos, термос с водой	взял термос с водой
+qwen4-35b-a3b	x08_train	3	foreign	both readings	смену landscapes	смену пейзажей
+qwen4-35b-a3b	x08_train	3	foreign	both readings	это distraction	это их отвлекает
+qwen4-35b-a3b	x08_train	3	meaning	both readings	Самолёт быстрее дёргает	Перелёт быстрее утомляет
+qwen4-35b-a3b	x09_cucumbers	1	meaning	both readings	и погасших плодов	и увядших плодов
+qwen4-35b-a3b	x09_cucumbers	1	meaning	both readings	чёрного и дутого перца	чёрного и душистого перца
+qwen4-35b-a3b	x09_cucumbers	1	foreign	both readings	placing самые мелкие	размещая самые мелкие
+qwen4-35b-a3b	x09_cucumbers	1	form	both readings	Залейте рассол горячим, пока огурцы не покрылись	Залейте огурцы горячим рассолом так, чтобы он покрыл их
+qwen4-35b-a3b	x09_cucumbers	1	foreign	both readings	Through этот шаг	Этот шаг
+qwen4-35b-a3b	x09_cucumbers	1	word	both readings	Излиток соли	Избыток соли
+qwen4-35b-a3b	x09_cucumbers	1	word	both readings	Тархание (заполнение рассола не до краёв)	Недолив рассола
+qwen4-35b-a3b	x09_cucumbers	2	word	dictionary	перерастённые	переросшие
+qwen4-35b-a3b	x09_cucumbers	2	foreign	both readings	чтобы去除 горечи	чтобы избавиться от горечи
+qwen4-35b-a3b	x09_cucumbers	2	word	both readings	йодированная — не подходе	йодированная — не подходит
+qwen4-35b-a3b	x09_cucumbers	2	form	both readings	вишни, хрена, душица	вишни, хрена, душицу
+qwen4-35b-a3b	x09_cucumbers	2	word	both readings	вливайте раствор щёло	вливайте воду
+qwen4-35b-a3b	x09_cucumbers	2	word	dictionary	ядным	no such word
+qwen4-35b-a3b	x09_cucumbers	2	word	both readings	хрена или дубяных листьев	хрена или дубовых листьев
+qwen4-35b-a3b	x09_cucumbers	2	form	both readings	огурцы окисляются и плесенеет	огурцы окисляются и плесенеют
+qwen4-35b-a3b	x09_cucumbers	2	meaning	both readings	Рассол не покрыт	Огурцы не покрыты рассолом
+qwen4-35b-a3b	x09_cucumbers	2	word	both readings	погреб, холодильние	погреб, холодильник
+qwen4-35b-a3b	x09_cucumbers	3	word	dictionary	Перерастшие	переросшие
+qwen4-35b-a3b	x09_cucumbers	3	meaning	both readings	Рассол нужно заранее растворить	Соль нужно заранее растворить в воде
+qwen4-35b-a3b	x09_cucumbers	3	foreign	both readings	до полного dissolving кристаллов	до полного растворения кристаллов
+qwen4-35b-a3b	x09_cucumbers	3	foreign	both readings	Избегайте excesso	Избегайте избытка специй
+qwen4-35b-a3b	x09_cucumbers	3	foreign	both readings	Стеклянные банки beforehand обдайте кипятком	Стеклянные банки заранее обдайте кипятком
+qwen4-35b-a3b	x09_cucumbers	3	form	both readings	заполняйте огурцы вертикально	укладывайте огурцы в банки вертикально
+qwen4-35b-a3b	x10_toast	1	foreign	both readings	и мы想 сказать	и мы хотим сказать
+qwen4-35b-a3b	x10_toast	1	foreign	both readings	Никакого секрета longevity нет	Никакого секрета долголетия нет
+qwen4-35b-a3b	x10_toast	1	foreign	both readings	Мы want поблагодарить вас	Мы хотим поблагодарить вас
+qwen4-35b-a3b	x10_toast	2	foreign	both readings	естьpeople, которые с возрастом	есть люди, которые с возрастом
+qwen4-35b-a3b	x10_toast	2	foreign	both readings	давно magically лучше	давно каким-то чудом лучше
+qwen4-35b-a3b	x10_toast	2	form	both readings	дети твои, дети внуки	дети твои, внуки
+qwen4-35b-a3b	x10_toast	3	form	both readings	вы мудрецы уже лет пятьдесят	вы мудры уже лет пятьдесят
+qwen4-35b-a3b	x10_toast	3	foreign	both readings	ваши stories про то	ваши истории про то
+qwen4-35b-a3b	x10_toast	3	foreign	both readings	Вы teaches нас	Вы учите нас
+qwen4-35b-a3b	x10_toast	3	form	both readings	не равнодушия, не лениться	не быть равнодушными, не лениться
+qwen4-35b-a3b	x10_toast	3	foreign	both readings	не лениться Life	не лениться
+qwen4-35b-a3b	x10_toast	3	word	both readings	это не правда	это неправда
+qwen4-35b-a3b	x10_toast	3	foreign	both readings	Мы даже已开始 бояться	Мы даже начали бояться
+qwen4-35b-a3b	x10_toast	3	form	both readings	за вашу здоровье	за ваше здоровье
+t-lite-2.1	x01_bread	1	meaning	both readings	это называется **сублимация**	это называется **испарением**
+t-lite-2.1	x01_bread	2	meaning	both readings	«прогорклость» — процесс черствения	черствение
+t-lite-2.1	x01_bread	2	form	both readings	хлеб может начать «замораживать»	хлеб может начать замерзать
+t-lite-2.1	x01_bread	2	form	both readings	не даёт влагообмену с окружающей средой	препятствует влагообмену с окружающей средой
+t-lite-2.1	x01_bread	2	form	both readings	от которых вбирает запахи	от которых хлеб вбирает запахи
+t-lite-2.1	x02_grandpa_tv	1	form	both readings	медленная мерцание	медленное мерцание
+t-lite-2.1	x02_grandpa_tv	1	form	both readings	чёрно-белый, слегка дрожащий	чёрно-белое, слегка дрожащее
+t-lite-2.1	x02_grandpa_tv	1	word	both readings	внуки — печеню	внуки — печенье
+t-lite-2.1	x02_grandpa_tv	2	form	both readings	показывали новости по чёрно-белому экрану	показывали новости на чёрно-белом экране
+t-lite-2.1	x02_grandpa_tv	2	meaning	both readings	пели песни на диске	воспроизводили песни с диска
+t-lite-2.1	x02_grandpa_tv	2	form	both readings	спросил внука, 12-летний Артём	спросил внук, 12-летний Артём
+t-lite-2.1	x02_grandpa_tv	2	form	both readings	начал тыкать кнопками	начал тыкать в кнопки
+t-lite-2.1	x02_grandpa_tv	3	word	both readings	Он — свидетел	Он — свидетель
+t-lite-2.1	x03_lift_letter	2	meaning	both readings	вызывает усталость, риск травм	вызывает усталость, повышает риск травм
+t-lite-2.1	x04_bicycle	1	meaning	both readings	с цепью и зевом	с цепью и звёздочкой
+t-lite-2.1	x04_bicycle	1	meaning	both readings	Залейте свежую смазку в цепи, подшипники и каретки	Нанесите свежую смазку на цепь, подшипники и каретку
+t-lite-2.1	x04_bicycle	2	form	both readings	покрышки тоже под заменим	покрышки тоже под замену
+t-lite-2.1	x04_bicycle	2	meaning	both readings	если они меховые или гидравлические	отрегулируйте механические тормоза или прокачайте гидравлические
+t-lite-2.1	x04_bicycle	2	foreign	both readings	и headset	и рулевую колонку
+t-lite-2.1	x04_bicycle	2	form	both readings	верхнюю вилки	верхнюю часть вилки
+t-lite-2.1	x04_bicycle	2	word	dictionary	смазьте	смажьте
+t-lite-2.1	x04_bicycle	3	word	both readings	У дискиных тормозов	У дисковых тормозов
+t-lite-2.1	x04_bicycle	3	word	both readings	У ободух	У ободных тормозов
+t-lite-2.1	x04_bicycle	3	meaning	both readings	Подсесть и руль	Седло и руль
+t-lite-2.1	x05_yard	1	form	both readings	кружась, падают на землю	кружась, падали на землю
+t-lite-2.1	x05_yard	1	meaning	both readings	одна-единственная жёлтая лиса	один-единственный жёлтый лист
+t-lite-2.1	x05_yard	1	meaning	both readings	не горит, но светит от отражённого неба	не горит, но отражает свет неба
+t-lite-2.1	x05_yard	1	form	both readings	в этом тишине	в этой тишине
+t-lite-2.1	x05_yard	2	form	both readings	Из окон горят тусклые лампочки	Из комнат льётся тусклый свет
+t-lite-2.1	x05_yard	2	form	both readings	падающие с черепицы, одно за другим	падающие с черепицы одна за другой
+t-lite-2.1	x05_yard	2	form	both readings	бегут по двору, скакали через канаву	бегут по двору, скачут через канаву
+t-lite-2.1	x05_yard	3	meaning	both readings	будто замерший между временем	будто замерший вне времени
+t-lite-2.1	x06_fridge	2	form	both readings	сзади холодильника иногда чуть-чуть тёплый	задняя стенка холодильника иногда чуть-чуть тёплая
+t-lite-2.1	x06_fridge	2	form	both readings	работает на электричества	работает на электричестве
+t-lite-2.1	x06_fridge	3	form	both readings	делает внутри себя холодно	охлаждает воздух внутри себя
+t-lite-2.1	x07_magpie	1	meaning	both readings	на опушке старого дерева	на опушке под старым деревом
+t-lite-2.1	x07_magpie	2	form	both readings	веткой, покрыт голубой патиной	веткой, покрытый голубой патиной
+t-lite-2.1	x08_train	1	form	both readings	приоритетов: комфорт, стоимость, время в пути и гибкость	приоритетов: комфорта, стоимости, времени в пути и гибкости
+t-lite-2.1	x08_train	2	meaning	both readings	а иногда — даже дешевле авиабилетов	а иногда — даже ниже стоимости авиабилетов
+t-lite-2.1	x08_train	3	meaning	both readings	за бортом часто шумно и тесно	на борту часто шумно и тесно
+t-lite-2.1	x08_train	3	meaning	both readings	поезд может занять 8–10 часов	поездка на поезде может занять 8–10 часов
+t-lite-2.1	x09_cucumbers	1	word	both readings	огурцы "подпросятся", станут мягкими	огурцы проквасятся, станут мягкими
+t-lite-2.1	x09_cucumbers	2	meaning	both readings	маринад получился вкусным, хрустящим и безопасным	огурцы получились вкусными, хрустящими и безопасными
+t-lite-2.1	x09_cucumbers	2	form	both readings	ложки сахар (по вкусу)	ложки сахара (по вкусу)
+t-lite-2.1	x09_cucumbers	3	form	both readings	чтобы равномерно распределились аромат	чтобы равномерно распределился аромат
+t-lite-2.1	x10_toast	1	form	both readings	Дорога наша бабушка	Дорогая наша бабушка
+t-lite-2.1	x10_toast	1	form	both readings	у тебя самого	у тебя самой
+t-lite-2.1	x10_toast	1	word	both readings	у тебя — полюбовь на всех нас	у тебя хватает любви на всех нас
+t-lite-2.1	x10_toast	1	word	dictionary	оставаешься	остаёшься
+t-lite-2.1	x10_toast	2	form	both readings	новые внуки и новые причуды	новых внуков и новые причуды
+t-lite-2.1	x10_toast	2	meaning	both readings	не отличит от настоящего	не отличит от пирога, испечённого кондитером
+t-lite-2.1	x10_toast	2	form	both readings	что сама его испечь	что сама его испекла
+t-lite-2.1	x10_toast	3	form	both readings	терпению, как заваривать чай, и тому	терпению, завариванию чая и тому

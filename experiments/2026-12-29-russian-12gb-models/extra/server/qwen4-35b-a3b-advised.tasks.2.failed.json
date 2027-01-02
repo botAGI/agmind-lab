@@ -1,0 +1,26 @@
+{
+ "model": "qwen4-35b-a3b-advised",
+ "file": "Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+ "command": "llama-server -m Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf -ngl 99 -fit off -c 32768 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 --presence-penalty 1.5 -ncmoe 2",
+ "template": {
+  "enable_thinking": false
+ },
+ "started": "2026-12-29 11:55:06",
+ "cooled": {
+  "before_c": 54.56,
+  "after_c": 54.56,
+  "waited_s": 0.0
+ },
+ "ready": {
+  "ok": false,
+  "why": "server exited with code 1",
+  "log_lines": [
+   "0.01.456.479 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 167772160",
+   "0.01.459.771 E llama_init_from_model: failed to initialize the context: failed to allocate buffer for kv cache",
+   "0.01.459.774 E cmn  common_init_: failed to create context with model '~/muse-stand/models/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf'",
+   "0.01.459.777 E cmn  common_init_: failed to create context with model '~/muse-stand/models/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf'",
+   "0.01.459.780 E srv    load_model: failed to create_context with model '~/muse-stand/models/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf'",
+   "0.01.461.075 E srv  server_run_i: exiting due to model loading error"
+  ]
+ }
+}

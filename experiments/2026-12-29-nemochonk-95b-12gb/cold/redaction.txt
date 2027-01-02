@@ -1,0 +1,9 @@
+published file                               home folder  keys  sha256 of the published file, read back from the disk
+chosen.json                                            0     0  06cafd7cacf8342ea6d652df90a2aa0e9d8f179fc40841ff852c7b98d5fec08e
+server/nemochonk.tasks.json                            0     9  23cd6be34807d331586e678e97dab529952455b76de5accb8904493f2f7c62d0
+server/nemochonk.texts.json                            0     9  35f6658eece6ce6106207036e61efd12b35e633ec40097786b49f977772efb6a
+server/nemochonk.texts2.json                           0     9  6d17c02cc55eaf0081c58a61e58791dde5ac23a9c512580daf5f790a06588b8a
+tasks/nemochonk.jsonl                                 60     0  d4af133cc408364743ed8bbb6219a54f5ca055d77d73578f4b8ed1cb4656cbe7
+texts/nemochonk.jsonl                                 10     0  424dafe37de122445e3f8040930324470d268580c25c0c68ff5b07629fee3249
+texts2/nemochonk.jsonl                                20     0  e4db48684b39a37fe7aace936557f48dd1b6e05df61de168c6c60105abf69cc1
+7 files, 90 home folders cut, 27 keys translated, nothing forbidden left

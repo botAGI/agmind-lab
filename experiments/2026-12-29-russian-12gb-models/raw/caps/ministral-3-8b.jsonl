@@ -1,0 +1,261 @@
+{"kind": "copy_caps", "given": "общее собрание жильцов", "answer": "ОБЩЕЕ СОБРАНИЕ ЖИЛЬЦОВ", "finish": "stop", "tokens": 21, "seconds": 0.22}
+{"kind": "copy_caps", "given": "лифт временно не работает", "answer": "ЛИФТ ВРЕМЕННО НЕ РАБОТАЕТ", "finish": "stop", "tokens": 23, "seconds": 0.23}
+{"kind": "copy_caps", "given": "отключение горячей воды", "answer": "ОТКЛЮЧЕНИЕ ГОРЯЧЕЙ ВОДЫ", "finish": "stop", "tokens": 23, "seconds": 0.23}
+{"kind": "copy_caps", "given": "просьба закрывать входную дверь", "answer": "ПРОСЬБА ЗАКРЫВАТЬ ВХОДНУЮ ДВЕРЬ", "finish": "stop", "tokens": 33, "seconds": 0.35}
+{"kind": "copy_caps", "given": "осторожно, скользкий пол", "answer": "ОСТОРОЖНО, СКОЛЬЗКИЙ ПОЛ", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "распродажа зимней обуви", "answer": "РАСПРОДАЖА ЗИМНЕЙ ОБУВИ", "finish": "stop", "tokens": 22, "seconds": 0.22}
+{"kind": "copy_caps", "given": "потерялся рыжий кот", "answer": "ПОТЕРЯЛСЯ РЫЖИЙ КОТ", "finish": "stop", "tokens": 19, "seconds": 0.19}
+{"kind": "copy_caps", "given": "требуется опытный бухгалтер", "answer": "ТРЕБУЕТСЯ ОПЫТНЫЙ БУХГАЛТЕР", "finish": "stop", "tokens": 28, "seconds": 0.29}
+{"kind": "copy_caps", "given": "не прислоняться к дверям", "answer": "НЕ ПРИСЛОНЯТЬСЯ К ДВЕРЯМ", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "выгул собак запрещён", "answer": "ВЫГУЛ СОБАК ЗАПРЕЩЁН", "finish": "stop", "tokens": 21, "seconds": 0.21}
+{"kind": "copy_caps", "given": "приём показаний счётчиков", "answer": "ПРИЁМ ПОКАЗАНИЙ СЧЁТЧИКОВ", "finish": "stop", "tokens": 24, "seconds": 0.24}
+{"kind": "copy_caps", "given": "соблюдайте тишину ночью", "answer": "СОБЛЮДАЙТЕ ТИШИНУ НОЧЬЮ", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "ремонт водосточной трубы", "answer": "РЕМОНТ ВОДОСТОЧНОЙ ТРУБЫ", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "свежая выпечка каждый день", "answer": "СВЕЖАЯ ВЫПЕЧКА КАЖДЫЙ ДЕНЬ", "finish": "stop", "tokens": 26, "seconds": 0.27}
+{"kind": "copy_caps", "given": "аренда строительного оборудования", "answer": "АРЕНДА СТРОИТЕЛЬНОГО ОБОРУДОВАНИЯ", "finish": "stop", "tokens": 32, "seconds": 0.32}
+{"kind": "copy_caps", "given": "проверка пожарной сигнализации", "answer": "ПРОВЕРКА ПОЖАРНОЙ СИГНАЛИЗАЦИИ", "finish": "stop", "tokens": 28, "seconds": 0.29}
+{"kind": "copy_caps", "given": "внимание, ведётся видеонаблюдение", "answer": "ВНИМАНИЕ, ВЕДЁТСЯ ВИДЕОНАБЛЮДЕНИЕ", "finish": "stop", "tokens": 32, "seconds": 0.33}
+{"kind": "copy_caps", "given": "перерыв на уборку помещения", "answer": "ПЕРЕРЫВ НА УБОРКУ ПОМЕЩЕНИЯ", "finish": "stop", "tokens": 25, "seconds": 0.26}
+{"kind": "copy_caps", "given": "детская площадка закрыта", "answer": "ДЕТСКАЯ ПЛОЩАДКА ЗАКРЫТА", "finish": "stop", "tokens": 22, "seconds": 0.22}
+{"kind": "copy_caps", "given": "не оставляйте вещи без присмотра", "answer": "НЕ ОСТАВЛЯЙТЕ ВЕЩИ БЕЗ ПРИСМОТРА", "finish": "stop", "tokens": 29, "seconds": 0.3}
+{"kind": "copy_caps", "given": "благодарим за понимание", "answer": "БЛАГОДАРИМ ЗА ПОНИМАНИЕ", "finish": "stop", "tokens": 21, "seconds": 0.22}
+{"kind": "copy_caps", "given": "вход только по пропускам", "answer": "ВХОД ТОЛЬКО ПО ПРОПУСКАМ", "finish": "stop", "tokens": 22, "seconds": 0.22}
+{"kind": "copy_caps", "given": "сдаётся уютная квартира", "answer": "СДАЁТСЯ УЮТНАЯ КВАРТИРА", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "найдены ключи от машины", "answer": "НАЙДЕНЫ КЛЮЧИ ОТ МАШИНЫ", "finish": "stop", "tokens": 23, "seconds": 0.23}
+{"kind": "copy_caps", "given": "запись к зубному врачу", "answer": "ЗАПИСЬ К ЗУБНОМУ ВРАЧУ", "finish": "stop", "tokens": 21, "seconds": 0.22}
+{"kind": "copy_caps", "given": "уважаемые покупатели, проверяйте сдачу", "answer": "УВАЖАЕМЫЕ ПОКУПАТЕЛИ, ПРОВЕРЯЙТЕ СДАЧУ", "finish": "stop", "tokens": 37, "seconds": 0.38}
+{"kind": "copy_caps", "given": "бесплатная доставка мебели", "answer": "БЕСПЛАТНАЯ ДОСТАВКА МЕБЕЛИ", "finish": "stop", "tokens": 24, "seconds": 0.25}
+{"kind": "copy_caps", "given": "мастерская по ремонту велосипедов", "answer": "МАСТЕРСКАЯ ПО РЕМОНТУ ВЕЛОСИПЕДОВ", "finish": "stop", "tokens": 30, "seconds": 0.31}
+{"kind": "copy_caps", "given": "срочно нужна сиделка", "answer": "СРОЧНО НУЖНА СИДЕЛКА", "finish": "stop", "tokens": 17, "seconds": 0.18}
+{"kind": "copy_caps", "given": "покраска скамеек, не садиться", "answer": "ПОКРАСКА СКАМЕЕК, НЕ САДИТЬСЯ", "finish": "stop", "tokens": 24, "seconds": 0.25}
+{"kind": "copy_caps", "given": "уборка снега с крыши", "answer": "УБОРКА СНЕГА С КРЫШИ", "finish": "stop", "tokens": 18, "seconds": 0.19}
+{"kind": "copy_caps", "given": "опасно, высокое напряжение", "answer": "ОПАСНО, ВЫСОКОЕ НАПРЯЖЕНИЕ", "finish": "stop", "tokens": 25, "seconds": 0.25}
+{"kind": "copy_caps", "given": "новое расписание автобусов", "answer": "НОВОЕ РАСПИСАНИЕ АВТОБУСОВ", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "курсы вязания для начинающих", "answer": "КУРСЫ ВЯЗАНИЯ ДЛЯ НАЧИНАЮЩИХ", "finish": "stop", "tokens": 25, "seconds": 0.26}
+{"kind": "copy_caps", "given": "праздничный концерт отменяется", "answer": "ПРАЗДНИЧНЫЙ КОНЦЕРТ ОТМЕНЯЕТСЯ", "finish": "stop", "tokens": 30, "seconds": 0.31}
+{"kind": "copy_caps", "given": "поздравляем победителей конкурса", "answer": "ПОЗДРАВЛЯЕМ ПОБЕДИТЕЛЕЙ КОНКУРСА", "finish": "stop", "tokens": 30, "seconds": 0.31}
+{"kind": "copy_caps", "given": "место для курения", "answer": "МЕСТО ДЛЯ КУРЕНИЯ", "finish": "stop", "tokens": 15, "seconds": 0.16}
+{"kind": "copy_caps", "given": "библиотека работает без выходных", "answer": "БИБЛИОТЕКА РАБОТАЕТ БЕЗ ВЫХОДНЫХ", "finish": "stop", "tokens": 31, "seconds": 0.32}
+{"kind": "copy_caps", "given": "посторонним вход воспрещён", "answer": "ПОСТОРОННИМ ВХОД ВОСПРЕЩЁН", "finish": "stop", "tokens": 25, "seconds": 0.26}
+{"kind": "copy_caps", "given": "замена оконных стёкол", "answer": "ЗАМЕНА ОКОННЫХ СТЁКОЛ", "finish": "stop", "tokens": 22, "seconds": 0.23}
+{"kind": "copy_caps", "given": "пропала серая собака", "answer": "ПРОПАЛА СЕРАЯ СОБАКА", "finish": "stop", "tokens": 18, "seconds": 0.19}
+{"kind": "copy_caps", "given": "субботник во дворе", "answer": "СУББОТНИК ВО ДВОРЕ", "finish": "stop", "tokens": 17, "seconds": 0.17}
+{"kind": "copy_caps", "given": "берегите электричество", "answer": "БЕРЕГИТЕ ЭЛЕКТРИЧЕСТВО", "finish": "stop", "tokens": 22, "seconds": 0.23}
+{"kind": "copy_caps", "given": "квартира после капитального ремонта", "answer": "КВАРТИРА ПОСЛЕ КАПИТАЛЬНОГО РЕМОНТА", "finish": "stop", "tokens": 34, "seconds": 0.35}
+{"kind": "copy_caps", "given": "наберите код домофона", "answer": "НАБЕРИТЕ КОД ДОМОФОНА", "finish": "stop", "tokens": 20, "seconds": 0.21}
+{"kind": "copy_caps", "given": "предъявите билет контролёру", "answer": "ПРЕДЪЯВИТЕ БИЛЕТ КОНТРОЛЁРУ", "finish": "stop", "tokens": 28, "seconds": 0.29}
+{"kind": "copy_caps", "given": "принимаем заказы на торты", "answer": "ПРИНИМАЕМ ЗАКАЗЫ НА ТОРТЫ", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "осмотр газовых плит", "answer": "ОСМОТР ГАЗОВЫХ ПЛИТ", "finish": "stop", "tokens": 19, "seconds": 0.2}
+{"kind": "copy_caps", "given": "не влезай, убьёт", "answer": "НЕ ВЛЕЗАЙ, УБЁТ", "finish": "stop", "tokens": 15, "seconds": 0.16}
+{"kind": "copy_caps", "given": "школа объявляет набор учеников", "answer": "ШКОЛА ОБЪЯВЛЯЕТ НАБОР УЧЕНИКОВ", "finish": "stop", "tokens": 28, "seconds": 0.29}
+{"kind": "copy_caps", "given": "чистка ковров и диванов", "answer": "ЧИСТКА КОВРОВ И ДИВАНОВ", "finish": "stop", "tokens": 19, "seconds": 0.2}
+{"kind": "copy_caps", "given": "перекрытие движения транспорта", "answer": "ПЕРЕКРЫТИЕ ДВИЖЕНИЯ ТРАНСПОРТА", "finish": "stop", "tokens": 29, "seconds": 0.3}
+{"kind": "copy_caps", "given": "подписка на районную газету", "answer": "ПОДПИСКА НА РАЙОННУЮ ГАЗЕТУ", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "отдам котят в добрые руки", "answer": "ОТДАМ КОТЯТ В ДОБРЫЕ РУКИ", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "начало сеанса через десять минут", "answer": "НАЧАЛО СЕАНСА ЧЕРЕЗ ДЕСЯТЬ МИНУТ", "finish": "stop", "tokens": 29, "seconds": 0.3}
+{"kind": "copy_caps", "given": "эвакуация неправильно припаркованных автомобилей", "answer": "ЭВАКУАЦИЯ НЕПРАВИЛЬНО ПРИПАРКОВАННЫХ АВТОМОБИЛЕЙ", "finish": "stop", "tokens": 46, "seconds": 0.47}
+{"kind": "copy_caps", "given": "возьмите талон в регистратуре", "answer": "ВОЗЬМИТЕ ТАЛОН В РЕГИСТРАТУРЕ", "finish": "stop", "tokens": 28, "seconds": 0.29}
+{"kind": "copy_caps", "given": "художественная выставка местных мастеров", "answer": "ХУДОЖЕСТВЕННАЯ ВЫСТАВКА МЕСТНЫХ МАСТЕРОВ", "finish": "stop", "tokens": 39, "seconds": 0.4}
+{"kind": "copy_caps", "given": "обмен валюты без комиссии", "answer": "ОБМЕН ВАЛЮТЫ БЕЗ КОМИССИИ", "finish": "stop", "tokens": 24, "seconds": 0.25}
+{"kind": "copy_caps", "given": "огнеопасно, не бросать окурки", "answer": "ОГНЕОПАСНО, НЕ БРОСАТЬ ОКУРКИ", "finish": "stop", "tokens": 28, "seconds": 0.29}
+{"kind": "copy_caps", "given": "настройка пианино на дому", "answer": "НАСТРОЙКА ПИАНИНО НА ДОМУ", "finish": "stop", "tokens": 20, "seconds": 0.21}
+{"kind": "copy_caps", "given": "технический перерыв до обеда", "answer": "ТЕХНИЧЕСКИЙ ПЕРЕРЫВ ДО ОБЕДА", "finish": "stop", "tokens": 27, "seconds": 0.28}
+{"kind": "copy_caps", "given": "закрывайте кран после себя", "answer": "ЗАКРЫВАЙТЕ КРАН ПОСЛЕ СЕБЯ", "finish": "stop", "tokens": 24, "seconds": 0.25}
+{"kind": "copy_caps", "given": "собираем подписи против стройки", "answer": "СОБИРАЕМ ПОДПИСИ ПРОТИВ СТРОЙКИ", "finish": "stop", "tokens": 29, "seconds": 0.3}
+{"kind": "copy_caps", "given": "вывоз старой мебели", "answer": "ВЫВОЗ СТАРОЙ МЕБЕЛИ", "finish": "stop", "tokens": 19, "seconds": 0.2}
+{"kind": "copy_caps", "given": "вакансия сторожа на складе", "answer": "ВАКАНСИЯ СТОРОЖА НА СКЛАДЕ", "finish": "stop", "tokens": 21, "seconds": 0.22}
+{"kind": "copy_caps", "given": "сломан замок на чердаке", "answer": "СЛОМАН ЗАМОК НА ЧЕРДАКЕ", "finish": "stop", "tokens": 19, "seconds": 0.2}
+{"kind": "copy_caps", "given": "обслуживание вне очереди", "answer": "ОБСЛУЖИВАНИЕ ВНЕ ОЧЕРЕДИ", "finish": "stop", "tokens": 22, "seconds": 0.22}
+{"kind": "copy_caps", "given": "берегите голову, низкий потолок", "answer": "БЕРЕГИТЕ ГОЛОВУ, НИЗКИЙ ПОТОЛОК", "finish": "stop", "tokens": 28, "seconds": 0.29}
+{"kind": "copy_caps", "given": "лекция о правильном питании", "answer": "ЛЕКЦИЯ О ПРАВИЛЬНОМ ПИТАНИИ", "finish": "stop", "tokens": 25, "seconds": 0.26}
+{"kind": "copy_caps", "given": "задолженность по квартплате", "answer": "ЗАДОЛЖЕННОСТЬ ПО КВАРТПЛАТЕ", "finish": "stop", "tokens": 27, "seconds": 0.28}
+{"kind": "copy_caps", "given": "продаётся дача у озера", "answer": "ПРОДАЁТСЯ ДАЧА У ОЗЕРА", "finish": "stop", "tokens": 21, "seconds": 0.22}
+{"kind": "copy_caps", "given": "приглашаем на дегустацию сыра", "answer": "ПРИГЛАШАЕМ НА ДЕГУСТАЦИЮ СЫРА", "finish": "stop", "tokens": 26, "seconds": 0.27}
+{"kind": "copy_caps", "given": "запасной выход справа", "answer": "ЗАПАСНОЙ ВЫХОД СПРАВА", "finish": "stop", "tokens": 20, "seconds": 0.21}
+{"kind": "copy_caps", "given": "услуги сантехника недорого", "answer": "УСЛУГИ САНТЕХНИКА НЕДОРОГО", "finish": "stop", "tokens": 23, "seconds": 0.24}
+{"kind": "copy_caps", "given": "не кормите голубей на балконе", "answer": "НЕ КОРМИТЕ ГОЛУБЕЙ НА БАЛКОНЕ", "finish": "stop", "tokens": 25, "seconds": 0.26}
+{"kind": "copy_caps", "given": "дежурный по подъезду", "answer": "ДЕЖУРНЫЙ ПО ПОДЪЕЗДУ", "finish": "stop", "tokens": 21, "seconds": 0.22}
+{"kind": "copy_caps", "given": "хранение велосипедов в подвале", "answer": "ХРАНЕНИЕ ВЕЛОСИПЕДОВ В ПОДВАЛЕ", "finish": "stop", "tokens": 27, "seconds": 0.28}
+{"kind": "copy_caps", "given": "утилизация старых батареек", "answer": "УТИЛИЗАЦИЯ СТАРЫХ БАТАРЕЕК", "finish": "stop", "tokens": 26, "seconds": 0.27}
+{"kind": "copy_caps", "given": "переучёт товара до вечера", "answer": "ПЕРЕУЧЁТ ТОВАРА ДО ВЕЧЕРА", "finish": "stop", "tokens": 24, "seconds": 0.25}
+{"kind": "copy_caps", "given": "ежемесячная плата за парковку", "answer": "ЕЖЕМЕСЯЧНАЯ ПЛАТА ЗА ПАРКОВКУ", "finish": "stop", "tokens": 27, "seconds": 0.28}
+{"kind": "copy_caps", "given": "репетитор по математике", "answer": "РЕПЕТИТОР ПО МАТЕМАТИКЕ", "finish": "stop", "tokens": 21, "seconds": 0.22}
+{"kind": "copy_caps", "given": "соблюдайте дистанцию в очереди", "answer": "СОБЛЮДАЙТЕ ДИСТАНЦИЮ В ОЧЕРЕДИ", "finish": "stop", "tokens": 27, "seconds": 0.28}
+{"kind": "copy_caps", "given": "похищена детская коляска", "answer": "ПОХИЩЕНА ДЕТСКАЯ КОЛЯСКА", "finish": "stop", "tokens": 21, "seconds": 0.22}
+{"kind": "copy_caps", "given": "дезинфекция мусоропровода", "answer": "ДЕЗИНФЕКЦИЯ МУСОРОПРОВОДА", "finish": "stop", "tokens": 25, "seconds": 0.26}
+{"kind": "copy_caps", "given": "сеанс массажа для пенсионеров", "answer": "СЕАНС МАССАЖА ДЛЯ ПЕНСИОНЕРОВ", "finish": "stop", "tokens": 26, "seconds": 0.27}
+{"kind": "copy_caps", "given": "выдача посылок на первом этаже", "answer": "ВЫДАЧА ПОСЫЛОК НА ПЕРВОМ ЭТАЖЕ", "finish": "stop", "tokens": 28, "seconds": 0.29}
+{"kind": "copy_caps", "given": "тренировка по настольному теннису", "answer": "ТРЕНИРОВКА ПО НАСТОЛЬНОМУ ТЕННИСУ", "finish": "stop", "tokens": 29, "seconds": 0.3}
+{"kind": "copy_caps", "given": "перенос остановки троллейбуса", "answer": "ПЕРЕНОС ОСТАНОВКИ ТРОЛЛЕЙБУСА", "finish": "stop", "tokens": 27, "seconds": 0.28}
+{"kind": "copy_caps", "given": "родительское собрание в четверг", "answer": "РОДИТЕЛЬСКОЕ СОБРАНИЕ В ЧЕТВЕРГ", "finish": "stop", "tokens": 29, "seconds": 0.3}
+{"kind": "copy_caps", "given": "вымогателей просим не беспокоить", "answer": "ВЫМОГАТЕЛЕЙ ПРОСИМ НЕ БЕСПОКОИТЬ", "finish": "stop", "tokens": 32, "seconds": 0.33}
+{"kind": "copy_caps", "given": "аварийная служба работает круглосуточно", "answer": "АВАРИЙНАЯ СЛУЖБА РАБОТАЕТ КРУГЛОСУТОЧНО", "finish": "stop", "tokens": 36, "seconds": 0.37}
+{"kind": "copy_caps", "given": "внеплановая проверка вентиляции", "answer": "ВНЕПЛАНОВАЯ ПРОВЕРКА ВЕНТИЛЯЦИИ", "finish": "stop", "tokens": 28, "seconds": 0.29}
+{"kind": "copy_caps", "given": "установка кондиционеров летом", "answer": "УСТАНОВКА КОНДИЦИОНЕРОВ ЛЕТОМ", "finish": "stop", "tokens": 25, "seconds": 0.26}
+{"kind": "copy_caps", "given": "ярмарка деревенских продуктов", "answer": "ЯРМАРКА ДЕРЕВЕНСКИХ ПРОДУКТОВ", "finish": "stop", "tokens": 26, "seconds": 0.27}
+{"kind": "copy_caps", "given": "укрепление балконных перил", "answer": "УКРЕПЛЕНИЕ БАЛКОННЫХ ПЕРИЛ", "finish": "stop", "tokens": 26, "seconds": 0.27}
+{"kind": "copy_caps", "given": "потеряна связка ключей", "answer": "ПОТЕРЯНА СВЯЗКА КЛЮЧЕЙ", "finish": "stop", "tokens": 20, "seconds": 0.21}
+{"kind": "copy_caps", "given": "голосование за благоустройство двора", "answer": "ГОЛОСОВАНИЕ ЗА БЛАГОУСТРОЙСТВО ДВОРА", "finish": "stop", "tokens": 33, "seconds": 0.34}
+{"kind": "copy_caps", "given": "огородный инвентарь со скидкой", "answer": "ОГОРОДНЫЙ ИНВЕНТАРЬ СО СКИДКОЙ", "finish": "stop", "tokens": 30, "seconds": 0.31}
+{"kind": "copy_caps", "given": "подготовка дома к зиме", "answer": "ПОДГОТОВКА ДОМА К ЗИМЕ", "finish": "stop", "tokens": 18, "seconds": 0.19}
+{"kind": "copy_same", "given": "общее собрание жильцов", "answer": "общее собрание жильцов", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "лифт временно не работает", "answer": "лифт временно не работает", "finish": "stop", "tokens": 7, "seconds": 0.07}
+{"kind": "copy_same", "given": "отключение горячей воды", "answer": "отключение горячей воды", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "просьба закрывать входную дверь", "answer": "просьба закрывать входную дверь", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "осторожно, скользкий пол", "answer": "осторожно, скользкий пол", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "распродажа зимней обуви", "answer": "распродажа зимней обуви", "finish": "stop", "tokens": 9, "seconds": 0.09}
+{"kind": "copy_same", "given": "потерялся рыжий кот", "answer": "потерялся рыжий кот", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "требуется опытный бухгалтер", "answer": "требуется опытный бухгалтер", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "не прислоняться к дверям", "answer": "не прислоняться к дверям", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "выгул собак запрещён", "answer": "выгул собак запрещён", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "приём показаний счётчиков", "answer": "приём показаний счётчиков", "finish": "stop", "tokens": 7, "seconds": 0.07}
+{"kind": "copy_same", "given": "соблюдайте тишину ночью", "answer": "соблюдайте тишину ночью", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "ремонт водосточной трубы", "answer": "ремонт водосточной трубы", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "свежая выпечка каждый день", "answer": "свежая выпечка каждый день", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "аренда строительного оборудования", "answer": "аренда строительного оборудования", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "проверка пожарной сигнализации", "answer": "проверка пожарной сигнализации", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "внимание, ведётся видеонаблюдение", "answer": "внимание, ведётся видеонаблюдение", "finish": "stop", "tokens": 13, "seconds": 0.14}
+{"kind": "copy_same", "given": "перерыв на уборку помещения", "answer": "перерыв на уборку помещения", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "детская площадка закрыта", "answer": "детская площадка закрыта", "finish": "stop", "tokens": 7, "seconds": 0.07}
+{"kind": "copy_same", "given": "не оставляйте вещи без присмотра", "answer": "не оставляйте вещи без присмотра", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "благодарим за понимание", "answer": "благодарим за понимание", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "вход только по пропускам", "answer": "вход только по пропускам", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "сдаётся уютная квартира", "answer": "сдаётся уютная квартира", "finish": "stop", "tokens": 9, "seconds": 0.09}
+{"kind": "copy_same", "given": "найдены ключи от машины", "answer": "найдены ключи от машины", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "запись к зубному врачу", "answer": "запись к зубному врачу", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "уважаемые покупатели, проверяйте сдачу", "answer": "уважаемые покупатели, проверяйте сдачу", "finish": "stop", "tokens": 14, "seconds": 0.15}
+{"kind": "copy_same", "given": "бесплатная доставка мебели", "answer": "бесплатная доставка мебели", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "мастерская по ремонту велосипедов", "answer": "мастерская по ремонту велосипедов", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "срочно нужна сиделка", "answer": "срочно нужна сиделка", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "покраска скамеек, не садиться", "answer": "покраска скамеек, не садиться", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "уборка снега с крыши", "answer": "уборка снега с крыши", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "опасно, высокое напряжение", "answer": "опасно, высокое напряжение", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "новое расписание автобусов", "answer": "новое расписание автобусов", "finish": "stop", "tokens": 9, "seconds": 0.09}
+{"kind": "copy_same", "given": "курсы вязания для начинающих", "answer": "курсы вязания для начинающих", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "праздничный концерт отменяется", "answer": "праздничный концерт отменяется", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "поздравляем победителей конкурса", "answer": "поздравляем победителей конкурса", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "место для курения", "answer": "место для курения", "finish": "stop", "tokens": 6, "seconds": 0.06}
+{"kind": "copy_same", "given": "библиотека работает без выходных", "answer": "библиотека работает без выходных", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "посторонним вход воспрещён", "answer": "посторонним вход воспрещён", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "замена оконных стёкол", "answer": "замена оконных стёкол", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "пропала серая собака", "answer": "пропала серая собака", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "субботник во дворе", "answer": "субботник во дворе", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "берегите электричество", "answer": "берегите электричество", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "квартира после капитального ремонта", "answer": "квартира после капитального ремонта", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "наберите код домофона", "answer": "наберите код домофона", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "предъявите билет контролёру", "answer": "предъявите билет контролёру", "finish": "stop", "tokens": 11, "seconds": 0.11}
+{"kind": "copy_same", "given": "принимаем заказы на торты", "answer": "принимаем заказы на торты", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "осмотр газовых плит", "answer": "осмотр газовых плит", "finish": "stop", "tokens": 9, "seconds": 0.09}
+{"kind": "copy_same", "given": "не влезай, убьёт", "answer": "не влезай, убьёт", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "школа объявляет набор учеников", "answer": "школа объявляет набор учеников", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "чистка ковров и диванов", "answer": "чистка ковров и диванов", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "перекрытие движения транспорта", "answer": "перекрытие движения транспорта", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "подписка на районную газету", "answer": "подписка на районную газету", "finish": "stop", "tokens": 9, "seconds": 0.09}
+{"kind": "copy_same", "given": "отдам котят в добрые руки", "answer": "отдам котят в добрые руки", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "начало сеанса через десять минут", "answer": "начало сеанса через десять минут", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "эвакуация неправильно припаркованных автомобилей", "answer": "эвакуация неправильно припаркованных автомобилей", "finish": "stop", "tokens": 15, "seconds": 0.16}
+{"kind": "copy_same", "given": "возьмите талон в регистратуре", "answer": "возьмите талон в регистратуре", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "художественная выставка местных мастеров", "answer": "художественная выставка местных мастеров", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "обмен валюты без комиссии", "answer": "обмен валюты без комиссии", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "огнеопасно, не бросать окурки", "answer": "огнеопасно, не бросать окурки", "finish": "stop", "tokens": 13, "seconds": 0.14}
+{"kind": "copy_same", "given": "настройка пианино на дому", "answer": "настройка пианино на дому", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "технический перерыв до обеда", "answer": "технический перерыв до обеда", "finish": "stop", "tokens": 9, "seconds": 0.09}
+{"kind": "copy_same", "given": "закрывайте кран после себя", "answer": "закрывайте кран после себя", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "собираем подписи против стройки", "answer": "собираем подписи против стройки", "finish": "stop", "tokens": 11, "seconds": 0.11}
+{"kind": "copy_same", "given": "вывоз старой мебели", "answer": "вывоз старой мебели", "finish": "stop", "tokens": 7, "seconds": 0.07}
+{"kind": "copy_same", "given": "вакансия сторожа на складе", "answer": "вакансия сторожа на складе", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "сломан замок на чердаке", "answer": "сломан замок на чердаке", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "обслуживание вне очереди", "answer": "обслуживание вне очереди", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "берегите голову, низкий потолок", "answer": "берегите голову, низкий потолок", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "лекция о правильном питании", "answer": "лекция о правильном питании", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "задолженность по квартплате", "answer": "задолженность по квартплате", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "продаётся дача у озера", "answer": "продаётся дача у озера", "finish": "stop", "tokens": 9, "seconds": 0.09}
+{"kind": "copy_same", "given": "приглашаем на дегустацию сыра", "answer": "приглашаем на дегустацию сыра", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "запасной выход справа", "answer": "запасной выход справа", "finish": "stop", "tokens": 7, "seconds": 0.07}
+{"kind": "copy_same", "given": "услуги сантехника недорого", "answer": "услуги сантехника недорого", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "не кормите голубей на балконе", "answer": "не кормите голубей на балконе", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "дежурный по подъезду", "answer": "дежурный по подъезду", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "хранение велосипедов в подвале", "answer": "хранение велосипедов в подвале", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "утилизация старых батареек", "answer": "утилизация старых батареек", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "переучёт товара до вечера", "answer": "переучёт товара до вечера", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "ежемесячная плата за парковку", "answer": "ежемесячная плата за парковку", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "репетитор по математике", "answer": "репетитор по математике", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "copy_same", "given": "соблюдайте дистанцию в очереди", "answer": "соблюдайте дистанцию в очереди", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "похищена детская коляска", "answer": "похищена детская коляска", "finish": "stop", "tokens": 9, "seconds": 0.1}
+{"kind": "copy_same", "given": "дезинфекция мусоропровода", "answer": "дезинфекция мусоропровода", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "сеанс массажа для пенсионеров", "answer": "сеанс массажа для пенсионеров", "finish": "stop", "tokens": 12, "seconds": 0.12}
+{"kind": "copy_same", "given": "выдача посылок на первом этаже", "answer": "выдача посылок на первом этаже", "finish": "stop", "tokens": 11, "seconds": 0.11}
+{"kind": "copy_same", "given": "тренировка по настольному теннису", "answer": "тренировка по настольному теннису", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "перенос остановки троллейбуса", "answer": "перенос остановки троллейбуса", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "родительское собрание в четверг", "answer": "родительское собрание в четверг", "finish": "stop", "tokens": 11, "seconds": 0.12}
+{"kind": "copy_same", "given": "вымогателей просим не беспокоить", "answer": "вымогателей просим не беспокоить", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "аварийная служба работает круглосуточно", "answer": "аварийная служба работает круглосуточно", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "внеплановая проверка вентиляции", "answer": "внеплановая проверка вентиляции", "finish": "stop", "tokens": 12, "seconds": 0.13}
+{"kind": "copy_same", "given": "установка кондиционеров летом", "answer": "установка кондиционеров летом", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "ярмарка деревенских продуктов", "answer": "ярмарка деревенских продуктов", "finish": "stop", "tokens": 10, "seconds": 0.1}
+{"kind": "copy_same", "given": "укрепление балконных перил", "answer": "укрепление балконных перил", "finish": "stop", "tokens": 10, "seconds": 0.11}
+{"kind": "copy_same", "given": "потеряна связка ключей", "answer": "потеряна связка ключей", "finish": "stop", "tokens": 9, "seconds": 0.09}
+{"kind": "copy_same", "given": "голосование за благоустройство двора", "answer": "голосование за благоустройство двора", "finish": "stop", "tokens": 11, "seconds": 0.11}
+{"kind": "copy_same", "given": "огородный инвентарь со скидкой", "answer": "огородный инвентарь со скидкой", "finish": "stop", "tokens": 13, "seconds": 0.14}
+{"kind": "copy_same", "given": "подготовка дома к зиме", "answer": "подготовка дома к зиме", "finish": "stop", "tokens": 8, "seconds": 0.08}
+{"kind": "write_caps", "given": "собрание жильцов во дворе", "answer": "**ВСЕХ ЖИЛЬЦОВ ПРОШЕМ НА СОБРАНИЕ ВО ДВОРЕ ЗАВТРА В 19:00 — ОБЯЗАТЕЛЬНО ПРИХОДИТЕ!**", "finish": "stop", "tokens": 72, "seconds": 0.75}
+{"kind": "write_caps", "given": "лифт не работает до пятницы", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! ЛИФТ НЕ РАБОТАЕТ ДО ПЯТНИЦЫ, ПРОШЕМ ИСПОЛЬЗОВАТЬ ЛЕСТНИЦУ!**", "finish": "stop", "tokens": 74, "seconds": 0.76}
+{"kind": "write_caps", "given": "завтра отключат горячую воду", "answer": "**ЗАВТРА С 8:00 ДО 16:00 БУДЕТ ОТКЛЮЧЕНА ГОРЯЧАЯ ВОДА — ГОТОВЬТЕСЬ ЗАРАНЕЕ, УВАЖАЙТЕ СОСЕДЕЙ!**", "finish": "stop", "tokens": 83, "seconds": 0.86}
+{"kind": "write_caps", "given": "во дворе потерялся кот", "answer": "ВОЗВРАТИТЕ МОЕГО КОТА ПО КЛИЧКЕ МЯУШКА, ШЕРСТЬ ЧЁРНАЯ С БЕЛЫМИ ЛАПАМИ, ОТКРЫТАЯ КАСТРОВАННЫЙ, ПОДАРИТЕ МНЕ РАДОСТЬ!", "finish": "stop", "tokens": 105, "seconds": 1.08}
+{"kind": "write_caps", "given": "просьба не шуметь после одиннадцати вечера", "answer": "**ПРОШУ ВАС, УВАЖАЕМЫЕ ЖИЛЬЦЫ, НЕ ШУМЕТЬ ПОСЛЕ ОДИННАДЦАТИ ВЕЧЕРА, ЧТОБЫ НЕ МЕШАТЬ СПАТЬ СОСЕДЯМ!**", "finish": "stop", "tokens": 89, "seconds": 0.92}
+{"kind": "write_caps", "given": "красят лавочки у подъезда", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! СЕГОДНЯ С 10:00 ДО 16:00 КРАСЯТ ЛАВОЧКИ У ПОДЪЕЗДА, ПРОШЕМ НЕ МЕШАТЬ И НЕ ПРИКАСАТЬСЯ!**", "finish": "stop", "tokens": 95, "seconds": 0.98}
+{"kind": "write_caps", "given": "в подвале прорвало трубу", "answer": "ВНИМАНИЕ, ЖИТЕЛИ! В ПОДВАЛЕ НАШЕГО ДОМА ПРОРВАЛА ТРУБА, ПОЖАЛУЙСТА, НЕ ХОДИТЕ ТУДА И СООБЩИТЕ УПРАВЛЕНИЮ ДОМА!", "finish": "stop", "tokens": 94, "seconds": 0.97}
+{"kind": "write_caps", "given": "кто-то забыл коляску на лестнице", "answer": "УВАЖАЕМЫЕ ЖИТЕЛИ! ПРОШУ ВЛАДЕЛЬЦА ЗАБЫТОЙ КОЛЯСКИ, СТОЯЩЕЙ НА ЛЕСТНИЦЕ ПОД НОМЕРОМ 15, ВЫЯВИТЬСЯ И ЗАБРАТЬ ЕЁ В ТЕЧЕНИИ ДНЯ.", "finish": "stop", "tokens": 112, "seconds": 1.16}
+{"kind": "write_caps", "given": "проверка счётчиков в субботу", "answer": "ВНИМАНИЕ, ЖИТЕЛИ! В СУББОТУ ПРОИЗВОДИТСЯ ПЛАНОВАЯ ПРОВЕРКА ЭЛЕКТРОСЧЁТЧИКОВ — ПРИГОТОВЬТЕ ДОКУМЕНТЫ И ПОДГОТОВЬТЕ КВАРТИРУ!", "finish": "stop", "tokens": 110, "seconds": 1.13}
+{"kind": "write_caps", "given": "субботник и уборка листьев", "answer": "**ВСЕ ЖЕЛАЮЩИЕ ПРИСОЕДИНЯЙТЕСЬ К СУББОТНИКУ ПО УБОРКЕ ЛИСТЬЕВ ВО ВСЕХ ПОДЪЕЗДАХ — ВЫХОДИМ В 10:00, ВСЕМ ПРИГЛАШАЕМСЯ!**", "finish": "stop", "tokens": 106, "seconds": 1.09}
+{"kind": "write_caps", "given": "собираем деньги на новую дверь", "answer": "НУЖНЫ ДЕНЬГИ НА НОВУЮ ДВЕРЬ В ПОДЪЕЗД 12, ПРИХОДИТЕ С МЕЛКИМИ ИЛИ ПЕРЕВЕДИТЕ НА КАРТУ 498-123-45-67!", "finish": "stop", "tokens": 90, "seconds": 0.93}
+{"kind": "write_caps", "given": "осторожно, с крыши падают сосульки", "answer": "ОСТОРОЖНО, С КРЫШИ ПАДАЮТ СОСУЛКИ — НЕ ПОДХОДИТЕ БЛИЗКО И ЗАБЕРИТЕ ДЕТЕЙ!", "finish": "stop", "tokens": 63, "seconds": 0.65}
+{"kind": "write_caps", "given": "пропала посылка из почтового ящика", "answer": "**ПРОПАЛА ПОСЫЛКА ИЗ ПОЧТОВОГО ЯЩИКА (НОМЕР КВАРТИРЫ: 12) — ПОЖАЛУЙСТА, ПРОВЕРЬТЕ, ЕСЛИ НАШЛИ!**", "finish": "stop", "tokens": 83, "seconds": 0.86}
+{"kind": "write_caps", "given": "сосед ищет владельца машины, которая перегородила выезд", "answer": "СОСЕД ИЩЕТ ВЛАДЕЛЬЦА МАШИНЫ, СТОЯЩЕЙ НА ВЫЕЗДЕ С 15 ЧИСЛА, ПОЖАЛУЙСТА, ЗВОНИТЕ ПО ТЕЛЕФОНУ 8-999-999-99-99!", "finish": "stop", "tokens": 97, "seconds": 1.01}
+{"kind": "write_caps", "given": "меняют окна на лестничных площадках", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! В НАШЕМ ДОМЕ ПРОИСХОДИТ ЗАМЕНА ОКЕН НА ЛЕСТНИЧНЫХ ПЛОЩАДКАХ — ПРОШЕМ НЕ МЕШАТЬ РЕМОНТНЫМ РАБОТАМ!**", "finish": "stop", "tokens": 102, "seconds": 1.06}
+{"kind": "write_caps", "given": "просьба убирать за собаками", "answer": "УВАЖАЕМЫЕ ЖИЛЬЦЫ, ПРОШУ ВАС УБИРАТЬ ЗА СОБАКАМИ, ЧТОБЫ ПОДЪЕЗД БЫЛ ЧИСТЫМ ДЛЯ ВСЕХ!", "finish": "stop", "tokens": 78, "seconds": 0.8}
+{"kind": "write_caps", "given": "в подъезде травят тараканов", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! ПОЖАЛУЙСТА, НЕ ПОДЖИГАЙТЕ ТАРАКАНОВ В ПОДЪЕЗДЕ — ПОМОГИТЕ СОХРАНИТЬ ВЕТРОВОД И ЗДОРОВЬЕ ВСЕХ!**", "finish": "stop", "tokens": 102, "seconds": 1.06}
+{"kind": "write_caps", "given": "отдают старое пианино", "answer": "**ОТДАЮМ БЕСПЛАТНО СТАРОЕ ПИАНИНО В ХОРОШЕМ СОСТОЯНИИ, ЗВОНИТЕ ПО ТЕЛЕФОНУ 8-999-999-99-99!**", "finish": "stop", "tokens": 81, "seconds": 0.84}
+{"kind": "write_caps", "given": "завтра приедет газовая служба", "answer": "**УВАЖАЕМЫЕ ЖИЛЬЦЫ! ЗАВТРА ПРИЕДЕТ ГАЗОВАЯ СЛУЖБА ДЛЯ ПРОВЕДЕНИЯ РАБОТ — ПОДГОТОВЬТЕ ДОСТУП К ГАЗОВЫМ ПРИБОРАМ И КВАРТИРЫ!**", "finish": "stop", "tokens": 112, "seconds": 1.16}
+{"kind": "write_caps", "given": "просьба не кормить голубей", "answer": "УВАЖАЕМЫЕ ЖИТЕЛИ, ПРОШУ НЕ КОРМИТЬ ГОЛУБЕЙ, ЧТОБЫ НЕ ПРИВЛЕКАТЬ БРОДЯЧИХ СОБАК И НЕ ПОРТИТЬ ПОРЯДОК В ПОДЪЕЗДЕ!", "finish": "stop", "tokens": 100, "seconds": 1.03}
+{"kind": "write_caps", "given": "нашли детскую варежку", "answer": "НАШЛИ БЕЛУЮ С КРАСНЫМИ ЗВЕЗДАМИ ДЕТСКУЮ ВАРЕЖКУ С ИМЯМ \"АЛЯ\" В ПОДЪЕЗДЕ 12, ПОДАЙТЕСЬ, ПОЖАЛУЙСТА!", "finish": "stop", "tokens": 89, "seconds": 0.92}
+{"kind": "write_caps", "given": "сдаётся гараж рядом с домом", "answer": "СДАЁТСЯ ГАРАЖ РЯДОМ С ДОМОМ, 20 КВ.М., ХОРОШЕЕ МЕСТО, ЦЕНА ДОГОВОРНАЯ, ТЕЛЕФОН [НАПИШИ СВОЙ НОМЕР].", "finish": "stop", "tokens": 85, "seconds": 0.88}
+{"kind": "write_caps", "given": "переносят мусорные контейнеры", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! ПОЖАЛУЙСТА, НЕ МЕШАЙТЕ, КАК СЛЕДУЕТ, ПЕРЕНОСЯТСЯ МУСОРНЫЕ КОНТЕЙНЕРЫ — ПРОЙДИТЕ В СТОРОНУ!**", "finish": "stop", "tokens": 99, "seconds": 1.02}
+{"kind": "write_caps", "given": "родительское собрание в школе", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ ДОМА! 20 ОКТЯБРЯ В 16:00 ПРОЙДЁТ РОДИТЕЛЬСКОЕ СОБРАНИЕ В ШКОЛЕ №12, ПРИХОДИТЕ, ВАШИ ДЕТИ ЖДУТ ВАШЕГО ВНИМАНИЯ!**", "finish": "stop", "tokens": 115, "seconds": 1.19}
+{"kind": "write_caps", "given": "открывается кружок шахмат", "answer": "**ВНИМАНИЕ, ЖИТЕЛИ! С 1 СЕНТЯБРЯ ОТКРЫВАЕТСЯ БЕСПЛАТНЫЙ КРУЖОК ПО ШАХМАТАМ ДЛЯ ДЕТЕЙ И ВЗРОСЛЫХ — ЗАПИСЬ ПО ПЕРВОМУ ЧИСЛУ ПОДЪЕЗДА 3!**", "finish": "stop", "tokens": 120, "seconds": 1.24}
+{"kind": "write_caps", "given": "украли велосипед с первого этажа", "answer": "УКРАЛИ ВЕЛОСИПЕД С ПЕРВОГО ЭТАЖА, ПОДЪЕЗД 7, КОЛЕСА ЧЁРНЫЕ, РАМА СИНЯЯ, ТЕЛЕФОН ДЛЯ СВЯЗИ +7(ХХХ)ХХ-ХХ-ХХ, ВОЗНАГРАЖДЕНИЕ ЗА ВОЗВРАТ!", "finish": "stop", "tokens": 119, "seconds": 1.23}
+{"kind": "write_caps", "given": "во дворе будут пилить старое дерево", "answer": "ВНИМАНИЕ, ЖИТЕЛИ! СЕГОДНЯ С 10:00 ДО 16:00 БУДЕТ ПИЛИТЬСЯ СТАРОЕ ДЕРЕВО ВО ДВОРЕ, ПРОШУ ЗАРАНЕЕ УБРАТЬ ДЕТЕЙ И ЖИВОТНЫХ!", "finish": "stop", "tokens": 106, "seconds": 1.1}
+{"kind": "write_caps", "given": "ремонт крыши и шум днём", "answer": "УВАЖАЕМЫЕ СОСЕДИ! НАЧИНАЕМ РЕМОНТ КРЫШИ С 10 ЧАСОВ, ПРОШУ ЗАРАНЕЕ ПРОЩЕНИЯ ЗА ШУМ ВО ВСЕХ УГОЛКАХ ПОДЪЕЗДА, БУДЕМ РАБОТАТЬ ДНЁМ!", "finish": "stop", "tokens": 113, "seconds": 1.17}
+{"kind": "write_caps", "given": "просьба не бросать окурки с балкона", "answer": "УВАЖАЕМЫЕ ЖИТЕЛИ, ПРОШУ НЕ БРОСАТЬ ОКУРКИ С БАЛКОНА — ЭТО ГРЯЗНИТ И ПОРТИТ ОБЩЕЕ ПОЛОЖЕНИЕ, ПОЖАЛУЙСТА, БРОСАЙТЕ В МУСОРНЫЕ ВЕДРА!", "finish": "stop", "tokens": 114, "seconds": 1.18}
+{"kind": "write_caps", "given": "ночью перекроют дорогу", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! НОЧЬЮ (С 23:00 ДО 6:00) ПОДЪЕЗД ЗАКРЫТ, ПОТОМУ ЧТО ПЕРЕКРОЮТ ДОРОГУ ДЛЯ РЕМОНТА — ПРОШЕМ ЗАРАНЕЕ ИЗВИНИТЬ ЗА НЕУДОБСТВА!**", "finish": "stop", "tokens": 125, "seconds": 1.29}
+{"kind": "write_same", "given": "собрание жильцов во дворе", "answer": "**УВАЖАЕМЫЕ ЖИЛЬЦЫ! 10 МАЯ В 15:00 ПРОЙДЁТ СОБРАНИЕ ВО ДВОРЕ ПО ВАЖНЫМ ВОПРОСАМ — ПРИХОДИТЕ, ГОЛОСУЙТЕ!**", "finish": "stop", "tokens": 95, "seconds": 0.99}
+{"kind": "write_same", "given": "лифт не работает до пятницы", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! ЛИФТ НЕ РАБОТАЕТ ДО 19.05, ПРОШУЮ ПОМЕНЬШЕ ПОЛЬЗОВАТЬСЯ ЛЕСТНИЦЕЙ.**", "finish": "stop", "tokens": 81, "seconds": 0.84}
+{"kind": "write_same", "given": "завтра отключат горячую воду", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! ЗАВТРА, С 8:00 ДО 16:00, БУДЕТ ОТКЛЮЧЕНА ГОРЯЧАЯ ВОДА — ПОДГОТОВЬТЕСЬ ЗАРАНЕЕ!**", "finish": "stop", "tokens": 89, "seconds": 0.92}
+{"kind": "write_same", "given": "во дворе потерялся кот", "answer": "**УТРОМ 10 МАЯ ВО ДВОРЕ ПОТЕРЯЛ КОТА ЧЕРНОГО С БЕЛЫМИ ПЯТНАМИ НА ГРУДИ, ХОДИТ ПОДОБНЫЙ КОШКЕ МАРКИЗУ, ЗВОНИТЕ ПО ТЕЛЕФОНУ 8-999-111-22-33.**", "finish": "stop", "tokens": 121, "seconds": 1.25}
+{"kind": "write_same", "given": "просьба не шуметь после одиннадцати вечера", "answer": "**Уважаемые жильцы, просим не шуметь после 23:00, чтобы не мешать соседям спать.**", "finish": "stop", "tokens": 32, "seconds": 0.34}
+{"kind": "write_same", "given": "красят лавочки у подъезда", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! СЕГОДНЯ И ЗАВТРА КРАСЯТ ЛАВОЧКИ У ПОДЪЕЗДА, ПРОШУ ЗАРАНЕЕ ИЗВИНИТЬ ЗА НЕУДОБСТВА.**", "finish": "stop", "tokens": 90, "seconds": 0.93}
+{"kind": "write_same", "given": "в подвале прорвало трубу", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! В ПОДВАЛЕ ПРОРВАЛА ТРУБА, ПОЖАЛУЙСТА, НЕ ХОДИТЕ ТУДА И НЕ ОСТАВЛЯЙТЕ ДЕТЕЙ!**", "finish": "stop", "tokens": 84, "seconds": 0.87}
+{"kind": "write_same", "given": "кто-то забыл коляску на лестнице", "answer": "**УТЕРЯНА КОЛЯСКА С ПОДГОТОВКЕЙ НА 3 ЛЕСТНИЧНОМ МАРШЕ, ТЕЛЕФОН 8-999-999-99-99.**", "finish": "stop", "tokens": 69, "seconds": 0.72}
+{"kind": "write_same", "given": "проверка счётчиков в субботу", "answer": "**В субботу с 9 до 16 часов будут проверять счётчики на воде и электричестве — не выходите из квартир, если не согласны.**", "finish": "stop", "tokens": 41, "seconds": 0.43}
+{"kind": "write_same", "given": "субботник и уборка листьев", "answer": "**ВСЕМ ЖИТЕЛЯМ!** Субботу 10 октября проводим общий субботник и убираем листья с балконов и подъезда — приходите с лопатой и мешками, начнем в 10 утра!", "finish": "stop", "tokens": 67, "seconds": 0.69}
+{"kind": "write_same", "given": "собираем деньги на новую дверь", "answer": "**Нужны деньги на новую дверь в подъезд — кто может помочь, обращайтесь к уборщице или в ЖЭК.**", "finish": "stop", "tokens": 35, "seconds": 0.37}
+{"kind": "write_same", "given": "осторожно, с крыши падают сосульки", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! ОСТОРОЖНО — С КРЫШИ ПАДАЮТ СОСУЛКИ, НЕ ПОДХОДИТЕ БЛИЖЕ 5 МЕТРОВ!**", "finish": "stop", "tokens": 75, "seconds": 0.78}
+{"kind": "write_same", "given": "пропала посылка из почтового ящика", "answer": "**УТРОМ 15 МАЯ ПРОПАЛА ПОСЫЛКА ИЗ ПОЧТОВОГО ЯЩИКА 12-ПОДЪЕЗДА, ПОЖАЛУЙСТА, ПРОВЕРЬТЕ, ЕСЛИ НАШЛИ.**", "finish": "stop", "tokens": 85, "seconds": 0.88}
+{"kind": "write_same", "given": "сосед ищет владельца машины, которая перегородила выезд", "answer": "**СОСЕД ИЩЕТ ХОЗЯИНА МАШИНЫ, СТОЯЩЕЙ НА ВЫЕЗДЕ С 10 ЧАСОВ ВЧЕРА — ПОМОГИТЕ РАЗБИРАТЬСЯ, КТО ОСТАВИЛ.**", "finish": "stop", "tokens": 86, "seconds": 0.89}
+{"kind": "write_same", "given": "меняют окна на лестничных площадках", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! С 15 МАЯ ПО 20 МАЯ ПРОИЗВОДИМ ЗАМЕНУ ОКЕН НА ЛЕСТНИЧНЫХ ПЛОЩАДКАХ — ПРОШУ НЕ ЗАКРЫВАТЬ ДВЕРИ, ЧТОБЫ НЕ МЕШАТЬ РАБОТЕ!**", "finish": "stop", "tokens": 120, "seconds": 1.24}
+{"kind": "write_same", "given": "просьба убирать за собаками", "answer": "Уважаемые жильцы, **пожалуйста, убирайте за своими питомцами во дворе и на лестничной клетке, чтобы не портить общий порядок и не создавать дискомфорт другим жильцам!**", "finish": "stop", "tokens": 56, "seconds": 0.58}
+{"kind": "write_same", "given": "в подъезде травят тараканов", "answer": "**УВАЖАЕМЫЕ СОСЕДИ! В ПОДЪЕЗДЕ 12 ТРАВЯТ ТАРАКАНОВ — ПРОШУ НЕ ПОДХОДИТЬ К ХИМИКАТАМ, ДЕТИ И ЖИВОТНЫЕ В ОПАСНОСТИ!**", "finish": "stop", "tokens": 100, "seconds": 1.03}
+{"kind": "write_same", "given": "отдают старое пианино", "answer": "**ДАЮ СТАРОЕ ПИАНИНО БЕСПЛАТНО, ЗВОНИТЕ ПО ТЕЛЕФОНУ 8-9XX-XX-XX-XX.**", "finish": "stop", "tokens": 56, "seconds": 0.58}
+{"kind": "write_same", "given": "завтра приедет газовая служба", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! ЗАВТРА, С 9:00 ДО 16:00, ПРИЕДЕТ ГАЗОВАЯ СЛУЖБА ДЛЯ ПЛАНОВОГО ОСМОТРА — ПРОСЬБА НЕ ЗАКРЫВАТЬ КРАНЫ И НЕ ПОЛЬЗОВАТЬСЯ ГАЗОВЫМИ ПРИБОРАМИ.**", "finish": "stop", "tokens": 142, "seconds": 1.46}
+{"kind": "write_same", "given": "просьба не кормить голубей", "answer": "Уважаемые жильцы, **пожалуйста, не кормите голубей на территории дома — это привлекает их стаи, грязнят подъезд и создаёт неудобства всем**. Спасибо за понимание!", "finish": "stop", "tokens": 56, "seconds": 0.58}
+{"kind": "write_same", "given": "нашли детскую варежку", "answer": "**НАШЛА ВАРЕЖКУ СИНЕГО ЦВЕТА С БЕЛЫМИ ЗВЁЗДАМИ В ПОДЪЕЗДЕ 12, УТЕРЯЛАСЬ ВЧЕРА ВЕЧЕРОМ.**", "finish": "stop", "tokens": 79, "seconds": 0.82}
+{"kind": "write_same", "given": "сдаётся гараж рядом с домом", "answer": "Сдаётся гараж в 50 метрах от дома, светлое, сухое, с электричеством, 1500 рублей в месяц — звонить по телефону 8-912-345-67-89.", "finish": "stop", "tokens": 63, "seconds": 0.65}
+{"kind": "write_same", "given": "переносят мусорные контейнеры", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! СЕГОДНЯ С 10 ДО 15 ЧАСОВ ПЕРЕНОСЯТ МУСОРНЫЕ КОНТЕЙНЕРЫ, ПРОШУ ЗАРАНЕЕ ИЗВИНИТЬ ЗА НЕУДОБСТВА.**", "finish": "stop", "tokens": 103, "seconds": 1.07}
+{"kind": "write_same", "given": "родительское собрание в школе", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! 15 ОКТЯБРЯ В 16:00 В ШКОЛЕ №5 ПРОЙДЁТ РОДИТЕЛЬСКОЕ СОБРАНИЕ — ПРИХОДИТЕ, ВАШ ГОЛОС ВАЖЕН!**", "finish": "stop", "tokens": 98, "seconds": 1.01}
+{"kind": "write_same", "given": "открывается кружок шахмат", "answer": "**В подъезде 12 открывается бесплатный кружок по шахматам для детей и взрослых — приходите по вторникам в 17:00, шахматный набор и кофе всем!**", "finish": "stop", "tokens": 53, "seconds": 0.55}
+{"kind": "write_same", "given": "украли велосипед с первого этажа", "answer": "**УКРАЛИ ВЕЛОСИПЕД С ПЕРВОГО ЭТАЖА, ПОДЪЕЗД 3, СЕРЫЙ С ЧЁРНЫМИ РУЛЬЯМИ, ЗВОНОК ЗАКРЕПЛЁН, ТЕЛЕФОН 8-999-111-22-33.**", "finish": "stop", "tokens": 108, "seconds": 1.12}
+{"kind": "write_same", "given": "во дворе будут пилить старое дерево", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! ВО ВТОРНИК С 9 ДО 16 ЧАСОВ БУДЕТ ПИЛИТЬСЯ ДЕРЕВО ВО ДВОРЕ, ПРОШУ ЗАРАНЕЕ ИЗВИНИТЬ ЗА ШУМ И ГРЯЗЬ.**", "finish": "stop", "tokens": 101, "seconds": 1.05}
+{"kind": "write_same", "given": "ремонт крыши и шум днём", "answer": "**Уважаемые соседи! Начинаем ремонт крыши с 10:00 до 16:00, просим прощения за шум и неудобства, спасибо за понимание.**", "finish": "stop", "tokens": 51, "seconds": 0.53}
+{"kind": "write_same", "given": "просьба не бросать окурки с балкона", "answer": "Уважаемые жильцы, пожалуйста, не бросайте окурки с балконов — это не только грязно, но и опасно для детей и животных.", "finish": "stop", "tokens": 43, "seconds": 0.45}
+{"kind": "write_same", "given": "ночью перекроют дорогу", "answer": "**УВАЖАЕМЫЕ ЖИТЕЛИ! С 23:00 ДО 7:00 ЗАКРОЮТ ДОРОГУ ДЛЯ РЕМОНТА, ЗАРАНЕЕ ИЗВИНИТЕ ЗА НЕУДОБСТВА.**", "finish": "stop", "tokens": 84, "seconds": 0.87}
+{"kind": "tokens", "same": [8, 6, 7, 9, 10, 7, 6, 8, 8, 7, 6, 9, 8, 8, 7, 9, 10, 8, 6, 10, 8, 6, 8, 7, 8, 13, 7, 10, 8, 11, 8, 7, 8, 9, 8, 9, 4, 6, 8, 7, 8, 6, 6, 8, 7, 9, 8, 8, 9, 8, 9, 6, 7, 9, 8, 14, 9, 8, 8, 12, 9, 7, 7, 8, 6, 9, 9, 6, 10, 8, 9, 7, 10, 5, 9, 10, 9, 11, 9, 8, 11, 7, 10, 8, 9, 11, 9, 11, 11, 9, 10, 11, 10, 8, 9, 7, 7, 9, 12, 6], "caps": [20, 22, 22, 32, 22, 21, 18, 27, 22, 20, 23, 22, 22, 25, 31, 27, 31, 24, 21, 28, 20, 21, 22, 21, 20, 36, 23, 29, 17, 23, 17, 24, 22, 24, 29, 29, 14, 30, 24, 21, 17, 16, 21, 33, 18, 27, 22, 18, 16, 27, 18, 28, 22, 22, 27, 45, 27, 38, 23, 27, 18, 26, 23, 28, 18, 20, 18, 21, 27, 24, 26, 20, 25, 19, 22, 24, 20, 26, 25, 23, 26, 20, 26, 20, 24, 25, 27, 28, 26, 28, 31, 35, 27, 24, 25, 25, 19, 32, 29, 17]}

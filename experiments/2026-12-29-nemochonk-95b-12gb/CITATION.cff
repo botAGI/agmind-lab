@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Can Mistral 5 Nano (NemoChonk 95B) run on a 12 GB graphics card with 32 GB of RAM?"
+authors:
+  - name: "AGmind"
+    website: "https://agmind.ai/"
+date-released: 2027-01-02
+url: "https://agmind.ai/reports/mistral-5-nano-nemochonk-95b-12gb-gpu/"
+repository: "https://github.com/botAGI/agmind-lab/tree/main/experiments/2026-12-29-nemochonk-95b-12gb"
+license: CC-BY-4.0

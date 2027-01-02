@@ -1,0 +1,6 @@
+{
+ "command": "moe-cache-tune.py -- llama-server -m NemoChonk-Nano-95B-A7B-Preview-UD-IQ2_XXS.gguf -cmoe -c 32768 -ub 8192 -b 8192",
+ "exit": 0,
+ "mib": 4096,
+ "share": 0.8
+}

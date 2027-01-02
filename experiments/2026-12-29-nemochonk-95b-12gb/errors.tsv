@@ -1,0 +1,77 @@
+model	task	seed	kind	found by	quote	should be
+nemochonk	x01_bread	1	form	both readings	мякиш становится плотнее и сухим	мякиш становится плотнее и суше
+nemochonk	x01_bread	1	form	both readings	без солнца и рядом с источниками тепла	без солнца и вдали от источников тепла
+nemochonk	x01_bread	1	form	both readings	Подойдут хлебное коробка	Подойдут хлебная коробка
+nemochonk	x01_bread	1	foreign	both readings	заверните portions плотно	плотно заверните порции
+nemochonk	x01_bread	1	foreign	both readings	на عدة недели	на несколько недель
+nemochonk	x01_bread	2	word	both readings	или **ретроаградацией**	или **ретроградацией**
+nemochonk	x01_bread	2	foreign	both readings	briefly подогрейте её	ненадолго подогрейте её
+nemochonk	x01_bread	3	word	both readings	называют ретро-гроградцией	называют ретроградацией
+nemochonk	x01_bread	3	word	both readings	а черстый требует нажатия	а чёрствый требует нажатия
+nemochonk	x01_bread	3	form	both readings	хлеб уже сильно затвердил	хлеб уже сильно затвердел
+nemochonk	x01_bread	3	meaning	both readings	его нельзя просто «срезать»	нельзя просто срезать плесень
+nemochonk	x01_bread	3	form	both readings	меньше потери воды	меньшие потери воды
+nemochonk	x02_grandpa_tv	1	word	dictionary	встречой	встречей
+nemochonk	x02_grandpa_tv	1	form	both readings	это было его главная починка	это было его главной починкой
+nemochonk	x02_grandpa_tv	2	meaning	both readings	нашёл трещину в разъёме и аккуратно прижал её	нашёл трещину в разъёме и аккуратно устранил её
+nemochonk	x02_grandpa_tv	2	meaning	both readings	возвращал вещи в порядок	приводил вещи в порядок
+nemochonk	x02_grandpa_tv	2	meaning	both readings	вернёт ему внимательность	снова обратит на него внимание
+nemochonk	x02_grandpa_tv	3	form	both readings	называл телевизор «пациент»	называл телевизор «пациентом»
+nemochonk	x03_lift_letter	1	foreign	both readings	FIO и контакт	ФИО и контакт
+nemochonk	x03_lift_letter	2	meaning	both readings	предметы и нуждаться в помощи при выходе	предметы, а при выходе им нужна помощь
+nemochonk	x03_lift_letter	3	form	both readings	может быть физически невозможно или опасным	может быть физически невозможным или опасным
+nemochonk	x04_bicycle	1	word	both readings	рульную колонку	рулевую колонку
+nemochonk	x04_bicycle	2	foreign	both readings	требует repairs и оценки специалиста	требует ремонта и оценки специалиста
+nemochonk	x04_bicycle	2	foreign	both readings	прямо в bearings, замки и электронику	прямо в подшипники, замки и электронику
+nemochonk	x04_bicycle	2	meaning	both readings	порезы и потери сцепления	порезы и признаки износа
+nemochonk	x04_bicycle	2	form	both readings	диски задевает раму	диски задевают раму
+nemochonk	x04_bicycle	2	meaning	both readings	тросов и гальки	тросов и гидролиний
+nemochonk	x04_bicycle	2	foreign	both readings	ЕслиFeel мягкий	Если при нажатии на тормозной рычаг почти нет сопротивления
+nemochonk	x04_bicycle	2	word	dictionary	Протерьте	протрите
+nemochonk	x04_bicycle	3	form	both readings	Оцените цепь на износ	Проверьте цепь на износ
+nemochonk	x04_bicycle	3	form	both readings	а также трещины, разрезы и износ протектора	а также осмотрите шины на наличие трещин, порезов и признаков износа протектора
+nemochonk	x04_bicycle	3	foreign	both readings	Узлы и bearings	Узлы и подшипники
+nemochonk	x05_yard	1	form	both readings	лаяла собака, потом замолкал	лаяла собака, потом замолкала
+nemochonk	x05_yard	1	meaning	both readings	Воздух пахал мокрой землёй	Воздух пах мокрой землёй
+nemochonk	x05_yard	2	form	both readings	отдавало в двор	отдавало во двор
+nemochonk	x05_yard	2	form	both readings	его рамы были покрыты тонкой пылью	его рама была покрыта тонкой пылью
+nemochonk	x05_yard	2	form	both readings	и в свете они выглядели	и в свете она выглядела
+nemochonk	x05_yard	2	form	both readings	К десяти минутам свет выровнялся	Через десять минут свет выровнялся
+nemochonk	x05_yard	3	form	both readings	наполнялся вечерним тихом	наполнялся вечерней тишиной
+nemochonk	x05_yard	3	form	both readings	Это было не единый запах	Это был не единый запах
+nemochonk	x06_fridge	1	meaning	both readings	компрессор снова собирает его в жидкость	хладагент снова конденсируется и превращается в жидкость
+nemochonk	x06_fridge	1	meaning	both readings	работа похожа на двигатель	холодильник работает как тепловой насос
+nemochonk	x06_fridge	2	form	both readings	похоже на то, как горячая вода остывает	примерно так же, как остывающая горячая вода
+nemochonk	x06_fridge	3	foreign	both readings	внутри стало warmer	внутри стало теплее
+nemochonk	x07_magpie	1	form	both readings	чужой ключ не стоит открывать чужой замок	чужим ключом не стоит открывать чужой замок
+nemochonk	x07_magpie	2	form	both readings	Туда, где живёт одна старушка	Там, где живёт одна старушка
+nemochonk	x07_magpie	2	form	both readings	В дверь ключ подошёл точно	Ключ точно подошёл к замку
+nemochonk	x07_magpie	3	word	both readings	слушали даже воронины	слушали даже вороны
+nemochonk	x07_magpie	3	meaning	both readings	не завела ключ в своём гнезде	не оставила ключ в своём гнезде
+nemochonk	x07_magpie	3	form	both readings	помощь к нему не даёт права на него	помощь в возвращении ключа не даёт права на него
+nemochonk	x08_train	1	foreign	both readings	не alltid ниже	не всегда ниже
+nemochonk	x08_train	1	foreign	both readings	полезен mainly при дальних путешествиях	полезен главным образом при дальних путешествиях
+nemochonk	x08_train	1	foreign	both readings	багаж иAdditional услуги	багаж и дополнительные услуги
+nemochonk	x08_train	1	foreign	both readings	Сafety в обоих вариантах	Безопасность в обоих вариантах
+nemochonk	x08_train	1	foreign	both readings	простота и comfort	простота и комфорт
+nemochonk	x08_train	2	meaning	both readings	взять питание, воду и небольшие перерывы	взять еду и воду и делать небольшие перерывы
+nemochonk	x08_train	2	form	both readings	при заранее купленных билетов	при заранее купленных билетах
+nemochonk	x08_train	3	form	both readings	носить через терминалы и проходить контроль	носить через терминалы, и контроль проходить не нужно
+nemochonk	x08_train	3	foreign	both readings	и сил family потратит	и сил семья потратит
+nemochonk	x08_train	3	foreign	both readings	потратит на Logistics	потратит на организацию поездки
+nemochonk	x09_cucumbers	1	word	both readings	горчатый вкус	горький вкус
+nemochonk	x09_cucumbers	1	form	both readings	на 1 литра воды	на 1 литр воды
+nemochonk	x09_cucumbers	1	word	dictionary	горчатые	горькие
+nemochonk	x09_cucumbers	1	form	both readings	используйте чистой ложкой или вилкой	доставайте чистой ложкой или вилкой
+nemochonk	x09_cucumbers	2	meaning	both readings	появится лишний брод	начнётся нежелательное брожение
+nemochonk	x09_cucumbers	3	form	both readings	долейте раствором той же концентрации	долейте раствор той же концентрации
+nemochonk	x09_cucumbers	3	form	both readings	для простого засолки	для простой засолки
+nemochonk	x10_toast	1	form	both readings	говорить тихо, где всё важное	говорить тихо о том, что важно
+nemochonk	x10_toast	1	form	both readings	напечь пирог	испечь пирог
+nemochonk	x10_toast	1	form	both readings	но после чайку	но после чая
+nemochonk	x10_toast	1	form	both readings	у вас всё будет хорошо: здоровое, долгое, вкусное	ваша жизнь будет долгой, здоровой, вкусной
+nemochonk	x10_toast	2	form	both readings	не просто поесть, а чтобы ещё раз	не просто чтобы поесть, а чтобы ещё раз
+nemochonk	x10_toast	2	foreign	both readings	не spешить	не спешить
+nemochonk	x10_toast	3	form	both readings	не просто за столом, а чтобы сказать спасибо	не просто чтобы посидеть за столом, а чтобы сказать спасибо
+nemochonk	x10_toast	3	form	both readings	немного поспорить с тобой	немного спорить с тобой
+nemochonk	x10_toast	3	form	both readings	которая нам всегда возвращает нас к тебе	которая всегда возвращает нас к тебе

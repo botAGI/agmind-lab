@@ -1,0 +1,33 @@
+model	task	seed	Russian words	errors then	errors now	the same place
+gemma-4-12b	x03_lift_letter	2	327	0	0	0
+gemma-4-12b	x05_yard	3	241	1	1	1
+gemma-4-12b	x06_fridge	1	262	0	0	0
+gemma-4-12b	x06_fridge	3	235	0	0	0
+gemma-4-26b-a4b	x06_fridge	2	262	1	1	1
+gigachat3.1-10b	x04_bicycle	2	405	3	3	3
+gigachat3.1-10b	x05_yard	2	258	2	2	2
+gigachat3.1-10b	x07_magpie	3	396	2	3	2
+glm-4-9b	x02_grandpa_tv	3	176	10	11	10
+glm-4-9b	x04_bicycle	1	226	5	4	4
+gpt-oss-20b	x02_grandpa_tv	3	277	6	5	5
+gpt-oss-20b	x05_yard	2	290	5	6	5
+lfm2.5-24b	x03_lift_letter	2	246	2	2	2
+lfm2.5-24b	x07_magpie	2	317	7	7	6
+llama-3.1-8b	x06_fridge	1	224	1	1	1
+ministral-3-8b	x03_lift_letter	3	320	2	3	2
+ministral-3-8b	x06_fridge	1	279	1	1	1
+ministral-3-8b	x06_fridge	3	248	1	2	1
+muse	x03_lift_letter	2	219	1	1	1
+muse	x04_bicycle	1	242	2	2	2
+muse	x05_yard	3	232	0	0	0
+ornith-1.5-9b	x09_cucumbers	1	156	0	0	0
+qwen2.5-14b	x08_train	2	274	2	2	2
+qwen3-14b	x07_magpie	3	245	0	0	0
+qwen3-4b	x05_yard	3	248	5	5	5
+qwen3.5-9b	x06_fridge	3	248	0	0	0
+qwen3.5-9b	x07_magpie	2	270	0	0	0
+qwen3.8-27b	x07_magpie	2	301	4	4	4
+t-lite-2.1	x02_grandpa_tv	3	310	1	1	1
+t-lite-2.1	x07_magpie	2	309	1	2	1
+
+30 texts of 16 models, 8,043 Russian words: 65 errors then (8.1 per 1,000 words), 69 now (8.6), 62 of the first ones marked again

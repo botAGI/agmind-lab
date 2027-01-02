@@ -1,0 +1,26 @@
+{
+ "model": "gpt-oss-20b",
+ "file": "gpt-oss-20b-MXFP4.gguf",
+ "command": "llama-server -m gpt-oss-20b-MXFP4.gguf -ngl 99 -fit off -c 32768",
+ "template": {
+  "reasoning_effort": "low"
+ },
+ "started": "2026-12-29 05:50:43",
+ "cooled": {
+  "before_c": 66.03,
+  "after_c": 54.72,
+  "waited_s": 16.2
+ },
+ "ready": {
+  "ok": false,
+  "why": "server exited with code 1",
+  "log_lines": [
+   "0.04.280.307 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 805306368",
+   "0.04.283.906 E llama_init_from_model: failed to initialize the context: failed to allocate buffer for kv cache",
+   "0.04.283.911 E cmn  common_init_: failed to create context with model '~/muse-stand/models/gpt-oss-20b-MXFP4.gguf'",
+   "0.04.283.914 E cmn  common_init_: failed to create context with model '~/muse-stand/models/gpt-oss-20b-MXFP4.gguf'",
+   "0.04.283.919 E srv    load_model: failed to create_context with model '~/muse-stand/models/gpt-oss-20b-MXFP4.gguf'",
+   "0.04.284.670 E srv  server_run_i: exiting due to model loading error"
+  ]
+ }
+}

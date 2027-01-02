@@ -1,0 +1,20 @@
+{
+ "model": "vikhr-nemo-12b",
+ "kind": "user",
+ "file": "Vikhr-Nemo-12B-Instruct-R-21-09-24-Q4_K_M.gguf",
+ "command": "llama-server -m Vikhr-Nemo-12B-Instruct-R-21-09-24-Q4_K_M.gguf -ngl 99 -fit off -c 32768 -np 1 -ctk q8_0 -ctv q8_0",
+ "template": {},
+ "started": "2026-12-30 00:35:36",
+ "ready": {
+  "ok": true,
+  "load_s": 1.0,
+  "vram_mib": 9862
+ },
+ "window": 32768,
+ "card": {
+  "mean_w": 134.3,
+  "peak_w": 141.45,
+  "peak_vram_mib": 9874,
+  "peak_temp_c": 84.66
+ }
+}

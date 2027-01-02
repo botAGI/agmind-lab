@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Which local model writes Russian on a 12 GB graphics card?"
+authors:
+  - name: "AGmind"
+    website: "https://agmind.ai/"
+date-released: 2027-01-02
+url: "https://agmind.ai/reports/local-llm-russian-12gb-gpu/"
+repository: "https://github.com/botAGI/agmind-lab/tree/main/experiments/2026-12-29-russian-12gb-models"
+license: CC-BY-4.0

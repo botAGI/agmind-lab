@@ -1,0 +1,52 @@
+{
+ "model": "qwen3.5-9b-advised",
+ "file": "Qwen3.5-9B-Q4_K_M.gguf",
+ "command": "llama-server -m Qwen3.5-9B-Q4_K_M.gguf -ngl 99 -fit off -c 32768 --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0 --presence-penalty 1.5",
+ "template": {
+  "enable_thinking": false
+ },
+ "started": "2026-12-29 11:56:32",
+ "cooled": {
+  "before_c": 68.72,
+  "after_c": 55.0,
+  "waited_s": 24.3
+ },
+ "ready": {
+  "ok": true,
+  "load_s": 2.1,
+  "vram_mib": 6388
+ },
+ "window": 32768,
+ "sampling": {
+  "temperature": 0.7,
+  "top_k": 20,
+  "top_p": 0.8,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0,
+  "presence_penalty": 1.5
+ },
+ "log": [
+  "print_info: n_swa                 = 0",
+  "print_info: is_swa_any            = 0",
+  "load_tensors: offloaded 33/33 layers to GPU",
+  "load_tensors:   CPU_Mapped model buffer size =   545.62 MiB",
+  "load_tensors:        CUDA0 model buffer size =  4861.28 MiB",
+  "llama_context: n_ctx                 = 32768",
+  "llama_context: n_ubatch              = 512",
+  "llama_context: flash_attn            = auto",
+  "llama_kv_cache:      CUDA0 KV buffer size =  1024.00 MiB",
+  "sched_reserve:      CUDA0 compute buffer size =   112.89 MiB",
+  "sched_reserve:  CUDA_Host compute buffer size =    72.52 MiB",
+  "srv    load_model: initializing, n_slots = 4, n_ctx_slot = 32768, kv_unified = 'true'",
+  "slot   load_model: id  0 | task -1 | new slot, n_ctx = 32768",
+  "slot   load_model: id  1 | task -1 | new slot, n_ctx = 32768",
+  "slot   load_model: id  2 | task -1 | new slot, n_ctx = 32768",
+  "slot   load_model: id  3 | task -1 | new slot, n_ctx = 32768"
+ ],
+ "card": {
+  "mean_w": 131.5,
+  "peak_w": 139.73,
+  "peak_vram_mib": 6394,
+  "peak_temp_c": 76.97
+ }
+}

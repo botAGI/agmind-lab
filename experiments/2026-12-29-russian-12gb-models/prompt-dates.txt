@@ -1,0 +1,24 @@
+The date in the prompt, as llama-server printed the chat template with an example at the start of each of our runs.
+246 logs were read, among them those of runs that are published in other folders; 225 have no date.
+
+gpt-oss-20b-caps: Current date: 2026-12-29
+gpt-oss-20b-tasks: Current date: 2026-12-29
+gpt-oss-20b-terms: Current date: 2026-12-29
+gpt-oss-20b-texts: Current date: 2026-12-29
+gpt-oss-20b-texts2: Current date: 2026-12-29
+gpt-oss-20b-think: Current date: 2026-12-29
+llama-3.1-8b-caps: Today Date: 29 Dec 2026
+llama-3.1-8b-tasks: Today Date: 29 Dec 2026
+llama-3.1-8b-terms: Today Date: 29 Dec 2026
+llama-3.1-8b-texts: Today Date: 29 Dec 2026
+llama-3.1-8b-texts2: Today Date: 29 Dec 2026
+muse-caps: Current date: 2026-12-29
+muse-cold-tasks: Current date: 2026-12-29
+muse-cold-texts: Current date: 2026-12-29
+muse-cold-texts2: Current date: 2026-12-29
+muse-cold-think: Current date: 2026-12-29
+muse-tasks: Current date: 2026-12-29
+muse-terms: Current date: 2026-12-29
+muse-texts: Current date: 2026-12-29
+muse-texts2: Current date: 2026-12-29
+muse-think: Current date: 2026-12-29

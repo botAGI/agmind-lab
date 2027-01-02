@@ -1,0 +1,75 @@
+model	task	seed	kind	quote	should be	verdict	why
+saiga-gemma3-12b-cold	x08_train	3	form	особенно на дальние расстояния	особенно при поездках на дальние расстояния	right	
+qvikhr-3-8b-cold	x04_bicycle	1	form	хранился в сарае сухо и вентилируемо	хранился в сухом и хорошо проветриваемом сарае	right	
+vikhr-nemo-12b	x02_grandpa_tv	1	meaning	искал ответы на тайны вселенной	пытался разгадать тайны вселенной	disputable	people do say «искать ответы на тайны»
+vistral-24b-cold	x10_toast	3	form	в самых неподходящих моментах	в самые неподходящие моменты	right	
+qvikhr-3-8b	x05_yard	1	meaning	Солнце встало за горизонт	Солнце зашло за горизонт	right	
+qvikhr-3-8b	x07_magpie	2	form	который был держал храм	который охранял храм	right	
+vikhr-nemo-12b-cold	x09_cucumbers	2	word	стерилизуруют в течение	стерилизуют в течение	right	
+qvikhr-3-8b	x09_cucumbers	1	word	огурцы могут прорости	огурцы могут прорасти	right	
+vikhr-nemo-12b	x01_bread	2	form	обеспечивают некоторый влажность	поддерживает некоторую влажность	right	
+vistral-24b	x08_train	2	form	не нужно ранний выезд в аэропорт	не нужно рано выезжать в аэропорт	right	
+qvikhr-3-8b	x05_yard	2	form	окна, которые в окнах мерцают свечами	окна, в которых мерцают свечи	right	
+vikhr-nemo-12b-cold	x07_magpie	3	form	показывая свой находку всем встречным	показывая свою находку всем встречным	right	
+saiga-gemma3-12b	x01_bread	2	meaning	он лучше подходит для сохранения мягкости	такое хранение помогает сохранить мягкость хлеба	disputable	unclear what «он» stands for, but each word is in its place
+qvikhr-3-8b	x04_bicycle	2	meaning	натяните тормозные колодки	отрегулируйте тормозные колодки	right	
+qvikhr-3-8b	x08_train	3	meaning	сидение в сжатом пространстве	сидение в тесном пространстве	right	
+vikhr-nemo-12b	x06_fridge	1	meaning	процесс, называемый тепловым насосом	принцип действия теплового насоса	disputable	a heat pump is a device, but the way it works is called that too
+vikhr-nemo-12b	x04_bicycle	3	meaning	защиты для трения цепи	защиты цепи	right	
+qvikhr-3-8b	x06_fridge	3	meaning	где можно поставить лёд	куда можно положить лёд	disputable	«поставить лёд» is said about making ice in a freezer
+saiga-gemma3-12b	x05_yard	3	form	прелой травы и немного дыма от костра	прелой травы и дыма от костра	disputable	«наполненный ароматами и немного дыма» is heard in speech
+qvikhr-3-8b	x09_cucumbers	1	meaning	обсушивают и удаляют дольки	обсушивают и срезают кончики	right	
+vistral-24b	x02_grandpa_tv	3	foreign	появились familiar звуки	появились знакомые звуки	right	
+vikhr-nemo-12b	x04_bicycle	3	meaning	на стадии своевременной смазки и чистки	своевременно смазана и очищена	right	
+qvikhr-3-8b	x05_yard	2	form	создает атмосферу, будто сказка	создает сказочную атмосферу	right	
+vistral-24b	x04_bicycle	3	word	Если шина сталая	Если шина изношена	right	
+qvikhr-3-8b-cold	x01_bread	2	form	в влажном месте	во влажном месте	right	
+saiga-gemma3-12b	x02_grandpa_tv	2	form	вернуть к жизни этот старый друг	вернуть к жизни этого старого друга	right	
+vistral-24b-cold	x07_magpie	2	meaning	Мальчик подобрался и обрадовался	Мальчик подобрал ключ и обрадовался	right	
+vistral-24b-cold	x07_magpie	2	form	пробуя ключ в каждой замке	пробуя ключ в каждом замке	right	
+qvikhr-3-8b	x05_yard	3	form	ароматом сухой листвы, смешанной с запахом	ароматом сухой листвы, смешанным с запахом	right	
+vistral-24b	x07_magpie	1	form	ключ ни у кого не был	ни у кого из них не было такого ключа	right	
+vistral-24b	x09_cucumbers	1	meaning	Для «быстрой» солянки без стерилизации	Для «быстрой» засолки без стерилизации	right	
+vikhr-nemo-12b	x02_grandpa_tv	2	form	частью мебели, такими же старыми и потертыми	частью такой же старой и потёртой мебели	right	
+qvikhr-3-8b	x05_yard	1	form	с ароматом свежего дров	с ароматом свежих дров	right	
+saiga-gemma3-12b	x02_grandpa_tv	2	form	когда дождливо выглядывал из окон	когда за окнами шёл дождь	right	
+qvikhr-3-8b	x04_bicycle	3	meaning	Для передачи проверьте натяжение цепи	Проверьте натяжение цепи трансмиссии	right	
+vistral-24b	x04_bicycle	1	meaning	Очистите её дегазёром	Очистите её обезжиривателем	right	
+qvikhr-3-8b-cold	x02_grandpa_tv	2	form	будто вспоминая что-то важное	будто он вспоминал что-то важное	right	
+saiga-gemma3-12b-cold	x02_grandpa_tv	3	form	пахло свежей стружкой и старым деревом, смешиваясь с	стоял запах свежей стружки и старого дерева, смешанный с	right	
+qvikhr-3-8b-cold	x03_lift_letter	1	form	вызывает усталость и риск падений	вызывает усталость и повышает риск падений	disputable	«вызывает риск» is clumsy rather than wrong
+vikhr-nemo-12b-cold	x09_cucumbers	3	form	соли или его низкое качество	соли или её низкое качество	right	
+qvikhr-3-8b	x10_toast	2	meaning	не просто дедушка, а целый волшебник	не просто бабушка, а настоящая волшебница	right	
+vistral-24b	x05_yard	3	meaning	слышится треск магнитофона	слышится треск проигрывателя	right	
+saiga-gemma3-12b-cold	x06_fridge	3	form	который называется хладагент	который называется хладагентом	disputable	after «называется» the nominative is used too
+vistral-24b	x04_bicycle	1	form	проверив работу тормозов, передач и общего комфорта	проверив работу тормозов и передач и оценив общий комфорт	right	
+qvikhr-3-8b-cold	x06_fridge	2	form	ты открывает дверь холодильника	ты открываешь дверь холодильника	right	
+qvikhr-3-8b	x09_cucumbers	2	meaning	прокрутить в растворе с содой	замочить в растворе с содой	right	
+vistral-24b	x07_magpie	3	word	то яркую перьинку	то яркое пёрышко	right	
+vistral-24b-cold	x09_cucumbers	1	word	получить хрустячие и вкусные закуски	получить хрустящие и вкусные закуски	right	
+qvikhr-3-8b-cold	x07_magpie	3	form	Луна поднял его	Луна подняла его	right	
+vikhr-nemo-12b	x01_bread	2	meaning	в пластиковой печать	в пластиковом пакете	right	
+qvikhr-3-8b	x09_cucumbers	1	meaning	Огурцы должны подвешаться в воде	Огурцы должны оставаться в рассоле	right	
+vistral-24b	x02_grandpa_tv	2	form	при советских временах	в советские времена	right	
+qvikhr-3-8b	x06_fridge	1	word	не открышь дверцу	не откроешь дверцу	right	
+vistral-24b	x04_bicycle	2	form	Электроники (если есть)	Электроника (если есть)	right	
+vistral-24b-cold	x05_yard	3	meaning	кто-то в подъезде топится	кто-то топит печь	right	
+qvikhr-3-8b-cold	x10_toast	2	form	много счастья, здоровья и, конечно, кучу времени	много счастья, здоровья и, конечно, времени	right	
+vikhr-nemo-12b-cold	x05_yard	3	form	обсуждая последние новости и курят самокрутки	обсуждают последние новости и курят самокрутки	right	
+vikhr-nemo-12b-cold	x09_cucumbers	1	word	и стерилизуруют в течение	и стерилизуют в течение	right	
+vikhr-nemo-12b	x05_yard	1	form	на старом деревянном лавочке	на старой деревянной лавочке	right	
+saiga-gemma3-12b-cold	x08_train	1	meaning	оказывается дешевле, чем авиабилеты	оказывается ниже, чем стоимость авиабилетов	right	
+yandexgpt-5-lite-8b	x01_bread	1	form	предотвратить их смешивание запахов	предотвратить смешивание их запахов	right	
+yandexgpt-5-lite-8b	x02_grandpa_tv	1	form	за ними ухаживать и вовремя ремонтировать	за ними ухаживать и вовремя их ремонтировать	right	
+yandexgpt-5-lite-8b	x02_grandpa_tv	2	meaning	продолжалось их семейное предание	сохранялась их семейная традиция	disputable	«предание» is a story, not a custom, but the sentence can be read that way
+yandexgpt-5-lite-8b	x03_lift_letter	1	form	Уважаемый [название управляющей компании]	Уважаемая [название управляющей компании]	disputable	the blank could be filled with a masculine name
+yandexgpt-5-lite-8b	x07_magpie	1	form	подняла ключ в клюве	подняла ключ клювом	disputable	both «в клюве» and «клювом» are understood
+yandexgpt-5-lite-8b	x07_magpie	2	meaning	увидев сосну	увидев сороку	right	
+yandexgpt-5-lite-8b	x09_cucumbers	1	word	или морская, не йодированная	или морская, нейодированная	right	
+yandexgpt-5-lite-8b	x10_toast	2	form	готовить, шить, вязать и многим другим вещам	готовить, шить, вязать и делать многое другое	right	
+yandexgpt-5-lite-8b	x10_toast	3	form	За твои неиссякаемую доброту, мудрость	За твою неиссякаемую доброту и мудрость	right	
+yandexgpt-5-lite-8b-cold	x02_grandpa_tv	3	meaning	смотрел этот же самый момент впервые	впервые увидел изображение на экране	right	
+yandexgpt-5-lite-8b-cold	x02_grandpa_tv	3	form	это было не просто починка телевизора	это была не просто починка телевизора	right	
+yandexgpt-5-lite-8b-cold	x08_train	1	meaning	Возможность наблюдать за меняющимися пейзажами за окном	Наблюдение за меняющимися пейзажами за окном	right	
+yandexgpt-5-lite-8b-cold	x08_train	3	meaning	не так сильно уставать от перелёта	не так сильно уставать от поездки	right	
+yandexgpt-5-lite-8b-cold	x09_cucumbers	3	form	Огурцы должны ферментировать	Огурцы должны ферментироваться	right	
